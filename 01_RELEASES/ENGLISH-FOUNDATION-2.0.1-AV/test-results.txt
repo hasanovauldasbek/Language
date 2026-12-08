@@ -1,0 +1,75 @@
+74 checks passed. Chromium set_content, emulated localStorage. Remote audio not streamed; real microphone and Windows voice not verified.
+PASS Legacy Foundation opens
+PASS 10 AV units
+PASS Unit 1: hidden transcript
+PASS Unit 1: offline audio
+PASS Unit 1: scoring
+PASS Unit 1: transcript unlocked
+PASS Unit 2: hidden transcript
+PASS Unit 2: offline audio
+PASS Unit 2: scoring
+PASS Unit 2: transcript unlocked
+PASS Unit 3: hidden transcript
+PASS Unit 3: offline audio
+PASS Unit 3: scoring
+PASS Unit 3: transcript unlocked
+PASS Unit 4: hidden transcript
+PASS Unit 4: offline audio
+PASS Unit 4: scoring
+PASS Unit 4: transcript unlocked
+PASS Unit 5: hidden transcript
+PASS Unit 5: offline audio
+PASS Unit 5: scoring
+PASS Unit 5: transcript unlocked
+PASS Unit 6: hidden transcript
+PASS Unit 6: offline audio
+PASS Unit 6: scoring
+PASS Unit 6: transcript unlocked
+PASS Unit 7: hidden transcript
+PASS Unit 7: offline audio
+PASS Unit 7: scoring
+PASS Unit 7: transcript unlocked
+PASS Unit 8: hidden transcript
+PASS Unit 8: offline audio
+PASS Unit 8: scoring
+PASS Unit 8: transcript unlocked
+PASS Unit 9: hidden transcript
+PASS Unit 9: offline audio
+PASS Unit 9: scoring
+PASS Unit 9: transcript unlocked
+PASS Unit 10: hidden transcript
+PASS Unit 10: offline audio
+PASS Unit 10: scoring
+PASS Unit 10: transcript unlocked
+PASS Listening stats
+PASS Playback rate
+PASS Loop toggle
+PASS Audio decodes in Chromium
+PASS Wrong spelling marked
+PASS Correct spelling marked
+PASS Spelling stats
+PASS Correct review scheduled
+PASS Six libraries + two source links
+PASS Higher bitrate VOA link
+PASS Local audio import
+PASS Speaking self assessment
+PASS Speech draft restored
+PASS Microphone starts or reports unavailable
+PASS Voice selector
+PASS Backup restore
+PASS Malformed backup rejected
+PASS Legacy route opens
+PASS Legacy daily opens
+PASS Legacy words opens
+PASS Legacy unit opens
+PASS Legacy sources opens
+PASS Legacy foundation opens
+PASS Mobile width
+PASS No uncaught JS errors
+PASS 200 individual clips
+PASS 210 MP3 files
+PASS All embedded word audio matches files
+PASS English-AV-Practice-30p.pdf count
+PASS English-AV-Practice-30p.pdf text bounds
+PASS English-AV-Answer-Key-10p.pdf count
+PASS English-AV-Answer-Key-10p.pdf text bounds

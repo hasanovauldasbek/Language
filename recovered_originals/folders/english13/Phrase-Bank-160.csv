@@ -1,0 +1,161 @@
+﻿id,topic,english,russian,example,usage_note
+L4-01-01,Word families: action and result,decide,решать,We must decide today.,Choose a verb after must.
+L4-01-02,Word families: action and result,decision,решение,The decision is final.,A noun follows the definite article here.
+L4-01-03,Word families: action and result,improve,улучшать,We can improve the process.,A modal takes the base verb.
+L4-01-04,Word families: action and result,improvement,улучшение,The team reported an improvement.,An article introduces a noun.
+L4-01-05,Word families: action and result,develop,разрабатывать,They will develop a plan.,Will takes the base verb.
+L4-01-06,Word families: action and result,development,"разработка, развитие",The development of the system takes time.,This noun names the process.
+L4-01-07,Word families: action and result,evaluate,оценивать,Please evaluate the results.,The imperative uses a base verb.
+L4-01-08,Word families: action and result,evaluation,оценка,The evaluation took two days.,The noun names the assessment.
+L4-02-01,Word families: people and roles,teach,обучать,They teach English at the centre.,Use the verb for the activity.
+L4-02-02,Word families: people and roles,teacher,преподаватель,Our teacher explains each rule.,The person teaches.
+L4-02-03,Word families: people and roles,research,исследовать,We need to research the topic.,Use the verb after to.
+L4-02-04,Word families: people and roles,researcher,исследователь,A researcher collected the evidence.,The person conducts research.
+L4-02-05,Word families: people and roles,design,проектировать,We will design a new interface.,The verb names the activity.
+L4-02-06,Word families: people and roles,designer,дизайнер,The designer showed us a prototype.,The person creates designs.
+L4-02-07,Word families: people and roles,analyse,анализировать (брит.),We must analyse the data.,British spelling; analyze is American.
+L4-02-08,Word families: people and roles,analyst,аналитик,An analyst prepared the chart.,The person analyses information.
+L4-03-01,Word families: adjective and adverb,clear,ясный,We need a clear explanation.,Adjective describes explanation.
+L4-03-02,Word families: adjective and adverb,clearly,ясно,Explain the problem clearly.,Adverb describes explain.
+L4-03-03,Word families: adjective and adverb,careful,"внимательный, осторожный",A careful review is essential.,Adjective describes review.
+L4-03-04,Word families: adjective and adverb,carefully,внимательно,Read the instructions carefully.,Adverb modifies read.
+L4-03-05,Word families: adjective and adverb,accurate,точный,The figures are accurate.,Adjective follows are.
+L4-03-06,Word families: adjective and adverb,accurately,точно,Record each result accurately.,Adverb modifies record.
+L4-03-07,Word families: adjective and adverb,effective,эффективный,This is an effective solution.,Adjective describes solution.
+L4-03-08,Word families: adjective and adverb,effectively,эффективно,The team works effectively.,Adverb modifies works.
+L4-04-01,Prefixes and opposites,possible,возможный,A solution is possible.,Positive adjective.
+L4-04-02,Prefixes and opposites,impossible,невозможный,Finishing in one minute is impossible.,im- before this root.
+L4-04-03,Prefixes and opposites,correct,правильный,The answer is correct.,Positive adjective.
+L4-04-04,Prefixes and opposites,incorrect,неправильный,The total is incorrect.,in- forms the opposite.
+L4-04-05,Prefixes and opposites,complete,полный,The document is complete.,Positive adjective.
+L4-04-06,Prefixes and opposites,incomplete,неполный,"Two sections are missing, so it is incomplete.",in- forms the opposite.
+L4-04-07,Prefixes and opposites,agree,соглашаться,I agree with the proposal.,Verb used with with.
+L4-04-08,Prefixes and opposites,disagree,не соглашаться,I disagree with that claim.,dis- changes the meaning.
+L4-05-01,Suffixes and spelling changes,happy,счастливый,The users are happy with the service.,Adjective after are.
+L4-05-02,Suffixes and spelling changes,happiness,счастье,Money alone does not guarantee happiness.,y changes to i before -ness.
+L4-05-03,Suffixes and spelling changes,reliable,надёжный,We need a reliable system.,Adjective before system.
+L4-05-04,Suffixes and spelling changes,reliability,надёжность,We tested the reliability of the system.,-able becomes -ability here.
+L4-05-05,Suffixes and spelling changes,available,доступный,The service is available today.,Adjective after is.
+L4-05-06,Suffixes and spelling changes,availability,доступность,Check the availability of the service.,Noun names the state.
+L4-05-07,Suffixes and spelling changes,able,способный,She is able to help.,able + to-infinitive.
+L4-05-08,Suffixes and spelling changes,ability,способность,He has the ability to explain ideas.,Noun after the.
+L4-06-01,Make and do,make a decision,принимать решение,We must make a decision today.,Fixed verb-noun pairing.
+L4-06-02,Make and do,make a mistake,допускать ошибку,Anyone can make a mistake.,Use make with mistake.
+L4-06-03,Make and do,make progress,добиваться прогресса,The team can make progress this week.,Progress is normally uncountable.
+L4-06-04,Make and do,make an effort,прилагать усилие,Please make an effort to listen.,Keep the article an.
+L4-06-05,Make and do,do research,проводить исследование,We need to do research first.,Research is normally uncountable.
+L4-06-06,Make and do,do the work,выполнять работу,We will do the work tomorrow.,Use do for this activity.
+L4-06-07,Make and do,do business,вести дела,They do business with local firms.,Fixed expression.
+L4-06-08,Make and do,do your best,делать всё возможное,Please do your best on this task.,Keep the possessive your.
+L4-07-01,"Take, have and give",take notes,делать записи,Please take notes during the meeting.,Use plural notes here.
+L4-07-02,"Take, have and give",take action,принимать меры,We must take action now.,Action is uncountable in this expression.
+L4-07-03,"Take, have and give",take responsibility,брать ответственность,Managers should take responsibility for results.,Use for after responsibility.
+L4-07-04,"Take, have and give",have a meeting,проводить совещание,We will have a meeting at ten.,Keep the article a.
+L4-07-05,"Take, have and give",have a look,взглянуть,Please have a look at the draft.,Have a look at + object.
+L4-07-06,"Take, have and give",give feedback,давать обратную связь,Please give feedback on the report.,Feedback is normally uncountable.
+L4-07-07,"Take, have and give",give advice,давать совет,Experts can give advice on the issue.,Advice is normally uncountable.
+L4-07-08,"Take, have and give",take a break,делать перерыв,Let's take a break now.,Keep the article a.
+L4-08-01,Adjective and noun collocations,strong evidence,веские доказательства,We need strong evidence for this claim.,Strong commonly modifies evidence.
+L4-08-02,Adjective and noun collocations,heavy traffic,интенсивное движение,There was heavy traffic this morning.,Heavy describes traffic density.
+L4-08-03,Adjective and noun collocations,tight deadline,сжатый срок,We have a tight deadline this week.,Tight describes limited time.
+L4-08-04,Adjective and noun collocations,limited resources,ограниченные ресурсы,The team has limited resources.,Limited means not much is available.
+L4-08-05,Adjective and noun collocations,reliable data,надёжные данные,The report needs reliable data.,Reliable concerns trustworthiness.
+L4-08-06,Adjective and noun collocations,clear instructions,понятные инструкции,Staff need clear instructions.,Clear means easy to understand.
+L4-08-07,Adjective and noun collocations,serious problem,серьёзная проблема,We face a serious problem.,Serious indicates importance.
+L4-08-08,Adjective and noun collocations,key finding,ключевой вывод,The report highlights a key finding.,Key means important here.
+L4-09-01,Adverbs and adjectives,highly relevant,весьма актуальный,The example is highly relevant to our work.,Highly modifies relevance.
+L4-09-02,Adverbs and adjectives,fully aware,полностью осведомлённый,We are fully aware of the risk.,Aware takes of.
+L4-09-03,Adverbs and adjectives,deeply concerned,глубоко обеспокоенный,Staff are deeply concerned about delays.,Concerned takes about here.
+L4-09-04,Adverbs and adjectives,closely related,тесно связанный,The issues are closely related.,Closely modifies the relationship.
+L4-09-05,Adverbs and adjectives,widely available,широко доступный,The tool is widely available.,Widely indicates broad access.
+L4-09-06,Adverbs and adjectives,entirely clear,совершенно ясный,The reason is not entirely clear.,Entirely means completely.
+L4-09-07,Adverbs and adjectives,particularly useful,особенно полезный,The chart is particularly useful.,Particularly singles out usefulness.
+L4-09-08,Adverbs and adjectives,reasonably priced,по разумной цене,The equipment is reasonably priced.,Reasonably qualifies the price.
+L4-10-01,Verb and preposition,depend on,зависеть от,Results depend on the data.,Keep on.
+L4-10-02,Verb and preposition,focus on,сосредоточиться на,We should focus on quality.,Keep on.
+L4-10-03,Verb and preposition,refer to,ссылаться на,Please refer to the original document.,Keep to.
+L4-10-04,Verb and preposition,respond to,отвечать на,We must respond to the request.,Keep to.
+L4-10-05,Verb and preposition,deal with,"заниматься, справляться с",We need to deal with the problem.,Keep with.
+L4-10-06,Verb and preposition,apply for,подавать заявку на,She will apply for the job.,For introduces what is requested.
+L4-10-07,Verb and preposition,participate in,участвовать в,Staff can participate in the workshop.,Keep in.
+L4-10-08,Verb and preposition,contribute to,вносить вклад в,These changes may contribute to better results.,To is a preposition here.
+L4-11-01,Adjective and preposition,responsible for,ответственный за,He is responsible for the project.,Use for before the responsibility.
+L4-11-02,Adjective and preposition,interested in,заинтересованный в,She is interested in research.,Use in.
+L4-11-03,Adjective and preposition,familiar with,знакомый с,Are you familiar with this tool?,Use with.
+L4-11-04,Adjective and preposition,aware of,осведомлённый о,We are aware of the problem.,Use of.
+L4-11-05,Adjective and preposition,good at,хорошо умеющий,He is good at explaining ideas.,At + -ing form.
+L4-11-06,Adjective and preposition,ready for,готовый к,The team is ready for the meeting.,For introduces an event.
+L4-11-07,Adjective and preposition,suitable for,подходящий для,This guide is suitable for beginners.,For introduces intended users.
+L4-11-08,Adjective and preposition,similar to,похожий на,This case is similar to the first one.,Use to.
+L4-12-01,Phrasal verbs: everyday,get up,вставать с постели,I get up at seven.,Intransitive in this sense.
+L4-12-02,Phrasal verbs: everyday,turn on,включать,Please turn on the light.,Separable: turn it on.
+L4-12-03,Phrasal verbs: everyday,turn off,выключать,Please turn off the computer.,Separable: turn it off.
+L4-12-04,Phrasal verbs: everyday,look for,искать,I need to look for my keys.,Object follows for.
+L4-12-05,Phrasal verbs: everyday,find out,выяснять,We must find out what happened.,Can introduce a question clause.
+L4-12-06,Phrasal verbs: everyday,pick up,"забирать, поднимать",I will pick up the parcel.,Separable: pick it up.
+L4-12-07,Phrasal verbs: everyday,put away,убирать на место,Please put away your books.,Separable: put them away.
+L4-12-08,Phrasal verbs: everyday,come back,возвращаться,I will come back at six.,Intransitive in this sense.
+L4-13-01,Phrasal verbs: work,set up,"организовывать, настраивать",We will set up a meeting.,Separable: set it up.
+L4-13-02,Phrasal verbs: work,carry out,"выполнять, проводить",We must carry out the test.,Separable: carry it out.
+L4-13-03,Phrasal verbs: work,follow up on,"уточнять ход, продолжать работу по",Please follow up on the request.,Object follows on.
+L4-13-04,Phrasal verbs: work,work out,"разрабатывать, находить решение",We need to work out the details.,Separable: work them out.
+L4-13-05,Phrasal verbs: work,look into,"изучать, расследовать",We will look into the complaint.,Object follows into.
+L4-13-06,Phrasal verbs: work,put off,откладывать,Do not put off the meeting.,Separable: put it off.
+L4-13-07,Phrasal verbs: work,hand in,сдавать,Please hand in the report.,Separable: hand it in.
+L4-13-08,Phrasal verbs: work,go over,"просматривать, разбирать",Let's go over the plan.,Review the whole plan.
+L4-14-01,Phrasal verbs: order and objects,turn it off,выключить это,The screen is too bright. Please turn it off.,Pronoun between verb and particle.
+L4-14-02,Phrasal verbs: order and objects,pick them up,забрать их,The parcels are ready. Please pick them up.,Pronoun between verb and particle.
+L4-14-03,Phrasal verbs: order and objects,write it down,записать это,Here is the number. Please write it down.,Pronoun between verb and particle.
+L4-14-04,Phrasal verbs: order and objects,set it up,настроить это,The device is new. Can you set it up?,Pronoun between verb and particle.
+L4-14-05,Phrasal verbs: order and objects,look after it,присматривать за этим,This plant needs care. Please look after it.,Pronoun after after.
+L4-14-06,Phrasal verbs: order and objects,look into it,изучить это,There is a complaint. We will look into it.,Pronoun after into.
+L4-14-07,Phrasal verbs: order and objects,deal with it,разобраться с этим,This problem is urgent. We must deal with it.,Pronoun after with.
+L4-14-08,Phrasal verbs: order and objects,go over them,просмотреть их,These notes are important. Let's go over them.,Object follows over in this sense.
+L4-15-01,Requests and polite patterns,could you send,не могли бы вы отправить,Could you send the file today?,Modal + subject + base verb.
+L4-15-02,Requests and polite patterns,would you mind checking,не могли бы вы проверить,Would you mind checking the figures?,Mind + -ing.
+L4-15-03,Requests and polite patterns,please confirm,"пожалуйста, подтвердите",Please confirm receipt by noon.,Please + imperative.
+L4-15-04,Requests and polite patterns,I would appreciate it if,"буду признателен, если",I would appreciate it if you could reply today.,If introduces the request clause.
+L4-15-05,Requests and polite patterns,let me know,сообщите мне,Please let me know if you need help.,Let + object + base verb.
+L4-15-06,Requests and polite patterns,as soon as possible,как можно скорее,Please reply as soon as possible.,Avoid when an exact deadline is necessary.
+L4-15-07,Requests and polite patterns,thank you for,спасибо за,Thank you for your assistance.,For + noun or -ing.
+L4-15-08,Requests and polite patterns,feel free to,"не стесняйтесь, можете",Please feel free to ask questions.,To + base verb.
+L4-16-01,Connectors and argument,because of,"из-за, вследствие",The meeting was delayed because of heavy traffic.,Preposition + noun phrase.
+L4-16-02,Connectors and argument,as a result,в результате,"The system failed. As a result, work stopped.",Links cause to consequence.
+L4-16-03,Connectors and argument,however,однако,"The plan is useful. However, it is costly.",Signals contrast.
+L4-16-04,Connectors and argument,in addition,кроме того,"The tool saves time. In addition, it reduces errors.",Adds a point.
+L4-16-05,Connectors and argument,for example,например,"Some tasks can be automated. For example, reminders can be sent daily.",Introduces an illustration.
+L4-16-06,Connectors and argument,in contrast,в противоположность,"The first plan is expensive. In contrast, the second costs less.",Highlights a difference.
+L4-16-07,Connectors and argument,therefore,следовательно,"The data are incomplete. Therefore, we cannot draw a conclusion.",Signals inference.
+L4-16-08,Connectors and argument,in conclusion,в заключение,"In conclusion, further testing is needed.",Signals closing summary.
+L4-17-01,Analytical collocations,collect data,собирать данные,We need to collect data from all units.,Data is commonly plural or mass.
+L4-17-02,Analytical collocations,compare results,сравнивать результаты,We can compare results across periods.,Use comparable periods.
+L4-17-03,Analytical collocations,identify trends,выявлять тенденции,The chart helps us identify trends.,Trend is a pattern over time.
+L4-17-04,Analytical collocations,draw conclusions,делать выводы,We cannot draw conclusions from one example.,Conclusions must be supported.
+L4-17-05,Analytical collocations,assess the impact,оценивать влияние,We will assess the impact of the change.,Impact takes of here.
+L4-17-06,Analytical collocations,measure performance,измерять результативность,We need to measure performance monthly.,Performance is normally uncountable.
+L4-17-07,Analytical collocations,highlight limitations,отмечать ограничения,The report should highlight limitations.,State limits on interpretation.
+L4-17-08,Analytical collocations,support a claim,подкреплять утверждение,We need evidence to support a claim.,A claim requires evidence.
+L4-18-01,Project and management,define objectives,определять цели,"First, we need to define objectives.",Objectives should be specific.
+L4-18-02,Project and management,assign tasks,назначать задачи,The manager will assign tasks.,Specify owners in real plans.
+L4-18-03,Project and management,allocate resources,распределять ресурсы,We must allocate resources fairly.,Allocate means distribute for a purpose.
+L4-18-04,Project and management,meet a deadline,уложиться в срок,We need to meet a deadline this month.,Meet means satisfy a time limit.
+L4-18-05,Project and management,monitor progress,отслеживать прогресс,We will monitor progress every week.,Monitor means observe regularly.
+L4-18-06,Project and management,review risks,пересматривать риски,The team should review risks regularly.,Review means examine again.
+L4-18-07,Project and management,achieve results,достигать результатов,The project aims to achieve results.,Results are outcomes.
+L4-18-08,Project and management,implement a plan,реализовывать план,We are ready to implement a plan.,Implement means put into effect.
+L4-19-01,Technical writing patterns,the system shall,система должна (требование),The system shall display the status.,Shall + base verb.
+L4-19-02,Technical writing patterns,users must,пользователи должны,Users must enter a valid email address.,Must + base verb.
+L4-19-03,Technical writing patterns,acceptance criteria,критерии приёмки,Define the acceptance criteria before development.,Criteria is plural.
+L4-19-04,Technical writing patterns,functional requirements,функциональные требования,List the functional requirements for the system.,Describe observable functions.
+L4-19-05,Technical writing patterns,error message,сообщение об ошибке,The system displays an error message.,Specify the triggering condition.
+L4-19-06,Technical writing patterns,access control,управление доступом,The system requires access control.,Control who can do what.
+L4-19-07,Technical writing patterns,test case,тестовый сценарий,Create a test case for invalid input.,Include input and expected outcome.
+L4-19-08,Technical writing patterns,expected result,ожидаемый результат,Record the expected result before testing.,Describe observable behaviour.
+L4-20-01,Executive writing,the purpose of this note,цель этой записки,The purpose of this note is to review the results.,Follow with is + infinitive or noun phrase.
+L4-20-02,Executive writing,the available data show,доступные данные показывают,The available data show that delays increased.,Avoid unsupported causal claims.
+L4-20-03,Executive writing,based on the evidence,на основании доказательств,"Based on the evidence, we recommend further testing.",Signal the basis of a recommendation.
+L4-20-04,Executive writing,it remains unclear,остаётся неясным,It remains unclear why the delay occurred.,Signal uncertainty explicitly.
+L4-20-05,Executive writing,we recommend,мы рекомендуем,We recommend reviewing the process.,Recommend + -ing or that-clause.
+L4-20-06,Executive writing,to reduce the risk,чтобы снизить риск,We need additional checks to reduce the risk.,Infinitive expresses purpose.
+L4-20-07,Executive writing,next steps,следующие шаги,The report lists the next steps.,Use concrete actions and owners.
+L4-20-08,Executive writing,further investigation,дальнейшее исследование,The issue requires further investigation.,Investigation is often uncountable here.

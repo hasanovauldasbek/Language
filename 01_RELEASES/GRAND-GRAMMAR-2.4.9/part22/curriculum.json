@@ -1,0 +1,3014 @@
+[
+  {
+    "en": "Coordination and punctuation",
+    "ru": "Сочинение и пунктуация",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "The room was full, ___ we waited outside. (so/because of)",
+        "a": "so",
+        "why": "So соединяет причину и результат.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "The task was difficult, ___ we finished it. (despite/but)",
+        "a": "but",
+        "why": "But соединяет самостоятельные части.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "Choose a date, ___ we will choose one for you. (or/despite)",
+        "a": "or",
+        "why": "Or — альтернатива.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "The report was ready___ the manager approved it. (,/;)",
+        "a": ";",
+        "why": "Точка с запятой между самостоятельными частями.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "We checked the figures and ___ the file. (sent/to sent)",
+        "a": "sent",
+        "why": "Параллельные глаголы.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team reviewed the plan, but two questions remained.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "two",
+          "questions",
+          "remained.",
+          "plan,",
+          "reviewed",
+          "The",
+          "team",
+          "but"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora called the client, and Ben checked the budget.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Ben",
+          "called",
+          "budget.",
+          "client,",
+          "checked",
+          "and",
+          "Nora",
+          "the"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The figures were incomplete, so we postponed the decision.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "so",
+          "The",
+          "we",
+          "the",
+          "figures",
+          "were",
+          "decision.",
+          "postponed",
+          "incomplete,"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We can meet on Monday, or we can arrange a call.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "or",
+          "arrange",
+          "can",
+          "call.",
+          "We",
+          "a",
+          "on",
+          "Monday,",
+          "we",
+          "can",
+          "meet"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Соедините с but: The plan is simple. It is expensive.",
+        "a": "The plan is simple, but it is expensive.",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Соедините с so: The room was locked. We waited.",
+        "a": "The room was locked, so we waited.",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Исправьте только пунктуацию точкой с запятой: The meeting ended, everyone left.",
+        "a": "The meeting ended; everyone left.",
+        "why": "Две самостоятельные части.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Соедините с and без повтора подлежащего: She checked the file. She sent it.",
+        "a": "She checked the file and sent it.",
+        "why": "Общее подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "The room was full, [because of] we waited outside. — замените только форму в скобках.",
+        "a": "so",
+        "why": "So соединяет причину и результат.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "The task was difficult, [despite] we finished it. — замените только форму в скобках.",
+        "a": "but",
+        "why": "But соединяет самостоятельные части.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "Choose a date, [despite] we will choose one for you. — замените только форму в скобках.",
+        "a": "or",
+        "why": "Or — альтернатива.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "How many questions remained?",
+        "a": "two",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Who checked the budget?",
+        "a": "Ben",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Why did we postpone the decision?",
+        "a": "the figures were incomplete",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "Who did I call?",
+        "a": "the technician",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "What was missing?",
+        "a": "the spare part",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "What did we use?",
+        "a": "another printer",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The device failed, ___ we called IT. (so/despite)",
+        "a": "so",
+        "why": "So — следствие.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "We can wait ___ we can leave. (although of/or)",
+        "a": "or",
+        "why": "Or — выбор.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The meeting ended___ everyone left. (;/,)",
+        "a": ";",
+        "why": "Точка с запятой.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The printer failed, so I called the technician.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The room was full,",
+        "so we waited outside.",
+        "So соединяет причину и результат."
+      ],
+      [
+        "The task was difficult,",
+        "but we finished it.",
+        "But соединяет самостоятельные части."
+      ],
+      [
+        "Choose a date, or we",
+        "will choose one for you.",
+        "Or — альтернатива."
+      ]
+    ],
+    "contrast": [
+      [
+        "The room was full, so we waited outside.",
+        "The room was full, because of we waited outside.",
+        "So соединяет причину и результат."
+      ],
+      [
+        "The task was difficult, but we finished it.",
+        "The task was difficult, despite we finished it.",
+        "But соединяет самостоятельные части."
+      ],
+      [
+        "Choose a date, or we will choose one for you.",
+        "Choose a date, despite we will choose one for you.",
+        "Or — альтернатива."
+      ]
+    ],
+    "rule": "And, but, or, so соединяют равноправные элементы или самостоятельные части. Между двумя полными предложениями перед союзом обычно ставится запятая. Без союза одной запятой недостаточно: используйте точку или точку с запятой. В коротких частях пунктуация зависит от ясности и стиля.",
+    "reading": [
+      "A short decision",
+      "The team reviewed the plan, but two questions remained. Nora called the client, and Ben checked the budget. The figures were incomplete, so we postponed the decision. We can meet on Monday, or we can arrange a call."
+    ],
+    "listening": "The printer failed, so I called the technician. The technician arrived, but the spare part was missing. We used another printer, and the work continued.",
+    "S": [
+      "Опишите решение с and, but, so, or.",
+      "The plan is useful, but it costs too much. We can revise it, or we can choose another option. We need a decision, so we will meet tomorrow."
+    ],
+    "W": [
+      "Напишите краткий отчёт, используя два разных союза и точку с запятой.",
+      "The team checked the documents, but two were missing. We contacted the supplier, so we expect a reply. The meeting is tomorrow; the agenda is ready."
+    ]
+  },
+  {
+    "en": "Subordination and sentence balance",
+    "ru": "Подчинение и баланс предложения",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "___ the review took longer, we finished. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "When the meeting ended, ___ left. (we was/we)",
+        "a": "we",
+        "why": "We — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "We postponed the launch ___ testing was incomplete. (because/because of)",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "___ the supplier agrees, we can proceed. (In case of/If)",
+        "a": "If",
+        "why": "If + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "The team continued ___ the task was difficult. (even though/despite of)",
+        "a": "even though",
+        "why": "Even though + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Although the original schedule was ambitious, the team accepted it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "it.",
+          "Although",
+          "original",
+          "accepted",
+          "ambitious,",
+          "schedule",
+          "was",
+          "the",
+          "team",
+          "the"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "When the supplier requested extra time, we revised the plan.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "requested",
+          "supplier",
+          "plan.",
+          "revised",
+          "we",
+          "the",
+          "time,",
+          "extra",
+          "the",
+          "When"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We contacted the client because the delivery date had changed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "delivery",
+          "changed.",
+          "because",
+          "contacted",
+          "date",
+          "the",
+          "We",
+          "the",
+          "client",
+          "had"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the client agrees, we will publish the new schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "publish",
+          "the",
+          "the",
+          "client",
+          "will",
+          "schedule.",
+          "If",
+          "agrees,",
+          "new",
+          "we"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Соедините фрагмент с главной: Because the server failed. We delayed the test.",
+        "a": "We delayed the test because the server failed.",
+        "why": "Завершённое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Начните с although: We finished although the task was difficult.",
+        "a": "Although the task was difficult, we finished.",
+        "why": "Запятая.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Начните с if: We will proceed if the director agrees.",
+        "a": "If the director agrees, we will proceed.",
+        "why": "Условие перед главной.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Уберите лишний союз: Although it was late, but we stayed.",
+        "a": "Although it was late, we stayed.",
+        "why": "Не дублируйте связь.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "[Despite] the review took longer, we finished. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "When the meeting ended, [we was] left. — замените только форму в скобках.",
+        "a": "we",
+        "why": "We — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "We postponed the launch [because of] testing was incomplete. — замените только форму в скобках.",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What did the team accept?",
+        "a": "the original schedule",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What did we revise?",
+        "a": "the plan",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Why did we contact the client?",
+        "a": "because the delivery date had changed",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "When did we arrive?",
+        "a": "on time",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "Why did we wait?",
+        "a": "because the room was occupied",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When did we enter?",
+        "a": "when the room became free",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "___ the file was missing, we called IT. (Since/Because of)",
+        "a": "Since",
+        "why": "Since + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "We will respond when the review ___. (will end/ends)",
+        "a": "ends",
+        "why": "Time clause.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "___ we were busy, we helped them. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Although the road was busy, we arrived on time.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Although the review",
+        "took longer, we finished.",
+        "Although + clause."
+      ],
+      [
+        "When the meeting",
+        "ended, we left.",
+        "We — подлежащее."
+      ],
+      [
+        "We postponed the launch",
+        "because testing was incomplete.",
+        "Because + clause."
+      ]
+    ],
+    "contrast": [
+      [
+        "Although the review took longer, we finished.",
+        "Despite the review took longer, we finished.",
+        "Although + clause."
+      ],
+      [
+        "When the meeting ended, we left.",
+        "When the meeting ended, we was left.",
+        "We — подлежащее."
+      ],
+      [
+        "We postponed the launch because testing was incomplete.",
+        "We postponed the launch because of testing was incomplete.",
+        "Because + clause."
+      ]
+    ],
+    "rule": "Главная часть выражает основную мысль, придаточная — фон, условие или ограничение. Начальное придаточное обычно отделяется запятой. Слишком длинное вложение затрудняет понимание: разделяйте предложения, когда меняется главный тезис. Не допускайте фрагментов без главной части.",
+    "reading": [
+      "A revised schedule",
+      "Although the original schedule was ambitious, the team accepted it. When the supplier requested extra time, we revised the plan. We contacted the client because the delivery date had changed. If the client agrees, we will publish the new schedule."
+    ],
+    "listening": "Although the road was busy, we arrived on time. We waited because the room was occupied. When the room became free, we entered.",
+    "S": [
+      "Расскажите о сложной задаче, выделяя главное действие и фон.",
+      "Although the task was difficult, I finished it. I asked for help because I needed more information. When the review ended, I sent the file."
+    ],
+    "W": [
+      "Напишите абзац о корректировке плана: одно условие, одна причина, одна уступка.",
+      "Although the project is progressing, the schedule needs revision. We will update it because two deliveries are late. If the suppliers confirm new dates, we can inform the client."
+    ]
+  },
+  {
+    "en": "Parallel structures",
+    "ru": "Параллельные конструкции",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "We need to check, revise and ___ the file. (send/sending)",
+        "a": "send",
+        "why": "Параллельные инфинитивы.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "Her duties include reading, writing and ___ reports. (to edit/editing)",
+        "a": "editing",
+        "why": "Параллельные -ing forms.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "The tool is both simple ___ reliable. (and/or)",
+        "a": "and",
+        "why": "Both...and.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "Either call the client ___ send an email. (nor/or)",
+        "a": "or",
+        "why": "Either...or.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Neither the printer ___ the scanner works. (nor/or)",
+        "a": "nor",
+        "why": "Neither...nor.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant is responsible for organising meetings, preparing reports and tracking tasks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "tasks.",
+          "responsible",
+          "The",
+          "organising",
+          "reports",
+          "assistant",
+          "preparing",
+          "for",
+          "meetings,",
+          "tracking",
+          "and",
+          "is"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The role requires both accuracy and patience.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "and",
+          "The",
+          "patience.",
+          "requires",
+          "role",
+          "accuracy",
+          "both"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant can either call the manager or send an email.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "manager",
+          "assistant",
+          "The",
+          "can",
+          "the",
+          "either",
+          "or",
+          "an",
+          "call",
+          "send",
+          "email."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The goal is to improve communication and reduce delays.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "and",
+          "goal",
+          "The",
+          "improve",
+          "communication",
+          "reduce",
+          "to",
+          "delays.",
+          "is"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Исправьте параллельность: We aim to check the data and improving the report.",
+        "a": "We aim to check the data and improve the report.",
+        "why": "Два инфинитива.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Исправьте: Her duties include writing, editing and to translate.",
+        "a": "Her duties include writing, editing and translating.",
+        "why": "Три -ing формы.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Соедините с both...and: The tool is fast. It is reliable.",
+        "a": "The tool is both fast and reliable.",
+        "why": "Параллельные признаки.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Соедините с either...or: You can call. You can email. Начните You can either.",
+        "a": "You can either call or email.",
+        "why": "Два базовых глагола.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "We need to check, revise and [sending] the file. — замените только форму в скобках.",
+        "a": "send",
+        "why": "Параллельные инфинитивы.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "Her duties include reading, writing and [to edit] reports. — замените только форму в скобках.",
+        "a": "editing",
+        "why": "Параллельные -ing forms.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "The tool is both simple [or] reliable. — замените только форму в скобках.",
+        "a": "and",
+        "why": "Both...and.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "Name the first duty.",
+        "a": "organising meetings",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What two qualities does the role require?",
+        "a": "accuracy and patience",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What is the second option?",
+        "a": "send an email",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "Name the final skill.",
+        "a": "speaking",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What two qualities does the tutor have?",
+        "a": "patient and clear",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What is the second option?",
+        "a": "practise in pairs",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "The policy aims to reduce costs and ___ quality. (improve/improving)",
+        "a": "improve",
+        "why": "Два инфинитива.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "The course covers planning, writing and ___. (to speak/speaking)",
+        "a": "speaking",
+        "why": "Параллельные -ing.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The method is not only fast but ___ accurate. (also/too to)",
+        "a": "also",
+        "why": "Not only...but also.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The course includes reading, listening and speaking.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We need to check,",
+        "revise and send the file.",
+        "Параллельные инфинитивы."
+      ],
+      [
+        "Her duties include reading,",
+        "writing and editing reports.",
+        "Параллельные -ing forms."
+      ],
+      [
+        "The tool is",
+        "both simple and reliable.",
+        "Both...and."
+      ]
+    ],
+    "contrast": [
+      [
+        "We need to check, revise and send the file.",
+        "We need to check, revise and sending the file.",
+        "Параллельные инфинитивы."
+      ],
+      [
+        "Her duties include reading, writing and editing reports.",
+        "Her duties include reading, writing and to edit reports.",
+        "Параллельные -ing forms."
+      ],
+      [
+        "The tool is both simple and reliable.",
+        "The tool is both simple or reliable.",
+        "Both...and."
+      ]
+    ],
+    "rule": "Однородные элементы должны иметь сопоставимую грамматическую структуру: checking, reviewing and reporting; to check and to report. Neither...nor, either...or, both...and, not only...but also связывают элементы одинакового типа. Параллельность улучшает ясность, особенно в списках требований.",
+    "reading": [
+      "A job description",
+      "The assistant is responsible for organising meetings, preparing reports and tracking tasks. The role requires both accuracy and patience. The assistant can either call the manager or send an email. The goal is to improve communication and reduce delays."
+    ],
+    "listening": "The course includes reading, listening and speaking. The tutor is both patient and clear. Students can either work alone or practise in pairs.",
+    "S": [
+      "Опишите три обязанности и два качества специалиста.",
+      "My duties include checking documents, organising meetings and tracking deadlines. I need both accuracy and patience."
+    ],
+    "W": [
+      "Составьте список требований к проекту в четырёх параллельных конструкциях.",
+      "The system must collect data, store records and generate reports. Users need both speed and accuracy. They can either enter tasks manually or import them. The goal is to reduce errors and improve efficiency."
+    ]
+  },
+  {
+    "en": "Logical connectors",
+    "ru": "Логические связки",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The plan is cheap. ___, it is slow. (However/Therefore)",
+        "a": "However",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "The data were incomplete. ___, we repeated the test. (For example/Therefore)",
+        "a": "Therefore",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "The tool is fast. ___, it is easy to use. (addition) (Moreover/However)",
+        "a": "Moreover",
+        "why": "Добавление.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "Some costs rose. ___, transport became more expensive. (Therefore/For example)",
+        "a": "For example",
+        "why": "Пример.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The first option is slow___ however, it is reliable. (;/,)",
+        "a": ";",
+        "why": "Точка с запятой перед conjunctive adverb.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The first system is inexpensive.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "inexpensive.",
+          "is",
+          "system",
+          "first",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "However, it requires manual updates.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "However,",
+          "requires",
+          "it",
+          "updates.",
+          "manual"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The second system updates automatically; therefore, it may save time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "may",
+          "time.",
+          "The",
+          "therefore,",
+          "updates",
+          "save",
+          "system",
+          "it",
+          "automatically;",
+          "second"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Moreover, it offers a clear dashboard.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "it",
+          "Moreover,",
+          "clear",
+          "offers",
+          "a",
+          "dashboard."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Соедините точкой с запятой и however: The plan is cheap. It is slow.",
+        "a": "The plan is cheap; however, it is slow.",
+        "why": "Пунктуация связки.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Соедините отдельными предложениями с Therefore: The file was missing. We requested a copy.",
+        "a": "The file was missing. Therefore, we requested a copy.",
+        "why": "Причина и вывод.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Исправьте запятую перед however точкой: The test was useful, however, the sample was small.",
+        "a": "The test was useful. However, the sample was small.",
+        "why": "Не comma splice.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Добавьте связку For example к второму предложению: Costs rose. Transport became more expensive.",
+        "a": "Costs rose. For example, transport became more expensive.",
+        "why": "Иллюстрация.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The plan is cheap. [Therefore], it is slow. — замените только форму в скобках.",
+        "a": "However",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "The data were incomplete. [For example], we repeated the test. — замените только форму в скобках.",
+        "a": "Therefore",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "The tool is fast. [However], it is easy to use. (addition) — замените только форму в скобках.",
+        "a": "Moreover",
+        "why": "Добавление.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Which system is inexpensive?",
+        "a": "the first system",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What does it require?",
+        "a": "manual updates",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What may the second system save?",
+        "a": "time",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What is cheap to maintain?",
+        "a": "the old printer",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "How does it print?",
+        "a": "slowly",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "What do we use for large jobs?",
+        "a": "another printer",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The room was unavailable. ___, we booked another one. (Therefore/For example)",
+        "a": "Therefore",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "The method is simple. ___, it needs more time. (contrast) (Moreover/However)",
+        "a": "However",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "Several costs fell. ___, rent decreased. (For example/Nevertheless)",
+        "a": "For example",
+        "why": "Пример.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The old printer is cheap to maintain.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The plan is cheap.",
+        "However, it is slow.",
+        "Контраст."
+      ],
+      [
+        "The data were incomplete.",
+        "Therefore, we repeated the test.",
+        "Следствие."
+      ],
+      [
+        "The tool is fast. Moreover,",
+        "it is easy to use.",
+        "Добавление."
+      ]
+    ],
+    "contrast": [
+      [
+        "The plan is cheap. However, it is slow.",
+        "The plan is cheap. Therefore, it is slow.",
+        "Контраст."
+      ],
+      [
+        "The data were incomplete. Therefore, we repeated the test.",
+        "The data were incomplete. For example, we repeated the test.",
+        "Следствие."
+      ],
+      [
+        "The tool is fast. Moreover, it is easy to use. (addition)",
+        "The tool is fast. However, it is easy to use. (addition)",
+        "Добавление."
+      ]
+    ],
+    "rule": "However выражает контраст, therefore — вывод, moreover — добавление, for example — иллюстрацию. Эти связки не являются сочинительными союзами: между самостоятельными частями используйте точку или точку с запятой, затем связку с запятой. Выбирайте отношение по смыслу, а не ради формальности.",
+    "reading": [
+      "Choosing a tool",
+      "The first system is inexpensive. However, it requires manual updates. The second system updates automatically; therefore, it may save time. Moreover, it offers a clear dashboard."
+    ],
+    "listening": "The old printer is cheap to maintain. However, it prints slowly. Therefore, we use another printer for large jobs.",
+    "S": [
+      "Сравните два варианта, применив however, therefore, moreover.",
+      "The first is cheaper. However, it is slow. The second is faster. Moreover, it is reliable. Therefore, I prefer the second."
+    ],
+    "W": [
+      "Напишите сравнительную записку из пяти предложений с логическими связками.",
+      "The first option costs less. However, it requires manual work. The second option saves time. Moreover, it reduces repeated data entry. Therefore, we recommend testing it."
+    ]
+  },
+  {
+    "en": "Reference and cohesion",
+    "ru": "Референция и связность",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "The report is ready. ___ is on the desk. (It/They)",
+        "a": "It",
+        "why": "It — singular report.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "The figures are missing. We need ___. (it/them)",
+        "a": "them",
+        "why": "Them — plural figures.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "The delivery was late. This ___ caused problems. (delay/delays)",
+        "a": "delay",
+        "why": "This + singular noun.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "We compared Plan A and Plan B. The ___ is Plan B. (former/latter)",
+        "a": "latter",
+        "why": "Latter — второй из двух.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "The server and the printer failed. ___ need repairs. (Both/It)",
+        "a": "Both",
+        "why": "Both — два объекта.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supplier missed the deadline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "the",
+          "deadline.",
+          "missed",
+          "supplier"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "This delay affected the installation schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "This",
+          "delay",
+          "installation",
+          "schedule.",
+          "affected",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team revised the schedule and sent it to the client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "sent",
+          "The",
+          "schedule",
+          "to",
+          "the",
+          "team",
+          "and",
+          "client.",
+          "revised",
+          "the",
+          "it"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The client approved the new dates.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "client",
+          "approved",
+          "The",
+          "dates.",
+          "the",
+          "new"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Замените повтор местоимением: The report is ready. The report is on the desk.",
+        "a": "The report is ready. It is on the desk.",
+        "why": "It — singular.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Уточните this словом delay: The shipment was late. This affected the schedule.",
+        "a": "The shipment was late. This delay affected the schedule.",
+        "why": "Ясный референт.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Замените повтор местоимением: The forms arrived. We checked the forms.",
+        "a": "The forms arrived. We checked them.",
+        "why": "Them — object.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Исправьте: The figures are ready. It are accurate.",
+        "a": "The figures are ready. They are accurate.",
+        "why": "Plural they.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "The report is ready. [They] is on the desk. — замените только форму в скобках.",
+        "a": "It",
+        "why": "It — singular report.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "The figures are missing. We need [it]. — замените только форму в скобках.",
+        "a": "them",
+        "why": "Them — plural figures.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "The delivery was late. This [delays] caused problems. — замените только форму в скобках.",
+        "a": "delay",
+        "why": "This + singular noun.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "Who missed the deadline?",
+        "a": "the supplier",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What did the delay affect?",
+        "a": "the installation schedule",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "Who received the revised schedule?",
+        "a": "the client",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "How many invoices did we receive?",
+        "a": "three",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What was incorrect?",
+        "a": "the figures",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What did the error delay?",
+        "a": "the payment",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "The invoices arrived. ___ are complete. (They/It)",
+        "a": "They",
+        "why": "Plural referent.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "The meeting was cancelled. This ___ affected the schedule. (decisions/decision)",
+        "a": "decision",
+        "why": "Уточнение события.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "We compared tea and coffee. The ___ is tea. (former/latter)",
+        "a": "former",
+        "why": "Former — первый.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We received three invoices.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The report is ready.",
+        "It is on the desk.",
+        "It — singular report."
+      ],
+      [
+        "The figures are",
+        "missing. We need them.",
+        "Them — plural figures."
+      ],
+      [
+        "The delivery was late.",
+        "This delay caused problems.",
+        "This + singular noun."
+      ]
+    ],
+    "contrast": [
+      [
+        "The report is ready. It is on the desk.",
+        "The report is ready. They is on the desk.",
+        "It — singular report."
+      ],
+      [
+        "The figures are missing. We need them.",
+        "The figures are missing. We need it.",
+        "Them — plural figures."
+      ],
+      [
+        "The delivery was late. This delay caused problems.",
+        "The delivery was late. This delays caused problems.",
+        "This + singular noun."
+      ]
+    ],
+    "rule": "Местоимения и определённые именные группы связывают предложения. It/they должны иметь ясный референт, this + noun уточняет, к какому событию относится вывод. Повтор ключевого термина предпочтительнее неясного синонима. Former/latter обозначают первый и второй из двух ранее названных объектов.",
+    "reading": [
+      "A change in the plan",
+      "The supplier missed the deadline. This delay affected the installation schedule. The team revised the schedule and sent it to the client. The client approved the new dates."
+    ],
+    "listening": "We received three invoices. They contained incorrect figures. This error delayed the payment.",
+    "S": [
+      "Перескажите изменение рабочего плана, связывая предложения.",
+      "The delivery was late. This delay affected the schedule. We revised it and informed the client."
+    ],
+    "W": [
+      "Напишите связный абзац о проблеме и результате. Используйте this + noun и ясные местоимения.",
+      "The system failed during testing. This failure delayed the review. The technicians repaired the system and tested it again. The new results were satisfactory."
+    ]
+  },
+  {
+    "en": "Information structure",
+    "ru": "Тема, акцент и новая информация",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "There ___ a problem with the server. (is/are)",
+        "a": "is",
+        "why": "Singular a problem.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "There ___ two issues in the report. (is/are)",
+        "a": "are",
+        "why": "Plural two issues.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "It was Nora ___ called the client. (who/which)",
+        "a": "who",
+        "why": "Cleft с человеком.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "It was the budget ___ we reviewed. (what/that)",
+        "a": "that",
+        "why": "Cleft: that.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "___ noon, the meeting began. (At/In)",
+        "a": "At",
+        "why": "At + time point.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "There is a problem with the new printer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "printer.",
+          "There",
+          "the",
+          "new",
+          "problem",
+          "with",
+          "a"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "It was Nora who first noticed the fault.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "first",
+          "was",
+          "fault.",
+          "the",
+          "who",
+          "noticed",
+          "Nora",
+          "It"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "At noon, the technician arrived.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "noon,",
+          "technician",
+          "arrived.",
+          "At"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The fault was fixed by the end of the day.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "fault",
+          "The",
+          "end",
+          "day.",
+          "the",
+          "by",
+          "the",
+          "of",
+          "fixed",
+          "was"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Ввод нового объекта: A problem exists in the system. Начните There is.",
+        "a": "There is a problem in the system.",
+        "why": "Existential there.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Выделите Nora: Nora sent the report. Начните It was Nora who.",
+        "a": "It was Nora who sent the report.",
+        "why": "Cleft.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Выделите время: We met on Friday. Начните It was on Friday that.",
+        "a": "It was on Friday that we met.",
+        "why": "Cleft time.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Вынесите обстоятельство в начало: We will meet at noon.",
+        "a": "At noon, we will meet.",
+        "why": "Рамка времени.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "There [are] a problem with the server. — замените только форму в скобках.",
+        "a": "is",
+        "why": "Singular a problem.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "There [is] two issues in the report. — замените только форму в скобках.",
+        "a": "are",
+        "why": "Plural two issues.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "It was Nora [which] called the client. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Cleft с человеком.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What has a problem?",
+        "a": "the new printer",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Who first noticed the fault?",
+        "a": "Nora",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "When did the technician arrive?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "How many changes are there?",
+        "a": "two",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "Who approved the changes?",
+        "a": "the director",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "When will we send the agenda?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "There ___ three options available. (are/is)",
+        "a": "are",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "It was Ben ___ sent the file. (which/who)",
+        "a": "who",
+        "why": "Cleft subject.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "It was yesterday ___ we received the letter. (that/what)",
+        "a": "that",
+        "why": "Cleft time.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "There are two changes to the schedule.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "There is a",
+        "problem with the server.",
+        "Singular a problem."
+      ],
+      [
+        "There are two",
+        "issues in the report.",
+        "Plural two issues."
+      ],
+      [
+        "It was Nora",
+        "who called the client.",
+        "Cleft с человеком."
+      ]
+    ],
+    "contrast": [
+      [
+        "There is a problem with the server.",
+        "There are a problem with the server.",
+        "Singular a problem."
+      ],
+      [
+        "There are two issues in the report.",
+        "There is two issues in the report.",
+        "Plural two issues."
+      ],
+      [
+        "It was Nora who called the client.",
+        "It was Nora which called the client.",
+        "Cleft с человеком."
+      ]
+    ],
+    "rule": "В нейтральном тексте знакомая информация часто стоит ближе к началу, новая — ближе к концу. There is/are вводит новый объект; it-cleft выделяет элемент: It was Nora who called. Начальное обстоятельство задаёт рамку. Не превращайте эти тенденции в абсолютное правило.",
+    "reading": [
+      "A problem report",
+      "There is a problem with the new printer. It was Nora who first noticed the fault. At noon, the technician arrived. The fault was fixed by the end of the day."
+    ],
+    "listening": "There are two changes to the schedule. It was the director who approved them. On Monday, we will send an updated agenda.",
+    "S": [
+      "Сообщите о новой проблеме и выделите ответственного.",
+      "There is a problem with the printer. It was Nora who noticed it. At noon, the technician will arrive."
+    ],
+    "W": [
+      "Подготовьте краткий доклад, вводя новую информацию и выделяя ключевой факт.",
+      "There are two issues with the schedule. It was the supplier who requested an extension. On Friday, we will review the revised dates."
+    ]
+  },
+  {
+    "en": "Reduced clauses and clarity",
+    "ru": "Сокращение и ясность",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "The documents ___ yesterday are ready. (sent/sending)",
+        "a": "sent",
+        "why": "Пассивное сокращение.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The staff ___ upstairs need help. (worked/working)",
+        "a": "working",
+        "why": "Активное сокращение.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "___ the figures, Nora sent the report. (Having checked/Having check)",
+        "a": "Having checked",
+        "why": "Предшествующее действие.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "To avoid delays, ___ booked a room early. (the rain/we)",
+        "a": "we",
+        "why": "Субъект должен выполнять цель.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "___ the file, we sent it. (After checking/After checked)",
+        "a": "After checking",
+        "why": "After + -ing.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The data collected last week contained two errors.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "two",
+          "errors.",
+          "data",
+          "last",
+          "contained",
+          "collected",
+          "The",
+          "week"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Having checked the records, the analyst corrected the table.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "checked",
+          "corrected",
+          "records,",
+          "analyst",
+          "table.",
+          "Having",
+          "the",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "To avoid confusion, she labelled the new version.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "avoid",
+          "version.",
+          "new",
+          "she",
+          "confusion,",
+          "the",
+          "labelled",
+          "To"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The revised report was sent to the manager.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "was",
+          "manager.",
+          "The",
+          "sent",
+          "report",
+          "to",
+          "the",
+          "revised"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Сократите: The forms that were printed today are ready.",
+        "a": "The forms printed today are ready.",
+        "why": "Past participle.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Сократите: The staff who are working upstairs need help.",
+        "a": "The staff working upstairs need help.",
+        "why": "Present participle.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Соедините с Having: She reviewed the file. Then she sent it.",
+        "a": "Having reviewed the file, she sent it.",
+        "why": "Общий субъект.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Исправьте: Walking home, the rain started. Начните While I.",
+        "a": "While I was walking home, the rain started.",
+        "why": "Явный субъект.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "The documents [sending] yesterday are ready. — замените только форму в скобках.",
+        "a": "sent",
+        "why": "Пассивное сокращение.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "The staff [worked] upstairs need help. — замените только форму в скобках.",
+        "a": "working",
+        "why": "Активное сокращение.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "[Having check] the figures, Nora sent the report. — замените только форму в скобках.",
+        "a": "Having checked",
+        "why": "Предшествующее действие.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "How many errors were there?",
+        "a": "two",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Who corrected the table?",
+        "a": "the analyst",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Why did she label the new version?",
+        "a": "to avoid confusion",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "Where are the forms?",
+        "a": "on the table",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Who left the office?",
+        "a": "Ben",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "Why did he take a taxi?",
+        "a": "to save time",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "The data ___ last week are incomplete. (collected/collecting)",
+        "a": "collected",
+        "why": "Пассивная характеристика.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "___ the review, we called the client. (Having finish/Having finished)",
+        "a": "Having finished",
+        "why": "Having + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "While ___ home, I saw a friend. (walking/walked)",
+        "a": "walking",
+        "why": "Общий субъект I.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The forms printed this morning are on the table.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The documents sent",
+        "yesterday are ready.",
+        "Пассивное сокращение."
+      ],
+      [
+        "The staff working",
+        "upstairs need help.",
+        "Активное сокращение."
+      ],
+      [
+        "Having checked the figures,",
+        "Nora sent the report.",
+        "Предшествующее действие."
+      ]
+    ],
+    "contrast": [
+      [
+        "The documents sent yesterday are ready.",
+        "The documents sending yesterday are ready.",
+        "Пассивное сокращение."
+      ],
+      [
+        "The staff working upstairs need help.",
+        "The staff worked upstairs need help.",
+        "Активное сокращение."
+      ],
+      [
+        "Having checked the figures, Nora sent the report.",
+        "Having check the figures, Nora sent the report.",
+        "Предшествующее действие."
+      ]
+    ],
+    "rule": "Причастные и инфинитивные обороты помогают сокращать текст, если субъект и связь ясны. Избегайте dangling participles: оборот не должен приписывать действие предмету, который его не выполняет. Сохраняйте полные придаточные, если сокращение делает связь неоднозначной.",
+    "reading": [
+      "A revised report",
+      "The data collected last week contained two errors. Having checked the records, the analyst corrected the table. To avoid confusion, she labelled the new version. The revised report was sent to the manager."
+    ],
+    "listening": "The forms printed this morning are on the table. Having signed the forms, Ben left the office. To save time, he took a taxi.",
+    "S": [
+      "Опишите три этапа работы, используя полные и сокращённые конструкции.",
+      "Having checked the data, I updated the table. The figures collected yesterday were useful. To avoid errors, I reviewed the file again."
+    ],
+    "W": [
+      "Перепишите рабочую сводку компактно, используя два оборота с ясными субъектами.",
+      "The documents received on Monday were incomplete. Having reviewed them, the team requested additional details. To prevent delays, we assigned a coordinator."
+    ]
+  },
+  {
+    "en": "Claims, evidence and hedging",
+    "ru": "Тезис, доказательство и осторожная оценка",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "The results suggest ___ the method may help. (that/to)",
+        "a": "that",
+        "why": "Suggest + content clause.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "The increase ___ reflect seasonal demand. (may to/may)",
+        "a": "may",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "The pattern appears ___ temporary. (to be/be)",
+        "a": "to be",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "___ the sample is small, the result is useful. (Despite/Although)",
+        "a": "Although",
+        "why": "Уступка.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "The evidence is limited. ___, further testing is needed. (Therefore/For example)",
+        "a": "Therefore",
+        "why": "Логический вывод.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The pilot suggests that waiting time may have fallen.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "fallen.",
+          "waiting",
+          "pilot",
+          "time",
+          "suggests",
+          "The",
+          "may",
+          "that",
+          "have"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "However, the sample includes only twenty cases.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "twenty",
+          "the",
+          "cases.",
+          "sample",
+          "only",
+          "However,",
+          "includes"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The pattern appears to be encouraging.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "encouraging.",
+          "to",
+          "be",
+          "pattern",
+          "The",
+          "appears"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Further testing is needed before making a final claim.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "before",
+          "Further",
+          "needed",
+          "testing",
+          "is",
+          "claim.",
+          "final",
+          "making"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Сделайте вывод осторожнее с may: The change reflects seasonal demand.",
+        "a": "The change may reflect seasonal demand.",
+        "why": "Modal hedge.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Используйте suggests that: The evidence suggests this. The tool is useful.",
+        "a": "The evidence suggests that the tool is useful.",
+        "why": "Content clause.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Соедините с although: The sample is small. The results are useful.",
+        "a": "Although the sample is small, the results are useful.",
+        "why": "Ограничение.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Исправьте: The results appears to be reliable.",
+        "a": "The results appear to be reliable.",
+        "why": "Plural subject.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "The results suggest [to] the method may help. — замените только форму в скобках.",
+        "a": "that",
+        "why": "Suggest + content clause.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "The increase [may to] reflect seasonal demand. — замените только форму в скобках.",
+        "a": "may",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "The pattern appears [be] temporary. — замените только форму в скобках.",
+        "a": "to be",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What may have fallen?",
+        "a": "waiting time",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "How many cases are in the sample?",
+        "a": "twenty",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "How does the pattern appear?",
+        "a": "encouraging",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "When did demand increase?",
+        "a": "in May",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What may the increase reflect?",
+        "a": "seasonal changes",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What did the analyst recommend?",
+        "a": "collecting more data",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "The findings indicate ___ waiting time fell. (that/to)",
+        "a": "that",
+        "why": "Indicate + that-clause.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "The change ___ be temporary. (might to/might)",
+        "a": "might",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "___ the limited data, the finding is useful. (Despite/Although)",
+        "a": "Despite",
+        "why": "Despite + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The figures indicate that demand increased in May.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The results suggest that",
+        "the method may help.",
+        "Suggest + content clause."
+      ],
+      [
+        "The increase may",
+        "reflect seasonal demand.",
+        "Modal + V1."
+      ],
+      [
+        "The pattern appears",
+        "to be temporary.",
+        "Appear + to."
+      ]
+    ],
+    "contrast": [
+      [
+        "The results suggest that the method may help.",
+        "The results suggest to the method may help.",
+        "Suggest + content clause."
+      ],
+      [
+        "The increase may reflect seasonal demand.",
+        "The increase may to reflect seasonal demand.",
+        "Modal + V1."
+      ],
+      [
+        "The pattern appears to be temporary.",
+        "The pattern appears be temporary.",
+        "Appear + to."
+      ]
+    ],
+    "rule": "В аналитическом письме различайте наблюдение и вывод. Show/indicate/suggest + that передают разную степень уверенности в зависимости от доказательств. May, might, appears to и seems to обозначают неопределённость. Although вводит ограничение, therefore — вывод. Не превращайте корреляцию в установленную причинность без данных.",
+    "reading": [
+      "A pilot evaluation",
+      "The pilot suggests that waiting time may have fallen. However, the sample includes only twenty cases. The pattern appears to be encouraging. Further testing is needed before making a final claim."
+    ],
+    "listening": "The figures indicate that demand increased in May. The increase may reflect seasonal changes. The analyst recommended collecting more data.",
+    "S": [
+      "Объясните наблюдение, возможную причину и ограничение.",
+      "The figures show a rise in demand. The rise may reflect seasonal factors. Although the data are limited, they are worth reviewing."
+    ],
+    "W": [
+      "Напишите аналитический абзац с наблюдением, осторожным выводом и планом проверки.",
+      "The trial indicates that waiting time fell. The change may reflect improved scheduling, but the data are limited. Therefore, we recommend a longer trial before making a final decision."
+    ]
+  },
+  {
+    "en": "Paragraph architecture",
+    "ru": "Архитектура абзаца",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The tool saves time. ___, it imports records automatically. (For example/However)",
+        "a": "For example",
+        "why": "Пример поддержки.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "The process is faster. ___, it is more accurate. (addition) (Nevertheless/Moreover)",
+        "a": "Moreover",
+        "why": "Добавление.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "The test was short. ___, further review is needed. (Therefore/For example)",
+        "a": "Therefore",
+        "why": "Вывод.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "The system is useful, ___ it needs training. (despite/although)",
+        "a": "although",
+        "why": "Уступка.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "The changes were approved___ implementation begins tomorrow. (;/,)",
+        "a": ";",
+        "why": "Связанные самостоятельные части.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The new checklist improves the quality of reports.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "of",
+          "new",
+          "reports.",
+          "The",
+          "improves",
+          "the",
+          "checklist",
+          "quality"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "For example, it reminds staff to verify names and dates.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "verify",
+          "reminds",
+          "example,",
+          "and",
+          "it",
+          "names",
+          "dates.",
+          "to",
+          "staff",
+          "For"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "However, it cannot replace a detailed review.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "cannot",
+          "review.",
+          "it",
+          "However,",
+          "replace",
+          "detailed"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Therefore, staff should use it as part of the review process.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "as",
+          "staff",
+          "use",
+          "it",
+          "of",
+          "review",
+          "the",
+          "should",
+          "part",
+          "Therefore,",
+          "process."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Добавьте For example: The tool saves time. It generates reminders automatically.",
+        "a": "The tool saves time. For example, it generates reminders automatically.",
+        "why": "Конкретизация.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Добавьте However: The method is useful. It requires training.",
+        "a": "The method is useful. However, it requires training.",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Добавьте Therefore: The sample is small. We need more data.",
+        "a": "The sample is small. Therefore, we need more data.",
+        "why": "Вывод.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Соедините с although: The tool is fast. It is costly.",
+        "a": "Although the tool is fast, it is costly.",
+        "why": "Уступка.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "The tool saves time. [However], it imports records automatically. — замените только форму в скобках.",
+        "a": "For example",
+        "why": "Пример поддержки.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "The process is faster. [Nevertheless], it is more accurate. (addition) — замените только форму в скобках.",
+        "a": "Moreover",
+        "why": "Добавление.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "The test was short. [For example], further review is needed. — замените только форму в скобках.",
+        "a": "Therefore",
+        "why": "Вывод.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What does the checklist improve?",
+        "a": "the quality of reports",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What does it remind staff to verify?",
+        "a": "names and dates",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What can it not replace?",
+        "a": "a detailed review",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What does daily practice help learners remember?",
+        "a": "grammar",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "What do short exercises reinforce?",
+        "a": "word order",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "What do learners need to write?",
+        "a": "their own sentences",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "The records are incomplete. ___, we cannot draw a conclusion. (Therefore/For example)",
+        "a": "Therefore",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "Several features save time. ___, automatic reminders reduce manual work. (However/For example)",
+        "a": "For example",
+        "why": "Пример.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "The system works well. ___, it is expensive. (contrast) (However/Moreover)",
+        "a": "However",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Daily practice helps learners remember grammar.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The tool saves time. For",
+        "example, it imports records automatically.",
+        "Пример поддержки."
+      ],
+      [
+        "The process is faster.",
+        "Moreover, it is more accurate.",
+        "Добавление."
+      ],
+      [
+        "The test was short.",
+        "Therefore, further review is needed.",
+        "Вывод."
+      ]
+    ],
+    "contrast": [
+      [
+        "The tool saves time. For example, it imports records automatically.",
+        "The tool saves time. However, it imports records automatically.",
+        "Пример поддержки."
+      ],
+      [
+        "The process is faster. Moreover, it is more accurate. (addition)",
+        "The process is faster. Nevertheless, it is more accurate. (addition)",
+        "Добавление."
+      ],
+      [
+        "The test was short. Therefore, further review is needed.",
+        "The test was short. For example, further review is needed.",
+        "Вывод."
+      ]
+    ],
+    "rule": "У абзаца должна быть одна ведущая мысль, поддержанная деталями, примером и выводом или переходом. Связки выбираются по смыслу. Сначала сформулируйте тезис, затем приведите конкретную опору и объясните её значение. Не используйте лишние вводные конструкции вместо фактов.",
+    "reading": [
+      "A useful process",
+      "The new checklist improves the quality of reports. For example, it reminds staff to verify names and dates. However, it cannot replace a detailed review. Therefore, staff should use it as part of the review process."
+    ],
+    "listening": "Daily practice helps learners remember grammar. For example, short exercises reinforce word order. However, learners also need to write their own sentences.",
+    "S": [
+      "Сформулируйте тезис, пример и вывод о полезном инструменте.",
+      "The calendar saves time. For example, it sends reminders. However, it needs accurate dates. Therefore, we should update it daily."
+    ],
+    "W": [
+      "Напишите абзац из 5 предложений о способе улучшить рабочий процесс. Тезис, пример, ограничение, вывод.",
+      "A shared calendar improves coordination. For example, staff can see deadlines in one place. It also reduces repeated messages. However, it requires regular updates. Therefore, each team member should confirm changes promptly."
+    ]
+  },
+  {
+    "en": "Integrated editing and analytical writing",
+    "ru": "Комплексная редактура и аналитика",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The team plans to test, revise and ___ the guide. (publish/publishing)",
+        "a": "publish",
+        "why": "Параллельные глаголы.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "The report is ready___ however, two figures need checking. (,/;)",
+        "a": ";",
+        "why": "Связка после точки с запятой.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "___ the trial was short, the results are useful. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The data suggest ___ demand may rise. (to/that)",
+        "a": "that",
+        "why": "Content clause + hedge.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The forms arrived. We checked ___. (them/it)",
+        "a": "them",
+        "why": "Ясный plural referent.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team reviewed the trial, which lasted four weeks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "which",
+          "The",
+          "team",
+          "reviewed",
+          "weeks.",
+          "the",
+          "trial,",
+          "lasted",
+          "four"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The findings suggest that the new process may reduce delays.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "delays.",
+          "process",
+          "suggest",
+          "findings",
+          "reduce",
+          "may",
+          "that",
+          "The",
+          "new"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "However, the sample was small, so further testing is needed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "was",
+          "needed.",
+          "is",
+          "testing",
+          "the",
+          "further",
+          "so",
+          "small,",
+          "sample",
+          "However,"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team plans to collect more data and revise the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "collect",
+          "plans",
+          "the",
+          "data",
+          "The",
+          "report.",
+          "team",
+          "more",
+          "and",
+          "revise"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Исправьте: We aim to collect data and improving quality.",
+        "a": "We aim to collect data and improve quality.",
+        "why": "Параллельность.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Исправьте comma splice точкой: The test was useful, however, the sample was small.",
+        "a": "The test was useful. However, the sample was small.",
+        "why": "Пунктуация.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Уточните this словом delay: The delivery was late. This affected the project.",
+        "a": "The delivery was late. This delay affected the project.",
+        "why": "Ясный референт.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Сделайте утверждение осторожнее с may: The process reduces costs.",
+        "a": "The process may reduce costs.",
+        "why": "Неопределённость.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The team plans to test, revise and [publishing] the guide. — замените только форму в скобках.",
+        "a": "publish",
+        "why": "Параллельные глаголы.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "The report is ready[,] however, two figures need checking. — замените только форму в скобках.",
+        "a": ";",
+        "why": "Связка после точки с запятой.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "[Despite] the trial was short, the results are useful. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "How long did the trial last?",
+        "a": "four weeks",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What may the new process reduce?",
+        "a": "delays",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "Why is further testing needed?",
+        "a": "the sample was small",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "How many recommendations does the report contain?",
+        "a": "three",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "What does the first require?",
+        "a": "training",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "What did the manager ask us to prepare?",
+        "a": "a summary",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The plan aims to reduce delays and ___ quality. (improve/improving)",
+        "a": "improve",
+        "why": "Параллельность.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The system failed. ___, we repeated the test. (For example/Therefore)",
+        "a": "Therefore",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The documents ___ yesterday are complete. (received/receiving)",
+        "a": "received",
+        "why": "Пассивный оборот.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The report contains three recommendations.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The team plans to test,",
+        "revise and publish the guide.",
+        "Параллельные глаголы."
+      ],
+      [
+        "The report is ready;",
+        "however, two figures need checking.",
+        "Связка после точки с запятой."
+      ],
+      [
+        "Although the trial was",
+        "short, the results are useful.",
+        "Although + clause."
+      ]
+    ],
+    "contrast": [
+      [
+        "The team plans to test, revise and publish the guide.",
+        "The team plans to test, revise and publishing the guide.",
+        "Параллельные глаголы."
+      ],
+      [
+        "The report is ready; however, two figures need checking.",
+        "The report is ready, however, two figures need checking.",
+        "Связка после точки с запятой."
+      ],
+      [
+        "Although the trial was short, the results are useful.",
+        "Despite the trial was short, the results are useful.",
+        "Although + clause."
+      ]
+    ],
+    "rule": "Редактируйте в три прохода: сначала смысл и логические отношения, затем грамматические связи и референты, затем пунктуация и стиль. Проверяйте параллельность, согласование, незавершённые фрагменты, чрезмерно длинные предложения. Уточняйте выводы и не добавляйте неподтверждённые факты.",
+    "reading": [
+      "A final briefing",
+      "The team reviewed the trial, which lasted four weeks. The findings suggest that the new process may reduce delays. However, the sample was small, so further testing is needed. The team plans to collect more data and revise the report."
+    ],
+    "listening": "The report contains three recommendations. Although the first is inexpensive, it requires training. The manager asked us to compare the options and prepare a summary.",
+    "S": [
+      "Дайте устный доклад: результат, ограничение, рекомендация и следующий шаг.",
+      "The trial suggests that the process may save time. However, the sample is small. We recommend collecting more data. We will revise the report when the review ends."
+    ],
+    "W": [
+      "Напишите краткую аналитическую записку из 5–6 предложений: тезис, данные, ограничение, вывод и рекомендация. Используйте учебные данные или проверенные факты.",
+      "The trial lasted four weeks. The results indicate that waiting time fell. However, the sample was limited. The change may reflect improved scheduling. Therefore, we recommend extending the trial and collecting more data."
+    ]
+  }
+]

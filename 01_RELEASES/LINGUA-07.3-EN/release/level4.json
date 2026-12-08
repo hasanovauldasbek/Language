@@ -1,0 +1,2028 @@
+{
+  "lessons": [
+    {
+      "id": "L4-01",
+      "title": "Word families: action and result",
+      "ru": "Семейства слов: действие и результат",
+      "rule": "Глагол обозначает действие, существительное — процесс, результат или понятие. Не добавляйте суффикс механически: проверяйте конкретную форму и её место в предложении.",
+      "task": "Напишите 4 предложения о решении рабочей проблемы: действие, решение, улучшение и оценка.",
+      "model": "We need to decide what to change. Our decision will guide the next steps. We will improve the process and measure the improvement.",
+      "items": [
+        {
+          "id": "L4-01-01",
+          "en": "decide",
+          "ru": "решать",
+          "example": "We must decide today.",
+          "gap": "We must ________ today.",
+          "why": "Choose a verb after must."
+        },
+        {
+          "id": "L4-01-02",
+          "en": "decision",
+          "ru": "решение",
+          "example": "The decision is final.",
+          "gap": "The ________ is final.",
+          "why": "A noun follows the definite article here."
+        },
+        {
+          "id": "L4-01-03",
+          "en": "improve",
+          "ru": "улучшать",
+          "example": "We can improve the process.",
+          "gap": "We can ________ the process.",
+          "why": "A modal takes the base verb."
+        },
+        {
+          "id": "L4-01-04",
+          "en": "improvement",
+          "ru": "улучшение",
+          "example": "The team reported an improvement.",
+          "gap": "The team reported an ________.",
+          "why": "An article introduces a noun."
+        },
+        {
+          "id": "L4-01-05",
+          "en": "develop",
+          "ru": "разрабатывать",
+          "example": "They will develop a plan.",
+          "gap": "They will ________ a plan.",
+          "why": "Will takes the base verb."
+        },
+        {
+          "id": "L4-01-06",
+          "en": "development",
+          "ru": "разработка, развитие",
+          "example": "The development of the system takes time.",
+          "gap": "The ________ of the system takes time.",
+          "why": "This noun names the process."
+        },
+        {
+          "id": "L4-01-07",
+          "en": "evaluate",
+          "ru": "оценивать",
+          "example": "Please evaluate the results.",
+          "gap": "Please ________ the results.",
+          "why": "The imperative uses a base verb."
+        },
+        {
+          "id": "L4-01-08",
+          "en": "evaluation",
+          "ru": "оценка",
+          "example": "The evaluation took two days.",
+          "gap": "The ________ took two days.",
+          "why": "The noun names the assessment."
+        }
+      ]
+    },
+    {
+      "id": "L4-02",
+      "title": "Word families: people and roles",
+      "ru": "Люди и профессиональные роли",
+      "rule": "Суффиксы -er, -or и -ist часто обозначают человека, но выбор зависит от слова. Различайте профессию, действие и область деятельности.",
+      "task": "Опишите состав проектной группы и обязанности четырёх специалистов.",
+      "model": "An analyst examines data. A researcher checks sources, a designer plans the interface, and a manager coordinates the team.",
+      "items": [
+        {
+          "id": "L4-02-01",
+          "en": "teach",
+          "ru": "обучать",
+          "example": "They teach English at the centre.",
+          "gap": "They ________ English at the centre.",
+          "why": "Use the verb for the activity."
+        },
+        {
+          "id": "L4-02-02",
+          "en": "teacher",
+          "ru": "преподаватель",
+          "example": "Our teacher explains each rule.",
+          "gap": "Our ________ explains each rule.",
+          "why": "The person teaches."
+        },
+        {
+          "id": "L4-02-03",
+          "en": "research",
+          "ru": "исследовать",
+          "example": "We need to research the topic.",
+          "gap": "We need to ________ the topic.",
+          "why": "Use the verb after to."
+        },
+        {
+          "id": "L4-02-04",
+          "en": "researcher",
+          "ru": "исследователь",
+          "example": "A researcher collected the evidence.",
+          "gap": "A ________ collected the evidence.",
+          "why": "The person conducts research."
+        },
+        {
+          "id": "L4-02-05",
+          "en": "design",
+          "ru": "проектировать",
+          "example": "We will design a new interface.",
+          "gap": "We will ________ a new interface.",
+          "why": "The verb names the activity."
+        },
+        {
+          "id": "L4-02-06",
+          "en": "designer",
+          "ru": "дизайнер",
+          "example": "The designer showed us a prototype.",
+          "gap": "The ________ showed us a prototype.",
+          "why": "The person creates designs."
+        },
+        {
+          "id": "L4-02-07",
+          "en": "analyse",
+          "ru": "анализировать (брит.)",
+          "example": "We must analyse the data.",
+          "gap": "We must ________ the data.",
+          "why": "British spelling; analyze is American."
+        },
+        {
+          "id": "L4-02-08",
+          "en": "analyst",
+          "ru": "аналитик",
+          "example": "An analyst prepared the chart.",
+          "gap": "An ________ prepared the chart.",
+          "why": "The person analyses information."
+        }
+      ]
+    },
+    {
+      "id": "L4-03",
+      "title": "Word families: adjective and adverb",
+      "ru": "Прилагательное и наречие",
+      "rule": "Прилагательное обычно описывает существительное или состояние после be; наречие описывает действие. Окончание -ly типично, но не универсально (fast, well).",
+      "task": "Опишите точность и ясность работы команды, используя пары adjective/adverb.",
+      "model": "A clear report is easy to read. Explain the results clearly and check the figures carefully.",
+      "items": [
+        {
+          "id": "L4-03-01",
+          "en": "clear",
+          "ru": "ясный",
+          "example": "We need a clear explanation.",
+          "gap": "We need a ________ explanation.",
+          "why": "Adjective describes explanation."
+        },
+        {
+          "id": "L4-03-02",
+          "en": "clearly",
+          "ru": "ясно",
+          "example": "Explain the problem clearly.",
+          "gap": "Explain the problem ________.",
+          "why": "Adverb describes explain."
+        },
+        {
+          "id": "L4-03-03",
+          "en": "careful",
+          "ru": "внимательный, осторожный",
+          "example": "A careful review is essential.",
+          "gap": "A ________ review is essential.",
+          "why": "Adjective describes review."
+        },
+        {
+          "id": "L4-03-04",
+          "en": "carefully",
+          "ru": "внимательно",
+          "example": "Read the instructions carefully.",
+          "gap": "Read the instructions ________.",
+          "why": "Adverb modifies read."
+        },
+        {
+          "id": "L4-03-05",
+          "en": "accurate",
+          "ru": "точный",
+          "example": "The figures are accurate.",
+          "gap": "The figures are ________.",
+          "why": "Adjective follows are."
+        },
+        {
+          "id": "L4-03-06",
+          "en": "accurately",
+          "ru": "точно",
+          "example": "Record each result accurately.",
+          "gap": "Record each result ________.",
+          "why": "Adverb modifies record."
+        },
+        {
+          "id": "L4-03-07",
+          "en": "effective",
+          "ru": "эффективный",
+          "example": "This is an effective solution.",
+          "gap": "This is an ________ solution.",
+          "why": "Adjective describes solution."
+        },
+        {
+          "id": "L4-03-08",
+          "en": "effectively",
+          "ru": "эффективно",
+          "example": "The team works effectively.",
+          "gap": "The team works ________.",
+          "why": "Adverb modifies works."
+        }
+      ]
+    },
+    {
+      "id": "L4-04",
+      "title": "Prefixes and opposites",
+      "ru": "Приставки и противоположные значения",
+      "rule": "un-, in-, im-, dis- могут менять значение на отрицательное, но не заменяют друг друга произвольно. Изучайте пары как отдельные слова.",
+      "task": "Опишите, какие условия проекта возможны, невозможны, корректны и неполны.",
+      "model": "The first plan is incomplete. Some figures are incorrect, but the deadline is still possible. We should update the plan.",
+      "items": [
+        {
+          "id": "L4-04-01",
+          "en": "possible",
+          "ru": "возможный",
+          "example": "A solution is possible.",
+          "gap": "A solution is ________.",
+          "why": "Positive adjective."
+        },
+        {
+          "id": "L4-04-02",
+          "en": "impossible",
+          "ru": "невозможный",
+          "example": "Finishing in one minute is impossible.",
+          "gap": "Finishing in one minute is ________.",
+          "why": "im- before this root."
+        },
+        {
+          "id": "L4-04-03",
+          "en": "correct",
+          "ru": "правильный",
+          "example": "The answer is correct.",
+          "gap": "The answer is ________.",
+          "why": "Positive adjective."
+        },
+        {
+          "id": "L4-04-04",
+          "en": "incorrect",
+          "ru": "неправильный",
+          "example": "The total is incorrect.",
+          "gap": "The total is ________.",
+          "why": "in- forms the opposite."
+        },
+        {
+          "id": "L4-04-05",
+          "en": "complete",
+          "ru": "полный",
+          "example": "The document is complete.",
+          "gap": "The document is ________.",
+          "why": "Positive adjective."
+        },
+        {
+          "id": "L4-04-06",
+          "en": "incomplete",
+          "ru": "неполный",
+          "example": "Two sections are missing, so it is incomplete.",
+          "gap": "Two sections are missing, so it is ________.",
+          "why": "in- forms the opposite."
+        },
+        {
+          "id": "L4-04-07",
+          "en": "agree",
+          "ru": "соглашаться",
+          "example": "I agree with the proposal.",
+          "gap": "I ________ with the proposal.",
+          "why": "Verb used with with."
+        },
+        {
+          "id": "L4-04-08",
+          "en": "disagree",
+          "ru": "не соглашаться",
+          "example": "I disagree with that claim.",
+          "gap": "I ________ with that claim.",
+          "why": "dis- changes the meaning."
+        }
+      ]
+    },
+    {
+      "id": "L4-05",
+      "title": "Suffixes and spelling changes",
+      "ru": "Суффиксы и изменение написания",
+      "rule": "При словообразовании написание может меняться: happy → happiness, reliable → reliability. Учите готовые пары, а не только правило.",
+      "task": "Напишите краткую оценку надёжности и доступности сервиса.",
+      "model": "The service is reliable, but availability needs improvement. The team should measure reliability and user satisfaction.",
+      "items": [
+        {
+          "id": "L4-05-01",
+          "en": "happy",
+          "ru": "счастливый",
+          "example": "The users are happy with the service.",
+          "gap": "The users are ________ with the service.",
+          "why": "Adjective after are."
+        },
+        {
+          "id": "L4-05-02",
+          "en": "happiness",
+          "ru": "счастье",
+          "example": "Money alone does not guarantee happiness.",
+          "gap": "Money alone does not guarantee ________.",
+          "why": "y changes to i before -ness."
+        },
+        {
+          "id": "L4-05-03",
+          "en": "reliable",
+          "ru": "надёжный",
+          "example": "We need a reliable system.",
+          "gap": "We need a ________ system.",
+          "why": "Adjective before system."
+        },
+        {
+          "id": "L4-05-04",
+          "en": "reliability",
+          "ru": "надёжность",
+          "example": "We tested the reliability of the system.",
+          "gap": "We tested the ________ of the system.",
+          "why": "-able becomes -ability here."
+        },
+        {
+          "id": "L4-05-05",
+          "en": "available",
+          "ru": "доступный",
+          "example": "The service is available today.",
+          "gap": "The service is ________ today.",
+          "why": "Adjective after is."
+        },
+        {
+          "id": "L4-05-06",
+          "en": "availability",
+          "ru": "доступность",
+          "example": "Check the availability of the service.",
+          "gap": "Check the ________ of the service.",
+          "why": "Noun names the state."
+        },
+        {
+          "id": "L4-05-07",
+          "en": "able",
+          "ru": "способный",
+          "example": "She is able to help.",
+          "gap": "She is ________ to help.",
+          "why": "able + to-infinitive."
+        },
+        {
+          "id": "L4-05-08",
+          "en": "ability",
+          "ru": "способность",
+          "example": "He has the ability to explain ideas.",
+          "gap": "He has the ________ to explain ideas.",
+          "why": "Noun after the."
+        }
+      ]
+    },
+    {
+      "id": "L4-06",
+      "title": "Make and do",
+      "ru": "Make и do",
+      "rule": "Make часто относится к созданию или результату, do — к выполнению действия. Это ориентир, а не универсальное правило: запоминайте сочетания целиком.",
+      "task": "Опишите рабочий день: исследование, решение, усилие и исправление ошибки.",
+      "model": "We need to do some research before we make a decision. We should make an effort to do the work well.",
+      "items": [
+        {
+          "id": "L4-06-01",
+          "en": "make a decision",
+          "ru": "принимать решение",
+          "example": "We must make a decision today.",
+          "gap": "We must ________ today.",
+          "why": "Fixed verb-noun pairing."
+        },
+        {
+          "id": "L4-06-02",
+          "en": "make a mistake",
+          "ru": "допускать ошибку",
+          "example": "Anyone can make a mistake.",
+          "gap": "Anyone can ________.",
+          "why": "Use make with mistake."
+        },
+        {
+          "id": "L4-06-03",
+          "en": "make progress",
+          "ru": "добиваться прогресса",
+          "example": "The team can make progress this week.",
+          "gap": "The team can ________ this week.",
+          "why": "Progress is normally uncountable."
+        },
+        {
+          "id": "L4-06-04",
+          "en": "make an effort",
+          "ru": "прилагать усилие",
+          "example": "Please make an effort to listen.",
+          "gap": "Please ________ to listen.",
+          "why": "Keep the article an."
+        },
+        {
+          "id": "L4-06-05",
+          "en": "do research",
+          "ru": "проводить исследование",
+          "example": "We need to do research first.",
+          "gap": "We need to ________ first.",
+          "why": "Research is normally uncountable."
+        },
+        {
+          "id": "L4-06-06",
+          "en": "do the work",
+          "ru": "выполнять работу",
+          "example": "We will do the work tomorrow.",
+          "gap": "We will ________ tomorrow.",
+          "why": "Use do for this activity."
+        },
+        {
+          "id": "L4-06-07",
+          "en": "do business",
+          "ru": "вести дела",
+          "example": "They do business with local firms.",
+          "gap": "They ________ with local firms.",
+          "why": "Fixed expression."
+        },
+        {
+          "id": "L4-06-08",
+          "en": "do your best",
+          "ru": "делать всё возможное",
+          "example": "Please do your best on this task.",
+          "gap": "Please ________ on this task.",
+          "why": "Keep the possessive your."
+        }
+      ]
+    },
+    {
+      "id": "L4-07",
+      "title": "Take, have and give",
+      "ru": "Take, have и give",
+      "rule": "Глаголы take, have и give образуют устойчивые сочетания с существительными. Переводите сочетание целиком, а не каждое слово по отдельности.",
+      "task": "Напишите сообщение о совещании и следующих действиях.",
+      "model": "Let's have a meeting, take notes and give feedback. We need to take action on the main issue.",
+      "items": [
+        {
+          "id": "L4-07-01",
+          "en": "take notes",
+          "ru": "делать записи",
+          "example": "Please take notes during the meeting.",
+          "gap": "Please ________ during the meeting.",
+          "why": "Use plural notes here."
+        },
+        {
+          "id": "L4-07-02",
+          "en": "take action",
+          "ru": "принимать меры",
+          "example": "We must take action now.",
+          "gap": "We must ________ now.",
+          "why": "Action is uncountable in this expression."
+        },
+        {
+          "id": "L4-07-03",
+          "en": "take responsibility",
+          "ru": "брать ответственность",
+          "example": "Managers should take responsibility for results.",
+          "gap": "Managers should ________ for results.",
+          "why": "Use for after responsibility."
+        },
+        {
+          "id": "L4-07-04",
+          "en": "have a meeting",
+          "ru": "проводить совещание",
+          "example": "We will have a meeting at ten.",
+          "gap": "We will ________ at ten.",
+          "why": "Keep the article a."
+        },
+        {
+          "id": "L4-07-05",
+          "en": "have a look",
+          "ru": "взглянуть",
+          "example": "Please have a look at the draft.",
+          "gap": "Please ________ at the draft.",
+          "why": "Have a look at + object."
+        },
+        {
+          "id": "L4-07-06",
+          "en": "give feedback",
+          "ru": "давать обратную связь",
+          "example": "Please give feedback on the report.",
+          "gap": "Please ________ on the report.",
+          "why": "Feedback is normally uncountable."
+        },
+        {
+          "id": "L4-07-07",
+          "en": "give advice",
+          "ru": "давать совет",
+          "example": "Experts can give advice on the issue.",
+          "gap": "Experts can ________ on the issue.",
+          "why": "Advice is normally uncountable."
+        },
+        {
+          "id": "L4-07-08",
+          "en": "take a break",
+          "ru": "делать перерыв",
+          "example": "Let's take a break now.",
+          "gap": "Let's ________ now.",
+          "why": "Keep the article a."
+        }
+      ]
+    },
+    {
+      "id": "L4-08",
+      "title": "Adjective and noun collocations",
+      "ru": "Прилагательные и существительные",
+      "rule": "Некоторые прилагательные естественно сочетаются с определёнными существительными. Учите готовые сочетания и учитывайте контекст.",
+      "task": "Опишите риски проекта, используя четыре изученных сочетания.",
+      "model": "The project has a tight deadline and limited resources. Reliable data and clear instructions will help us reduce the risk.",
+      "items": [
+        {
+          "id": "L4-08-01",
+          "en": "strong evidence",
+          "ru": "веские доказательства",
+          "example": "We need strong evidence for this claim.",
+          "gap": "We need ________ for this claim.",
+          "why": "Strong commonly modifies evidence."
+        },
+        {
+          "id": "L4-08-02",
+          "en": "heavy traffic",
+          "ru": "интенсивное движение",
+          "example": "There was heavy traffic this morning.",
+          "gap": "There was ________ this morning.",
+          "why": "Heavy describes traffic density."
+        },
+        {
+          "id": "L4-08-03",
+          "en": "tight deadline",
+          "ru": "сжатый срок",
+          "example": "We have a tight deadline this week.",
+          "gap": "We have a ________ this week.",
+          "why": "Tight describes limited time."
+        },
+        {
+          "id": "L4-08-04",
+          "en": "limited resources",
+          "ru": "ограниченные ресурсы",
+          "example": "The team has limited resources.",
+          "gap": "The team has ________.",
+          "why": "Limited means not much is available."
+        },
+        {
+          "id": "L4-08-05",
+          "en": "reliable data",
+          "ru": "надёжные данные",
+          "example": "The report needs reliable data.",
+          "gap": "The report needs ________.",
+          "why": "Reliable concerns trustworthiness."
+        },
+        {
+          "id": "L4-08-06",
+          "en": "clear instructions",
+          "ru": "понятные инструкции",
+          "example": "Staff need clear instructions.",
+          "gap": "Staff need ________.",
+          "why": "Clear means easy to understand."
+        },
+        {
+          "id": "L4-08-07",
+          "en": "serious problem",
+          "ru": "серьёзная проблема",
+          "example": "We face a serious problem.",
+          "gap": "We face a ________.",
+          "why": "Serious indicates importance."
+        },
+        {
+          "id": "L4-08-08",
+          "en": "key finding",
+          "ru": "ключевой вывод",
+          "example": "The report highlights a key finding.",
+          "gap": "The report highlights a ________.",
+          "why": "Key means important here."
+        }
+      ]
+    },
+    {
+      "id": "L4-09",
+      "title": "Adverbs and adjectives",
+      "ru": "Наречия и прилагательные",
+      "rule": "Интенсивность выражается разными наречиями. Не заменяйте все на very: учитывайте привычные сочетания и силу значения.",
+      "task": "Напишите отзыв о предложении, не преувеличивая достоверность.",
+      "model": "The proposal is highly relevant, but the evidence is not entirely clear. A revised plan would be particularly useful.",
+      "items": [
+        {
+          "id": "L4-09-01",
+          "en": "highly relevant",
+          "ru": "весьма актуальный",
+          "example": "The example is highly relevant to our work.",
+          "gap": "The example is ________ to our work.",
+          "why": "Highly modifies relevance."
+        },
+        {
+          "id": "L4-09-02",
+          "en": "fully aware",
+          "ru": "полностью осведомлённый",
+          "example": "We are fully aware of the risk.",
+          "gap": "We are ________ of the risk.",
+          "why": "Aware takes of."
+        },
+        {
+          "id": "L4-09-03",
+          "en": "deeply concerned",
+          "ru": "глубоко обеспокоенный",
+          "example": "Staff are deeply concerned about delays.",
+          "gap": "Staff are ________ about delays.",
+          "why": "Concerned takes about here."
+        },
+        {
+          "id": "L4-09-04",
+          "en": "closely related",
+          "ru": "тесно связанный",
+          "example": "The issues are closely related.",
+          "gap": "The issues are ________.",
+          "why": "Closely modifies the relationship."
+        },
+        {
+          "id": "L4-09-05",
+          "en": "widely available",
+          "ru": "широко доступный",
+          "example": "The tool is widely available.",
+          "gap": "The tool is ________.",
+          "why": "Widely indicates broad access."
+        },
+        {
+          "id": "L4-09-06",
+          "en": "entirely clear",
+          "ru": "совершенно ясный",
+          "example": "The reason is not entirely clear.",
+          "gap": "The reason is not ________.",
+          "why": "Entirely means completely."
+        },
+        {
+          "id": "L4-09-07",
+          "en": "particularly useful",
+          "ru": "особенно полезный",
+          "example": "The chart is particularly useful.",
+          "gap": "The chart is ________.",
+          "why": "Particularly singles out usefulness."
+        },
+        {
+          "id": "L4-09-08",
+          "en": "reasonably priced",
+          "ru": "по разумной цене",
+          "example": "The equipment is reasonably priced.",
+          "gap": "The equipment is ________.",
+          "why": "Reasonably qualifies the price."
+        }
+      ]
+    },
+    {
+      "id": "L4-10",
+      "title": "Verb and preposition",
+      "ru": "Глагол и предлог",
+      "rule": "Предлог является частью конструкции: depend on, refer to. После предлога обычно стоит существительное, местоимение или -ing форма.",
+      "task": "Опишите, от чего зависит решение и на какие данные ссылается команда.",
+      "model": "We depend on reliable data and refer to the original report. We need to focus on the main issue and respond to the request.",
+      "items": [
+        {
+          "id": "L4-10-01",
+          "en": "depend on",
+          "ru": "зависеть от",
+          "example": "Results depend on the data.",
+          "gap": "Results ________ the data.",
+          "why": "Keep on."
+        },
+        {
+          "id": "L4-10-02",
+          "en": "focus on",
+          "ru": "сосредоточиться на",
+          "example": "We should focus on quality.",
+          "gap": "We should ________ quality.",
+          "why": "Keep on."
+        },
+        {
+          "id": "L4-10-03",
+          "en": "refer to",
+          "ru": "ссылаться на",
+          "example": "Please refer to the original document.",
+          "gap": "Please ________ the original document.",
+          "why": "Keep to."
+        },
+        {
+          "id": "L4-10-04",
+          "en": "respond to",
+          "ru": "отвечать на",
+          "example": "We must respond to the request.",
+          "gap": "We must ________ the request.",
+          "why": "Keep to."
+        },
+        {
+          "id": "L4-10-05",
+          "en": "deal with",
+          "ru": "заниматься, справляться с",
+          "example": "We need to deal with the problem.",
+          "gap": "We need to ________ the problem.",
+          "why": "Keep with."
+        },
+        {
+          "id": "L4-10-06",
+          "en": "apply for",
+          "ru": "подавать заявку на",
+          "example": "She will apply for the job.",
+          "gap": "She will ________ the job.",
+          "why": "For introduces what is requested."
+        },
+        {
+          "id": "L4-10-07",
+          "en": "participate in",
+          "ru": "участвовать в",
+          "example": "Staff can participate in the workshop.",
+          "gap": "Staff can ________ the workshop.",
+          "why": "Keep in."
+        },
+        {
+          "id": "L4-10-08",
+          "en": "contribute to",
+          "ru": "вносить вклад в",
+          "example": "These changes may contribute to better results.",
+          "gap": "These changes may ________ better results.",
+          "why": "To is a preposition here."
+        }
+      ]
+    },
+    {
+      "id": "L4-11",
+      "title": "Adjective and preposition",
+      "ru": "Прилагательное и предлог",
+      "rule": "После прилагательных употребляются определённые предлоги: responsible for, interested in. После предлога выбирайте правильную форму слова.",
+      "task": "Опишите обязанности и интересы нового сотрудника.",
+      "model": "She is responsible for reporting and interested in data analysis. She is familiar with the system and ready for the next task.",
+      "items": [
+        {
+          "id": "L4-11-01",
+          "en": "responsible for",
+          "ru": "ответственный за",
+          "example": "He is responsible for the project.",
+          "gap": "He is ________ the project.",
+          "why": "Use for before the responsibility."
+        },
+        {
+          "id": "L4-11-02",
+          "en": "interested in",
+          "ru": "заинтересованный в",
+          "example": "She is interested in research.",
+          "gap": "She is ________ research.",
+          "why": "Use in."
+        },
+        {
+          "id": "L4-11-03",
+          "en": "familiar with",
+          "ru": "знакомый с",
+          "example": "Are you familiar with this tool?",
+          "gap": "Are you ________ this tool?",
+          "why": "Use with."
+        },
+        {
+          "id": "L4-11-04",
+          "en": "aware of",
+          "ru": "осведомлённый о",
+          "example": "We are aware of the problem.",
+          "gap": "We are ________ the problem.",
+          "why": "Use of."
+        },
+        {
+          "id": "L4-11-05",
+          "en": "good at",
+          "ru": "хорошо умеющий",
+          "example": "He is good at explaining ideas.",
+          "gap": "He is ________ explaining ideas.",
+          "why": "At + -ing form."
+        },
+        {
+          "id": "L4-11-06",
+          "en": "ready for",
+          "ru": "готовый к",
+          "example": "The team is ready for the meeting.",
+          "gap": "The team is ________ the meeting.",
+          "why": "For introduces an event."
+        },
+        {
+          "id": "L4-11-07",
+          "en": "suitable for",
+          "ru": "подходящий для",
+          "example": "This guide is suitable for beginners.",
+          "gap": "This guide is ________ beginners.",
+          "why": "For introduces intended users."
+        },
+        {
+          "id": "L4-11-08",
+          "en": "similar to",
+          "ru": "похожий на",
+          "example": "This case is similar to the first one.",
+          "gap": "This case is ________ the first one.",
+          "why": "Use to."
+        }
+      ]
+    },
+    {
+      "id": "L4-12",
+      "title": "Phrasal verbs: everyday",
+      "ru": "Фразовые глаголы: повседневные",
+      "rule": "Изучайте глагол с частицей и его значение в конкретном контексте. Один и тот же глагол может иметь несколько значений.",
+      "task": "Напишите план утренних действий и объясните другу маршрут.",
+      "model": "I get up early, turn on the computer and look for my notes. Before leaving, I turn off the lights.",
+      "items": [
+        {
+          "id": "L4-12-01",
+          "en": "get up",
+          "ru": "вставать с постели",
+          "example": "I get up at seven.",
+          "gap": "I ________ at seven.",
+          "why": "Intransitive in this sense."
+        },
+        {
+          "id": "L4-12-02",
+          "en": "turn on",
+          "ru": "включать",
+          "example": "Please turn on the light.",
+          "gap": "Please ________ the light.",
+          "why": "Separable: turn it on."
+        },
+        {
+          "id": "L4-12-03",
+          "en": "turn off",
+          "ru": "выключать",
+          "example": "Please turn off the computer.",
+          "gap": "Please ________ the computer.",
+          "why": "Separable: turn it off."
+        },
+        {
+          "id": "L4-12-04",
+          "en": "look for",
+          "ru": "искать",
+          "example": "I need to look for my keys.",
+          "gap": "I need to ________ my keys.",
+          "why": "Object follows for."
+        },
+        {
+          "id": "L4-12-05",
+          "en": "find out",
+          "ru": "выяснять",
+          "example": "We must find out what happened.",
+          "gap": "We must ________ what happened.",
+          "why": "Can introduce a question clause."
+        },
+        {
+          "id": "L4-12-06",
+          "en": "pick up",
+          "ru": "забирать, поднимать",
+          "example": "I will pick up the parcel.",
+          "gap": "I will ________ the parcel.",
+          "why": "Separable: pick it up."
+        },
+        {
+          "id": "L4-12-07",
+          "en": "put away",
+          "ru": "убирать на место",
+          "example": "Please put away your books.",
+          "gap": "Please ________ your books.",
+          "why": "Separable: put them away."
+        },
+        {
+          "id": "L4-12-08",
+          "en": "come back",
+          "ru": "возвращаться",
+          "example": "I will come back at six.",
+          "gap": "I will ________ at six.",
+          "why": "Intransitive in this sense."
+        }
+      ]
+    },
+    {
+      "id": "L4-13",
+      "title": "Phrasal verbs: work",
+      "ru": "Фразовые глаголы: работа",
+      "rule": "В деловом общении фразовые глаголы часто обозначают рабочие действия. Проверяйте, можно ли разделять глагол и частицу, и где ставить местоимение.",
+      "task": "Напишите план запуска небольшого проекта и последующей связи с командой.",
+      "model": "We will set up a meeting and work out the details. Please follow up on the request and carry out the agreed tasks.",
+      "items": [
+        {
+          "id": "L4-13-01",
+          "en": "set up",
+          "ru": "организовывать, настраивать",
+          "example": "We will set up a meeting.",
+          "gap": "We will ________ a meeting.",
+          "why": "Separable: set it up."
+        },
+        {
+          "id": "L4-13-02",
+          "en": "carry out",
+          "ru": "выполнять, проводить",
+          "example": "We must carry out the test.",
+          "gap": "We must ________ the test.",
+          "why": "Separable: carry it out."
+        },
+        {
+          "id": "L4-13-03",
+          "en": "follow up on",
+          "ru": "уточнять ход, продолжать работу по",
+          "example": "Please follow up on the request.",
+          "gap": "Please ________ the request.",
+          "why": "Object follows on."
+        },
+        {
+          "id": "L4-13-04",
+          "en": "work out",
+          "ru": "разрабатывать, находить решение",
+          "example": "We need to work out the details.",
+          "gap": "We need to ________ the details.",
+          "why": "Separable: work them out."
+        },
+        {
+          "id": "L4-13-05",
+          "en": "look into",
+          "ru": "изучать, расследовать",
+          "example": "We will look into the complaint.",
+          "gap": "We will ________ the complaint.",
+          "why": "Object follows into."
+        },
+        {
+          "id": "L4-13-06",
+          "en": "put off",
+          "ru": "откладывать",
+          "example": "Do not put off the meeting.",
+          "gap": "Do not ________ the meeting.",
+          "why": "Separable: put it off."
+        },
+        {
+          "id": "L4-13-07",
+          "en": "hand in",
+          "ru": "сдавать",
+          "example": "Please hand in the report.",
+          "gap": "Please ________ the report.",
+          "why": "Separable: hand it in."
+        },
+        {
+          "id": "L4-13-08",
+          "en": "go over",
+          "ru": "просматривать, разбирать",
+          "example": "Let's go over the plan.",
+          "gap": "Let's ________ the plan.",
+          "why": "Review the whole plan."
+        }
+      ]
+    },
+    {
+      "id": "L4-14",
+      "title": "Phrasal verbs: order and objects",
+      "ru": "Порядок слов и дополнение",
+      "rule": "У разделяемых фразовых глаголов короткое личное местоимение ставится между глаголом и частицей: turn it off. У неразделяемых — после всей конструкции.",
+      "task": "Перепишите инструкции с местоимениями it/them и объясните правило.",
+      "model": "The printer is on. Turn it off. The files need checking. Go over them. If the team has a problem, look into it.",
+      "items": [
+        {
+          "id": "L4-14-01",
+          "en": "turn it off",
+          "ru": "выключить это",
+          "example": "The screen is too bright. Please turn it off.",
+          "gap": "The screen is too bright. Please ________.",
+          "why": "Pronoun between verb and particle."
+        },
+        {
+          "id": "L4-14-02",
+          "en": "pick them up",
+          "ru": "забрать их",
+          "example": "The parcels are ready. Please pick them up.",
+          "gap": "The parcels are ready. Please ________.",
+          "why": "Pronoun between verb and particle."
+        },
+        {
+          "id": "L4-14-03",
+          "en": "write it down",
+          "ru": "записать это",
+          "example": "Here is the number. Please write it down.",
+          "gap": "Here is the number. Please ________.",
+          "why": "Pronoun between verb and particle."
+        },
+        {
+          "id": "L4-14-04",
+          "en": "set it up",
+          "ru": "настроить это",
+          "example": "The device is new. Can you set it up?",
+          "gap": "The device is new. Can you ________?",
+          "why": "Pronoun between verb and particle."
+        },
+        {
+          "id": "L4-14-05",
+          "en": "look after it",
+          "ru": "присматривать за этим",
+          "example": "This plant needs care. Please look after it.",
+          "gap": "This plant needs care. Please ________.",
+          "why": "Pronoun after after."
+        },
+        {
+          "id": "L4-14-06",
+          "en": "look into it",
+          "ru": "изучить это",
+          "example": "There is a complaint. We will look into it.",
+          "gap": "There is a complaint. We will ________.",
+          "why": "Pronoun after into."
+        },
+        {
+          "id": "L4-14-07",
+          "en": "deal with it",
+          "ru": "разобраться с этим",
+          "example": "This problem is urgent. We must deal with it.",
+          "gap": "This problem is urgent. We must ________.",
+          "why": "Pronoun after with."
+        },
+        {
+          "id": "L4-14-08",
+          "en": "go over them",
+          "ru": "просмотреть их",
+          "example": "These notes are important. Let's go over them.",
+          "gap": "These notes are important. Let's ________.",
+          "why": "Object follows over in this sense."
+        }
+      ]
+    },
+    {
+      "id": "L4-15",
+      "title": "Requests and polite patterns",
+      "ru": "Просьбы и вежливые конструкции",
+      "rule": "В просьбах полезны рамки could you + глагол, would you mind + -ing, I would appreciate it if + предложение. Учитывайте адресата и ясность срока.",
+      "task": "Напишите вежливый запрос двух документов с указанием срока.",
+      "model": "Could you send the draft by Friday? I would appreciate it if you could confirm receipt. Thank you for your help.",
+      "items": [
+        {
+          "id": "L4-15-01",
+          "en": "could you send",
+          "ru": "не могли бы вы отправить",
+          "example": "Could you send the file today?",
+          "gap": "________ the file today?",
+          "why": "Modal + subject + base verb."
+        },
+        {
+          "id": "L4-15-02",
+          "en": "would you mind checking",
+          "ru": "не могли бы вы проверить",
+          "example": "Would you mind checking the figures?",
+          "gap": "________ the figures?",
+          "why": "Mind + -ing."
+        },
+        {
+          "id": "L4-15-03",
+          "en": "please confirm",
+          "ru": "пожалуйста, подтвердите",
+          "example": "Please confirm receipt by noon.",
+          "gap": "________ receipt by noon.",
+          "why": "Please + imperative."
+        },
+        {
+          "id": "L4-15-04",
+          "en": "I would appreciate it if",
+          "ru": "буду признателен, если",
+          "example": "I would appreciate it if you could reply today.",
+          "gap": "________ you could reply today.",
+          "why": "If introduces the request clause."
+        },
+        {
+          "id": "L4-15-05",
+          "en": "let me know",
+          "ru": "сообщите мне",
+          "example": "Please let me know if you need help.",
+          "gap": "Please ________ if you need help.",
+          "why": "Let + object + base verb."
+        },
+        {
+          "id": "L4-15-06",
+          "en": "as soon as possible",
+          "ru": "как можно скорее",
+          "example": "Please reply as soon as possible.",
+          "gap": "Please reply ________.",
+          "why": "Avoid when an exact deadline is necessary."
+        },
+        {
+          "id": "L4-15-07",
+          "en": "thank you for",
+          "ru": "спасибо за",
+          "example": "Thank you for your assistance.",
+          "gap": "________ your assistance.",
+          "why": "For + noun or -ing."
+        },
+        {
+          "id": "L4-15-08",
+          "en": "feel free to",
+          "ru": "не стесняйтесь, можете",
+          "example": "Please feel free to ask questions.",
+          "gap": "Please ________ ask questions.",
+          "why": "To + base verb."
+        }
+      ]
+    },
+    {
+      "id": "L4-16",
+      "title": "Connectors and argument",
+      "ru": "Связки и аргументация",
+      "rule": "Связки показывают отношение между мыслями: причина, результат, контраст, пример. Не путайте because + предложение и because of + именная группа.",
+      "task": "Объясните преимущество и ограничение пилотного проекта; сделайте вывод.",
+      "model": "The pilot is small. However, it can reveal important issues. As a result, we may avoid costly changes later.",
+      "items": [
+        {
+          "id": "L4-16-01",
+          "en": "because of",
+          "ru": "из-за, вследствие",
+          "example": "The meeting was delayed because of heavy traffic.",
+          "gap": "The meeting was delayed ________ heavy traffic.",
+          "why": "Preposition + noun phrase."
+        },
+        {
+          "id": "L4-16-02",
+          "en": "as a result",
+          "ru": "в результате",
+          "example": "The system failed. As a result, work stopped.",
+          "gap": "The system failed. ________, work stopped.",
+          "why": "Links cause to consequence."
+        },
+        {
+          "id": "L4-16-03",
+          "en": "however",
+          "ru": "однако",
+          "example": "The plan is useful. However, it is costly.",
+          "gap": "The plan is useful. ________, it is costly.",
+          "why": "Signals contrast."
+        },
+        {
+          "id": "L4-16-04",
+          "en": "in addition",
+          "ru": "кроме того",
+          "example": "The tool saves time. In addition, it reduces errors.",
+          "gap": "The tool saves time. ________, it reduces errors.",
+          "why": "Adds a point."
+        },
+        {
+          "id": "L4-16-05",
+          "en": "for example",
+          "ru": "например",
+          "example": "Some tasks can be automated. For example, reminders can be sent daily.",
+          "gap": "Some tasks can be automated. ________, reminders can be sent daily.",
+          "why": "Introduces an illustration."
+        },
+        {
+          "id": "L4-16-06",
+          "en": "in contrast",
+          "ru": "в противоположность",
+          "example": "The first plan is expensive. In contrast, the second costs less.",
+          "gap": "The first plan is expensive. ________, the second costs less.",
+          "why": "Highlights a difference."
+        },
+        {
+          "id": "L4-16-07",
+          "en": "therefore",
+          "ru": "следовательно",
+          "example": "The data are incomplete. Therefore, we cannot draw a conclusion.",
+          "gap": "The data are incomplete. ________, we cannot draw a conclusion.",
+          "why": "Signals inference."
+        },
+        {
+          "id": "L4-16-08",
+          "en": "in conclusion",
+          "ru": "в заключение",
+          "example": "In conclusion, further testing is needed.",
+          "gap": "________, further testing is needed.",
+          "why": "Signals closing summary."
+        }
+      ]
+    },
+    {
+      "id": "L4-17",
+      "title": "Analytical collocations",
+      "ru": "Аналитические сочетания",
+      "rule": "В аналитике используйте точные сочетания: collect data, identify trends, draw conclusions. Отделяйте наблюдения от причин и не обещайте доказательств без данных.",
+      "task": "Опишите исследование: данные, динамика, ограничение, вывод.",
+      "model": "We will collect data, compare results and identify trends. We should assess the impact before we draw conclusions.",
+      "items": [
+        {
+          "id": "L4-17-01",
+          "en": "collect data",
+          "ru": "собирать данные",
+          "example": "We need to collect data from all units.",
+          "gap": "We need to ________ from all units.",
+          "why": "Data is commonly plural or mass."
+        },
+        {
+          "id": "L4-17-02",
+          "en": "compare results",
+          "ru": "сравнивать результаты",
+          "example": "We can compare results across periods.",
+          "gap": "We can ________ across periods.",
+          "why": "Use comparable periods."
+        },
+        {
+          "id": "L4-17-03",
+          "en": "identify trends",
+          "ru": "выявлять тенденции",
+          "example": "The chart helps us identify trends.",
+          "gap": "The chart helps us ________.",
+          "why": "Trend is a pattern over time."
+        },
+        {
+          "id": "L4-17-04",
+          "en": "draw conclusions",
+          "ru": "делать выводы",
+          "example": "We cannot draw conclusions from one example.",
+          "gap": "We cannot ________ from one example.",
+          "why": "Conclusions must be supported."
+        },
+        {
+          "id": "L4-17-05",
+          "en": "assess the impact",
+          "ru": "оценивать влияние",
+          "example": "We will assess the impact of the change.",
+          "gap": "We will ________ of the change.",
+          "why": "Impact takes of here."
+        },
+        {
+          "id": "L4-17-06",
+          "en": "measure performance",
+          "ru": "измерять результативность",
+          "example": "We need to measure performance monthly.",
+          "gap": "We need to ________ monthly.",
+          "why": "Performance is normally uncountable."
+        },
+        {
+          "id": "L4-17-07",
+          "en": "highlight limitations",
+          "ru": "отмечать ограничения",
+          "example": "The report should highlight limitations.",
+          "gap": "The report should ________.",
+          "why": "State limits on interpretation."
+        },
+        {
+          "id": "L4-17-08",
+          "en": "support a claim",
+          "ru": "подкреплять утверждение",
+          "example": "We need evidence to support a claim.",
+          "gap": "We need evidence to ________.",
+          "why": "A claim requires evidence."
+        }
+      ]
+    },
+    {
+      "id": "L4-18",
+      "title": "Project and management",
+      "ru": "Проектное управление",
+      "rule": "Выбирайте точные глаголы для управленческих действий: allocate, assign, monitor, meet. Различайте запланированный результат и уже достигнутый.",
+      "task": "Составьте план небольшого проекта с исполнителями и сроками.",
+      "model": "We must define objectives, assign tasks and allocate resources. We will monitor progress and review risks every week.",
+      "items": [
+        {
+          "id": "L4-18-01",
+          "en": "define objectives",
+          "ru": "определять цели",
+          "example": "First, we need to define objectives.",
+          "gap": "First, we need to ________.",
+          "why": "Objectives should be specific."
+        },
+        {
+          "id": "L4-18-02",
+          "en": "assign tasks",
+          "ru": "назначать задачи",
+          "example": "The manager will assign tasks.",
+          "gap": "The manager will ________.",
+          "why": "Specify owners in real plans."
+        },
+        {
+          "id": "L4-18-03",
+          "en": "allocate resources",
+          "ru": "распределять ресурсы",
+          "example": "We must allocate resources fairly.",
+          "gap": "We must ________ fairly.",
+          "why": "Allocate means distribute for a purpose."
+        },
+        {
+          "id": "L4-18-04",
+          "en": "meet a deadline",
+          "ru": "уложиться в срок",
+          "example": "We need to meet a deadline this month.",
+          "gap": "We need to ________ this month.",
+          "why": "Meet means satisfy a time limit."
+        },
+        {
+          "id": "L4-18-05",
+          "en": "monitor progress",
+          "ru": "отслеживать прогресс",
+          "example": "We will monitor progress every week.",
+          "gap": "We will ________ every week.",
+          "why": "Monitor means observe regularly."
+        },
+        {
+          "id": "L4-18-06",
+          "en": "review risks",
+          "ru": "пересматривать риски",
+          "example": "The team should review risks regularly.",
+          "gap": "The team should ________ regularly.",
+          "why": "Review means examine again."
+        },
+        {
+          "id": "L4-18-07",
+          "en": "achieve results",
+          "ru": "достигать результатов",
+          "example": "The project aims to achieve results.",
+          "gap": "The project aims to ________.",
+          "why": "Results are outcomes."
+        },
+        {
+          "id": "L4-18-08",
+          "en": "implement a plan",
+          "ru": "реализовывать план",
+          "example": "We are ready to implement a plan.",
+          "gap": "We are ready to ________.",
+          "why": "Implement means put into effect."
+        }
+      ]
+    },
+    {
+      "id": "L4-19",
+      "title": "Technical writing patterns",
+      "ru": "Технические конструкции",
+      "rule": "Требование должно быть проверяемым. Используйте shall для обязательства в спецификации, must для обязательной инструкции; should — для рекомендации, если стандарт проекта не задаёт другое.",
+      "task": "Напишите четыре проверяемых требования к системе регистрации заявок.",
+      "model": "The system shall assign a unique ID to each request. It shall display the status and record the time of each update.",
+      "items": [
+        {
+          "id": "L4-19-01",
+          "en": "the system shall",
+          "ru": "система должна (требование)",
+          "example": "The system shall display the status.",
+          "gap": "________ display the status.",
+          "why": "Shall + base verb."
+        },
+        {
+          "id": "L4-19-02",
+          "en": "users must",
+          "ru": "пользователи должны",
+          "example": "Users must enter a valid email address.",
+          "gap": "________ enter a valid email address.",
+          "why": "Must + base verb."
+        },
+        {
+          "id": "L4-19-03",
+          "en": "acceptance criteria",
+          "ru": "критерии приёмки",
+          "example": "Define the acceptance criteria before development.",
+          "gap": "Define the ________ before development.",
+          "why": "Criteria is plural."
+        },
+        {
+          "id": "L4-19-04",
+          "en": "functional requirements",
+          "ru": "функциональные требования",
+          "example": "List the functional requirements for the system.",
+          "gap": "List the ________ for the system.",
+          "why": "Describe observable functions."
+        },
+        {
+          "id": "L4-19-05",
+          "en": "error message",
+          "ru": "сообщение об ошибке",
+          "example": "The system displays an error message.",
+          "gap": "The system displays an ________.",
+          "why": "Specify the triggering condition."
+        },
+        {
+          "id": "L4-19-06",
+          "en": "access control",
+          "ru": "управление доступом",
+          "example": "The system requires access control.",
+          "gap": "The system requires ________.",
+          "why": "Control who can do what."
+        },
+        {
+          "id": "L4-19-07",
+          "en": "test case",
+          "ru": "тестовый сценарий",
+          "example": "Create a test case for invalid input.",
+          "gap": "Create a ________ for invalid input.",
+          "why": "Include input and expected outcome."
+        },
+        {
+          "id": "L4-19-08",
+          "en": "expected result",
+          "ru": "ожидаемый результат",
+          "example": "Record the expected result before testing.",
+          "gap": "Record the ________ before testing.",
+          "why": "Describe observable behaviour."
+        }
+      ]
+    },
+    {
+      "id": "L4-20",
+      "title": "Executive writing",
+      "ru": "Письмо для руководства",
+      "rule": "Профессиональные конструкции связывают цель, факт, ограничение и рекомендацию. Не заменяйте доказательства формальным стилем.",
+      "task": "Подготовьте краткую записку: цель, факт, ограничение, предложение. Используйте только учебные данные: 80 из 100 заявок обработаны вовремя.",
+      "model": "The purpose of this note is to review processing times. The available data show that 80% of requests were processed on time. We recommend examining the remaining cases before selecting a solution.",
+      "items": [
+        {
+          "id": "L4-20-01",
+          "en": "the purpose of this note",
+          "ru": "цель этой записки",
+          "example": "The purpose of this note is to review the results.",
+          "gap": "________ is to review the results.",
+          "why": "Follow with is + infinitive or noun phrase."
+        },
+        {
+          "id": "L4-20-02",
+          "en": "the available data show",
+          "ru": "доступные данные показывают",
+          "example": "The available data show that delays increased.",
+          "gap": "________ that delays increased.",
+          "why": "Avoid unsupported causal claims."
+        },
+        {
+          "id": "L4-20-03",
+          "en": "based on the evidence",
+          "ru": "на основании доказательств",
+          "example": "Based on the evidence, we recommend further testing.",
+          "gap": "________, we recommend further testing.",
+          "why": "Signal the basis of a recommendation."
+        },
+        {
+          "id": "L4-20-04",
+          "en": "it remains unclear",
+          "ru": "остаётся неясным",
+          "example": "It remains unclear why the delay occurred.",
+          "gap": "________ why the delay occurred.",
+          "why": "Signal uncertainty explicitly."
+        },
+        {
+          "id": "L4-20-05",
+          "en": "we recommend",
+          "ru": "мы рекомендуем",
+          "example": "We recommend reviewing the process.",
+          "gap": "________ reviewing the process.",
+          "why": "Recommend + -ing or that-clause."
+        },
+        {
+          "id": "L4-20-06",
+          "en": "to reduce the risk",
+          "ru": "чтобы снизить риск",
+          "example": "We need additional checks to reduce the risk.",
+          "gap": "We need additional checks ________.",
+          "why": "Infinitive expresses purpose."
+        },
+        {
+          "id": "L4-20-07",
+          "en": "next steps",
+          "ru": "следующие шаги",
+          "example": "The report lists the next steps.",
+          "gap": "The report lists the ________.",
+          "why": "Use concrete actions and owners."
+        },
+        {
+          "id": "L4-20-08",
+          "en": "further investigation",
+          "ru": "дальнейшее исследование",
+          "example": "The issue requires further investigation.",
+          "gap": "The issue requires ________.",
+          "why": "Investigation is often uncountable here."
+        }
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "id": "D4-01",
+      "lesson": 0,
+      "q": "The board reached a __ yesterday.",
+      "a": "decision",
+      "options": [
+        "decision",
+        "decide"
+      ]
+    },
+    {
+      "id": "D4-02",
+      "lesson": 0,
+      "q": "We need to __ the delivery process.",
+      "a": "improve",
+      "options": [
+        "improvement",
+        "improve"
+      ]
+    },
+    {
+      "id": "D4-03",
+      "lesson": 1,
+      "q": "The __ interviewed ten participants.",
+      "a": "researcher",
+      "options": [
+        "research",
+        "researcher"
+      ]
+    },
+    {
+      "id": "D4-04",
+      "lesson": 1,
+      "q": "Please __ the survey responses. (British spelling)",
+      "a": "analyse",
+      "options": [
+        "analyse",
+        "analyst"
+      ]
+    },
+    {
+      "id": "D4-05",
+      "lesson": 2,
+      "q": "The presentation was __ and easy to follow.",
+      "a": "clear",
+      "options": [
+        "clearly",
+        "clear"
+      ]
+    },
+    {
+      "id": "D4-06",
+      "lesson": 2,
+      "q": "Check the address __ before sending it.",
+      "a": "carefully",
+      "options": [
+        "careful",
+        "carefully"
+      ]
+    },
+    {
+      "id": "D4-07",
+      "lesson": 3,
+      "q": "The password is wrong. It is __.",
+      "a": "incorrect",
+      "options": [
+        "incorrect",
+        "correct"
+      ]
+    },
+    {
+      "id": "D4-08",
+      "lesson": 3,
+      "q": "The draft lacks an appendix. It is __.",
+      "a": "incomplete",
+      "options": [
+        "complete",
+        "incomplete"
+      ]
+    },
+    {
+      "id": "D4-09",
+      "lesson": 4,
+      "q": "The machine works consistently. It is __.",
+      "a": "reliable",
+      "options": [
+        "reliability",
+        "reliable"
+      ]
+    },
+    {
+      "id": "D4-10",
+      "lesson": 4,
+      "q": "The report measures service __.",
+      "a": "availability",
+      "options": [
+        "availability",
+        "available"
+      ]
+    },
+    {
+      "id": "D4-11",
+      "lesson": 5,
+      "q": "Choose the usual pairing: __ a mistake.",
+      "a": "make",
+      "options": [
+        "do",
+        "make"
+      ]
+    },
+    {
+      "id": "D4-12",
+      "lesson": 5,
+      "q": "Choose the usual pairing: __ research.",
+      "a": "do",
+      "options": [
+        "make",
+        "do"
+      ]
+    },
+    {
+      "id": "D4-13",
+      "lesson": 6,
+      "q": "Choose the usual pairing: __ notes during a lecture.",
+      "a": "take",
+      "options": [
+        "take",
+        "give"
+      ]
+    },
+    {
+      "id": "D4-14",
+      "lesson": 6,
+      "q": "Choose the usual pairing: __ feedback on a draft.",
+      "a": "give",
+      "options": [
+        "take",
+        "give"
+      ]
+    },
+    {
+      "id": "D4-15",
+      "lesson": 7,
+      "q": "Choose the usual pairing: __ traffic on the motorway.",
+      "a": "heavy",
+      "options": [
+        "tight",
+        "heavy"
+      ]
+    },
+    {
+      "id": "D4-16",
+      "lesson": 7,
+      "q": "Choose the usual pairing: __ deadline with little time left.",
+      "a": "tight",
+      "options": [
+        "tight",
+        "heavy"
+      ]
+    },
+    {
+      "id": "D4-17",
+      "lesson": 8,
+      "q": "Choose the usual pairing: __ concerned about safety.",
+      "a": "deeply",
+      "options": [
+        "widely",
+        "deeply"
+      ]
+    },
+    {
+      "id": "D4-18",
+      "lesson": 8,
+      "q": "Choose the usual pairing: __ available throughout the country.",
+      "a": "widely",
+      "options": [
+        "deeply",
+        "widely"
+      ]
+    },
+    {
+      "id": "D4-19",
+      "lesson": 9,
+      "q": "The outcome depends __ the evidence.",
+      "a": "on",
+      "options": [
+        "on",
+        "to"
+      ]
+    },
+    {
+      "id": "D4-20",
+      "lesson": 9,
+      "q": "Please respond __ my email.",
+      "a": "to",
+      "options": [
+        "on",
+        "to"
+      ]
+    },
+    {
+      "id": "D4-21",
+      "lesson": 10,
+      "q": "She is responsible __ the budget.",
+      "a": "for",
+      "options": [
+        "at",
+        "for"
+      ]
+    },
+    {
+      "id": "D4-22",
+      "lesson": 10,
+      "q": "He is interested __ robotics.",
+      "a": "in",
+      "options": [
+        "in",
+        "with"
+      ]
+    },
+    {
+      "id": "D4-23",
+      "lesson": 11,
+      "q": "The room is dark. Please turn __ the light.",
+      "a": "on",
+      "options": [
+        "off",
+        "on"
+      ]
+    },
+    {
+      "id": "D4-24",
+      "lesson": 11,
+      "q": "I lost my pen. I need to look __ it.",
+      "a": "for",
+      "options": [
+        "after",
+        "for"
+      ]
+    },
+    {
+      "id": "D4-25",
+      "lesson": 12,
+      "q": "Choose the expression meaning conduct: __ a survey.",
+      "a": "carry out",
+      "options": [
+        "carry out",
+        "put off"
+      ]
+    },
+    {
+      "id": "D4-26",
+      "lesson": 12,
+      "q": "Choose the expression meaning postpone: __ the launch.",
+      "a": "put off",
+      "options": [
+        "carry out",
+        "put off"
+      ]
+    },
+    {
+      "id": "D4-27",
+      "lesson": 13,
+      "q": "The fan is noisy. Please __. (switch it off)",
+      "a": "turn it off",
+      "options": [
+        "turn off it",
+        "turn it off"
+      ]
+    },
+    {
+      "id": "D4-28",
+      "lesson": 13,
+      "q": "We received a complaint. We will __. (investigate it)",
+      "a": "look into it",
+      "options": [
+        "look into it",
+        "look it into"
+      ]
+    },
+    {
+      "id": "D4-29",
+      "lesson": 14,
+      "q": "Would you mind __ the attachment?",
+      "a": "opening",
+      "options": [
+        "open",
+        "opening"
+      ]
+    },
+    {
+      "id": "D4-30",
+      "lesson": 14,
+      "q": "Could you __ the agenda?",
+      "a": "send",
+      "options": [
+        "sending",
+        "send"
+      ]
+    },
+    {
+      "id": "D4-31",
+      "lesson": 15,
+      "q": "The event was cancelled __ the storm.",
+      "a": "because of",
+      "options": [
+        "because of",
+        "because"
+      ]
+    },
+    {
+      "id": "D4-32",
+      "lesson": 15,
+      "q": "The first option is cheaper. __, it is slower.",
+      "a": "However",
+      "options": [
+        "For example",
+        "However"
+      ]
+    },
+    {
+      "id": "D4-33",
+      "lesson": 16,
+      "q": "Choose the usual pairing: __ conclusions from evidence.",
+      "a": "draw",
+      "options": [
+        "collect",
+        "draw"
+      ]
+    },
+    {
+      "id": "D4-34",
+      "lesson": 16,
+      "q": "Choose the usual pairing: __ data from surveys.",
+      "a": "collect",
+      "options": [
+        "collect",
+        "draw"
+      ]
+    },
+    {
+      "id": "D4-35",
+      "lesson": 17,
+      "q": "Choose the usual pairing: __ tasks to team members.",
+      "a": "assign",
+      "options": [
+        "meet",
+        "assign"
+      ]
+    },
+    {
+      "id": "D4-36",
+      "lesson": 17,
+      "q": "Choose the usual pairing: __ a deadline.",
+      "a": "meet",
+      "options": [
+        "allocate",
+        "meet"
+      ]
+    },
+    {
+      "id": "D4-37",
+      "lesson": 18,
+      "q": "In this specification, an obligation is written using shall: The system __ store the ID.",
+      "a": "shall",
+      "options": [
+        "shall",
+        "might"
+      ]
+    },
+    {
+      "id": "D4-38",
+      "lesson": 18,
+      "q": "Choose the plural noun: The acceptance __ are defined.",
+      "a": "criteria",
+      "options": [
+        "criterion",
+        "criteria"
+      ]
+    },
+    {
+      "id": "D4-39",
+      "lesson": 19,
+      "q": "Choose the uncertainty phrase: __ why the error occurred.",
+      "a": "It remains unclear",
+      "options": [
+        "The data prove",
+        "It remains unclear"
+      ]
+    },
+    {
+      "id": "D4-40",
+      "lesson": 19,
+      "q": "We recommend __ the pilot before expansion.",
+      "a": "evaluating",
+      "options": [
+        "evaluating",
+        "to evaluating"
+      ]
+    }
+  ],
+  "clinic": [
+    {
+      "id": "C4-01",
+      "lesson": 0,
+      "q": "We must decision today.",
+      "a": "We must decide today.",
+      "why": "После модального must необходим глагол в базовой форме, а decision — существительное."
+    },
+    {
+      "id": "C4-02",
+      "lesson": 1,
+      "q": "An analyse prepared the chart.",
+      "a": "An analyst prepared the chart.",
+      "why": "Для обозначения специалиста нужен analyst; analyse — глагол."
+    },
+    {
+      "id": "C4-03",
+      "lesson": 2,
+      "q": "Please check the figures careful.",
+      "a": "Please check the figures carefully.",
+      "why": "Действие check характеризуется наречием carefully."
+    },
+    {
+      "id": "C4-04",
+      "lesson": 3,
+      "q": "The report is uncomplete.",
+      "a": "The report is incomplete.",
+      "why": "Нормативная форма с отрицательным значением — incomplete."
+    },
+    {
+      "id": "C4-05",
+      "lesson": 4,
+      "q": "We need to measure the reliable of the tool.",
+      "a": "We need to measure the reliability of the tool.",
+      "why": "После the здесь требуется существительное reliability."
+    },
+    {
+      "id": "C4-06",
+      "lesson": 5,
+      "q": "We need to do a decision.",
+      "a": "We need to make a decision.",
+      "why": "Устойчивое сочетание make a decision."
+    },
+    {
+      "id": "C4-07",
+      "lesson": 6,
+      "q": "Please give me an advice.",
+      "a": "Please give me some advice.",
+      "why": "Advice — неисчисляемое; an advice не используется в стандартной речи."
+    },
+    {
+      "id": "C4-08",
+      "lesson": 7,
+      "q": "We have a heavy deadline.",
+      "a": "We have a tight deadline.",
+      "why": "В значении «сжатый срок» используется tight deadline."
+    },
+    {
+      "id": "C4-09",
+      "lesson": 8,
+      "q": "We are fully aware about the problem.",
+      "a": "We are fully aware of the problem.",
+      "why": "Управление aware of."
+    },
+    {
+      "id": "C4-10",
+      "lesson": 9,
+      "q": "The result depends from the data.",
+      "a": "The result depends on the data.",
+      "why": "Глагол depend в этом значении требует on."
+    },
+    {
+      "id": "C4-11",
+      "lesson": 10,
+      "q": "She is responsible of the report.",
+      "a": "She is responsible for the report.",
+      "why": "Управление responsible for."
+    },
+    {
+      "id": "C4-12",
+      "lesson": 11,
+      "q": "Please turn the lights in.",
+      "a": "Please turn the lights on.",
+      "why": "Для включения света используется turn on."
+    },
+    {
+      "id": "C4-13",
+      "lesson": 12,
+      "q": "We will look the complaint into.",
+      "a": "We will look into the complaint.",
+      "why": "Look into в значении «изучать» не разделяется дополнением."
+    },
+    {
+      "id": "C4-14",
+      "lesson": 13,
+      "q": "Please write down it.",
+      "a": "Please write it down.",
+      "why": "Местоимение it ставится между глаголом и частицей."
+    },
+    {
+      "id": "C4-15",
+      "lesson": 14,
+      "q": "Would you mind to check the figures?",
+      "a": "Would you mind checking the figures?",
+      "why": "После mind используется -ing форма."
+    },
+    {
+      "id": "C4-16",
+      "lesson": 15,
+      "q": "The meeting was delayed because the traffic.",
+      "a": "The meeting was delayed because of the traffic.",
+      "why": "Перед именной группой the traffic употребляется because of."
+    },
+    {
+      "id": "C4-17",
+      "lesson": 16,
+      "q": "We cannot make conclusions from this case.",
+      "a": "We cannot draw conclusions from this case.",
+      "why": "В целевом сочетании draw conclusions используется draw; make conclusions менее идиоматично."
+    },
+    {
+      "id": "C4-18",
+      "lesson": 17,
+      "q": "We must meet the resources.",
+      "a": "We must allocate the resources.",
+      "why": "Allocate resources означает распределять ресурсы; meet сочетается с deadline в этом контексте."
+    },
+    {
+      "id": "C4-19",
+      "lesson": 18,
+      "q": "The system shall displays the status.",
+      "a": "The system shall display the status.",
+      "why": "После shall нужна базовая форма display."
+    },
+    {
+      "id": "C4-20",
+      "lesson": 19,
+      "q": "We recommend to review the process.",
+      "a": "We recommend reviewing the process.",
+      "why": "Recommend допускает -ing форму или that-clause; to review здесь не подходит."
+    }
+  ]
+}

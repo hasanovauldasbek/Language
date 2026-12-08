@@ -1,0 +1,1405 @@
+{
+  "schema": "lingua.lesson.v1",
+  "course": "EN",
+  "level": 1,
+  "lessons": [
+    {
+      "id": "EN01-01",
+      "title": "Letters A–M",
+      "rule": "Английское слово состоит из букв. Большая буква начинает имя; маленькие буквы используются внутри обычных слов. Начните с A–M, называйте буквы вслух.",
+      "words": [
+        {
+          "en": "apple",
+          "ru": "яблоко"
+        },
+        {
+          "en": "book",
+          "ru": "книга"
+        },
+        {
+          "en": "cat",
+          "ru": "кот"
+        },
+        {
+          "en": "desk",
+          "ru": "стол"
+        },
+        {
+          "en": "egg",
+          "ru": "яйцо"
+        },
+        {
+          "en": "fish",
+          "ru": "рыба"
+        }
+      ],
+      "model": "A book is on a desk.",
+      "reading": {
+        "q": "What is on a desk?",
+        "a": "A book"
+      },
+      "items": [
+        {
+          "q": "Write the first letter of apple in uppercase.",
+          "a": "A"
+        },
+        {
+          "q": "Write the lowercase form of B.",
+          "a": "b"
+        },
+        {
+          "q": "Complete: c_t (кот).",
+          "a": "cat"
+        }
+      ],
+      "transfer": "Напишите три слова из списка, затем закройте образцы и запишите их по памяти.",
+      "skills": "alphabet",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "EN01-02",
+      "title": "Letters N–Z",
+      "rule": "Завершите алфавит. Буквы V и W различаются формой, как и U и V. Сравнивайте печатные образцы, не ускоряйтесь.",
+      "words": [
+        {
+          "en": "name",
+          "ru": "имя"
+        },
+        {
+          "en": "pen",
+          "ru": "ручка"
+        },
+        {
+          "en": "room",
+          "ru": "комната"
+        },
+        {
+          "en": "sun",
+          "ru": "солнце"
+        },
+        {
+          "en": "water",
+          "ru": "вода"
+        },
+        {
+          "en": "zoo",
+          "ru": "зоопарк"
+        }
+      ],
+      "model": "My name is Sam.",
+      "reading": {
+        "q": "What is the name?",
+        "a": "Sam"
+      },
+      "items": [
+        {
+          "q": "Write the uppercase form of w.",
+          "a": "W"
+        },
+        {
+          "q": "Write the lowercase form of Z.",
+          "a": "z"
+        },
+        {
+          "q": "Complete: p_n (ручка).",
+          "a": "pen"
+        }
+      ],
+      "transfer": "Напишите своё имя латиницей. Затем запишите три названия предметов вокруг себя.",
+      "skills": "alphabet",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "EN01-03",
+      "title": "Short vowel patterns",
+      "rule": "В коротких словах типа cat, bed, sit, hot, cup гласная часто обозначает краткий звук. Это полезная закономерность, но не универсальное правило английского чтения.",
+      "words": [
+        {
+          "en": "bag",
+          "ru": "сумка"
+        },
+        {
+          "en": "bed",
+          "ru": "кровать"
+        },
+        {
+          "en": "sit",
+          "ru": "сидеть"
+        },
+        {
+          "en": "hot",
+          "ru": "горячий"
+        },
+        {
+          "en": "cup",
+          "ru": "чашка"
+        },
+        {
+          "en": "map",
+          "ru": "карта"
+        }
+      ],
+      "model": "The cup is hot.",
+      "reading": {
+        "q": "What is hot?",
+        "a": "The cup"
+      },
+      "items": [
+        {
+          "q": "Complete: b_g (сумка).",
+          "a": "bag"
+        },
+        {
+          "q": "Complete: b_d (кровать).",
+          "a": "bed"
+        },
+        {
+          "q": "Complete: c_p (чашка).",
+          "a": "cup"
+        }
+      ],
+      "transfer": "Назовите и запишите предметы bag, bed, cup по памяти. Составьте простое предложение.",
+      "skills": "spelling",
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "EN01-04",
+      "title": "Silent e",
+      "rule": "В парах cap/cape, kit/kite и not/note конечная e обычно не произносится и меняет чтение предыдущей гласной. Сравните слова и значения.",
+      "words": [
+        {
+          "en": "cap",
+          "ru": "кепка"
+        },
+        {
+          "en": "cape",
+          "ru": "накидка"
+        },
+        {
+          "en": "kit",
+          "ru": "набор"
+        },
+        {
+          "en": "kite",
+          "ru": "воздушный змей"
+        },
+        {
+          "en": "note",
+          "ru": "записка"
+        },
+        {
+          "en": "home",
+          "ru": "дом"
+        }
+      ],
+      "model": "I write a note at home.",
+      "reading": {
+        "q": "Where do I write a note?",
+        "a": "At home"
+      },
+      "items": [
+        {
+          "q": "Add e to kit to make a toy that flies.",
+          "a": "kite"
+        },
+        {
+          "q": "Complete: n_te (записка).",
+          "a": "note"
+        },
+        {
+          "q": "Complete: h_me (дом).",
+          "a": "home"
+        }
+      ],
+      "transfer": "Составьте короткую записку о том, что вы делаете дома.",
+      "skills": "spelling",
+      "pages": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "EN01-05",
+      "title": "I am / You are",
+      "rule": "I = я, you = ты/вы. С I употребляется am, с you — are. В английском обычно нужно явно назвать подлежащее.",
+      "words": [
+        {
+          "en": "I",
+          "ru": "я"
+        },
+        {
+          "en": "you",
+          "ru": "ты или вы"
+        },
+        {
+          "en": "ready",
+          "ru": "готов"
+        },
+        {
+          "en": "happy",
+          "ru": "счастливый"
+        },
+        {
+          "en": "here",
+          "ru": "здесь"
+        },
+        {
+          "en": "student",
+          "ru": "ученик"
+        }
+      ],
+      "model": "I am a student. You are ready.",
+      "reading": {
+        "q": "Who is a student?",
+        "a": "I am"
+      },
+      "items": [
+        {
+          "q": "I ___ ready.",
+          "a": "am"
+        },
+        {
+          "q": "You ___ here.",
+          "a": "are"
+        },
+        {
+          "q": "Complete: I am a ___. (ученик)",
+          "a": "student"
+        }
+      ],
+      "transfer": "Представьтесь в двух предложениях: I am ... / I am ready to ...",
+      "skills": "grammar",
+      "pages": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "EN01-06",
+      "title": "He, she, it",
+      "rule": "С he (он), she (она) и it (оно/это) употребляется is. В простом предложении ставьте подлежащее перед глаголом.",
+      "words": [
+        {
+          "en": "he",
+          "ru": "он"
+        },
+        {
+          "en": "she",
+          "ru": "она"
+        },
+        {
+          "en": "it",
+          "ru": "это"
+        },
+        {
+          "en": "teacher",
+          "ru": "учитель"
+        },
+        {
+          "en": "busy",
+          "ru": "занят"
+        },
+        {
+          "en": "new",
+          "ru": "новый"
+        }
+      ],
+      "model": "She is a teacher. He is busy.",
+      "reading": {
+        "q": "Who is a teacher?",
+        "a": "She is"
+      },
+      "items": [
+        {
+          "q": "He ___ busy.",
+          "a": "is"
+        },
+        {
+          "q": "She ___ a teacher.",
+          "a": "is"
+        },
+        {
+          "q": "___ is new. (это)",
+          "a": "It"
+        }
+      ],
+      "transfer": "Опишите человека и предмет двумя короткими предложениями.",
+      "skills": "grammar",
+      "pages": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "EN01-07",
+      "title": "A and an",
+      "rule": "A/an употребляются перед исчисляемым существительным в единственном числе, когда говорим об одном неопределённом предмете. An ставится перед гласным звуком, a — перед согласным звуком.",
+      "words": [
+        {
+          "en": "a pen",
+          "ru": "ручка"
+        },
+        {
+          "en": "an apple",
+          "ru": "яблоко"
+        },
+        {
+          "en": "an egg",
+          "ru": "яйцо"
+        },
+        {
+          "en": "a bag",
+          "ru": "сумка"
+        },
+        {
+          "en": "an office",
+          "ru": "офис"
+        },
+        {
+          "en": "a task",
+          "ru": "задача"
+        }
+      ],
+      "model": "I have an apple and a pen.",
+      "reading": {
+        "q": "What two things do I have?",
+        "a": "An apple and a pen"
+      },
+      "items": [
+        {
+          "q": "___ egg",
+          "a": "an"
+        },
+        {
+          "q": "___ task",
+          "a": "a"
+        },
+        {
+          "q": "___ office",
+          "a": "an"
+        }
+      ],
+      "transfer": "Напишите список из трёх предметов, используя a или an.",
+      "skills": "grammar",
+      "pages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "EN01-08",
+      "title": "Plural nouns",
+      "rule": "Обычно множественное число образуется добавлением -s; после sh, ch, s, x часто добавляют -es. Некоторые слова имеют особые формы.",
+      "words": [
+        {
+          "en": "books",
+          "ru": "книги"
+        },
+        {
+          "en": "pens",
+          "ru": "ручки"
+        },
+        {
+          "en": "boxes",
+          "ru": "коробки"
+        },
+        {
+          "en": "classes",
+          "ru": "занятия"
+        },
+        {
+          "en": "days",
+          "ru": "дни"
+        },
+        {
+          "en": "children",
+          "ru": "дети"
+        }
+      ],
+      "model": "I have two books and three boxes.",
+      "reading": {
+        "q": "How many books do I have?",
+        "a": "Two"
+      },
+      "items": [
+        {
+          "q": "One book, two ___.",
+          "a": "books"
+        },
+        {
+          "q": "One box, three ___.",
+          "a": "boxes"
+        },
+        {
+          "q": "One child, two ___.",
+          "a": "children"
+        }
+      ],
+      "transfer": "Опишите, сколько предметов лежит на вашем столе.",
+      "skills": "grammar",
+      "pages": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "EN01-09",
+      "title": "This and that",
+      "rule": "This указывает на один близкий предмет, that — на один более далёкий. These и those употребляются для нескольких предметов.",
+      "words": [
+        {
+          "en": "this",
+          "ru": "этот"
+        },
+        {
+          "en": "that",
+          "ru": "тот"
+        },
+        {
+          "en": "these",
+          "ru": "эти"
+        },
+        {
+          "en": "those",
+          "ru": "те"
+        },
+        {
+          "en": "door",
+          "ru": "дверь"
+        },
+        {
+          "en": "chair",
+          "ru": "стул"
+        }
+      ],
+      "model": "This is my chair. Those are your books.",
+      "reading": {
+        "q": "Whose books are those?",
+        "a": "Your books"
+      },
+      "items": [
+        {
+          "q": "___ is my pen. (близко)",
+          "a": "This"
+        },
+        {
+          "q": "___ are your books. (далеко)",
+          "a": "Those"
+        },
+        {
+          "q": "___ are my pens. (близко)",
+          "a": "These"
+        }
+      ],
+      "transfer": "Укажите на близкие и далёкие предметы и запишите два предложения.",
+      "skills": "grammar",
+      "pages": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "EN01-10",
+      "title": "My, your, his, her",
+      "rule": "Слова my, your, his, her показывают принадлежность и ставятся перед существительным: my book. Апостроф не нужен.",
+      "words": [
+        {
+          "en": "my",
+          "ru": "мой"
+        },
+        {
+          "en": "your",
+          "ru": "ваш"
+        },
+        {
+          "en": "his",
+          "ru": "его"
+        },
+        {
+          "en": "her",
+          "ru": "её"
+        },
+        {
+          "en": "phone",
+          "ru": "телефон"
+        },
+        {
+          "en": "folder",
+          "ru": "папка"
+        }
+      ],
+      "model": "My phone is here. Her folder is on the desk.",
+      "reading": {
+        "q": "Where is her folder?",
+        "a": "On the desk"
+      },
+      "items": [
+        {
+          "q": "___ phone (мой)",
+          "a": "my"
+        },
+        {
+          "q": "___ folder (её)",
+          "a": "her"
+        },
+        {
+          "q": "___ book (его)",
+          "a": "his"
+        }
+      ],
+      "transfer": "Опишите три предмета и кому они принадлежат.",
+      "skills": "grammar",
+      "pages": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "EN01-11",
+      "title": "Numbers and time",
+      "rule": "Числа нужны для дат, времени и количества. В английском 13 = thirteen, 30 = thirty; не путайте эти формы.",
+      "words": [
+        {
+          "en": "one",
+          "ru": "один"
+        },
+        {
+          "en": "two",
+          "ru": "два"
+        },
+        {
+          "en": "ten",
+          "ru": "десять"
+        },
+        {
+          "en": "thirteen",
+          "ru": "тринадцать"
+        },
+        {
+          "en": "thirty",
+          "ru": "тридцать"
+        },
+        {
+          "en": "time",
+          "ru": "время"
+        }
+      ],
+      "model": "The meeting is at ten.",
+      "reading": {
+        "q": "What time is the meeting?",
+        "a": "At ten"
+      },
+      "items": [
+        {
+          "q": "Write 13 in English.",
+          "a": "thirteen"
+        },
+        {
+          "q": "Write 30 in English.",
+          "a": "thirty"
+        },
+        {
+          "q": "Write 2 in English.",
+          "a": "two"
+        }
+      ],
+      "transfer": "Напишите время начала двух учебных занятий словами.",
+      "skills": "vocabulary",
+      "pages": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "EN01-12",
+      "title": "Have and has",
+      "rule": "С I, you, we, they употребляется have; с he, she, it — has. Эти формы описывают наличие или принадлежность.",
+      "words": [
+        {
+          "en": "have",
+          "ru": "иметь"
+        },
+        {
+          "en": "has",
+          "ru": "имеет"
+        },
+        {
+          "en": "we",
+          "ru": "мы"
+        },
+        {
+          "en": "they",
+          "ru": "они"
+        },
+        {
+          "en": "team",
+          "ru": "команда"
+        },
+        {
+          "en": "plan",
+          "ru": "план"
+        }
+      ],
+      "model": "We have a plan. She has a task.",
+      "reading": {
+        "q": "Who has a task?",
+        "a": "She does"
+      },
+      "items": [
+        {
+          "q": "We ___ a plan.",
+          "a": "have"
+        },
+        {
+          "q": "She ___ a task.",
+          "a": "has"
+        },
+        {
+          "q": "They ___ a team.",
+          "a": "have"
+        }
+      ],
+      "transfer": "Составьте два предложения о том, что есть у вас и у коллеги.",
+      "skills": "grammar",
+      "pages": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "EN01-13",
+      "title": "Present simple",
+      "rule": "Для регулярных действий употребляйте Present Simple. С he/she/it обычно добавляйте -s или -es к глаголу.",
+      "words": [
+        {
+          "en": "work",
+          "ru": "работать"
+        },
+        {
+          "en": "read",
+          "ru": "читать"
+        },
+        {
+          "en": "write",
+          "ru": "писать"
+        },
+        {
+          "en": "check",
+          "ru": "проверять"
+        },
+        {
+          "en": "start",
+          "ru": "начинать"
+        },
+        {
+          "en": "finish",
+          "ru": "заканчивать"
+        }
+      ],
+      "model": "I work every day. She checks the list.",
+      "reading": {
+        "q": "What does she check?",
+        "a": "The list"
+      },
+      "items": [
+        {
+          "q": "I ___ every day. (работать)",
+          "a": "work"
+        },
+        {
+          "q": "She ___ the list. (проверяет)",
+          "a": "checks"
+        },
+        {
+          "q": "He ___ a note. (пишет)",
+          "a": "writes"
+        }
+      ],
+      "transfer": "Опишите три действия, которые выполняете ежедневно.",
+      "skills": "grammar",
+      "pages": [
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "id": "EN01-14",
+      "title": "Questions with do",
+      "rule": "В Present Simple обычный вопрос начинается с Do или Does. После Does используйте основную форму глагола без -s.",
+      "words": [
+        {
+          "en": "do",
+          "ru": "вспомогательный глагол"
+        },
+        {
+          "en": "does",
+          "ru": "форма для he/she/it"
+        },
+        {
+          "en": "what",
+          "ru": "что"
+        },
+        {
+          "en": "where",
+          "ru": "где"
+        },
+        {
+          "en": "when",
+          "ru": "когда"
+        },
+        {
+          "en": "why",
+          "ru": "почему"
+        }
+      ],
+      "model": "Do you work here? Yes, I do.",
+      "reading": {
+        "q": "Does the speaker work here?",
+        "a": "Yes"
+      },
+      "items": [
+        {
+          "q": "___ you read books?",
+          "a": "Do"
+        },
+        {
+          "q": "___ she work here?",
+          "a": "Does"
+        },
+        {
+          "q": "Does he ___ notes? (писать)",
+          "a": "write"
+        }
+      ],
+      "transfer": "Составьте три вопроса для знакомства с коллегой.",
+      "skills": "grammar",
+      "pages": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "id": "EN01-15",
+      "title": "Not and negatives",
+      "rule": "С am/is/are используйте not. С обычными глаголами в Present Simple используйте do not или does not и основную форму глагола.",
+      "words": [
+        {
+          "en": "not",
+          "ru": "не"
+        },
+        {
+          "en": "open",
+          "ru": "открытый или открывать"
+        },
+        {
+          "en": "closed",
+          "ru": "закрытый"
+        },
+        {
+          "en": "need",
+          "ru": "нуждаться"
+        },
+        {
+          "en": "know",
+          "ru": "знать"
+        },
+        {
+          "en": "help",
+          "ru": "помогать"
+        }
+      ],
+      "model": "The office is not open. I do not need help.",
+      "reading": {
+        "q": "Is the office open?",
+        "a": "No"
+      },
+      "items": [
+        {
+          "q": "The office is ___ open.",
+          "a": "not"
+        },
+        {
+          "q": "I ___ not know.",
+          "a": "do"
+        },
+        {
+          "q": "She ___ not work here.",
+          "a": "does"
+        }
+      ],
+      "transfer": "Напишите два отрицательных предложения о своих планах.",
+      "skills": "grammar",
+      "pages": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "id": "EN01-16",
+      "title": "Place and position",
+      "rule": "In = внутри, on = на поверхности, under = под. At обозначает место как точку или пункт (at the office).",
+      "words": [
+        {
+          "en": "in",
+          "ru": "внутри"
+        },
+        {
+          "en": "on",
+          "ru": "на"
+        },
+        {
+          "en": "under",
+          "ru": "под"
+        },
+        {
+          "en": "at",
+          "ru": "в или у"
+        },
+        {
+          "en": "table",
+          "ru": "стол"
+        },
+        {
+          "en": "office",
+          "ru": "офис"
+        }
+      ],
+      "model": "The pen is on the table. The bag is under the desk.",
+      "reading": {
+        "q": "Where is the pen?",
+        "a": "On the table"
+      },
+      "items": [
+        {
+          "q": "The pen is ___ the table. (на)",
+          "a": "on"
+        },
+        {
+          "q": "The bag is ___ the desk. (под)",
+          "a": "under"
+        },
+        {
+          "q": "The books are ___ the box. (внутри)",
+          "a": "in"
+        }
+      ],
+      "transfer": "Опишите расположение трёх вещей вокруг себя.",
+      "skills": "grammar",
+      "pages": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "id": "EN01-17",
+      "title": "Requests and politeness",
+      "rule": "Для вежливой просьбы используйте Please + глагол или Can you + глагол? Завершайте коротким Thank you.",
+      "words": [
+        {
+          "en": "please",
+          "ru": "пожалуйста"
+        },
+        {
+          "en": "send",
+          "ru": "отправлять"
+        },
+        {
+          "en": "show",
+          "ru": "показывать"
+        },
+        {
+          "en": "call",
+          "ru": "звонить"
+        },
+        {
+          "en": "thank you",
+          "ru": "спасибо"
+        },
+        {
+          "en": "file",
+          "ru": "файл"
+        }
+      ],
+      "model": "Please send the file. Thank you.",
+      "reading": {
+        "q": "What is the request?",
+        "a": "Send the file"
+      },
+      "items": [
+        {
+          "q": "___ send the file.",
+          "a": "Please"
+        },
+        {
+          "q": "Can you ___ me? (позвонить)",
+          "a": "call"
+        },
+        {
+          "q": "Thank ___.",
+          "a": "you"
+        }
+      ],
+      "transfer": "Напишите просьбу коллегe прислать документ и показать список.",
+      "skills": "writing",
+      "pages": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "id": "EN01-18",
+      "title": "Spelling and tricky words",
+      "rule": "Некоторые часто употребляемые слова нельзя надёжно восстановить только по произношению. Запоминайте точную последовательность букв, закрывайте образец и проверяйте.",
+      "words": [
+        {
+          "en": "friend",
+          "ru": "друг"
+        },
+        {
+          "en": "people",
+          "ru": "люди"
+        },
+        {
+          "en": "because",
+          "ru": "потому что"
+        },
+        {
+          "en": "answer",
+          "ru": "ответ"
+        },
+        {
+          "en": "school",
+          "ru": "школа"
+        },
+        {
+          "en": "Wednesday",
+          "ru": "среда"
+        }
+      ],
+      "model": "My friend is at school on Wednesday.",
+      "reading": {
+        "q": "Where is my friend?",
+        "a": "At school"
+      },
+      "items": [
+        {
+          "q": "Complete: fr_end.",
+          "a": "friend"
+        },
+        {
+          "q": "Complete: pe_ple.",
+          "a": "people"
+        },
+        {
+          "q": "Complete: bec_use.",
+          "a": "because"
+        }
+      ],
+      "transfer": "Сделайте самодиктант из шести слов. Запишите ошибочные буквы отдельно.",
+      "skills": "spelling",
+      "pages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "id": "EN01-19",
+      "title": "A short paragraph",
+      "rule": "Абзац раскрывает одну главную мысль. Начните с темы, добавьте 2–3 связанных факта и завершите простой фразой.",
+      "words": [
+        {
+          "en": "first",
+          "ru": "сначала"
+        },
+        {
+          "en": "then",
+          "ru": "затем"
+        },
+        {
+          "en": "also",
+          "ru": "также"
+        },
+        {
+          "en": "day",
+          "ru": "день"
+        },
+        {
+          "en": "study",
+          "ru": "учиться"
+        },
+        {
+          "en": "learn",
+          "ru": "изучать"
+        }
+      ],
+      "model": "I study English every day. First, I read. Then, I write. I also practise typing.",
+      "reading": {
+        "q": "What do I do after reading?",
+        "a": "Write"
+      },
+      "items": [
+        {
+          "q": "___, I read. (сначала)",
+          "a": "First"
+        },
+        {
+          "q": "___, I write. (затем)",
+          "a": "Then"
+        },
+        {
+          "q": "I ___ practise typing. (также)",
+          "a": "also"
+        }
+      ],
+      "transfer": "Напишите 4 предложения о своём учебном дне, используя first и then.",
+      "skills": "writing",
+      "pages": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "id": "EN01-20",
+      "title": "First professional message",
+      "rule": "Короткое рабочее сообщение: приветствие, цель, просьба или действие, завершение. Используйте простые предложения и проверяйте имя адресата.",
+      "words": [
+        {
+          "en": "hello",
+          "ru": "здравствуйте"
+        },
+        {
+          "en": "report",
+          "ru": "отчёт"
+        },
+        {
+          "en": "meeting",
+          "ru": "встреча"
+        },
+        {
+          "en": "today",
+          "ru": "сегодня"
+        },
+        {
+          "en": "tomorrow",
+          "ru": "завтра"
+        },
+        {
+          "en": "thanks",
+          "ru": "спасибо"
+        }
+      ],
+      "model": "Hello, Anna. Please send the report today. Thank you.",
+      "reading": {
+        "q": "When should Anna send the report?",
+        "a": "Today"
+      },
+      "items": [
+        {
+          "q": "Please ___ the report. (отправьте)",
+          "a": "send"
+        },
+        {
+          "q": "The meeting is ___. (завтра)",
+          "a": "tomorrow"
+        },
+        {
+          "q": "___ you.",
+          "a": "Thank"
+        }
+      ],
+      "transfer": "Напишите рабочее сообщение: попросите коллегу прислать план завтра. Проверьте, есть ли цель и срок.",
+      "skills": "writing",
+      "pages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "id": "D01",
+      "skill": "alphabet",
+      "q": "Lowercase form of R",
+      "a": "r",
+      "options": [
+        "r",
+        "p",
+        "n",
+        "b"
+      ]
+    },
+    {
+      "id": "D02",
+      "skill": "alphabet",
+      "q": "Uppercase form of q",
+      "a": "Q",
+      "options": [
+        "O",
+        "G",
+        "Q",
+        "P"
+      ]
+    },
+    {
+      "id": "D03",
+      "skill": "alphabet",
+      "q": "Which letter follows J?",
+      "a": "K",
+      "options": [
+        "H",
+        "I",
+        "K",
+        "L"
+      ]
+    },
+    {
+      "id": "D04",
+      "skill": "spelling",
+      "q": "Choose the word for «день».",
+      "a": "day",
+      "options": [
+        "dya",
+        "day",
+        "dey",
+        "dai"
+      ]
+    },
+    {
+      "id": "D05",
+      "skill": "spelling",
+      "q": "Choose the correct spelling for «люди».",
+      "a": "people",
+      "options": [
+        "peaple",
+        "pepole",
+        "people",
+        "peple"
+      ]
+    },
+    {
+      "id": "D06",
+      "skill": "spelling",
+      "q": "Choose the correct spelling for «друг».",
+      "a": "friend",
+      "options": [
+        "frend",
+        "freind",
+        "friend",
+        "friand"
+      ]
+    },
+    {
+      "id": "D07",
+      "skill": "vocabulary",
+      "q": "What is a «стул»?",
+      "a": "chair",
+      "options": [
+        "desk",
+        "chair",
+        "door",
+        "room"
+      ]
+    },
+    {
+      "id": "D08",
+      "skill": "vocabulary",
+      "q": "Choose «завтра».",
+      "a": "tomorrow",
+      "options": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "now"
+      ]
+    },
+    {
+      "id": "D09",
+      "skill": "vocabulary",
+      "q": "Choose «проверять».",
+      "a": "check",
+      "options": [
+        "send",
+        "read",
+        "check",
+        "call"
+      ]
+    },
+    {
+      "id": "D10",
+      "skill": "grammar",
+      "q": "They ___ ready.",
+      "a": "are",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ]
+    },
+    {
+      "id": "D11",
+      "skill": "grammar",
+      "q": "He ___ a phone.",
+      "a": "has",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "haves"
+      ]
+    },
+    {
+      "id": "D12",
+      "skill": "grammar",
+      "q": "I see ___ orange.",
+      "a": "an",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "are"
+      ]
+    },
+    {
+      "id": "D13",
+      "skill": "grammar",
+      "q": "Does she ___ English?",
+      "a": "study",
+      "options": [
+        "studies",
+        "study",
+        "studying",
+        "studied"
+      ]
+    },
+    {
+      "id": "D14",
+      "skill": "grammar",
+      "q": "Two ___. (стол) ",
+      "a": "tables",
+      "options": [
+        "table",
+        "tables",
+        "tablees",
+        "tabls"
+      ]
+    },
+    {
+      "id": "D15",
+      "skill": "writing",
+      "q": "Which sentence starts with a capital and ends with a period?",
+      "a": "We study English.",
+      "options": [
+        "we study English.",
+        "We study English",
+        "We study English.",
+        "we study English"
+      ]
+    },
+    {
+      "id": "D16",
+      "skill": "writing",
+      "q": "Which is a clear request to send a plan on Monday?",
+      "a": "Please send the plan on Monday.",
+      "options": [
+        "Plan Monday send.",
+        "The plan is good.",
+        "Please send the plan on Monday.",
+        "Monday is a day."
+      ]
+    },
+    {
+      "id": "D17",
+      "skill": "writing",
+      "q": "Which sentence gives a specific number?",
+      "a": "We completed five tasks.",
+      "options": [
+        "We worked well.",
+        "We completed five tasks.",
+        "We were busy.",
+        "Tasks are important."
+      ]
+    },
+    {
+      "id": "D18",
+      "skill": "writing",
+      "q": "Which order is logical?",
+      "a": "First, read. Then, write.",
+      "options": [
+        "Then read first write.",
+        "First, read. Then, write.",
+        "Write first then first.",
+        "Read then then."
+      ]
+    }
+  ]
+}

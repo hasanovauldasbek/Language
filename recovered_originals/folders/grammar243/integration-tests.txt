@@ -1,0 +1,6 @@
+PASS portal 5 available / 25 entries; all 17 links present
+PASS part 01: loads, 5 accessible / 25 parts, links resolve
+PASS part 02: loads, 5 accessible / 25 parts, links resolve
+PASS part 03: loads, 5 accessible / 25 parts, links resolve
+PASS part 04: loads, 5 accessible / 25 parts, links resolve
+PASS part 05: loads, 5 accessible / 25 parts, links resolve

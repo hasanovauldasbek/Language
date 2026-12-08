@@ -1,0 +1,69 @@
+I bought ___ umbrella. (one unspecified umbrella)|a|an|the|1|Перед гласным звуком /ʌ/ нужен an.
+She is ___ university lecturer.|a|an|—|0|University начинается со звука /j/, поэтому a.
+___ water is essential for life. (water in general)|A|The|—|2|В общем смысле water не требует артикля.
+I saw a cat. ___ cat was black.|A|The|—|1|При повторном упоминании предмет уже определён.
+This is ___ my bag.|a|the|—|2|My уже является определителем; второй не нужен.
+We waited for ___ hour.|a|an|—|1|H в hour не произносится; первый звук гласный.
+---
+We need some ___.|furnitures|furniture|a furniture|1|Furniture неисчисляемое в обычном значении.
+She gave me two ___ of advice.|pieces|advices|piece|0|Счёт через pieces; advice не получает -s.
+The equipment ___ ready.|are|were|is|2|Equipment согласуется с единственным числом.
+I bought three ___ of bread.|loaf|loaves|breads|1|Loaf — исчисляемая единица, plural loaves.
+We need ___ paper for the printer. (material)|some|a|an|0|Paper как материал неисчисляемое.
+He wrote two ___ for a journal. (articles)|paper|pieces paper|papers|2|Paper в значении научной статьи исчисляемо.
+---
+How ___ information is available?|many|much|few|1|Information неисчисляемое.
+We have ___ chairs, so everyone can sit. (some, sufficient)|a few|little|few|0|A few обозначает некоторое количество; контекст положительный.
+We have very ___ time, so hurry.|few|a few|little|2|Time в смысле времени неисчисляемое, little — нехватка.
+The hall is big ___.|enough|too enough|enough big|0|Enough после прилагательного.
+We need ___ cups, not more cups.|less|fewer|little|1|Fewer с исчисляемыми cups.
+Would you like ___ tea?|many|few|some|2|Some естественно в предложении чего-либо.
+---
+Is that notebook ___?|your|yours|you|1|Yours заменяет всю именную группу.
+Please give ___ the keys.|I|my|me|2|Me — объектная форма.
+They built the shelf ___.|themselves|their|themselfs|0|Themselves подчёркивает самостоятельность.
+___ printer is broken.|Ours|Our|Us|1|Our перед существительным.
+The dog hurt ___ during the jump.|its|it|itself|2|Объект и субъект совпадают.
+These papers belong to ___.|us|ours|our|0|После to — объектная форма us.
+---
+The answer is ___.|clearly|clear|clearfully|1|После be прилагательное описывает answer.
+He drives ___.|careful|care|carefully|2|Наречие описывает drives.
+She works ___ every day. (усердно)|hard|hardly|hardful|0|Hard = усердно; hardly = едва.
+The train moves very ___.|fastly|fast|fasting|1|Fast может быть наречием без -ly.
+She is a ___ colleague.|friendlily|friend|friendly|2|Friendly — прилагательное.
+The soup smells ___.|good|wellly|goodly|0|Smell здесь глагол-связка; нужен adjective.
+---
+This box is ___ than the other one.|more heavy|heavier|heaviest|1|Heavy → heavier: y меняется на i.
+Of the three routes, this is the ___.|shorter|more short|shortest|2|Превосходная степень для группы из трёх.
+The new tool is ___ useful than the old one.|more|most|usefuller|0|Для useful используем more.
+This result is ___ than yesterday's. (good)|best|better|gooder|1|Good → better → best.
+Both tables are the same height. Table A is ___ tall ___ B.|more / than|the / most|as / as|2|As ... as обозначает равенство.
+The red bag is ___ expensive than the blue one.|less|least|more cheaper|0|Less expensive — меньшая степень признака.
+---
+You ___ enter this room. Entry is forbidden.|don't have to|mustn't|should|1|Mustn't выражает запрет.
+You ___ pay; the event is free.|mustn't|must|don't have to|2|Нет обязанности платить.
+She can ___ the device.|use|to use|uses|0|После can — базовая форма.
+Yesterday we ___ register before entering.|must to|had to|have to|1|Для прошлой необходимости had to.
+You ___ rest if you feel tired. (advice)|mustn't|don't have to|should|2|Should выражает рекомендацию.
+Does he ___ wear a uniform?|have to|has to|must to|0|После does — have, не has.
+---
+___ your sister live here?|Do|Does|Is|1|Present Simple, третье лицо: does.
+Where did you ___ the file?|saved|saving|save|2|После did базовая форма.
+Who ___ the window? (ask about the person who did it)|opened|did opened|does opened|0|Вопрос к подлежащему: Who opened?
+Could you tell me when the train ___?|does leave|leaves|leave it|1|В косвенном вопросе прямой порядок слов.
+They ___ working today.|doesn't|don't are|aren't|2|Отрицание Present Continuous через be.
+___ you help me, please?|Could|Do can|Are can|0|Модальный глагол перед подлежащим.
+---
+We meet ___ Tuesday.|in|on|at|1|On с днями недели.
+Send the form ___ noon. (no later than noon)|until|during|by|2|By задаёт крайний срок.
+I waited ___ twenty minutes.|for|since|during|0|For с длительностью.
+Walk ___ the tunnel to reach the other side.|on|through|at|1|Through обозначает движение сквозь.
+The office stays open ___ six. (continues to six)|by|for|until|2|Until обозначает продолжение до момента.
+Do not speak ___ the presentation.|during|for the time of two|since|0|During + название события.
+---
+He enjoys ___ short stories.|to read|reading|read|1|Enjoy + -ing.
+We decided ___ early.|leaving|leave|to leave|2|Decide + to-infinitive.
+Avoid ___ the password publicly.|sharing|to share|share|0|Avoid + -ing.
+She is capable of ___ the project.|to manage|managing|manage|1|После предлога of форма -ing.
+He stopped ___ his phone. (перестал проверять)|to check|check|checking|2|Stop doing — прекратить действие.
+I stopped ___ a glass of water. (остановился, чтобы выпить)|to drink|drinking|drink|0|Stop to do — прервать действие ради цели.

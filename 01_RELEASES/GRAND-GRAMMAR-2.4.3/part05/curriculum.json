@@ -1,0 +1,2911 @@
+[
+  {
+    "en": "Some and any",
+    "ru": "Some и any",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "There are ___ apples on the table. (some/any) (обычное утверждение)",
+        "a": "some",
+        "why": "Положительное количество.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "We don't have ___ sugar. (any/some) (нейтральное отрицание)",
+        "a": "any",
+        "why": "Отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "Would you like ___ coffee? (some/none)",
+        "a": "some",
+        "why": "Предложение угощения.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "You can choose ___ seat. (any/much)",
+        "a": "any",
+        "why": "Любое место.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "Are there ___ chairs left? (any/much)",
+        "a": "any",
+        "why": "Нейтральный вопрос.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "T",
+        "q": "We have some paper. → negative with any",
+        "a": "We don't have any paper.",
+        "why": "Отрицание с any.",
+        "words": []
+      },
+      {
+        "id": "u01-07",
+        "typ": "T",
+        "q": "There are some tickets. → neutral question with any",
+        "a": "Are there any tickets?",
+        "why": "Вопрос с any.",
+        "words": []
+      },
+      {
+        "id": "u01-08",
+        "typ": "T",
+        "q": "They have some pens. → negative with any",
+        "a": "They don't have any pens.",
+        "why": "Don't + any.",
+        "words": []
+      },
+      {
+        "id": "u01-09",
+        "typ": "T",
+        "q": "I have some milk. → neutral question addressed to you",
+        "a": "Do you have any milk?",
+        "why": "Do + you + any.",
+        "words": []
+      },
+      {
+        "id": "u01-10",
+        "typ": "RQ",
+        "q": "What drink is available? (tea/juice)",
+        "a": "tea",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "RQ",
+        "q": "What is missing? (milk/biscuits)",
+        "a": "milk",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "RQ",
+        "q": "Can you choose any cup? (yes/no)",
+        "a": "yes",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "LQ",
+        "q": "What is available? (water/juice)",
+        "a": "water",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "LQ",
+        "q": "What is missing? (juice/water)",
+        "a": "juice",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "LQ",
+        "q": "What is offered? (tea/milk)",
+        "a": "tea",
+        "why": "Последний вопрос.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "X",
+        "q": "There isn't ___ water left. (any/some) (нейтральное отрицание)",
+        "a": "any",
+        "why": "Отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "X",
+        "q": "Please take ___ biscuits. (some/much)",
+        "a": "some",
+        "why": "Предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "X",
+        "q": "You may use ___ of these desks. (any/much)",
+        "a": "any",
+        "why": "Свободный выбор.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "We have some tea.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "some",
+          "We",
+          "tea.",
+          "have"
+        ]
+      },
+      {
+        "id": "u01-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "There are some biscuits on a plate.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "plate.",
+          "There",
+          "biscuits",
+          "on",
+          "are",
+          "some"
+        ]
+      },
+      {
+        "id": "u01-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "We don't have any milk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "have",
+          "any",
+          "We",
+          "don't",
+          "milk."
+        ]
+      },
+      {
+        "id": "u01-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "You can choose any cup.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cup.",
+          "any",
+          "choose",
+          "can",
+          "You"
+        ]
+      },
+      {
+        "id": "u01-23",
+        "typ": "E",
+        "q": "There are [any] apples on the table.  (обычное утверждение) — замените форму в квадратных скобках.",
+        "a": "some",
+        "why": "Положительное количество.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "E",
+        "q": "We don't have [some] sugar.  (нейтральное отрицание) — замените форму в квадратных скобках.",
+        "a": "any",
+        "why": "Отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "E",
+        "q": "Would you like [none] coffee? — замените форму в квадратных скобках.",
+        "a": "some",
+        "why": "Предложение угощения.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have some water.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We have",
+        "some milk.",
+        "Some выражает неопределённое положительное количество."
+      ],
+      [
+        "We don't",
+        "have any milk.",
+        "Any обычно следует за отрицанием."
+      ],
+      [
+        "Would you",
+        "like some tea?",
+        "Some естественно в предложении угощения."
+      ]
+    ],
+    "contrast": [
+      [
+        "We have some milk.",
+        "We have any milk. (обычное утверждение)",
+        "Some выражает неопределённое положительное количество."
+      ],
+      [
+        "We don't have any milk.",
+        "We don't have some milk. (нейтральное отрицание)",
+        "Any обычно следует за отрицанием."
+      ],
+      [
+        "Would you like some tea?",
+        "Would you like any tea? (иной оттенок)",
+        "Some естественно в предложении угощения."
+      ]
+    ],
+    "rule": "Some обычно употребляется в утверждениях, any — в нейтральных вопросах и отрицаниях. В предложениях и просьбах, предполагающих согласие, часто используется some: Would you like some tea? Any может означать любой в утвердительном предложении. Оба слова сочетаются с множественным числом и неисчисляемыми существительными; контекст определяет выбор.",
+    "reading": [
+      "Preparing refreshments",
+      "We have some tea. There are some biscuits on a plate. We don't have any milk. You can choose any cup."
+    ],
+    "listening": "We have some water. We don't have any juice. Would you like some tea?",
+    "S": [
+      "Предложите напитки гостю, спросите о наличии и сообщите, чего нет. Используйте some и any.",
+      "Would you like some tea? We have some water. We don't have any juice. Do you need any sugar?"
+    ],
+    "W": [
+      "Напишите сообщение о наличии материалов и двух недостающих предметах; завершите вопросом.",
+      "We have some paper. We don't have any folders. We don't have any pens. Do you have any spare pens?"
+    ]
+  },
+  {
+    "en": "Much and many",
+    "ru": "Much и many",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "How ___ people arrived? (many/much)",
+        "a": "many",
+        "why": "People — plural.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "We don't have ___ time. (much/many)",
+        "a": "much",
+        "why": "Time неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "How ___ equipment do we need? (much/many)",
+        "a": "much",
+        "why": "Equipment неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "There aren't ___ rooms. (many/much)",
+        "a": "many",
+        "why": "Rooms — plural.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "This is ___ better. (much/many)",
+        "a": "much",
+        "why": "Усиление сравнительной степени.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "T",
+        "q": "We need ten chairs. → ask with How many",
+        "a": "How many chairs do we need?",
+        "why": "Вопрос о числе.",
+        "words": []
+      },
+      {
+        "id": "u02-07",
+        "typ": "T",
+        "q": "We need some water. → ask with How much",
+        "a": "How much water do we need?",
+        "why": "Вопрос о количестве.",
+        "words": []
+      },
+      {
+        "id": "u02-08",
+        "typ": "T",
+        "q": "There are twenty files. → ask with How many",
+        "a": "How many files are there?",
+        "why": "Files — plural.",
+        "words": []
+      },
+      {
+        "id": "u02-09",
+        "typ": "T",
+        "q": "The ticket costs ten pounds. → ask with How much",
+        "a": "How much does the ticket cost?",
+        "why": "Вопрос о цене.",
+        "words": []
+      },
+      {
+        "id": "u02-10",
+        "typ": "RQ",
+        "q": "What is the first question about? (participants/prices)",
+        "a": "participants",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "RQ",
+        "q": "What is limited besides time? (chairs/food)",
+        "a": "chairs",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "RQ",
+        "q": "What does the third question ask about? (space/time)",
+        "a": "space",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "LQ",
+        "q": "What is limited first? (time/money)",
+        "a": "time",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "LQ",
+        "q": "What does the question concern? (people/tickets)",
+        "a": "people",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "LQ",
+        "q": "Are many seats empty? (yes/no)",
+        "a": "no",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "X",
+        "q": "How ___ money is left? (much/many)",
+        "a": "much",
+        "why": "Money неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "X",
+        "q": "How ___ documents are missing? (many/much)",
+        "a": "many",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "X",
+        "q": "We haven't received ___ feedback. (much/many)",
+        "a": "much",
+        "why": "Feedback неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "How many participants can attend?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "attend?",
+          "can",
+          "How",
+          "many",
+          "participants"
+        ]
+      },
+      {
+        "id": "u02-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "We do not have many chairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "many",
+          "have",
+          "do",
+          "We",
+          "not",
+          "chairs."
+        ]
+      },
+      {
+        "id": "u02-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "How much space is available?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "How",
+          "space",
+          "is",
+          "available?",
+          "much"
+        ]
+      },
+      {
+        "id": "u02-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "We do not have much time to prepare.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "do",
+          "time",
+          "much",
+          "not",
+          "to",
+          "We",
+          "prepare.",
+          "have"
+        ]
+      },
+      {
+        "id": "u02-23",
+        "typ": "E",
+        "q": "How [much] people arrived? — замените форму в квадратных скобках.",
+        "a": "many",
+        "why": "People — plural.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "E",
+        "q": "We don't have [many] time. — замените форму в квадратных скобках.",
+        "a": "much",
+        "why": "Time неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "E",
+        "q": "How [many] equipment do we need? — замените форму в квадратных скобках.",
+        "a": "much",
+        "why": "Equipment неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We don't have much time.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "many",
+        "reports",
+        "Reports можно посчитать."
+      ],
+      [
+        "much",
+        "information",
+        "Information неисчисляемое."
+      ],
+      [
+        "How",
+        "many chairs?",
+        "Chairs — множественное число."
+      ]
+    ],
+    "contrast": [
+      [
+        "many reports",
+        "much reports",
+        "Reports можно посчитать."
+      ],
+      [
+        "much information",
+        "many information",
+        "Information неисчисляемое."
+      ],
+      [
+        "How many chairs?",
+        "How much chairs?",
+        "Chairs — множественное число."
+      ]
+    ],
+    "rule": "Many употребляется с исчисляемыми существительными во множественном числе, much — с неисчисляемыми. How many спрашивает о числе, how much — о количестве или цене. Much и many особенно часты в вопросах и отрицаниях; в разговорных утверждениях естественнее a lot of. Much может также усиливать сравнительную степень: much better.",
+    "reading": [
+      "Planning a workshop",
+      "How many participants can attend? We do not have many chairs. How much space is available? We do not have much time to prepare."
+    ],
+    "listening": "We don't have much time. How many people are coming? There aren't many empty seats.",
+    "S": [
+      "Спросите о числе участников и количестве времени, затем сообщите об ограничениях.",
+      "How many people are coming? How much time do we have? We don't have many chairs. We don't have much space."
+    ],
+    "W": [
+      "Составьте четыре вопроса для подготовки совещания, используя how many и how much.",
+      "How many people will attend? How much time is available? How many copies do we need? How much paper is left?"
+    ]
+  },
+  {
+    "en": "Few and little",
+    "ru": "Few, a few, little, a little",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "We have ___ time, so we must hurry. (little/few)",
+        "a": "little",
+        "why": "Time неисчисляемое, нехватка.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "There are ___ chairs; we can seat three more people. (a few/a little)",
+        "a": "a few",
+        "why": "Исчисляемые предметы.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "Add ___ salt. (a little/a few)",
+        "a": "a little",
+        "why": "Salt неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "Very ___ people came, so we cancelled the event. (few/little)",
+        "a": "few",
+        "why": "People — plural.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "___ of the files are ready. (A few/A little)",
+        "a": "A few",
+        "why": "Files — plural.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "T",
+        "q": "We have some minutes. → use a few",
+        "a": "We have a few minutes.",
+        "why": "Некоторое число минут.",
+        "words": []
+      },
+      {
+        "id": "u03-07",
+        "typ": "T",
+        "q": "There is some water. → use a little",
+        "a": "There is a little water.",
+        "why": "Некоторое количество воды.",
+        "words": []
+      },
+      {
+        "id": "u03-08",
+        "typ": "T",
+        "q": "We have almost no time. → use very little",
+        "a": "We have very little time.",
+        "why": "Подчёркиваем нехватку.",
+        "words": []
+      },
+      {
+        "id": "u03-09",
+        "typ": "T",
+        "q": "Almost no people came. → use very few",
+        "a": "Very few people came.",
+        "why": "Подчёркиваем малое число.",
+        "words": []
+      },
+      {
+        "id": "u03-10",
+        "typ": "RQ",
+        "q": "What is ready? (documents/tickets)",
+        "a": "documents",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "RQ",
+        "q": "What is scarce? (time/paper)",
+        "a": "time",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "RQ",
+        "q": "What is the money for? (printing/travel)",
+        "a": "printing",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "LQ",
+        "q": "What do we have? (chairs/desks)",
+        "a": "chairs",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "LQ",
+        "q": "Is space limited? (yes/no)",
+        "a": "yes",
+        "why": "Little выражает нехватку.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "LQ",
+        "q": "What can we add? (water/salt)",
+        "a": "water",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "X",
+        "q": "We have ___ hope of success; the problem is serious. (little/few)",
+        "a": "little",
+        "why": "Hope в этом смысле неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "X",
+        "q": "I bought ___ apples. (a few/a little)",
+        "a": "a few",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "X",
+        "q": "Add ___ oil. (a little/a few)",
+        "a": "a little",
+        "why": "Oil неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "We have a few documents ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "documents",
+          "a",
+          "have",
+          "few",
+          "We",
+          "ready."
+        ]
+      },
+      {
+        "id": "u03-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "There is little time left.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "time",
+          "left.",
+          "little",
+          "There",
+          "is"
+        ]
+      },
+      {
+        "id": "u03-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "A few colleagues can help.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "help.",
+          "colleagues",
+          "few",
+          "A",
+          "can"
+        ]
+      },
+      {
+        "id": "u03-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "We have a little money for printing.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "money",
+          "for",
+          "printing.",
+          "have",
+          "little",
+          "a"
+        ]
+      },
+      {
+        "id": "u03-23",
+        "typ": "E",
+        "q": "We have [few] time, so we must hurry. — замените форму в квадратных скобках.",
+        "a": "little",
+        "why": "Time неисчисляемое, нехватка.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "E",
+        "q": "There are [a little] chairs; we can seat three more people. — замените форму в квадратных скобках.",
+        "a": "a few",
+        "why": "Исчисляемые предметы.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "E",
+        "q": "Add [a few] salt. — замените форму в квадратных скобках.",
+        "a": "a little",
+        "why": "Salt неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have a few chairs.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We have",
+        "a few minutes.",
+        "A few означает некоторое время, few подчёркивает нехватку."
+      ],
+      [
+        "There is",
+        "a little milk.",
+        "A little — немного; little — мало."
+      ],
+      [
+        "a",
+        "few chairs",
+        "Chairs — исчисляемые во множественном числе."
+      ]
+    ],
+    "contrast": [
+      [
+        "We have a few minutes.",
+        "We have few minutes. (иной смысл)",
+        "A few означает некоторое время, few подчёркивает нехватку."
+      ],
+      [
+        "There is a little milk.",
+        "There is little milk. (иной смысл)",
+        "A little — немного; little — мало."
+      ],
+      [
+        "a few chairs",
+        "a little chairs",
+        "Chairs — исчисляемые во множественном числе."
+      ]
+    ],
+    "rule": "Few и a few относятся к исчисляемому множественному числу, little и a little — к неисчисляемому. Few/little подчёркивают малое количество, часто недостаток; a few/a little обозначают некоторое количество, обычно с более положительной оценкой. Это не точные числа. A few of/a little of употребляются перед определённой группой или местоимением.",
+    "reading": [
+      "Before the deadline",
+      "We have a few documents ready. There is little time left. A few colleagues can help. We have a little money for printing."
+    ],
+    "listening": "We have a few chairs. There is little space. We can add a little water.",
+    "S": [
+      "Опишите ресурсы перед дедлайном: что есть в небольшом количестве и чего почти нет.",
+      "We have a few files. We have very little time. There is a little paper left. Few people can help."
+    ],
+    "W": [
+      "Составьте четыре предложения с few, a few, little, a little. Поясните, где выражается недостаток.",
+      "Few people came. A few colleagues stayed. There is little time. We have a little water."
+    ]
+  },
+  {
+    "en": "A lot of and plenty of",
+    "ru": "Большие количества",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "We have a lot ___ work. (of/—)",
+        "a": "of",
+        "why": "Перед work нужно of.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "A lot of people ___ waiting. (are/is)",
+        "a": "are",
+        "why": "People — plural.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "There ___ lots of space. (is/are)",
+        "a": "is",
+        "why": "Space неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "Don't worry; we have plenty ___ time. (of/—)",
+        "a": "of",
+        "why": "Plenty of.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "She travels a ___. (lot/lot of)",
+        "a": "lot",
+        "why": "Самостоятельное наречие без of.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "T",
+        "q": "We have many tasks. → use a lot of",
+        "a": "We have a lot of tasks.",
+        "why": "Подходит для plural.",
+        "words": []
+      },
+      {
+        "id": "u04-07",
+        "typ": "T",
+        "q": "We have much work. → use a lot of",
+        "a": "We have a lot of work.",
+        "why": "Подходит для неисчисляемого.",
+        "words": []
+      },
+      {
+        "id": "u04-08",
+        "typ": "T",
+        "q": "We have more than enough time. → use plenty of",
+        "a": "We have plenty of time.",
+        "why": "Избыток относительно потребности.",
+        "words": []
+      },
+      {
+        "id": "u04-09",
+        "typ": "T",
+        "q": "Many visitors are here. → use lots of",
+        "a": "Lots of visitors are here.",
+        "why": "Plural agreement.",
+        "words": []
+      },
+      {
+        "id": "u04-10",
+        "typ": "RQ",
+        "q": "Who is here? (visitors/drivers)",
+        "a": "visitors",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "RQ",
+        "q": "Where is there plenty of space? (in the hall/in the lift)",
+        "a": "in the hall",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "RQ",
+        "q": "What do we have? (forms/food)",
+        "a": "forms",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "LQ",
+        "q": "What do we have? (chairs/tables)",
+        "a": "chairs",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "LQ",
+        "q": "What is plentiful? (water/juice)",
+        "a": "water",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "LQ",
+        "q": "Who is waiting? (people/drivers)",
+        "a": "people",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "X",
+        "q": "There are lots ___ books. (of/—)",
+        "a": "of",
+        "why": "Lots of + noun.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "X",
+        "q": "A lot of information ___ available. (is/are)",
+        "a": "is",
+        "why": "Information неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "X",
+        "q": "We have plenty ___ seats. (of/—)",
+        "a": "of",
+        "why": "Plenty of.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "A lot of visitors are here.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "visitors",
+          "lot",
+          "A",
+          "here.",
+          "of"
+        ]
+      },
+      {
+        "id": "u04-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "There is plenty of space in the hall.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "of",
+          "space",
+          "There",
+          "in",
+          "hall.",
+          "is",
+          "plenty"
+        ]
+      },
+      {
+        "id": "u04-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "We have lots of forms.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "forms.",
+          "of",
+          "have",
+          "lots",
+          "We"
+        ]
+      },
+      {
+        "id": "u04-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The staff work a lot.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "a",
+          "staff",
+          "work",
+          "lot."
+        ]
+      },
+      {
+        "id": "u04-23",
+        "typ": "E",
+        "q": "We have a lot [—] work. — замените форму в квадратных скобках.",
+        "a": "of",
+        "why": "Перед work нужно of.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "E",
+        "q": "A lot of people [is] waiting. — замените форму в квадратных скобках.",
+        "a": "are",
+        "why": "People — plural.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "E",
+        "q": "There [are] lots of space. — замените форму в квадратных скобках.",
+        "a": "is",
+        "why": "Space неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have lots of chairs.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "a lot",
+        "of work",
+        "Перед существительным необходимо of."
+      ],
+      [
+        "A lot of",
+        "tasks are ready.",
+        "Tasks — plural."
+      ],
+      [
+        "We have",
+        "plenty of time.",
+        "Plenty of + noun."
+      ]
+    ],
+    "contrast": [
+      [
+        "a lot of work",
+        "a lot work",
+        "Перед существительным необходимо of."
+      ],
+      [
+        "A lot of tasks are ready.",
+        "A lot of tasks is ready.",
+        "Tasks — plural."
+      ],
+      [
+        "We have plenty of time.",
+        "We have plenty time.",
+        "Plenty of + noun."
+      ]
+    ],
+    "rule": "A lot of и lots of сочетаются с исчисляемым множественным числом и неисчисляемыми существительными. Plenty of означает достаточно или больше, чем нужно, а не просто много. A lot без of употребляется самостоятельно или как наречие: We travel a lot. Согласование определяется существительным: a lot of work is, a lot of tasks are.",
+    "reading": [
+      "A busy centre",
+      "A lot of visitors are here. There is plenty of space in the hall. We have lots of forms. The staff work a lot."
+    ],
+    "listening": "We have lots of chairs. There is plenty of water. A lot of people are waiting.",
+    "S": [
+      "Опишите загруженность учреждения и доступные ресурсы, используя a lot of, lots of, plenty of.",
+      "A lot of people are here. We have lots of forms. There is plenty of time. We work a lot."
+    ],
+    "W": [
+      "Напишите четыре предложения о ресурсах: два с plural, одно с неисчисляемым, одно с a lot без of.",
+      "A lot of chairs are free. Lots of forms are ready. There is plenty of paper. We print a lot."
+    ]
+  },
+  {
+    "en": "Enough and too much",
+    "ru": "Enough, too much, too many",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "We have ___ chairs. (enough/too much)",
+        "a": "enough",
+        "why": "Перед исчисляемым plural.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "The room is big ___. (enough/too)",
+        "a": "enough",
+        "why": "После прилагательного.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "There is too ___ noise. (much/many)",
+        "a": "much",
+        "why": "Noise неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "There are too ___ requests. (many/much)",
+        "a": "many",
+        "why": "Requests — plural.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "It is ___ heavy to lift alone. (too/enough)",
+        "a": "too",
+        "why": "Too + adjective.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "T",
+        "q": "The room is sufficiently large. → use enough",
+        "a": "The room is large enough.",
+        "why": "После adjective.",
+        "words": []
+      },
+      {
+        "id": "u05-07",
+        "typ": "T",
+        "q": "We have sufficient time. → use enough",
+        "a": "We have enough time.",
+        "why": "Перед noun.",
+        "words": []
+      },
+      {
+        "id": "u05-08",
+        "typ": "T",
+        "q": "There are more chairs than we need. → use too many",
+        "a": "There are too many chairs.",
+        "why": "Избыток исчисляемых.",
+        "words": []
+      },
+      {
+        "id": "u05-09",
+        "typ": "T",
+        "q": "There is more noise than we can tolerate. → use too much",
+        "a": "There is too much noise.",
+        "why": "Избыток неисчисляемого.",
+        "words": []
+      },
+      {
+        "id": "u05-10",
+        "typ": "RQ",
+        "q": "Is the room large enough? (yes/no)",
+        "a": "yes",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "RQ",
+        "q": "What is sufficient? (chairs/cables)",
+        "a": "chairs",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "RQ",
+        "q": "What is on the floor? (cables/paper)",
+        "a": "cables",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "LQ",
+        "q": "What is sufficient? (time/money)",
+        "a": "time",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "LQ",
+        "q": "Is the screen bright enough? (yes/no)",
+        "a": "yes",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "LQ",
+        "q": "What is excessive? (people/chairs)",
+        "a": "people",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "X",
+        "q": "The text is clear ___. (enough/too)",
+        "a": "enough",
+        "why": "После adjective.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "X",
+        "q": "We received too ___ messages. (many/much)",
+        "a": "many",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "X",
+        "q": "We don't have ___ information to decide. (enough/many)",
+        "a": "enough",
+        "why": "Enough перед noun.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The room is large enough.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "large",
+          "room",
+          "enough.",
+          "is"
+        ]
+      },
+      {
+        "id": "u05-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "We have enough chairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "enough",
+          "have",
+          "We",
+          "chairs."
+        ]
+      },
+      {
+        "id": "u05-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "There is too much noise outside.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "too",
+          "noise",
+          "is",
+          "much",
+          "outside.",
+          "There"
+        ]
+      },
+      {
+        "id": "u05-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "There are too many cables on the floor.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "floor.",
+          "the",
+          "cables",
+          "many",
+          "on",
+          "too",
+          "There",
+          "are"
+        ]
+      },
+      {
+        "id": "u05-23",
+        "typ": "E",
+        "q": "We have [too much] chairs. — замените форму в квадратных скобках.",
+        "a": "enough",
+        "why": "Перед исчисляемым plural.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "E",
+        "q": "The room is big [too]. — замените форму в квадратных скобках.",
+        "a": "enough",
+        "why": "После прилагательного.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "E",
+        "q": "There is too [many] noise. — замените форму в квадратных скобках.",
+        "a": "much",
+        "why": "Noise неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have enough time.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "enough",
+        "space",
+        "Enough перед существительным."
+      ],
+      [
+        "large",
+        "enough",
+        "Enough после прилагательного."
+      ],
+      [
+        "too",
+        "many emails",
+        "Emails — plural."
+      ]
+    ],
+    "contrast": [
+      [
+        "enough space",
+        "space enough (нейтральный порядок)",
+        "Enough перед существительным."
+      ],
+      [
+        "large enough",
+        "enough large",
+        "Enough после прилагательного."
+      ],
+      [
+        "too many emails",
+        "too much emails",
+        "Emails — plural."
+      ]
+    ],
+    "rule": "Enough ставится перед существительным (enough time), но после прилагательного или наречия (fast enough). Too much/too many означают избыточное количество, которое создаёт проблему. Too + adjective выражает превышение нужного качества. Enough to + глагол описывает достаточность для цели. Не путайте too с very: very усиливает, too выражает превышение.",
+    "reading": [
+      "Choosing a meeting room",
+      "The room is large enough. We have enough chairs. There is too much noise outside. There are too many cables on the floor."
+    ],
+    "listening": "We have enough time. The screen is bright enough. There are too many people in the room.",
+    "S": [
+      "Оцените комнату для встречи, используя enough, too much, too many и adjective + enough.",
+      "The room is big enough. We have enough seats. There is too much noise. There are too many bags on the floor."
+    ],
+    "W": [
+      "Напишите оценку ресурсов проекта: достаточность, недостаточность, избыток и рекомендацию.",
+      "We have enough paper. The room is not large enough. There are too many tasks. We should move the meeting."
+    ]
+  },
+  {
+    "en": "All and most",
+    "ru": "All, most, some of",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "___ people in this survey agreed. (Most/Most of)",
+        "a": "Most",
+        "why": "Перед noun без определителя.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "All ___ them arrived. (of/—)",
+        "a": "of",
+        "why": "Перед them нужен of.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "Most ___ our files are ready. (of/—)",
+        "a": "of",
+        "why": "Our определяет группу.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "___ the tickets are sold. (All/Every)",
+        "a": "All",
+        "why": "All перед the + plural.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "Some ___ these forms are incomplete. (of/—)",
+        "a": "of",
+        "why": "Of перед these.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "T",
+        "q": "All the chairs are free. → add of",
+        "a": "All of the chairs are free.",
+        "why": "All of + определённая группа.",
+        "words": []
+      },
+      {
+        "id": "u06-07",
+        "typ": "T",
+        "q": "Most of the visitors waited. → replace the visitors with them",
+        "a": "Most of them waited.",
+        "why": "Of перед them.",
+        "words": []
+      },
+      {
+        "id": "u06-08",
+        "typ": "T",
+        "q": "Some of our files are ready. → replace our files with them",
+        "a": "Some of them are ready.",
+        "why": "Of перед them.",
+        "words": []
+      },
+      {
+        "id": "u06-09",
+        "typ": "T",
+        "q": "All of the forms are signed. → omit of",
+        "a": "All the forms are signed.",
+        "why": "All + the без of допустимо.",
+        "words": []
+      },
+      {
+        "id": "u06-10",
+        "typ": "RQ",
+        "q": "Who liked the service in the majority? (visitors/staff)",
+        "a": "visitors",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "RQ",
+        "q": "Who attended training? (all of the staff/some of the visitors)",
+        "a": "all of the staff",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "RQ",
+        "q": "When will forms be checked? (tomorrow/today)",
+        "a": "tomorrow",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "LQ",
+        "q": "What is sold? (tickets/books)",
+        "a": "tickets",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "LQ",
+        "q": "Did most visitors arrive early or late?",
+        "a": "early",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "LQ",
+        "q": "Where are some waiting? (outside/inside)",
+        "a": "outside",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "X",
+        "q": "___ of us are ready. (All/Every)",
+        "a": "All",
+        "why": "All of + pronoun.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "X",
+        "q": "Most ___ the reports are complete. (of/—)",
+        "a": "of",
+        "why": "Of перед the.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "X",
+        "q": "___ students use the library. (Most/Most of)",
+        "a": "Most",
+        "why": "Общее существительное без определителя.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Most visitors liked the service.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "liked",
+          "Most",
+          "service.",
+          "visitors",
+          "the"
+        ]
+      },
+      {
+        "id": "u06-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "All of the staff attended training.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "training.",
+          "staff",
+          "of",
+          "All",
+          "attended"
+        ]
+      },
+      {
+        "id": "u06-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Some of our forms need revision.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "revision.",
+          "Some",
+          "our",
+          "need",
+          "forms",
+          "of"
+        ]
+      },
+      {
+        "id": "u06-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "All of them will be checked tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "All",
+          "will",
+          "of",
+          "tomorrow.",
+          "checked",
+          "be",
+          "them"
+        ]
+      },
+      {
+        "id": "u06-23",
+        "typ": "E",
+        "q": "[Most of] people in this survey agreed. — замените форму в квадратных скобках.",
+        "a": "Most",
+        "why": "Перед noun без определителя.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "E",
+        "q": "All [—] them arrived. — замените форму в квадратных скобках.",
+        "a": "of",
+        "why": "Перед them нужен of.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "E",
+        "q": "Most [—] our files are ready. — замените форму в квадратных скобках.",
+        "a": "of",
+        "why": "Our определяет группу.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "All of our tickets are sold.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "most",
+        "students",
+        "Перед общим plural noun — most без of."
+      ],
+      [
+        "all",
+        "of them",
+        "Перед личным местоимением используем of."
+      ],
+      [
+        "some of",
+        "our files",
+        "Of вводит определённую группу."
+      ]
+    ],
+    "contrast": [
+      [
+        "most students",
+        "most of students",
+        "Перед общим plural noun — most без of."
+      ],
+      [
+        "all of them",
+        "all them (нейтральная форма)",
+        "Перед личным местоимением используем of."
+      ],
+      [
+        "some of our files",
+        "some of files",
+        "Of вводит определённую группу."
+      ]
+    ],
+    "rule": "All, most, some обозначают долю группы. All students относится ко всем студентам в заданном общем контексте; all of the students — ко всей конкретной группе. Most students — большинство, most of our students — большинство конкретной группы. Перед личным местоимением используется of: all of them. All the students и all of the students оба возможны. Most of без определителя перед обычным существительным обычно неверно.",
+    "reading": [
+      "Survey results",
+      "Most visitors liked the service. All of the staff attended training. Some of our forms need revision. All of them will be checked tomorrow."
+    ],
+    "listening": "All of our tickets are sold. Most visitors arrived early. Some of them are waiting outside.",
+    "S": [
+      "Устно представьте результаты условного опроса. Используйте all, most и some of.",
+      "All of our staff replied. Most visitors were happy. Some of them asked for more information."
+    ],
+    "W": [
+      "Напишите краткий отчёт о вымышленной группе из десяти участников. Укажите доли и согласуйте их со смыслом.",
+      "All ten participants replied. Most of them liked the training. Some of our participants asked for more practice."
+    ]
+  },
+  {
+    "en": "Each and every",
+    "ru": "Each, every, every one",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "Each student ___ a card. (has/have)",
+        "a": "has",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "Every ___ is checked. (file/files)",
+        "a": "file",
+        "why": "Every + singular.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "Each ___ us has a task. (of/—)",
+        "a": "of",
+        "why": "Each of + pronoun.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "Every ___ of the forms is signed. (one/ones)",
+        "a": "one",
+        "why": "Every one of.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "They each ___ a key. (have/has)",
+        "a": "have",
+        "why": "Подлежащее they.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "T",
+        "q": "All the students have a card. → use Every student",
+        "a": "Every student has a card.",
+        "why": "Singular noun and verb.",
+        "words": []
+      },
+      {
+        "id": "u07-07",
+        "typ": "T",
+        "q": "All of us have a task. → use Each of us",
+        "a": "Each of us has a task.",
+        "why": "Нейтральное формальное singular.",
+        "words": []
+      },
+      {
+        "id": "u07-08",
+        "typ": "T",
+        "q": "Every form is signed. → use Every one of the forms",
+        "a": "Every one of the forms is signed.",
+        "why": "Every one of.",
+        "words": []
+      },
+      {
+        "id": "u07-09",
+        "typ": "T",
+        "q": "Each visitor gets a badge. → use The visitors each",
+        "a": "The visitors each get a badge.",
+        "why": "Plural subject + each.",
+        "words": []
+      },
+      {
+        "id": "u07-10",
+        "typ": "RQ",
+        "q": "Who has a checklist? (each employee/each visitor)",
+        "a": "each employee",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "RQ",
+        "q": "What is inspected? (every room/every car)",
+        "a": "every room",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "RQ",
+        "q": "Where are the forms stored? (online/on paper)",
+        "a": "online",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "LQ",
+        "q": "What does every visitor get? (a badge/a book)",
+        "a": "a badge",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "LQ",
+        "q": "What does each of us have? (a key/a pen)",
+        "a": "a key",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "LQ",
+        "q": "What do they each have? (a task/a ticket)",
+        "a": "a task",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "X",
+        "q": "Every ___ needs a signature. (form/forms)",
+        "a": "form",
+        "why": "Singular после every.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "X",
+        "q": "Each of the students ___ a desk. (has/have) (формальная норма)",
+        "a": "has",
+        "why": "Each of + singular verb в формальном стиле.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "X",
+        "q": "Every ___ of us has a role. (one/ones)",
+        "a": "one",
+        "why": "Every one of.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Each employee has a checklist.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Each",
+          "checklist.",
+          "a",
+          "employee",
+          "has"
+        ]
+      },
+      {
+        "id": "u07-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Every room is inspected.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "room",
+          "Every",
+          "inspected.",
+          "is"
+        ]
+      },
+      {
+        "id": "u07-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Each of the managers signs a form.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "signs",
+          "the",
+          "managers",
+          "form.",
+          "Each",
+          "of",
+          "a"
+        ]
+      },
+      {
+        "id": "u07-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Every one of the forms is stored online.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Every",
+          "stored",
+          "forms",
+          "online.",
+          "one",
+          "the",
+          "is",
+          "of"
+        ]
+      },
+      {
+        "id": "u07-23",
+        "typ": "E",
+        "q": "Each student [have] a card. — замените форму в квадратных скобках.",
+        "a": "has",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "E",
+        "q": "Every [files] is checked. — замените форму в квадратных скобках.",
+        "a": "file",
+        "why": "Every + singular.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "E",
+        "q": "Each [—] us has a task. — замените форму в квадратных скобках.",
+        "a": "of",
+        "why": "Each of + pronoun.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Every visitor gets a badge.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Every student",
+        "has a card.",
+        "Every + singular noun + singular verb."
+      ],
+      [
+        "each of",
+        "the rooms",
+        "После of нужна определённая группа."
+      ],
+      [
+        "every one",
+        "of us",
+        "Нужна форма every one of."
+      ]
+    ],
+    "contrast": [
+      [
+        "Every student has a card.",
+        "Every students have a card.",
+        "Every + singular noun + singular verb."
+      ],
+      [
+        "each of the rooms",
+        "each of rooms",
+        "После of нужна определённая группа."
+      ],
+      [
+        "every one of us",
+        "every of us",
+        "Нужна форма every one of."
+      ]
+    ],
+    "rule": "Each выделяет каждого участника отдельно; every охватывает всех участников группы по одному. Оба обычно стоят перед исчисляемым существительным единственного числа с singular verb. Each of + определённая группа или местоимение; every one of + группа. Every of неверно. Each может стоять после подлежащего во множественном числе: They each have a key.",
+    "reading": [
+      "Allocating tasks",
+      "Each employee has a checklist. Every room is inspected. Each of the managers signs a form. Every one of the forms is stored online."
+    ],
+    "listening": "Every visitor gets a badge. Each of us has a key. They each have a task.",
+    "S": [
+      "Распределите задачи между сотрудниками. Используйте each, every и each of us.",
+      "Each employee has a task. Every task has a deadline. Each of us has a checklist."
+    ],
+    "W": [
+      "Напишите четыре правила проверки документов с each, every, every one of, they each.",
+      "Each form has a number. Every page is checked. Every one of the files is saved. They each have a copy."
+    ]
+  },
+  {
+    "en": "Both, either, neither",
+    "ru": "Оба, любой из двух, ни один из двух",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "___ rooms are free. (Both/Either)",
+        "a": "Both",
+        "why": "Два вместе, plural.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "Either ___ is fine. (room/rooms)",
+        "a": "room",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "Neither option ___. (works/work)",
+        "a": "works",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "Both ___ them are ready. (of/—)",
+        "a": "of",
+        "why": "Of перед them.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "Neither of the two files ___ correct. (is/are) (формальная норма)",
+        "a": "is",
+        "why": "Формальное singular.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "T",
+        "q": "The two rooms are available. → use Both",
+        "a": "Both rooms are available.",
+        "why": "Both + plural.",
+        "words": []
+      },
+      {
+        "id": "u08-07",
+        "typ": "T",
+        "q": "You can choose any one of the two rooms. → use Either room",
+        "a": "You can choose either room.",
+        "why": "Either = любой из двух.",
+        "words": []
+      },
+      {
+        "id": "u08-08",
+        "typ": "T",
+        "q": "Neither of the two plans is useful. → use Neither plan",
+        "a": "Neither plan is useful.",
+        "why": "Neither + singular noun.",
+        "words": []
+      },
+      {
+        "id": "u08-09",
+        "typ": "T",
+        "q": "Both of the tickets are valid. → omit of",
+        "a": "Both the tickets are valid.",
+        "why": "Both + the допустимо.",
+        "words": []
+      },
+      {
+        "id": "u08-10",
+        "typ": "RQ",
+        "q": "Where are the venues? (near the station/near the airport)",
+        "a": "near the station",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "RQ",
+        "q": "Are they suitable for a small group? (yes/no)",
+        "a": "yes",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "RQ",
+        "q": "What do both have? (a lift/a large hall)",
+        "a": "a lift",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "LQ",
+        "q": "Do both trains stop here? (yes/no)",
+        "a": "yes",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "LQ",
+        "q": "Is either train fine? (yes/no)",
+        "a": "yes",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "LQ",
+        "q": "Do they go to the airport? (yes/no)",
+        "a": "no",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "X",
+        "q": "Both options ___ acceptable. (are/is)",
+        "a": "are",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "X",
+        "q": "Neither ___ is ready. (report/reports)",
+        "a": "report",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "X",
+        "q": "You may take either ___ the two routes. (of/—)",
+        "a": "of",
+        "why": "Either of + the group.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Both venues are near the station.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Both",
+          "venues",
+          "station.",
+          "are",
+          "the",
+          "near"
+        ]
+      },
+      {
+        "id": "u08-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Either venue is suitable for a small group.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "suitable",
+          "Either",
+          "for",
+          "is",
+          "group.",
+          "venue",
+          "small",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Neither venue has a large hall.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "hall.",
+          "large",
+          "Neither",
+          "a",
+          "has",
+          "venue"
+        ]
+      },
+      {
+        "id": "u08-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Both of them have a lift.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "lift.",
+          "Both",
+          "of",
+          "them",
+          "have",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-23",
+        "typ": "E",
+        "q": "[Either] rooms are free. — замените форму в квадратных скобках.",
+        "a": "Both",
+        "why": "Два вместе, plural.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "E",
+        "q": "Either [rooms] is fine. — замените форму в квадратных скобках.",
+        "a": "room",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "E",
+        "q": "Neither option [work]. — замените форму в квадратных скобках.",
+        "a": "works",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Both trains stop here.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Both rooms",
+        "are free.",
+        "Both + plural."
+      ],
+      [
+        "Either room",
+        "is fine.",
+        "Either + singular noun."
+      ],
+      [
+        "Neither",
+        "option works.",
+        "Neither + singular noun."
+      ]
+    ],
+    "contrast": [
+      [
+        "Both rooms are free.",
+        "Both room is free.",
+        "Both + plural."
+      ],
+      [
+        "Either room is fine.",
+        "Either rooms are fine.",
+        "Either + singular noun."
+      ],
+      [
+        "Neither option works.",
+        "Neither options work.",
+        "Neither + singular noun."
+      ]
+    ],
+    "rule": "Both обозначает два элемента вместе и требует plural: both rooms are. Either означает любой из двух, neither — ни один из двух; перед singular noun обычно singular verb. Both of/either of/neither of сочетаются с определённой группой или местоимением. После either/neither of в разговоре возможен plural verb, в формальном учебном варианте предпочтителен singular. Either может употребляться в отрицании со значением тоже не.",
+    "reading": [
+      "Two possible venues",
+      "Both venues are near the station. Either venue is suitable for a small group. Neither venue has a large hall. Both of them have a lift."
+    ],
+    "listening": "Both trains stop here. Either train is fine for us. Neither train goes to the airport.",
+    "S": [
+      "Сравните две переговорные: что есть в обеих, какая подходит и чего нет ни в одной.",
+      "Both rooms have a table. Either room is suitable. Neither room has a projector."
+    ],
+    "W": [
+      "Напишите сравнение двух предложений поставщиков с both, either, neither и both of them.",
+      "Both offers include delivery. Either offer is acceptable. Neither offer includes installation. Both of them are affordable."
+    ]
+  },
+  {
+    "en": "No, none and not any",
+    "ru": "No, none, none of",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "There is ___ milk left. (no/none)",
+        "a": "no",
+        "why": "No перед noun.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "___ of the water is clean. (None/No)",
+        "a": "None",
+        "why": "None of + определённая группа.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "We don't have ___ chairs. (any/no) (стандартный английский)",
+        "a": "any",
+        "why": "Одно отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "How many tickets remain? ___. (None/No)",
+        "a": "None",
+        "why": "Самостоятельное местоимение.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "There are ___ errors in the final version. (no/none)",
+        "a": "no",
+        "why": "No перед plural noun.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "T",
+        "q": "There isn't any milk. → use no",
+        "a": "There is no milk.",
+        "why": "Отрицание через no.",
+        "words": []
+      },
+      {
+        "id": "u09-07",
+        "typ": "T",
+        "q": "We don't have any tickets. → use no",
+        "a": "We have no tickets.",
+        "why": "No + noun.",
+        "words": []
+      },
+      {
+        "id": "u09-08",
+        "typ": "T",
+        "q": "None of the water is left. → use no water",
+        "a": "No water is left.",
+        "why": "No перед noun.",
+        "words": []
+      },
+      {
+        "id": "u09-09",
+        "typ": "T",
+        "q": "How many files are missing? Not any. → answer with one word",
+        "a": "None.",
+        "why": "None заменяет группу.",
+        "words": []
+      },
+      {
+        "id": "u09-10",
+        "typ": "RQ",
+        "q": "Are there any boxes? (yes/no)",
+        "a": "no",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "RQ",
+        "q": "What is missing from the cupboard? (paper/ink)",
+        "a": "paper",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "RQ",
+        "q": "Is any ink usable? (yes/no)",
+        "a": "no",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "LQ",
+        "q": "What is missing from the drawer? (cash/keys)",
+        "a": "cash",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "LQ",
+        "q": "Is any water cold? (yes/no)",
+        "a": "no",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "LQ",
+        "q": "What else is missing? (cups/plates)",
+        "a": "cups",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "X",
+        "q": "There are ___ available seats. (no/none)",
+        "a": "no",
+        "why": "No перед noun.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "X",
+        "q": "___ of the equipment is damaged. (None/No)",
+        "a": "None",
+        "why": "None of.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "X",
+        "q": "I haven't received ___ feedback. (any/no) (стандартный английский)",
+        "a": "any",
+        "why": "Отрицание с any.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "There are no boxes on the shelf.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "no",
+          "are",
+          "on",
+          "There",
+          "boxes",
+          "the",
+          "shelf."
+        ]
+      },
+      {
+        "id": "u09-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "There is no paper in the cupboard.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "paper",
+          "There",
+          "cupboard.",
+          "no",
+          "in",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "None of the ink is usable.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "of",
+          "None",
+          "usable.",
+          "ink",
+          "the",
+          "is"
+        ]
+      },
+      {
+        "id": "u09-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "We don't have any spare pens.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "don't",
+          "spare",
+          "We",
+          "any",
+          "pens.",
+          "have"
+        ]
+      },
+      {
+        "id": "u09-23",
+        "typ": "E",
+        "q": "There is [none] milk left. — замените форму в квадратных скобках.",
+        "a": "no",
+        "why": "No перед noun.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "E",
+        "q": "[No] of the water is clean. — замените форму в квадратных скобках.",
+        "a": "None",
+        "why": "None of + определённая группа.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "E",
+        "q": "We don't have [no] chairs.  (стандартный английский) — замените форму в квадратных скобках.",
+        "a": "any",
+        "why": "Одно отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "There is no cash in the drawer.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "no",
+        "tickets",
+        "No — определитель перед noun."
+      ],
+      [
+        "None of the",
+        "tickets is valid. (формально)",
+        "Of перед определённой группой."
+      ],
+      [
+        "I don't",
+        "have any cash.",
+        "Не удваиваем отрицание."
+      ]
+    ],
+    "contrast": [
+      [
+        "no tickets",
+        "none tickets",
+        "No — определитель перед noun."
+      ],
+      [
+        "None of the tickets is valid. (формально)",
+        "None of tickets is valid.",
+        "Of перед определённой группой."
+      ],
+      [
+        "I don't have any cash.",
+        "I don't have no cash. (стандартный английский)",
+        "Не удваиваем отрицание."
+      ]
+    ],
+    "rule": "No стоит перед существительным и выражает отсутствие: no money, no tickets. None заменяет целую группу, none of относится к определённой группе: none of the tickets. Not any выражает отрицание с any. None of с неисчисляемым существительным требует singular; с plural noun допустимы singular и plural по контексту и стилю. Для двух объектов обычно neither.",
+    "reading": [
+      "An empty stockroom",
+      "There are no boxes on the shelf. There is no paper in the cupboard. None of the ink is usable. We don't have any spare pens."
+    ],
+    "listening": "There is no cash in the drawer. None of the water is cold. We don't have any cups.",
+    "S": [
+      "Сообщите о трёх отсутствующих ресурсах, используя no, none of и not any.",
+      "There is no paper. None of the ink is usable. We don't have any spare pens."
+    ],
+    "W": [
+      "Напишите сообщение о недостающих материалах и предложите следующее действие.",
+      "We have no folders. None of the paper is usable. We don't have any spare pens. Please order supplies."
+    ]
+  },
+  {
+    "en": "Quantities in reports",
+    "ru": "Количества, сравнение и отчёты",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "We need ___ time than before. (less/fewer)",
+        "a": "less",
+        "why": "Time неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "There are ___ mistakes today. (fewer/less) (формальный отчёт)",
+        "a": "fewer",
+        "why": "Mistakes можно посчитать.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "At ___ ten people must attend. (least/few) (не менее)",
+        "a": "least",
+        "why": "At least — нижняя граница.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "We can accept at ___ twenty applications. (most/many) (не более)",
+        "a": "most",
+        "why": "At most — верхняя граница.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "We need ___ information. (more/many)",
+        "a": "more",
+        "why": "More с неисчисляемым.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "T",
+        "q": "The number of errors fell from ten to six. → start There are four fewer",
+        "a": "There are four fewer errors.",
+        "why": "Сравнение количества объектов.",
+        "words": []
+      },
+      {
+        "id": "u10-07",
+        "typ": "T",
+        "q": "The meeting takes less time now. → start We spend",
+        "a": "We spend less time on the meeting now.",
+        "why": "Less time.",
+        "words": []
+      },
+      {
+        "id": "u10-08",
+        "typ": "T",
+        "q": "The minimum is five copies. → use at least",
+        "a": "We need at least five copies.",
+        "why": "Нижняя граница.",
+        "words": []
+      },
+      {
+        "id": "u10-09",
+        "typ": "T",
+        "q": "The maximum is twelve visitors. → use at most",
+        "a": "We can accept at most twelve visitors.",
+        "why": "Верхняя граница.",
+        "words": []
+      },
+      {
+        "id": "u10-10",
+        "typ": "RQ",
+        "q": "What decreased in number? (complaints/customers)",
+        "a": "complaints",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "RQ",
+        "q": "What took less time? (repairs/travel)",
+        "a": "repairs",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "RQ",
+        "q": "What is the maximum number of open requests? (two/ten)",
+        "a": "two",
+        "why": "At most two.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "LQ",
+        "q": "What decreased in number? (errors/reports)",
+        "a": "errors",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "LQ",
+        "q": "What costs less money? (printing/travel)",
+        "a": "printing",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "LQ",
+        "q": "What is the minimum number of ready reports? (five/ten)",
+        "a": "five",
+        "why": "At least five.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "X",
+        "q": "There are ___ delays this week. (fewer/less) (формальный отчёт)",
+        "a": "fewer",
+        "why": "Delays — plural.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "X",
+        "q": "We use ___ energy now. (less/fewer)",
+        "a": "less",
+        "why": "Energy неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "X",
+        "q": "At ___ three copies are required. (least/most) (не менее)",
+        "a": "least",
+        "why": "Нижняя граница.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "We received fewer complaints this month.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "received",
+          "this",
+          "fewer",
+          "We",
+          "month.",
+          "complaints"
+        ]
+      },
+      {
+        "id": "u10-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The team spent less time on repairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "time",
+          "less",
+          "repairs.",
+          "team",
+          "spent",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "At least ten customers replied.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "customers",
+          "ten",
+          "least",
+          "replied.",
+          "At"
+        ]
+      },
+      {
+        "id": "u10-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "At most two requests remain open.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "requests",
+          "At",
+          "two",
+          "most",
+          "open.",
+          "remain"
+        ]
+      },
+      {
+        "id": "u10-23",
+        "typ": "E",
+        "q": "We need [fewer] time than before. — замените форму в квадратных скобках.",
+        "a": "less",
+        "why": "Time неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "E",
+        "q": "There are [less] mistakes today.  (формальный отчёт) — замените форму в квадратных скобках.",
+        "a": "fewer",
+        "why": "Mistakes можно посчитать.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "E",
+        "q": "At [few] ten people must attend.  (не менее) — замените форму в квадратных скобках.",
+        "a": "least",
+        "why": "At least — нижняя граница.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have fewer errors now.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "fewer",
+        "errors",
+        "Fewer предпочтительно с исчисляемым plural."
+      ],
+      [
+        "less",
+        "time",
+        "Time неисчисляемое."
+      ],
+      [
+        "at least",
+        "ten participants",
+        "At least — не менее, at most — не более."
+      ]
+    ],
+    "contrast": [
+      [
+        "fewer errors",
+        "less errors (формальный отчёт)",
+        "Fewer предпочтительно с исчисляемым plural."
+      ],
+      [
+        "less time",
+        "fewer time",
+        "Time неисчисляемое."
+      ],
+      [
+        "at least ten participants",
+        "at most ten participants (иной смысл)",
+        "At least — не менее, at most — не более."
+      ]
+    ],
+    "rule": "Fewer обычно сравнивает число исчисляемых предметов, less — количество неисчисляемого; less также естественно с измерениями времени, денег и расстояния. More подходит обеим группам. At least задаёт нижнюю границу, at most — верхнюю. В отчёте уточняйте знаменатель, период и единицы измерения, не заменяйте точные данные неопределёнными словами.",
+    "reading": [
+      "A monthly review",
+      "We received fewer complaints this month. The team spent less time on repairs. At least ten customers replied. At most two requests remain open."
+    ],
+    "listening": "We have fewer errors now. We spend less money on printing. At least five reports are ready.",
+    "S": [
+      "Представьте вымышленные результаты месяца: число ошибок, время работы, минимум готовых отчётов.",
+      "We have fewer errors. We spend less time on repairs. At least five reports are ready. At most two tasks remain."
+    ],
+    "W": [
+      "Напишите отчёт по данным: раньше 12 ошибок, теперь 8; раньше 10 часов, теперь 7; минимум 5 готовых документов. Используйте fewer, less и at least.",
+      "There are four fewer errors. We spend three hours less on the task. At least five documents are ready."
+    ]
+  }
+]

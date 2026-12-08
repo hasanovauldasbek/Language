@@ -1,0 +1,2869 @@
+[
+  {
+    "en": "Subject & verb",
+    "ru": "Подлежащее и сказуемое",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "The bus ___ at nine. (arrive/arrives)",
+        "a": "arrives",
+        "why": "Bus — единственное число, Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "___ rains in spring. (It/They)",
+        "a": "It",
+        "why": "Формальное подлежащее при описании погоды.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "My friends ___ nearby. (live/lives)",
+        "a": "live",
+        "why": "Friends — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "The baby ___ at night. (cry/cries)",
+        "a": "cries",
+        "why": "В третьем лице единственного числа cry → cries.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "We ___ every morning. (walk/walks)",
+        "a": "walk",
+        "why": "После we базовая форма.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Лифт останавливается.",
+        "a": "The lift stops.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "lift",
+          "stops."
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Наши соседи работают поблизости.",
+        "a": "Our neighbours work nearby.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "work",
+          "neighbours",
+          "Our",
+          "nearby."
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Зимой идёт снег.",
+        "a": "It snows in winter.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "It",
+          "winter.",
+          "in",
+          "snows"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Совещание начинается в десять.",
+        "a": "The meeting starts at ten.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "ten.",
+          "starts",
+          "The",
+          "meeting"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "The student reads. → two students",
+        "a": "The students read.",
+        "why": "При множественном числе reads → read.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "They wait. → she",
+        "a": "She waits.",
+        "why": "В третьем лице добавляем -s.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "We arrive early. → my brother",
+        "a": "My brother arrives early.",
+        "why": "Подлежащее в единственном числе.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Rains every afternoon. → complete statement",
+        "a": "It rains every afternoon.",
+        "why": "Добавляем it.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "My sister work here.",
+        "a": "My sister works here.",
+        "why": "Согласуем глагол с подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "Lives near the station. (подлежащее he)",
+        "a": "He lives near the station.",
+        "why": "Добавьте подлежащее; здесь по условию «он».",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "The children plays outside.",
+        "a": "The children play outside.",
+        "why": "Children — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "When does the library open? (write the number)",
+        "a": "nine",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Who waits near the door? (a guard/a student)",
+        "a": "a guard",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Find the subject in “The computers start at nine too.”",
+        "a": "The computers",
+        "why": "Группа существительного перед start.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "When does the train arrive? (eight/nine)",
+        "a": "eight",
+        "why": "В аудио названо eight.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "How many passengers wait? (two/three)",
+        "a": "two",
+        "why": "В аудио названо two.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "Complete: ___ rains.",
+        "a": "It",
+        "why": "Формальное подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The office ___ at seven. (open/opens)",
+        "a": "opens",
+        "why": "Office — третье лицо единственного числа.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "___ snows in December. (It/We)",
+        "a": "It",
+        "why": "Формальное it.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "Соберите: arrive / the guests / early",
+        "a": "The guests arrive early.",
+        "why": "Нейтральный порядок S + V.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "A train arrives at eight.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The train",
+        "arrives.",
+        "Подлежащее: The train; сказуемое: arrives."
+      ],
+      [
+        "My colleagues",
+        "work.",
+        "Подлежащее может состоять из нескольких слов."
+      ],
+      [
+        "It",
+        "rains.",
+        "Для погоды употребляется формальное it."
+      ]
+    ],
+    "contrast": [
+      [
+        "The phone rings.",
+        "Rings the phone.",
+        "В нейтральном утверждении подлежащее перед глаголом."
+      ],
+      [
+        "It rains.",
+        "Rains.",
+        "В обычном английском утверждении о погоде нужно it."
+      ],
+      [
+        "Please sit down.",
+        "You sit down.",
+        "В обычной инструкции подлежащее you можно не произносить; второй вариант возможен как подчёркнутый приказ."
+      ]
+    ],
+    "rule": "В обычном английском утверждении подлежащее называет того, о ком говорится, а сказуемое сообщает действие или состояние. В русском порядок слов свободнее; в английском начинаем с нейтральной модели S + V. Не пропускайте подлежащее в обычном утверждении. В повелительных предложениях you обычно подразумевается. It в It rains — грамматическое подлежащее, а не предмет.",
+    "reading": [
+      "A morning at the library",
+      "The library opens at nine. A guard waits near the door. Students arrive in small groups. One librarian works at the desk. The computers start at nine too. The building closes at six."
+    ],
+    "listening": "A train arrives at eight. Two passengers wait on the platform. It rains, but the train leaves on time.",
+    "S": [
+      "Расскажите о начале рабочего дня: кто приходит, кто работает, когда начинается встреча. Используйте 4 утверждения, хотя бы одно с множественным подлежащим.",
+      "My colleague arrives at nine. Two assistants work in the office. The meeting starts at ten. We wait near the door."
+    ],
+    "W": [
+      "Напишите четыре предложения о своём учебном дне. Подчеркните подлежащие и глаголы. Затем измените два подлежащих на множественные.",
+      "My class starts at nine. My friend studies here. I read every day. Our teacher arrives early. My classes start at nine. My friends study here."
+    ]
+  },
+  {
+    "en": "Be & identity",
+    "ru": "Глагол be и состояние",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "I ___ at home. (am/is)",
+        "a": "am",
+        "why": "I + am.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "The key ___ on the desk. (is/are)",
+        "a": "is",
+        "why": "Key — единственное число.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "Our offices ___ open. (is/are)",
+        "a": "are",
+        "why": "Offices — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "You ___ right. (am/are)",
+        "a": "are",
+        "why": "You + are.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "My name ___ Sam. (is/am)",
+        "a": "is",
+        "why": "Подлежащее my name.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Я помощник.",
+        "a": "I am an assistant.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "an",
+          "I",
+          "am",
+          "assistant."
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Файлы готовы.",
+        "a": "The files are ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "files",
+          "ready.",
+          "The"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Её офис наверху.",
+        "a": "Her office is upstairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "upstairs.",
+          "Her",
+          "is",
+          "office"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Мы на станции.",
+        "a": "We are at the station.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "station.",
+          "the",
+          "We",
+          "are",
+          "at"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "He is ready. → they",
+        "a": "They are ready.",
+        "why": "They + are.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "The rooms are clean. → the room",
+        "a": "The room is clean.",
+        "why": "Room + is.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "I am tired. → she",
+        "a": "She is tired.",
+        "why": "She + is.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "We are at work. → I",
+        "a": "I am at work.",
+        "why": "I + am.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "He a doctor.",
+        "a": "He is a doctor.",
+        "why": "Добавляем is.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "I is busy.",
+        "a": "I am busy.",
+        "why": "I + am.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "The team members is here.",
+        "a": "The team members are here.",
+        "why": "Members — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What is Mia's job? (an assistant/a driver)",
+        "a": "an assistant",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "How many meeting rooms are free? (one/two)",
+        "a": "two",
+        "why": "Пятое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Complete: Her colleagues ___ friendly.",
+        "a": "are",
+        "why": "Colleagues — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What is his name? (Leo/Sam)",
+        "a": "Leo",
+        "why": "Имя в первом предложении.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "Which floor? (first/second)",
+        "a": "second",
+        "why": "Second floor.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "Complete: The documents ___ on my desk.",
+        "a": "are",
+        "why": "Множественное число.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "The information ___ useful. (is/are)",
+        "a": "is",
+        "why": "Information — неисчисляемое существительное.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "You ___ welcome. (is/are)",
+        "a": "are",
+        "why": "You + are.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "Соберите: ready / the report / is",
+        "a": "The report is ready.",
+        "why": "S + be + complement.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Hello, I am Leo.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I",
+        "am ready.",
+        "I + am."
+      ],
+      [
+        "The document",
+        "is complete.",
+        "Единственное число + is."
+      ],
+      [
+        "The rooms",
+        "are empty.",
+        "Множественное число + are."
+      ]
+    ],
+    "contrast": [
+      [
+        "I am a student.",
+        "I a student.",
+        "Be обязателен при описании личности."
+      ],
+      [
+        "She works here.",
+        "She is work here.",
+        "Для привычного действия нужен works, не is work."
+      ],
+      [
+        "They are busy.",
+        "They is busy.",
+        "They сочетается с are."
+      ]
+    ],
+    "rule": "Am, is, are — формы be в настоящем времени. Be связывает подлежащее с именем, профессией, признаком или местом. В русском «я сотрудник» часто без глагола, но английское I am an employee требует am. Смысловой глагол в простой форме не нуждается в be: I work, не I am work. Сокращения I'm, she's, they're допустимы в обычной речи.",
+    "reading": [
+      "A new employee",
+      "Mia is a new assistant. Her desk is near the window. Her colleagues are friendly. The office is quiet today. Two meeting rooms are free. Mia is ready for her first task."
+    ],
+    "listening": "Hello, I am Leo. My office is on the second floor. The documents are on my desk. We are ready for the meeting.",
+    "S": [
+      "Представьтесь новому коллеге. Назовите имя, должность, место и состояние готовности. Используйте am, is, are.",
+      "I am Alex. I am an assistant. My desk is near the door. The documents are ready."
+    ],
+    "W": [
+      "Составьте краткую карточку офиса: где находится офис, где файлы, кто готов, какие комнаты свободны. Затем проверьте все формы be.",
+      "Our office is on the first floor. The files are on the desk. I am ready. Two rooms are free."
+    ]
+  },
+  {
+    "en": "Subject–verb–object",
+    "ru": "Действие и объект",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "The clerk ___ the form. (checks/check)",
+        "a": "checks",
+        "why": "Clerk — третье лицо единственного числа.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "We discuss ___ budget. (the/about the)",
+        "a": "the",
+        "why": "Discuss + прямое дополнение.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "I know ___. (she/her)",
+        "a": "her",
+        "why": "Her — объект.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "They need ___ receipt. (a/to)",
+        "a": "a",
+        "why": "Need + существительное.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "She reads ___. (books/at books)",
+        "a": "books",
+        "why": "Read + прямое дополнение.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Помощник отправляет письмо.",
+        "a": "The assistant sends an email.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "email.",
+          "sends",
+          "an",
+          "assistant"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Мы проверяем цифры.",
+        "a": "We check the figures.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "check",
+          "We",
+          "the",
+          "figures."
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Покупателю нужен чек.",
+        "a": "The customer needs a receipt.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "customer",
+          "a",
+          "needs",
+          "receipt."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Я понимаю их.",
+        "a": "I understand them.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "understand",
+          "them.",
+          "I"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "We check the report. → replace the report with it",
+        "a": "We check it.",
+        "why": "It — объект.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "She knows the students. → replace the students with them",
+        "a": "She knows them.",
+        "why": "Them — объект.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "I read emails. → he",
+        "a": "He reads emails.",
+        "why": "Reads после he.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "The driver opens the door. → two drivers",
+        "a": "The drivers open the door.",
+        "why": "Множественное подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "We discuss about the schedule.",
+        "a": "We discuss the schedule.",
+        "why": "Discuss без about перед прямым объектом.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "She calls he.",
+        "a": "She calls him.",
+        "why": "Объектная форма him.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "The manager the report checks.",
+        "a": "The manager checks the report.",
+        "why": "S + V + O.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What does Nora check? (the inbox/the calendar)",
+        "a": "the inbox",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "Who reviews the documents? (her manager/Nora)",
+        "a": "her manager",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Replace her manager with an object pronoun in “Nora helps her manager.”",
+        "a": "him",
+        "why": "В тексте указан him.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "What does the clerk check? (passport/ticket)",
+        "a": "passport",
+        "why": "Passport названо в начале.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What do I sign? (the form/the receipt)",
+        "a": "the form",
+        "why": "I sign the form.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "Complete: I thank ___.",
+        "a": "her",
+        "why": "Объектное местоимение.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "They discuss ___ proposal. (the/about the)",
+        "a": "the",
+        "why": "Discuss + прямой объект.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "Please call ___. (he/him)",
+        "a": "him",
+        "why": "Объектная форма.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "Соберите: the request / reviews / the officer",
+        "a": "The officer reviews the request.",
+        "why": "S + V + O.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The clerk checks my passport.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The manager",
+        "checks the report.",
+        "The report — прямое дополнение."
+      ],
+      [
+        "The children",
+        "sleep.",
+        "Объект не нужен."
+      ],
+      [
+        "I",
+        "know her.",
+        "Her — объектное местоимение."
+      ]
+    ],
+    "contrast": [
+      [
+        "We discuss the plan.",
+        "We discuss about the plan.",
+        "Discuss принимает прямое дополнение."
+      ],
+      [
+        "She needs a key.",
+        "She needs.",
+        "В этом значении нужен объект (если он не восстанавливается из контекста)."
+      ],
+      [
+        "He helps me.",
+        "He helps I.",
+        "После глагола нужна объектная форма me."
+      ]
+    ],
+    "rule": "В модели S + V + O подлежащее выполняет действие, а дополнение сообщает, кого или что оно затрагивает. Некоторые глаголы употребляются без объекта (arrive, sleep). Другие в данном значении требуют объекта (need a key, open a door). Не вставляйте предлог между обычным переходным глаголом и прямым дополнением. При замене объекта местоимением используйте me, him, her, us, them, it.",
+    "reading": [
+      "A short office routine",
+      "Nora checks the inbox every morning. She reads new messages and prints important forms. Her manager reviews the documents. Nora helps him with simple tasks. At noon, the team discusses the schedule."
+    ],
+    "listening": "The clerk checks my passport. I sign the form. She prints a receipt and gives it to me. I thank her.",
+    "S": [
+      "Опишите три действия помощника и два действия руководителя. Используйте глаголы check, send, review, need.",
+      "I check the calendar and send an email. My manager reviews the report. She needs the final figures. I help her."
+    ],
+    "W": [
+      "Напишите пять предложений о выполнении задачи. Используйте минимум три разных прямых дополнения; два замените местоимениями.",
+      "I open the document. I check the figures. I send the report. My manager reads it. I help her."
+    ]
+  },
+  {
+    "en": "Complements & adjuncts",
+    "ru": "Признак и обстоятельство",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The office seems ___. (quiet/quietly)",
+        "a": "quiet",
+        "why": "После seems — прилагательное.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "She works ___. (careful/carefully)",
+        "a": "carefully",
+        "why": "Наречие описывает действие.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "The report is ___. (complete/completely)",
+        "a": "complete",
+        "why": "Признак после be.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "He speaks ___. (slow/slowly)",
+        "a": "slowly",
+        "why": "Способ действия.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The room becomes ___. (warm/warmly)",
+        "a": "warm",
+        "why": "Become + признак.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Инструкции понятны.",
+        "a": "The instructions are clear.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "instructions",
+          "clear.",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Он отвечает вежливо.",
+        "a": "He answers politely.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "He",
+          "politely.",
+          "answers"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Руководитель выглядит уставшим.",
+        "a": "The manager looks tired.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "tired.",
+          "looks",
+          "manager",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Офис остаётся открытым.",
+        "a": "The office stays open.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "stays",
+          "The",
+          "office",
+          "open."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "She is a careful driver. → She drives ...",
+        "a": "She drives carefully.",
+        "why": "Прилагательное → наречие действия.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "He is a quick reader. → He reads ...",
+        "a": "He reads quickly.",
+        "why": "Наречие описывает reads.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "The room is quiet. → the rooms",
+        "a": "The rooms are quiet.",
+        "why": "Согласование be.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "The assistant is polite. → The assistant answers ...",
+        "a": "The assistant answers politely.",
+        "why": "Наречие politely.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The plan seems reasonably goodly.",
+        "a": "The plan seems reasonably good.",
+        "why": "Good — прилагательное; goodly не является обычным наречием good.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "She speaks polite.",
+        "a": "She speaks politely.",
+        "why": "Наречие.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "He is carefully.",
+        "a": "He is careful.",
+        "why": "Прилагательное после be.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "How does the receptionist speak? (clearly/loudly)",
+        "a": "clearly",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "How does the waiting area look? (clean/dirty)",
+        "a": "clean",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "Find the adjective after seems.",
+        "a": "worried",
+        "why": "One visitor seems worried.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What works well? (the projector/the printer)",
+        "a": "the projector",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "How does the presenter speak? (slowly/quickly)",
+        "a": "slowly",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Complete: The instructions seem ___.",
+        "a": "clear",
+        "why": "Прилагательное после seem.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The answer sounds ___. (reasonable/reasonably)",
+        "a": "reasonable",
+        "why": "После sounds в значении «звучит» — признак.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "They work ___. (efficient/efficiently)",
+        "a": "efficiently",
+        "why": "Наречие действия.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "Соберите: the / seems / task / difficult",
+        "a": "The task seems difficult.",
+        "why": "S + linking verb + complement.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The room is ready.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The room",
+        "is quiet.",
+        "Quiet описывает room."
+      ],
+      [
+        "The clerk",
+        "works carefully.",
+        "Carefully описывает действие."
+      ],
+      [
+        "The manager",
+        "seems tired.",
+        "Tired — признак manager."
+      ]
+    ],
+    "contrast": [
+      [
+        "The plan looks good.",
+        "The plan looks well.",
+        "Good — оценка качества плана; well обычно про здоровье или способ действия."
+      ],
+      [
+        "She speaks clearly.",
+        "She speaks clear.",
+        "Clearly описывает действие speaks."
+      ],
+      [
+        "He is careful.",
+        "He is carefully.",
+        "Careful описывает человека после be."
+      ]
+    ],
+    "rule": "Дополнение (object) обозначает участника действия. Предикативное дополнение (complement) описывает подлежащее после be, seem, become, look в значении «выглядеть». Обстоятельство (adjunct) уточняет время, место или способ. В некоторых конструкциях место обязательно для смысла: put the bag on the chair. Поэтому не всякое выражение места можно удалить. Прилагательное после be описывает подлежащее, наречие после смыслового глагола часто описывает способ действия.",
+    "reading": [
+      "A service desk",
+      "The service desk is busy. The receptionist speaks clearly and listens carefully. The waiting area looks clean. One visitor seems worried. The receptionist answers politely. Soon the visitor feels better."
+    ],
+    "listening": "The room is ready. The projector works well. The presenter speaks slowly. The instructions seem clear.",
+    "S": [
+      "Опишите рабочую обстановку, используя два признака после be/seem и два наречия действия.",
+      "The office is quiet. The plan seems clear. I speak slowly. My colleague works carefully."
+    ],
+    "W": [
+      "Сравните два способа обслуживания посетителей. Напишите 5 предложений с be, seem и наречиями. Проверьте различие good/well.",
+      "The first desk is busy. The second desk is quiet. Both assistants speak politely. The new system works well. The instructions seem clear."
+    ]
+  },
+  {
+    "en": "Two objects & recipients",
+    "ru": "Получатель и объект",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "Please send the file ___ Anna. (to/for)",
+        "a": "to",
+        "why": "Send to — адресат.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "He buys lunch ___ his colleague. (for/to)",
+        "a": "for",
+        "why": "Buy for — для кого.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "She explains the task ___ me. (to/at)",
+        "a": "to",
+        "why": "Explain to someone.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "Show ___ the plan. (us/we)",
+        "a": "us",
+        "why": "Us — получатель.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "Give it ___ him. (to/for)",
+        "a": "to",
+        "why": "Give it to someone.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Она даёт ему бланк.",
+        "a": "She gives him a form.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "a",
+          "form.",
+          "him",
+          "gives"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Я отправляю файл Анне.",
+        "a": "I send the file to Anna.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "I",
+          "send",
+          "to",
+          "Anna.",
+          "the",
+          "file"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Он готовит нам чай.",
+        "a": "He makes tea for us.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "tea",
+          "He",
+          "us.",
+          "makes",
+          "for"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Пожалуйста, объясните мне правило.",
+        "a": "Please explain the rule to me.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "explain",
+          "the",
+          "Please",
+          "me.",
+          "rule",
+          "to"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "She gives me a receipt. → use to",
+        "a": "She gives a receipt to me.",
+        "why": "Предмет + to + получатель.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "He sends a note to her. → recipient first",
+        "a": "He sends her a note.",
+        "why": "Получатель перед предметом.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "I buy my friend a ticket. → use for",
+        "a": "I buy a ticket for my friend.",
+        "why": "Buy for.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "She shows me the chart. → replace the chart with it, use to",
+        "a": "She shows it to me.",
+        "why": "Нейтральный порядок с it.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "Explain me the problem.",
+        "a": "Explain the problem to me.",
+        "why": "Explain + object + to.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "Please send to me it.",
+        "a": "Please send it to me.",
+        "why": "Предмет перед to.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "He buys flowers to his mother.",
+        "a": "He buys flowers for his mother.",
+        "why": "Buy for.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What does the assistant send first? (a draft/a chart)",
+        "a": "a draft",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "Who makes a new chart? (the colleague/the manager)",
+        "a": "the colleague",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "Complete: She explains the changes ___ a colleague.",
+        "a": "to",
+        "why": "Explain to.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What do I give the visitor? (a form/a ticket)",
+        "a": "a form",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "Who receives a message? (his wife/my colleague)",
+        "a": "his wife",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "Complete: I print a copy ___ him.",
+        "a": "for",
+        "why": "Print for someone.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "Please explain the result ___ us. (to/for)",
+        "a": "to",
+        "why": "Explain to.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "She makes coffee ___ her guest. (for/to)",
+        "a": "for",
+        "why": "Make for.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "Соберите: to / send / it / me",
+        "a": "Send it to me.",
+        "why": "Повелительная форма + объект + to.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I give the visitor a form.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She",
+        "gives me a key.",
+        "Me — получатель, a key — предмет."
+      ],
+      [
+        "She",
+        "gives a key to me.",
+        "Альтернативная конструкция с to."
+      ],
+      [
+        "He",
+        "buys a ticket for us.",
+        "For — для кого."
+      ]
+    ],
+    "contrast": [
+      [
+        "Please explain the rule to me.",
+        "Please explain me the rule.",
+        "Explain + предмет + to + получатель."
+      ],
+      [
+        "She sent it to him.",
+        "She sent him it.",
+        "Вторая модель встречается, но первая — нейтральный вариант с it."
+      ],
+      [
+        "I bought a gift for her.",
+        "I bought a gift to her.",
+        "Для выгоды употребляется for."
+      ]
+    ],
+    "rule": "Некоторые глаголы (give, send, show, tell) допускают модель S + V + получатель + предмет или S + V + предмет + to + получатель. Buy и make могут использовать for при выражении выгоды. Но не все глаголы допускают обе модели: explain the rule to me, не explain me the rule. Когда предмет — местоимение it, нейтрально и естественно give it to me. В данном курсе отрабатываем базовые нейтральные варианты.",
+    "reading": [
+      "A document delivery",
+      "The assistant sends a draft to the manager. The manager gives her a list of changes. She explains the changes to a colleague. The colleague makes a new chart for her. She sends it to the manager before lunch."
+    ],
+    "listening": "I give the visitor a form. My colleague shows him the waiting room. The visitor sends a message to his wife. I print a copy for him.",
+    "S": [
+      "Разыграйте передачу документов: попросите коллегу отправить файл, показать диаграмму, объяснить правило и распечатать копию.",
+      "Please send the file to me. Show me the chart. Explain the rule to me. Print a copy for me, please."
+    ],
+    "W": [
+      "Напишите короткий список поручений для команды, используя give, send, show, explain, make. В двух случаях измените порядок слов без изменения смысла.",
+      "Send the report to me. Give Anna a copy. Show the chart to Leo. Explain the results to us. Make a list for the team. Give a copy to Anna. Show Leo the chart."
+    ]
+  },
+  {
+    "en": "Noun phrase & modifiers",
+    "ru": "Группа существительного",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "We need ___ useful tool. (a/an)",
+        "a": "a",
+        "why": "Первый звук /j/.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "I have two ___ books. (new/news)",
+        "a": "new",
+        "why": "Прилагательное не изменяется.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "___ report is ready. (My/A my)",
+        "a": "My",
+        "why": "Один определитель.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "She buys a ___ bag. (small/smalls)",
+        "a": "small",
+        "why": "Прилагательное перед существительным.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "They have ___ red folders. (three/a three)",
+        "a": "three",
+        "why": "Числительное без a.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Новый документ готов.",
+        "a": "The new document is ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "ready.",
+          "document",
+          "is",
+          "new"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: У неё две маленькие тетради.",
+        "a": "She has two small notebooks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "notebooks.",
+          "has",
+          "small",
+          "two",
+          "She"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Мой старый ноутбук хорошо работает.",
+        "a": "My old laptop works well.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "laptop",
+          "old",
+          "works",
+          "well.",
+          "My"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Нам нужен полезный справочник.",
+        "a": "We need a useful guide.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "useful",
+          "a",
+          "guide.",
+          "need"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "A red folder. → three",
+        "a": "Three red folders.",
+        "why": "Прилагательное неизменно; plural folders.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "The report is new. → noun phrase with the",
+        "a": "The new report.",
+        "why": "The + adjective + noun.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "A small office. → my",
+        "a": "My small office.",
+        "why": "My вместо a.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "One clear instruction. → two",
+        "a": "Two clear instructions.",
+        "why": "Множественное число существительного.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "We need an new printer.",
+        "a": "We need a new printer.",
+        "why": "New начинается с согласного звука.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "Two importants documents are ready.",
+        "a": "Two important documents are ready.",
+        "why": "Прилагательное не получает -s.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "A my colleague works here.",
+        "a": "My colleague works here.",
+        "why": "Не соединяем a и my.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What colour are the folders? (black/blue)",
+        "a": "black",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What stands near the door? (a table/a printer)",
+        "a": "a table",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Find the adjective in “My blue notebook”.",
+        "a": "blue",
+        "why": "Blue описывает notebook.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "How many chairs? (three/two)",
+        "a": "three",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What colour is the bag? (black/white)",
+        "a": "black",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "Complete: The ___ office is bright. (new/old)",
+        "a": "new",
+        "why": "Прилагательное перед office.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "She has two ___ bags. (green/greens)",
+        "a": "green",
+        "why": "Прилагательное неизменно.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "___ useful book is on the desk. (A/An)",
+        "a": "A",
+        "why": "Начальный звук /j/.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "Соберите: ready / files / the / new / are",
+        "a": "The new files are ready.",
+        "why": "Определитель + признак + существительное + be.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have three new chairs and one large table.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "A new report",
+        "is ready.",
+        "A + adjective + noun."
+      ],
+      [
+        "Two small rooms",
+        "are free.",
+        "Число + adjective + plural noun."
+      ],
+      [
+        "My old phone",
+        "works.",
+        "Possessive + adjective + noun."
+      ]
+    ],
+    "contrast": [
+      [
+        "A useful tool.",
+        "An useful tool.",
+        "Useful начинается с /j/, поэтому a."
+      ],
+      [
+        "Two blue folders.",
+        "Two blues folders.",
+        "Прилагательное не меняется по числу."
+      ],
+      [
+        "My new phone.",
+        "A my new phone.",
+        "My занимает место определителя."
+      ]
+    ],
+    "rule": "В английской именной группе определитель обычно стоит перед прилагательным, а прилагательное перед существительным: a new report, my old phone. Прилагательное не согласуется по числу: two new reports. После be прилагательное может стоять отдельно: the report is new. В сочетании нескольких признаков обычно оценка предшествует размеру и материалу, но порядок зависит от смысла. Не ставьте a/an вместе с my/this перед одним существительным.",
+    "reading": [
+      "A small equipment list",
+      "Our team needs a new printer and two black folders. The old printer is slow. A small white table stands near the door. My blue notebook is on the table. The new equipment is useful."
+    ],
+    "listening": "We have three new chairs and one large table. My black bag is on a chair. The new office is bright.",
+    "S": [
+      "Опишите пять предметов в комнате. Укажите принадлежность, количество и признаки. Не добавляйте -s к прилагательным.",
+      "My small desk is clean. Two blue folders are on it. A new laptop works well. One large chair is near the door. My black bag is ready."
+    ],
+    "W": [
+      "Составьте перечень оборудования из пяти предложений. Включите a/an, my, two, the и описательные прилагательные.",
+      "We need a new printer. Two black folders are ready. My old laptop is slow. The large table is free. An expensive monitor is not necessary."
+    ]
+  },
+  {
+    "en": "Place, time & frequency",
+    "ru": "Место, время и частотность",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "She ___ checks her email. (usually/is)",
+        "a": "usually",
+        "why": "Наречие частоты перед checks.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The office is ___ open at nine. (always/at)",
+        "a": "always",
+        "why": "Частотность после be.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "The meeting starts ___ eight. (at/on)",
+        "a": "at",
+        "why": "At с временем на часах.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "We meet ___ Friday. (on/in)",
+        "a": "on",
+        "why": "On с днём недели.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "They travel ___ July. (in/at)",
+        "a": "in",
+        "why": "In с месяцем.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Я часто читаю отчёты дома.",
+        "a": "I often read reports at home.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "reports",
+          "often",
+          "home.",
+          "I",
+          "read"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Она обычно приходит рано.",
+        "a": "She is usually early.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "is",
+          "early.",
+          "usually"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Мы встречаемся в офисе в понедельник.",
+        "a": "We meet in the office on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "meet",
+          "Monday.",
+          "on",
+          "the",
+          "in",
+          "office",
+          "We"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Поезд отправляется в восемь.",
+        "a": "The train leaves at eight.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "eight.",
+          "train",
+          "leaves",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "She checks the calendar. → add usually",
+        "a": "She usually checks the calendar.",
+        "why": "Перед смысловым глаголом.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "The rooms are free. → add often",
+        "a": "The rooms are often free.",
+        "why": "После be.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "We meet in the office. → add on Tuesday at the end",
+        "a": "We meet in the office on Tuesday.",
+        "why": "Место перед временем.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "I work at home. → add every day at the end",
+        "a": "I work at home every day.",
+        "why": "Время в конце.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "We meet at Monday.",
+        "a": "We meet on Monday.",
+        "why": "On + день.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "The assistant always is ready. → neutral order",
+        "a": "The assistant is always ready.",
+        "why": "Нейтральный порядок после be.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "I read usually messages.",
+        "a": "I usually read messages.",
+        "why": "Usually перед read.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "When does the team usually meet? (Monday/Friday)",
+        "a": "Monday",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Where do they meet? (room five/room six)",
+        "a": "room five",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Complete: The manager is ___ early.",
+        "a": "often",
+        "why": "Наречие частотности после be.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "When do I usually arrive? (eight/nine)",
+        "a": "eight",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Which day is the meeting? (Thursday/Tuesday)",
+        "a": "Thursday",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "Complete: My colleague is ___ early.",
+        "a": "often",
+        "why": "После be.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "We have a meeting ___ Tuesday. (at/on)",
+        "a": "on",
+        "why": "День недели.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "He is ___ late. (often/on)",
+        "a": "often",
+        "why": "Наречие после be.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "Соберите: usually / the figures / checks / she",
+        "a": "She usually checks the figures.",
+        "why": "Frequency before lexical verb.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I usually arrive at eight.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We",
+        "usually meet at nine.",
+        "Usually перед смысловым глаголом."
+      ],
+      [
+        "She",
+        "is always early.",
+        "Always после be."
+      ],
+      [
+        "I",
+        "read reports at work every day.",
+        "Объект, место, время."
+      ]
+    ],
+    "contrast": [
+      [
+        "He often checks the inbox.",
+        "He checks often the inbox.",
+        "Нейтральная позиция often перед глаголом."
+      ],
+      [
+        "She is usually ready.",
+        "She usually is ready.",
+        "Вторая форма возможна для акцента; нейтрально после be."
+      ],
+      [
+        "We meet on Monday.",
+        "We meet in Monday.",
+        "On с днями недели."
+      ]
+    ],
+    "rule": "Обстоятельства уточняют, где, когда и как часто происходит действие. В нейтральной модели S + V + O + место + время: I read reports at work every day. Наречия частоты usually, often, always обычно стоят перед смысловым глаголом, но после be. Время можно вынести в начало для связи с контекстом. Не разрывайте без необходимости глагол и прямое дополнение. At используется с временем на часах, on с днями, in с месяцами.",
+    "reading": [
+      "A weekly schedule",
+      "Our team usually meets on Monday. We meet in room five at ten. The manager is often early. On Wednesday, I check the calendar at home. Our office closes at six every day."
+    ],
+    "listening": "I usually arrive at eight. My colleague is often early. We meet in the main office on Thursday. The meeting starts at nine.",
+    "S": [
+      "Расскажите свой недельный график. Назовите день, место, время и частоту. Используйте often и usually.",
+      "I usually work at home on Monday. I often meet my team on Tuesday. My colleague is usually early. We meet at nine."
+    ],
+    "W": [
+      "Напишите план трёх рабочих встреч, затем два предложения о привычках. Проверьте at/on/in и положение наречия.",
+      "We meet in room two on Monday at nine. I meet Anna on Wednesday. We have a meeting in July. I usually check the calendar. My manager is always ready."
+    ]
+  },
+  {
+    "en": "Questions with be",
+    "ru": "Вопросы и отрицания с be",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "___ you ready? (Are/Do)",
+        "a": "Are",
+        "why": "Вопрос с be.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "Where ___ the files? (is/are)",
+        "a": "are",
+        "why": "Files — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "The room ___ not free. (is/does)",
+        "a": "is",
+        "why": "Be + not.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "Is he here? Yes, he ___. (is/does)",
+        "a": "is",
+        "why": "Краткий ответ с be.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "___ is your office? (Where/Do)",
+        "a": "Where",
+        "why": "Вопрос о месте.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Документы готовы?",
+        "a": "Are the documents ready?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "documents",
+          "Are",
+          "ready?"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Где переговорная?",
+        "a": "Where is the meeting room?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "room?",
+          "is",
+          "the",
+          "Where",
+          "meeting"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Лифт не работает (состояние/процесс).",
+        "a": "The lift is not working.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "lift",
+          "working.",
+          "not",
+          "The",
+          "is"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Ваш руководитель здесь?",
+        "a": "Is your manager here?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Is",
+          "here?",
+          "your",
+          "manager"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "The office is open. → yes/no question",
+        "a": "Is the office open?",
+        "why": "Be перед subject.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "The rooms are ready. → negative, no contraction",
+        "a": "The rooms are not ready.",
+        "why": "Not после are.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "She is at home. → where question",
+        "a": "Where is she?",
+        "why": "Where + is + she.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "You are late. → question",
+        "a": "Are you late?",
+        "why": "Are перед you.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "Do you are ready?",
+        "a": "Are you ready?",
+        "why": "Be не требует do.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "Where the office is?",
+        "a": "Where is the office?",
+        "why": "Порядок прямого вопроса.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "The files not are ready.",
+        "a": "The files are not ready.",
+        "why": "Not после are.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "Is the manager at reception? (yes/no)",
+        "a": "no",
+        "why": "She is in a meeting.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "Which floor is the meeting room on? (first/second)",
+        "a": "second",
+        "why": "Последний ответ.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "Complete: ___ the manager here?",
+        "a": "Is",
+        "why": "Вопрос с be.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "Is the speaker ready? (yes/no)",
+        "a": "yes",
+        "why": "Yes, I am.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "Is the projector on? (yes/no)",
+        "a": "no",
+        "why": "No, it is not.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "Where are the cables? (in the bag/on the table)",
+        "a": "in the bag",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "___ the guests here? (Are/Do)",
+        "a": "Are",
+        "why": "Be + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "Where ___ your desk? (is/does)",
+        "a": "is",
+        "why": "Where + be.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "Соберите: the / are / ready / forms / not",
+        "a": "The forms are not ready.",
+        "why": "S + be + not + complement.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Are you ready for the meeting?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "You are ready.",
+        "Are you ready?",
+        "Be перед подлежащим."
+      ],
+      [
+        "The room is free.",
+        "The room is not free.",
+        "Not после be."
+      ],
+      [
+        "The office is upstairs.",
+        "Where is the office?",
+        "Where + is + subject."
+      ]
+    ],
+    "contrast": [
+      [
+        "Is the report ready?",
+        "Does the report be ready?",
+        "Для be в настоящем не нужен does."
+      ],
+      [
+        "Where are the keys?",
+        "Where the keys are?",
+        "В прямом вопросе be перед subject."
+      ],
+      [
+        "Yes, she is.",
+        "Yes, she does.",
+        "В ответе повторяем be."
+      ]
+    ],
+    "rule": "Чтобы задать общий вопрос с be, переместите am/is/are перед подлежащим: Are you ready? Для отрицания добавьте not после be: The room is not free. В специальном вопросе вопросительное слово стоит перед be: Where is the office? Краткий ответ повторяет форму be: Yes, it is; No, it isn't. Не добавляйте do к be в таких вопросах. При вопросе о подлежащем Who is here? обычная инверсия не нужна.",
+    "reading": [
+      "At reception",
+      "A visitor asks, “Is the manager here?” The receptionist says, “No, she isn't. She is in a meeting.” The visitor asks, “Where is the meeting room?” The receptionist answers, “It is on the second floor. The waiting area is free.”"
+    ],
+    "listening": "Are you ready for the meeting? Yes, I am. Is the projector on? No, it is not. Where are the cables? They are in the bag.",
+    "S": [
+      "Разыграйте диалог на ресепшене: спросите, готова ли переговорная, где коллега и свободны ли места. Дайте короткие ответы.",
+      "Is the room ready? Yes, it is. Where is Anna? She is upstairs. Are the seats free? No, they are not."
+    ],
+    "W": [
+      "Составьте шесть реплик о подготовке встречи: два вопроса с be, два отрицания и два коротких ответа.",
+      "Is the room ready? Yes, it is. Are the files here? No, they are not. The projector is not on. The guests are not late."
+    ]
+  },
+  {
+    "en": "Do/does & negatives",
+    "ru": "Вопросы и отрицания с do",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "___ you need help? (Do/Does)",
+        "a": "Do",
+        "why": "You + do.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "___ he work here? (Does/Do)",
+        "a": "Does",
+        "why": "He + does.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "She doesn't ___ coffee. (drink/drinks)",
+        "a": "drink",
+        "why": "После doesn't базовая форма.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "Where do they ___? (live/lives)",
+        "a": "live",
+        "why": "После do базовая форма.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "Who ___ here? (works/work)",
+        "a": "works",
+        "why": "Who как подлежащее в нейтральном вопросе.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Вам нужен чек?",
+        "a": "Do you need a receipt?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Do",
+          "you",
+          "a",
+          "receipt?",
+          "need"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Она проверяет цифры?",
+        "a": "Does she check the figures?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "figures?",
+          "she",
+          "the",
+          "check",
+          "Does"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Мы не работаем по воскресеньям.",
+        "a": "We do not work on Sunday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "not",
+          "do",
+          "on",
+          "We",
+          "work",
+          "Sunday."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Где он живёт?",
+        "a": "Where does he live?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "he",
+          "live?",
+          "does",
+          "Where"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "She reads reports. → yes/no question",
+        "a": "Does she read reports?",
+        "why": "Does + base verb.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "We need help. → negative, no contraction",
+        "a": "We do not need help.",
+        "why": "Do not + need.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "He lives in town. → where question",
+        "a": "Where does he live?",
+        "why": "Where + does + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "They work on Monday. → yes/no question",
+        "a": "Do they work on Monday?",
+        "why": "Do + they + base verb.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "Does he works here?",
+        "a": "Does he work here?",
+        "why": "После does — work.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "She don't like tea. (используйте сокращение)",
+        "a": "She doesn't like tea.",
+        "why": "She + doesn't.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "Where she works?",
+        "a": "Where does she work?",
+        "why": "Для прямого вопроса со смысловым глаголом нужен does.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "Does the customer use the online service? (yes/no)",
+        "a": "yes",
+        "why": "Yes, I do.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What does the brother prefer? (paper forms/online forms)",
+        "a": "paper forms",
+        "why": "He prefers paper forms.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "Complete: Why ___ he use it? (doesn't/don't)",
+        "a": "doesn't",
+        "why": "He + doesn't.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "Does Anna work on Fridays? (yes/no)",
+        "a": "no",
+        "why": "No, she does not.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "When does Anna work? (Saturdays/Mondays)",
+        "a": "Saturdays",
+        "why": "She works on Saturdays.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "Where does she work? (at the library/at home)",
+        "a": "at the library",
+        "why": "Последняя реплика.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "Does she ___ the calendar? (check/checks)",
+        "a": "check",
+        "why": "После does базовая форма.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "They ___ need a copy. (don't/doesn't)",
+        "a": "don't",
+        "why": "They + don't.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "Соберите: work / where / he / does",
+        "a": "Where does he work?",
+        "why": "Wh + does + S + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Do you work on Fridays?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She works here.",
+        "Does she work here?",
+        "Does несёт показатель третьего лица."
+      ],
+      [
+        "They read reports.",
+        "They do not read reports.",
+        "Do + not + base verb."
+      ],
+      [
+        "He lives nearby.",
+        "Where does he live?",
+        "Where + does + S + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "Does she need help?",
+        "Does she needs help?",
+        "После does базовая форма."
+      ],
+      [
+        "He doesn't work here.",
+        "He don't work here.",
+        "He + doesn't."
+      ],
+      [
+        "Who works here?",
+        "Who does work here?",
+        "Первый вариант нейтрален; второй возможен для эмфазы."
+      ]
+    ],
+    "rule": "С обычным смысловым глаголом в Present Simple общий вопрос начинается с do или does. Does используется с he/she/it, а смысловой глагол возвращается к базовой форме: Does she work? Для отрицания используйте do not/does not + базовую форму. Специальный вопрос: Where does she work? Вопросы к подлежащему часто не требуют do: Who works here? Не используйте do с be в рассматриваемой модели.",
+    "reading": [
+      "A customer survey",
+      "A clerk asks, “Do you use the online service?” A customer replies, “Yes, I do, but my brother doesn't use it.” The clerk asks, “Why doesn't he use it?” The customer says, “He prefers paper forms. He doesn't have a computer.”"
+    ],
+    "listening": "Do you work on Fridays? Yes, I do. Does Anna work on Fridays? No, she does not. She works on Saturdays. Where does she work? At the library.",
+    "S": [
+      "Проведите мини-интервью: спросите о месте работы, графике, привычках и потребностях. Дайте ответы от имени собеседника.",
+      "Where do you work? I work at a library. Do you work on Sundays? No, I don't. Does your colleague need help? Yes, she does."
+    ],
+    "W": [
+      "Напишите шесть вопросов для нового сотрудника и четыре кратких ответа. Используйте do/does, where/when и отрицания.",
+      "Where do you work? When do you arrive? Do you need a key? Does your colleague work here? Do you use email? Does the office open early? I arrive at nine. Yes, I do. No, she doesn't. Yes, it does."
+    ]
+  },
+  {
+    "en": "Connect & punctuate",
+    "ru": "Связь предложений и пунктуация",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "I am tired, ___ I go home. (so/because)",
+        "a": "so",
+        "why": "Вторая часть — следствие.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "We stay inside ___ it rains. (because/but)",
+        "a": "because",
+        "why": "Причина.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The form is short, ___ it is difficult. (but/and then)",
+        "a": "but",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "I need a pen ___ a folder. (and/so)",
+        "a": "and",
+        "why": "Добавление.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "Which mark ends a direct question? (?/.)",
+        "a": "?",
+        "why": "Вопросительный знак.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Я проверяю отчёт, потому что он важен.",
+        "a": "I check the report because it is important.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "I",
+          "check",
+          "the",
+          "it",
+          "because",
+          "report",
+          "is",
+          "important."
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Офис закрыт, поэтому мы ждём.",
+        "a": "The office is closed, so we wait.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "so",
+          "wait.",
+          "we",
+          "closed,",
+          "office",
+          "The",
+          "is"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Задача простая, но требует времени.",
+        "a": "The task is simple, but it takes time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "it",
+          "time.",
+          "simple,",
+          "is",
+          "task",
+          "but",
+          "takes",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Нам нужны ключ и карта.",
+        "a": "We need a key and a map.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "need",
+          "a",
+          "map.",
+          "We",
+          "a",
+          "key",
+          "and"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "The room is cold. We close the window. → join with so",
+        "a": "The room is cold, so we close the window.",
+        "why": "Причина → следствие.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "I stay home. I am ill. → join with because",
+        "a": "I stay home because I am ill.",
+        "why": "Главная часть + причина.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "The report is short. It is useful. → join with but",
+        "a": "The report is short, but it is useful.",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "the office is open. → correct capitalization",
+        "a": "The office is open.",
+        "why": "Заглавная буква.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "Because I am late, so I call my manager. (сохраните because)",
+        "a": "Because I am late, I call my manager.",
+        "why": "Не дублируем союз следствия.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "The room is ready, we can start. (разделите точкой)",
+        "a": "The room is ready. We can start.",
+        "why": "Разделяем самостоятельные предложения точкой (по условию).",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "where is the office.",
+        "a": "Where is the office?",
+        "why": "Заглавная буква и вопросительный знак.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "Why does the assistant check each form? (accuracy is important/the office is closed)",
+        "a": "accuracy is important",
+        "why": "Because вводит причину.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What does the manager write? (a short update/a long report)",
+        "a": "a short update",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "Which word introduces a contrast in the first sentence?",
+        "a": "but",
+        "why": "But соединяет контрастные мысли.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "Does the printer work? (yes/no)",
+        "a": "yes",
+        "why": "But it works.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "How many copies? (three/five)",
+        "a": "three",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "Complete: Anna prints them ___ the meeting starts soon.",
+        "a": "because",
+        "why": "Причина.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "We need more time, ___ we ask for help. (so/because)",
+        "a": "so",
+        "why": "Вторая часть — результат.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The room is small, ___ it is comfortable. (but/so)",
+        "a": "but",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "Соберите: because / I / tired / am / rest / I",
+        "a": "I rest because I am tired.",
+        "why": "Main clause + because + reason.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The printer is slow, but it works.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We need a copy,",
+        "so I print one.",
+        "So вводит результат."
+      ],
+      [
+        "I print a copy",
+        "because we need one.",
+        "Because вводит причину."
+      ],
+      [
+        "The report is short,",
+        "but it is useful.",
+        "But выражает контраст."
+      ]
+    ],
+    "contrast": [
+      [
+        "I am busy, so I need help.",
+        "Because I am busy, so I need help.",
+        "В нейтральной конструкции выбираем один связующий способ."
+      ],
+      [
+        "The room is free. We can meet there.",
+        "The room is free, we can meet there.",
+        "Самостоятельные части не соединяем одной запятой."
+      ],
+      [
+        "I need a pen and a notebook.",
+        "I need a pen but a notebook.",
+        "Здесь добавление, не контраст."
+      ]
+    ],
+    "rule": "And соединяет однородные идеи, but выражает контраст, because вводит причину, so вводит следствие. Придаточное с because обычно зависит от главной части. Избегайте двойного союза because ... so в простой конструкции. Два самостоятельных утверждения нельзя соединять только запятой в стандартном английском письме: используйте точку, союз или подходящую точку с запятой. Начинайте предложение с заглавной буквы, вопрос завершайте знаком вопроса.",
+    "reading": [
+      "A short service update",
+      "The office is busy today, but the team is ready. We have a new form, so visitors wait less. The assistant checks each form because accuracy is important. The manager reviews the daily figures and writes a short update."
+    ],
+    "listening": "The printer is slow, but it works. We need three copies, so I ask for help. Anna prints them because the meeting starts soon.",
+    "S": [
+      "Объясните коллеге проблему и решение: что случилось, почему это важно, что вы делаете. Используйте and, but, because, so.",
+      "The printer is slow, but it works. We need three copies, so I ask for help. Anna prints them because the meeting starts soon. I check the files and call the manager."
+    ],
+    "W": [
+      "Напишите мини-отчёт из 6 предложений о подготовке совещания. Используйте четыре союза, затем проверьте границы предложений и заглавные буквы.",
+      "The meeting starts at ten. The room is ready, but the projector is off. I check the cables because the presentation is important. We need two copies, so Anna prints them. I send the report and update the calendar. The team is ready."
+    ]
+  }
+]

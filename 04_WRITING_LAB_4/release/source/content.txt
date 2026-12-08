@@ -1,0 +1,30 @@
+Работа;время;день|Иш;вақт;кун|Ish;vaqt;kun
+Дом;семья;город|Уй;оила;шаҳар|Uy;oila;shahar
+Книга;слово;письмо|Китоб;сўз;хат|Kitob;so‘z;xat
+Друг;люди;жизнь|Дўст;одамлар;ҳаёт|Do‘st;odamlar;hayot
+Дело;цель;план|Вазифа;мақсад;режа|Vazifa;maqsad;reja
+Вопрос;ответ;помощь|Савол;жавоб;ёрдам|Savol;javob;yordam
+Внимание;решение;знание|Эътибор;қарор;билим|E’tibor;qaror;bilim
+Здоровье;счастье;объявление|Соғлиқ;бахт;эълон|Sog‘liq;baxt;e’lon
+Пожалуйста;спасибо;сегодня|Илтимос;раҳмат;бугун|Iltimos;rahmat;bugun
+Документ;сведения;сообщение|Ҳужжат;маълумот;хабар|Hujjat;ma’lumot;xabar
+Согласие;условие;причина|Розилик;шарт;сабаб|Rozilik;shart;sabab
+Объяснение;возможность;проверка|Тушунтириш;имконият;текширув|Tushuntirish;imkoniyat;tekshiruv
+Ответственность;самостоятельность;организация|Масъулият;мустақиллик;ташкилот|Mas’uliyat;mustaqillik;tashkilot
+Совершенствование;сотрудничество;взаимодействие|Такомиллаштириш;ҳамкорлик;алоқа|Takomillashtirish;hamkorlik;aloqa
+Производительность;эффективность;результативность|Унумдорлик;самарадорлик;натижадорлик|Unumdorlik;samaradorlik;natijadorlik
+Последовательность;согласование;исполнение|Изчиллик;келишиш;ижро|Izchillik;kelishish;ijro
+Предпринимательство;финансирование;инвестирование|Тадбиркорлик;молиялаштириш;инвестиция|Tadbirkorlik;moliyalashtirish;investitsiya
+Планирование;систематизация;автоматизация|Режалаштириш;тизимлаштириш;автоматлаштириш|Rejalashtirish;tizimlashtirish;avtomatlashtirish
+Аналитический отчёт;служебная записка;рабочий план|Таҳлилий ҳисобот;хизмат хати;иш режаси|Tahliliy hisobot;xizmat xati;ish rejasi
+Техническое задание;критерии приёмки;срок исполнения|Техник топшириқ;қабул мезонлари;ижро муддати|Texnik topshiriq;qabul mezonlari;ijro muddati
+Распределение ресурсов;управление рисками;оценка затрат|Ресурсларни тақсимлаш;хавфларни бошқариш;харажатларни баҳолаш|Resurslarni taqsimlash;xavflarni boshqarish;xarajatlarni baholash
+Стратегическое развитие;цифровая трансформация;контроль качества|Стратегик ривожланиш;рақамли трансформация;сифат назорати|Strategik rivojlanish;raqamli transformatsiya;sifat nazorati
+Международное сотрудничество;экономический анализ;инвестиционный проект|Халқаро ҳамкорлик;иқтисодий таҳлил;инвестиция лойиҳаси|Xalqaro hamkorlik;iqtisodiy tahlil;investitsiya loyihasi
+Подготовка предложений;обработка данных;сбор информации|Таклифлар тайёрлаш;маълумотларни қайта ишлаш;ахборот тўплаш|Takliflar tayyorlash;ma’lumotlarni qayta ishlash;axborot to‘plash
+Уточните цель проекта.;Определите сроки работы.;Составьте план действий.|Лойиҳа мақсадини аниқланг.;Иш муддатларини белгиланг.;Ҳаракат режасини тузинг.|Loyiha maqsadini aniqlang.;Ish muddatlarini belgilang.;Harakat rejasini tuzing.
+Проверьте исходные данные.;Сравните два варианта.;Обоснуйте свой вывод.|Дастлабки маълумотларни текширинг.;Икки вариантни таққосланг.;Хулосангизни асосланг.|Dastlabki ma’lumotlarni tekshiring.;Ikki variantni taqqoslang.;Xulosangizni asoslang.
+Подготовьте краткую справку.;Укажите основные риски.;Предложите меры защиты.|Қисқа маълумотнома тайёрланг.;Асосий хавфларни кўрсатинг.;Ҳимоя чораларини таклиф қилинг.|Qisqa ma’lumotnoma tayyorlang.;Asosiy xavflarni ko‘rsating.;Himoya choralarini taklif qiling.
+Система сохраняет результаты.;Отчёт содержит три раздела.;Данные доступны в архиве.|Тизим натижаларни сақлайди.;Ҳисобот уч бўлимдан иборат.;Маълумотлар архивда мавжуд.|Tizim natijalarni saqlaydi.;Hisobot uch bo‘limdan iborat.;Ma’lumotlar arxivda mavjud.
+Согласуйте порядок работы.;Назначьте ответственного.;Проверьте исполнение поручения.|Иш тартибини келишиб олинг.;Масъул ходимни белгиланг.;Топшириқ ижросини текширинг.|Ish tartibini kelishib oling.;Mas’ul xodimni belgilang.;Topshiriq ijrosini tekshiring.
+Точность важнее спешки.;Каждый вывод требует основания.;Проверяйте текст перед отправкой.|Аниқлик шошилишдан муҳим.;Ҳар бир хулоса асос талаб қилади.;Матнни юборишдан олдин текширинг.|Aniqlik shoshilishdan muhim.;Har bir xulosa asos talab qiladi.;Matnni yuborishdan oldin tekshiring.

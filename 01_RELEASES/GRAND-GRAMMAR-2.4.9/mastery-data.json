@@ -1,0 +1,182 @@
+[
+  [
+    "P",
+    "Начните с Not until Tuesday: We received the approval only on Tuesday.",
+    "Not until Tuesday did we receive the approval.",
+    "Отрицательная начальная конструкция требует инверсии."
+  ],
+  [
+    "P",
+    "Выделите исполнителя через It was ... who: Sara verified the figures.",
+    "It was Sara who verified the figures.",
+    "Cleft выделяет лицо."
+  ],
+  [
+    "P",
+    "Исправьте: Never I have heard such a claim.",
+    "Never have I heard such a claim.",
+    "Инверсия после never."
+  ],
+  [
+    "P",
+    "Переформулируйте с one: I prefer the shorter version to the longer version.",
+    "I prefer the shorter version to the longer one.",
+    "One заменяет существительное."
+  ],
+  [
+    "P",
+    "Сократите с having: After Ben read the report, he called the client.",
+    "Having read the report, Ben called the client.",
+    "Один исполнитель, предшествование."
+  ],
+  [
+    "P",
+    "Исправьте dangling modifier: Having checked the data, the error was found by Sara.",
+    "Having checked the data, Sara found the error.",
+    "Sara выполняет оба действия."
+  ],
+  [
+    "P",
+    "Объедините через three of which: We received five applications. Three were complete.",
+    "We received five applications, three of which were complete.",
+    "Quantifier + of which."
+  ],
+  [
+    "P",
+    "Формальная инверсия: If you should need a copy, contact us.",
+    "Should you need a copy, contact us.",
+    "Should + subject + V1."
+  ],
+  [
+    "P",
+    "Уточните через may: The new procedure saves time.",
+    "The new procedure may save time.",
+    "Осторожная гипотеза."
+  ],
+  [
+    "P",
+    "Исправьте: A number of documents is missing.",
+    "A number of documents are missing.",
+    "A number of + plural."
+  ],
+  [
+    "C",
+    "Вежливый запрос с Could you: Confirm the meeting time.",
+    "Could you confirm the meeting time?",
+    "Modal + V1."
+  ],
+  [
+    "C",
+    "Исправьте: We look forward to receive the revised proposal.",
+    "We look forward to receiving the revised proposal.",
+    "To здесь предлог."
+  ],
+  [
+    "C",
+    "Передайте поручение с instructed: The director said to Sara, Check the register.",
+    "The director instructed Sara to check the register.",
+    "Instruct + object + to."
+  ],
+  [
+    "C",
+    "Укажите срок через by: Send the revised draft until Thursday.",
+    "Send the revised draft by Thursday.",
+    "Deadline — by."
+  ],
+  [
+    "C",
+    "Сделайте требование обязательным: The system records each task ID.",
+    "The system must record each task ID.",
+    "Must + V1."
+  ],
+  [
+    "C",
+    "Переведите в modal passive: The team must approve the final version.",
+    "The final version must be approved by the team.",
+    "Must be + V3."
+  ],
+  [
+    "C",
+    "Передайте предложение с suggested: Ben said, Let's review the figures.",
+    "Ben suggested reviewing the figures.",
+    "Suggest + -ing."
+  ],
+  [
+    "C",
+    "Обновление статуса через already + Present Perfect: We signed the contract.",
+    "We have already signed the contract.",
+    "Результат к настоящему."
+  ],
+  [
+    "C",
+    "Исправьте: We aim to reduce delays and improving accuracy.",
+    "We aim to reduce delays and improve accuracy.",
+    "Параллельные инфинитивы."
+  ],
+  [
+    "C",
+    "Соедините с provided that: We can proceed. Funding is confirmed.",
+    "We can proceed provided that funding is confirmed.",
+    "Условие согласия."
+  ],
+  [
+    "R",
+    "Опишите прошлое: In 2018, the figure has reached 90 units.",
+    "In 2018, the figure reached 90 units.",
+    "Past Simple с завершённой датой."
+  ],
+  [
+    "R",
+    "Выразите разницу: The rate rose from 30% to 40%. Используйте percentage points.",
+    "The rate rose by ten percentage points.",
+    "Разница долей."
+  ],
+  [
+    "R",
+    "Исправьте: The figure fell gradual.",
+    "The figure fell gradually.",
+    "Наречие."
+  ],
+  [
+    "R",
+    "Сравните: A=60 units, B=30 units. Используйте twice as many.",
+    "A recorded twice as many units as B.",
+    "As many as с исчисляемым noun."
+  ],
+  [
+    "R",
+    "Опишите процесс в пассиве: Workers sort the materials.",
+    "The materials are sorted.",
+    "Present Simple Passive."
+  ],
+  [
+    "R",
+    "Соедините с despite: Although the sample is small, the finding is useful.",
+    "Despite the small sample, the finding is useful.",
+    "Despite + noun phrase."
+  ],
+  [
+    "R",
+    "Исправьте: The findings suggests that the process may work.",
+    "The findings suggest that the process may work.",
+    "Plural findings."
+  ],
+  [
+    "R",
+    "Исправьте: The report, that was published in June, is available.",
+    "The report, which was published in June, is available.",
+    "Non-defining relative."
+  ],
+  [
+    "R",
+    "Исправьте: The researchers collected several useful informations.",
+    "The researchers collected useful information.",
+    "Information неисчисляемое."
+  ],
+  [
+    "R",
+    "Соедините с however, используя точку: The method has benefits. It has limitations.",
+    "The method has benefits. However, it has limitations.",
+    "Контраст между самостоятельными предложениями."
+  ]
+]

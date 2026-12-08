@@ -1,0 +1,35 @@
+33 checks passed
+PASS three cases
+PASS case 0 prompt
+PASS case 0 chart visibility
+PASS case 0 criteria
+PASS case 0 model target word count
+PASS case 0 revision count
+PASS case 0 save
+PASS case 0 timer started
+PASS case 0 model reveal
+PASS case 1 prompt
+PASS case 1 chart visibility
+PASS case 1 criteria
+PASS case 1 model target word count
+PASS case 1 revision count
+PASS case 1 save
+PASS case 1 timer started
+PASS case 1 model reveal
+PASS case 2 prompt
+PASS case 2 chart visibility
+PASS case 2 criteria
+PASS case 2 model target word count
+PASS case 2 revision count
+PASS case 2 save
+PASS case 2 timer started
+PASS case 2 model reveal
+PASS case switching preserves draft
+PASS case switching preserves self-review
+PASS export all cases
+PASS bad import rejected
+PASS valid import accepted
+PASS restored revision
+PASS mobile no overflow
+PASS no JS errors
+Chromium set_content; storage and download simulated.

@@ -1,0 +1,165 @@
+[
+  {
+    "id": "LINGUA-01",
+    "entry": "01_RELEASES/LINGUA-01/release/index.html",
+    "bytes": 71121,
+    "sha256": "7f24e169f1971a64bb07192756e278c9407964ec905fb124835b90dcbf476c38",
+    "storage_keys": [
+      "lingua.studio.v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Lingua Studio · Personal Writing Academy",
+    "body_sample": "LINGUA. STUDIO\nPERSONAL WRITING ACADEMY\nОбзор\nПрактика\nЛексика\nПечать\nРедактор\nИстория\nАкадемия\nНастройки\nV1.0 · Local-first\nТвои тексты остаются на устройстве.\nЛИЧНАЯ АКАДЕМИЯ / 0",
+    "simulated_storage_probe": true,
+    "buttons": 27,
+    "functions": 30
+  },
+  {
+    "id": "LINGUA-02",
+    "entry": "01_RELEASES/LINGUA-02/release/index.html",
+    "bytes": 148981,
+    "sha256": "92f6087079173908625efa6ce11af0ca2a3a77ca7a025c0af2a57f144fb03416",
+    "storage_keys": [
+      "lingua.studio.v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Lingua Studio · Personal Writing Academy",
+    "body_sample": "LINGUA. STUDIO\nPERSONAL WRITING ACADEMY\nОбзор\nДиагностика\n100 уровней\nПрофиль\nПрактика\nСловарь\nПечать\nРедактор\nПортфолио\nМетодика\nНастройки\nV2.0 · Local-first\nТвои тексты остаются ",
+    "simulated_storage_probe": true,
+    "buttons": 29,
+    "functions": 48
+  },
+  {
+    "id": "LINGUA-03",
+    "entry": "01_RELEASES/LINGUA-03/release/Lingua-Studio-3.html",
+    "bytes": 189575,
+    "sha256": "98a05483713dbf56ceb0c755ef7bf5d80455947aa6f81a8d4032cfd0dce54144",
+    "storage_keys": [
+      "lingua.studio.v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Lingua Studio 3.0 · Writing & Motor Skills",
+    "body_sample": "LINGUA. STUDIO\nPERSONAL WRITING ACADEMY\nОбзор\nДиагностика\n100 уровней\nПрофиль\nОрфография и руки\nПрактика\nСловарь\nПечать\nРедактор\nПортфолио\nМетодика\nНастройки\nV3.0 · Local-first\nТво",
+    "simulated_storage_probe": true,
+    "buttons": 31,
+    "functions": 63
+  },
+  {
+    "id": "LINGUA-04",
+    "entry": "01_RELEASES/LINGUA-04/release/Lingua-Studio-4.html",
+    "bytes": 220537,
+    "sha256": "0eb279113996a9b6407fce1b8a8a9d845b2b4843bc4098e93c07e7a95fc80c91",
+    "storage_keys": [
+      "lingua.studio.v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Lingua Studio 4.0 · Writing Lab",
+    "body_sample": "LINGUA. STUDIO\nPERSONAL WRITING ACADEMY\nОбзор\nПисьмо 4.0\nДиагностика\n100 уровней\nПрофиль\nОрфография и руки\nПрактика\nСловарь\nПечать\nРедактор\nПортфолио\nМетодика\nНастройки\nV3.0 · Loca",
+    "simulated_storage_probe": true,
+    "buttons": 33,
+    "functions": 78
+  },
+  {
+    "id": "LINGUA-05-RU",
+    "entry": "01_RELEASES/LINGUA-05-RU/release/Lingua-Studio-5-Russian.html",
+    "bytes": 1567882,
+    "sha256": "0b9f2b816d0ce25409322398f737f5720d029f0c827014ac4bb0635468571448",
+    "storage_keys": [
+      "lingua.studio.v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Lingua Studio 5.0 · Russian Academy",
+    "body_sample": "LINGUA. STUDIO\nPERSONAL WRITING ACADEMY\nОбзор\nРусская академия 5.0\nПисьмо 4.0\nДиагностика\n100 уровней\nПрофиль\nОрфография и руки\nПрактика\nСловарь\nПечать\nРедактор\nПортфолио\nМетодика\n",
+    "simulated_storage_probe": true,
+    "buttons": 58,
+    "functions": 94
+  },
+  {
+    "id": "LINGUA-06-UZ",
+    "entry": "01_RELEASES/LINGUA-06-UZ/release/Lingua-Studio-6-Uzbek.html",
+    "bytes": 322359,
+    "sha256": "9f189b28c995553028e098a5f304f2daf1a54e5571430f6ed4cd20f8d3a3d96f",
+    "storage_keys": [
+      "lingua-6-uzbek-v1"
+    ],
+    "scripts_syntax": [
+      true,
+      true
+    ],
+    "page_errors": [],
+    "title": "Lingua Studio 6 — Oʻzbek tili",
+    "body_sample": "LINGUA STUDIO\n06 / OʻZBEK TILI AKADEMIYASI\nОбзор\nДиагностика\nУчебная программа\nПочерк и обе руки\nОрфография и диктант\nСкоростная печать\nКирилл ↔ lotin\nСловарь\nПовторение ошибок\nДок",
+    "simulated_storage_probe": true,
+    "buttons": 34,
+    "functions": 32
+  },
+  {
+    "id": "DAVLAT-01",
+    "entry": "01_RELEASES/DAVLAT-01/release/Davlat-Xizmati-PRO.html",
+    "bytes": 118667,
+    "sha256": "e9f20ba0b5eb685ee8ded16ee52b3e86ed8b809acef3142b7564c6cc559ecffe",
+    "storage_keys": [
+      "lingua-davlat-pro-v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Davlat Xizmati PRO",
+    "body_sample": "DAVLAT\nXIZMATI PRO\nLINGUA STUDIO · государственная академия\nОбзор и уровни\nДиагностика · 0\nУчебный урок\nЛексика и ошибки\nСкоростная печать\nШаблоны документов\nРедактор документов\nРе",
+    "simulated_storage_probe": true,
+    "buttons": 112,
+    "functions": 39
+  },
+  {
+    "id": "DAVLAT-02",
+    "entry": "01_RELEASES/DAVLAT-02/release/Davlat-Xizmati-PRO-2.html",
+    "bytes": 238708,
+    "sha256": "738a40c8610debde633a686a4b2f4d8537064eb7ae1bbc330afc530936c21a14",
+    "storage_keys": [
+      "lingua-davlat-pro-v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Davlat Xizmati PRO 2.0",
+    "body_sample": "DAVLAT\nXIZMATI PRO 2.0\nLINGUA STUDIO · государственная академия\nОбзор и уровни\n2.0 · Три стандарта\n2.0 · Аналитические расчёты\n2.0 · Конструктор\n2.0 · Печатная мастерская\n2.0 · Пол",
+    "simulated_storage_probe": true,
+    "buttons": 120,
+    "functions": 61
+  },
+  {
+    "id": "DAVLAT-03",
+    "entry": "01_RELEASES/DAVLAT-03/release/Davlat-Xizmati-PRO-3.html",
+    "bytes": 337967,
+    "sha256": "47fcf3c4713ad42a157bdfbc1ea5bee1e92be8c7df14a937782899563726ad9e",
+    "storage_keys": [
+      "lingua-davlat-pro-v1"
+    ],
+    "scripts_syntax": [
+      true
+    ],
+    "page_errors": [],
+    "title": "Davlat Xizmati PRO 2.0",
+    "body_sample": "DAVLAT\nXIZMATI PRO 3.0\nLINGUA STUDIO · государственная академия\nОбзор и уровни\n3.0 · Академия 40\n3.0 · Фейнман\n3.0 · Редактура\n3.0 · Исследования\n2.0 · Три стандарта\n2.0 · Аналитич",
+    "simulated_storage_probe": true,
+    "buttons": 125,
+    "functions": 84
+  }
+]

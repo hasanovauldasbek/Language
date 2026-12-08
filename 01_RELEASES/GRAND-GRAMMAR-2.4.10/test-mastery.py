@@ -1,0 +1,15 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json
+P=Path(__file__).resolve().parent;D=json.loads((P/'mastery-data.json').read_text());L=[]
+def ck(x,m):
+ assert x,m;L.append('PASS '+m)
+raw=(P/'MASTERY-LAB.html').read_text();stub='''<script>window.store={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>store[k]||null,setItem:(k,v)=>store[k]=v}});const oc=URL.createObjectURL;URL.createObjectURL=function(b){window.exp=b;return 'blob:test'};HTMLAnchorElement.prototype.click=function(){};</script>'''
+with sync_playwright() as pw:
+ br=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-dev-shm-usage']);pg=br.new_page(viewport={'width':1280,'height':900});errs=[];pg.on('pageerror',lambda e:errs.append(str(e)));pg.set_content(raw.replace('<body>','<body>'+stub));pg.screenshot(path=str(P/'mastery-lab-preview.png'),animations='disabled');ck(pg.locator('#prompt').inner_text()==D[0][1],'initial item');pg.locator('#check').click();ck('Введите' in pg.locator('#feedback').inner_text(),'empty blocked');pg.locator('#answer').fill('Wrong');pg.locator('#check').click();ck('Не совпало' in pg.locator('#feedback').inner_text(),'wrong feedback');pg.locator('#retry').click();ck(pg.locator('#prompt').inner_text()==D[0][1],'retry selects incorrect item');pg.locator('#answer').fill(D[0][2]);pg.locator('#check').click();ck('Верно.' in pg.locator('#feedback').inner_text(),'retry success')
+ for mode in ['P','C','R']:
+  pg.locator(f'[data-mode="{mode}"]').click();ck(len([x for x in D if x[0]==mode])==10,'10 items '+mode)
+  for i,x in enumerate([x for x in D if x[0]==mode]):
+   ck(pg.locator('#prompt').inner_text()==x[1],f'{mode} {i+1} prompt');pg.locator('#answer').fill(x[2]);pg.locator('#check').click();ck(pg.locator('#feedback').inner_text().startswith('Верно.'),f'{mode} {i+1} grade');pg.locator('#next').click()
+ saved=pg.evaluate("JSON.parse(Object.values(store)[0])");ck(len(saved['records'])==30,'all records persisted');ck(saved['records']['0']=={'first':False,'last':True,'attempts':3},'first attempt immutable');pg.locator('#export').click();ck(json.loads(pg.evaluate('()=>exp.text()'))==saved,'export matches records');pg.locator('#import').set_input_files({'name':'invalid.json','mimeType':'application/json','buffer':b'{"schema":99}'});pg.wait_for_function("document.getElementById('status').textContent.includes('отклонён')");ck(True,'invalid import rejected');pg.locator('#import').set_input_files({'name':'valid.json','mimeType':'application/json','buffer':json.dumps(saved).encode()});pg.wait_for_function("document.getElementById('status').textContent.includes('восстановлен')");ck(True,'valid import accepted');pg.set_viewport_size({'width':390,'height':844});ck(pg.evaluate('document.documentElement.scrollWidth<=window.innerWidth'),'mobile no overflow');ck(not errs,'no browser JS errors');br.close()
+(P/'mastery-lab-tests.txt').write_text(f'{len(L)} checks passed\n'+'\n'.join(L)+'\nChromium set_content; storage and export simulated.\n');print(len(L),'checks passed')

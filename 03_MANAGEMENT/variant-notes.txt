@@ -1,0 +1,6 @@
+DAVLAT-01: Davlat-PRO-CYR-Capstone-20p.pdf: supplemental differs from packed release; both retained
+DAVLAT-01: Davlat-PRO-LOT-Capstone-20p.pdf: supplemental differs from packed release; both retained
+DAVLAT-03: Davlat-PRO-3-CYR-160p.pdf: supplemental differs from packed release; both retained
+DAVLAT-03: Davlat-PRO-3-CYR-Research-20p.pdf: supplemental differs from packed release; both retained
+DAVLAT-03: Davlat-PRO-3-LOT-160p.pdf: supplemental differs from packed release; both retained
+DAVLAT-03: Davlat-PRO-3-LOT-Research-20p.pdf: supplemental differs from packed release; both retained

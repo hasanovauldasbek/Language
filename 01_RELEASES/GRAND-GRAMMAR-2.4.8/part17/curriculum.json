@@ -1,0 +1,2923 @@
+[
+  {
+    "en": "Active and passive",
+    "ru": "Действительный и страдательный залог",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "The files ___ daily. (are checked/check)",
+        "a": "are checked",
+        "why": "Files — объект проверки; are + V3.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "The door ___ by the guard every evening. (lock/is locked)",
+        "a": "is locked",
+        "why": "By the guard указывает исполнителя.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "The documents are ___ by the director. (signed/sign)",
+        "a": "signed",
+        "why": "После are нужна V3.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "These reports ___ reviewed weekly. (is/are)",
+        "a": "are",
+        "why": "Reports во множественном числе.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "The letter ___ in English. (is written/is wrote)",
+        "a": "is written",
+        "why": "Written — V3.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant prepares the forms.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "assistant",
+          "The",
+          "the",
+          "prepares",
+          "forms."
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The forms are checked by a supervisor.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "forms",
+          "by",
+          "supervisor.",
+          "The",
+          "checked",
+          "a"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The signed forms are stored in a cabinet.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "forms",
+          "The",
+          "signed",
+          "in",
+          "cabinet.",
+          "a",
+          "stored",
+          "are"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The process is repeated every week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "every",
+          "week.",
+          "is",
+          "repeated",
+          "The",
+          "process"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Преобразуйте в пассив: The team checks the list.",
+        "a": "The list is checked by the team.",
+        "why": "Сохраняем Present Simple и исполнителя.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Преобразуйте в актив: The forms are signed by Nora.",
+        "a": "Nora signs the forms.",
+        "why": "Исполнитель становится подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Пассив без исполнителя: People use this room daily.",
+        "a": "This room is used daily.",
+        "why": "Исполнитель несущественен.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Пассив: The guard locks the doors.",
+        "a": "The doors are locked by the guard.",
+        "why": "Doors + are + locked.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "The files [check] daily. — замените только форму в скобках.",
+        "a": "are checked",
+        "why": "Files — объект проверки; are + V3.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "The door [lock] by the guard every evening. — замените только форму в скобках.",
+        "a": "is locked",
+        "why": "By the guard указывает исполнителя.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "The documents are [sign] by the director. — замените только форму в скобках.",
+        "a": "signed",
+        "why": "После are нужна V3.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "Who prepares the forms?",
+        "a": "the assistant",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Who checks the forms?",
+        "a": "a supervisor",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Where are the forms stored?",
+        "a": "in a cabinet",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "Who reviews the report?",
+        "a": "two managers",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "Who receives the final copy?",
+        "a": "the client",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "Where is the backup kept?",
+        "a": "on the server",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The results ___ by the institute. (are published/publish)",
+        "a": "are published",
+        "why": "Пассив: are published.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "The machine ___ every month. (is test/is tested)",
+        "a": "is tested",
+        "why": "Be + V3.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The rooms ___ every morning. (are cleaned/is cleaned)",
+        "a": "are cleaned",
+        "why": "Согласование с rooms.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The report is reviewed by two managers.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The files",
+        "are checked daily.",
+        "Files — объект проверки; are + V3."
+      ],
+      [
+        "The door is locked",
+        "by the guard every evening.",
+        "By the guard указывает исполнителя."
+      ],
+      [
+        "The documents are",
+        "signed by the director.",
+        "После are нужна V3."
+      ]
+    ],
+    "contrast": [
+      [
+        "The files are checked daily.",
+        "The files check daily.",
+        "Files — объект проверки; are + V3."
+      ],
+      [
+        "The door is locked by the guard every evening.",
+        "The door lock by the guard every evening.",
+        "By the guard указывает исполнителя."
+      ],
+      [
+        "The documents are signed by the director.",
+        "The documents are sign by the director.",
+        "После are нужна V3."
+      ]
+    ],
+    "rule": "В действительном залоге подлежащее выполняет действие. В пассиве подлежащее обозначает то, на что направлено действие: The team checks the files → The files are checked. Формула be в нужной форме + V3. Исполнитель с by необязателен. Не все глаголы допускают пассив: например, arrive не имеет прямого дополнения.",
+    "reading": [
+      "Office workflow",
+      "The assistant prepares the forms. The forms are checked by a supervisor. The signed forms are stored in a cabinet. The process is repeated every week."
+    ],
+    "listening": "The report is reviewed by two managers. The final copy is sent to the client. A backup is kept on the server.",
+    "S": [
+      "Расскажите о трёх действиях в офисе, используя пассив.",
+      "The mail is sorted. The forms are checked. The records are stored."
+    ],
+    "W": [
+      "Опишите процедуру регистрации из четырёх шагов.",
+      "A form is completed. The details are checked. A number is assigned. The record is saved."
+    ]
+  },
+  {
+    "en": "Present and past passive",
+    "ru": "Пассив в настоящем и прошлом",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "The bridge ___ in 1998. (was built/is built)",
+        "a": "was built",
+        "why": "Завершённое прошлое: was built.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "The invoices ___ every Monday as a routine. (were checked/are checked)",
+        "a": "are checked",
+        "why": "Регулярное действие: are checked.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "Two laptops ___ yesterday. (were delivered/was delivered)",
+        "a": "were delivered",
+        "why": "Two laptops + were.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "The package was ___ last night. (send/sent)",
+        "a": "sent",
+        "why": "V3 sent.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "The room ___ every day under the current policy. (is cleaned/was cleaned)",
+        "a": "is cleaned",
+        "why": "Текущая регулярная процедура.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A printer was delivered on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "printer",
+          "was",
+          "A",
+          "Monday.",
+          "delivered"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Two chairs were delivered on Tuesday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "chairs",
+          "on",
+          "delivered",
+          "were",
+          "Tuesday.",
+          "Two"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The equipment is inspected every Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "inspected",
+          "The",
+          "is",
+          "equipment",
+          "Friday.",
+          "every"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The delivery records are kept online.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "online.",
+          "are",
+          "The",
+          "delivery",
+          "kept",
+          "records"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Пассив: The technician repaired the printer yesterday.",
+        "a": "The printer was repaired by the technician yesterday.",
+        "why": "Was + repaired.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Пассив: The team reviews the applications weekly.",
+        "a": "The applications are reviewed by the team weekly.",
+        "why": "Are + reviewed.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Актив: The order was approved by Sam.",
+        "a": "Sam approved the order.",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Пассив без исполнителя: Someone broke the window last night.",
+        "a": "The window was broken last night.",
+        "why": "Broken — V3.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "The bridge [is built] in 1998. — замените только форму в скобках.",
+        "a": "was built",
+        "why": "Завершённое прошлое: was built.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "The invoices [were checked] every Monday as a routine. — замените только форму в скобках.",
+        "a": "are checked",
+        "why": "Регулярное действие: are checked.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "Two laptops [was delivered] yesterday. — замените только форму в скобках.",
+        "a": "were delivered",
+        "why": "Two laptops + were.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "When was the printer delivered?",
+        "a": "on Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "How many chairs were delivered?",
+        "a": "two",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "When is the equipment inspected?",
+        "a": "every Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "How many files were received?",
+        "a": "three",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "How many files were corrected?",
+        "a": "one",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When is the archive updated?",
+        "a": "every evening",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "The contract ___ last Tuesday. (was signed/is signed)",
+        "a": "was signed",
+        "why": "Указана дата в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "The machines ___ every week. (is inspected/are inspected)",
+        "a": "are inspected",
+        "why": "Множественное число.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "The email was ___ yesterday. (written/wrote)",
+        "a": "written",
+        "why": "Written — V3.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Three files were received yesterday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The bridge was",
+        "built in 1998.",
+        "Завершённое прошлое: was built."
+      ],
+      [
+        "The invoices are checked",
+        "every Monday as a routine.",
+        "Регулярное действие: are checked."
+      ],
+      [
+        "Two laptops",
+        "were delivered yesterday.",
+        "Two laptops + were."
+      ]
+    ],
+    "contrast": [
+      [
+        "The bridge was built in 1998.",
+        "The bridge is built in 1998.",
+        "Завершённое прошлое: was built."
+      ],
+      [
+        "The invoices are checked every Monday as a routine.",
+        "The invoices were checked every Monday as a routine.",
+        "Регулярное действие: are checked."
+      ],
+      [
+        "Two laptops were delivered yesterday.",
+        "Two laptops was delivered yesterday.",
+        "Two laptops + were."
+      ]
+    ],
+    "rule": "Present Simple Passive: am/is/are + V3, Past Simple Passive: was/were + V3. Время выражает be, а смысловой глагол остаётся в форме причастия. При преобразовании сохраняйте временные обстоятельства и число нового подлежащего.",
+    "reading": [
+      "Delivery log",
+      "A printer was delivered on Monday. Two chairs were delivered on Tuesday. The equipment is inspected every Friday. The delivery records are kept online."
+    ],
+    "listening": "Three files were received yesterday. One file was corrected this morning. The archive is updated every evening.",
+    "S": [
+      "Сравните ежедневную процедуру и два вчерашних события.",
+      "The files are checked daily. Yesterday, two files were corrected. A new folder was created."
+    ],
+    "W": [
+      "Напишите короткий журнал выполненных работ с датами.",
+      "The room was painted on Monday. The lights were installed on Tuesday. The building is inspected weekly."
+    ]
+  },
+  {
+    "en": "Continuous passive",
+    "ru": "Пассив длительного аспекта",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "The road is ___ right now; work is still in progress. (being repaired/repaired)",
+        "a": "being repaired",
+        "why": "Текущий процесс: being repaired.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "The files ___ at the moment. (is being checked/are being checked)",
+        "a": "are being checked",
+        "why": "Files + are.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "The hall was ___ when we arrived. (being cleaned/been cleaned)",
+        "a": "being cleaned",
+        "why": "Past Continuous Passive.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "The system is being ___ now. (test/tested)",
+        "a": "tested",
+        "why": "После being нужна V3.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Two rooms ___ at noon yesterday. (were being painted/was being painted)",
+        "a": "were being painted",
+        "why": "Множественное число в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The main lift is being repaired.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "repaired.",
+          "lift",
+          "is",
+          "being",
+          "main"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The stairs are being cleaned.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "The",
+          "cleaned.",
+          "stairs",
+          "being"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting room is available.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "meeting",
+          "is",
+          "room",
+          "available."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The work will finish at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "will",
+          "at",
+          "finish",
+          "noon.",
+          "work"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Пассив: The engineers are testing the system.",
+        "a": "The system is being tested by the engineers.",
+        "why": "Present Continuous Passive.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Пассив: Workers were painting the walls.",
+        "a": "The walls were being painted by workers.",
+        "why": "Past Continuous Passive.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Актив: The room is being cleaned by Mia.",
+        "a": "Mia is cleaning the room.",
+        "why": "Present Continuous.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Пассив без исполнителя: Someone is updating the website.",
+        "a": "The website is being updated.",
+        "why": "Is being + V3.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "The road is [repaired] right now; work is still in progress. — замените только форму в скобках.",
+        "a": "being repaired",
+        "why": "Текущий процесс: being repaired.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "The files [is being checked] at the moment. — замените только форму в скобках.",
+        "a": "are being checked",
+        "why": "Files + are.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "The hall was [been cleaned] when we arrived. — замените только форму в скобках.",
+        "a": "being cleaned",
+        "why": "Past Continuous Passive.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What is being repaired?",
+        "a": "the main lift",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What is being cleaned?",
+        "a": "the stairs",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Which room is available?",
+        "a": "the meeting room",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "What is being restarted?",
+        "a": "the server",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What is being copied?",
+        "a": "the files",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "How long is the expected delay?",
+        "a": "ten minutes",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "The car ___ now; it is not ready yet. (is being washed/is washed)",
+        "a": "is being washed",
+        "why": "Незавершённый процесс.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "The network was being ___ at midnight. (upgrade/upgraded)",
+        "a": "upgraded",
+        "why": "Being + V3.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The documents ___ now. (are being scanned/is being scanned)",
+        "a": "are being scanned",
+        "why": "Documents + are.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The server is being restarted.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The road is being repaired right",
+        "now; work is still in progress.",
+        "Текущий процесс: being repaired."
+      ],
+      [
+        "The files are being",
+        "checked at the moment.",
+        "Files + are."
+      ],
+      [
+        "The hall was being",
+        "cleaned when we arrived.",
+        "Past Continuous Passive."
+      ]
+    ],
+    "contrast": [
+      [
+        "The road is being repaired right now; work is still in progress.",
+        "The road is repaired right now; work is still in progress.",
+        "Текущий процесс: being repaired."
+      ],
+      [
+        "The files are being checked at the moment.",
+        "The files is being checked at the moment.",
+        "Files + are."
+      ],
+      [
+        "The hall was being cleaned when we arrived.",
+        "The hall was been cleaned when we arrived.",
+        "Past Continuous Passive."
+      ]
+    ],
+    "rule": "Для процесса используйте am/is/are being + V3 или was/were being + V3. Being отличает текущий процесс от регулярной процедуры или завершённого события. Не путайте is being repaired (ремонтируют сейчас) с is repaired (ремонтируется регулярно в подходящем контексте).",
+    "reading": [
+      "Maintenance update",
+      "The main lift is being repaired. The stairs are being cleaned. The meeting room is available. The work will finish at noon."
+    ],
+    "listening": "The server is being restarted. The files are being copied. The team expects a delay of ten minutes.",
+    "S": [
+      "Сообщите о трёх текущих работах в здании.",
+      "The windows are being replaced. The entrance is being painted. The lift is being tested."
+    ],
+    "W": [
+      "Напишите сообщение о ходе ремонта и доступности помещений.",
+      "The hall is being cleaned. The lift is being repaired. The office remains open."
+    ]
+  },
+  {
+    "en": "Perfect passive",
+    "ru": "Пассив перфектного аспекта",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The report has ___ already. (been approved/being approved)",
+        "a": "been approved",
+        "why": "Has been + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "The documents ___ to the client. (has been sent/have been sent)",
+        "a": "have been sent",
+        "why": "Documents + have.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "By the time we arrived, the room had ___. (been prepared/being prepared)",
+        "a": "been prepared",
+        "why": "Past Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "The task has been ___. (did/done)",
+        "a": "done",
+        "why": "Done — V3.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The forms had ___ before the meeting started. (passive) (been printed/printed)",
+        "a": "been printed",
+        "why": "Had been + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The budget has been approved.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "approved.",
+          "been",
+          "has",
+          "budget",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The contract has been signed by both parties.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "contract",
+          "The",
+          "by",
+          "has",
+          "signed",
+          "parties.",
+          "been",
+          "both"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The invoices had been checked before the audit began.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "began.",
+          "the",
+          "before",
+          "had",
+          "been",
+          "audit",
+          "checked",
+          "invoices"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team can now proceed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "team",
+          "The",
+          "proceed.",
+          "can",
+          "now"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Пассив: The board has approved the plan.",
+        "a": "The plan has been approved by the board.",
+        "why": "Has been + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Пассив: The team had completed the checks.",
+        "a": "The checks had been completed by the team.",
+        "why": "Had been + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Актив: The file has been saved by Alex.",
+        "a": "Alex has saved the file.",
+        "why": "Present Perfect.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Пассив без исполнителя: Someone has deleted the draft.",
+        "a": "The draft has been deleted.",
+        "why": "Has been deleted.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The report has [being approved] already. — замените только форму в скобках.",
+        "a": "been approved",
+        "why": "Has been + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "The documents [has been sent] to the client. — замените только форму в скобках.",
+        "a": "have been sent",
+        "why": "Documents + have.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "By the time we arrived, the room had [being prepared]. — замените только форму в скобках.",
+        "a": "been prepared",
+        "why": "Past Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "What has been approved?",
+        "a": "the budget",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "Who signed the contract?",
+        "a": "both parties",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "When had the invoices been checked?",
+        "a": "before the audit began",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What has been received?",
+        "a": "the payment",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Who received the receipt?",
+        "a": "the customer",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Have the goods been shipped?",
+        "a": "no",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The application ___. (has been accepted/have been accepted)",
+        "a": "has been accepted",
+        "why": "Application + has.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "Before the audit, the records had been ___. (update/updated)",
+        "a": "updated",
+        "why": "V3 updated.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "The keys have ___. (been found/being found)",
+        "a": "been found",
+        "why": "Have been + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The payment has been received.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The report has",
+        "been approved already.",
+        "Has been + V3."
+      ],
+      [
+        "The documents have been",
+        "sent to the client.",
+        "Documents + have."
+      ],
+      [
+        "By the time we arrived,",
+        "the room had been prepared.",
+        "Past Perfect Passive."
+      ]
+    ],
+    "contrast": [
+      [
+        "The report has been approved already.",
+        "The report has being approved already.",
+        "Has been + V3."
+      ],
+      [
+        "The documents have been sent to the client.",
+        "The documents has been sent to the client.",
+        "Documents + have."
+      ],
+      [
+        "By the time we arrived, the room had been prepared.",
+        "By the time we arrived, the room had being prepared.",
+        "Past Perfect Passive."
+      ]
+    ],
+    "rule": "Present Perfect Passive: have/has been + V3; Past Perfect Passive: had been + V3. Перфектный пассив выражает результат относительно выбранной точки отсчёта. Been является V3 от be; после него ставится V3 смыслового глагола.",
+    "reading": [
+      "Approval status",
+      "The budget has been approved. The contract has been signed by both parties. The invoices had been checked before the audit began. The team can now proceed."
+    ],
+    "listening": "The payment has been received. The receipt has been emailed to the customer. The goods have not been shipped yet.",
+    "S": [
+      "Сообщите, какие результаты уже получены, а какие ещё нет.",
+      "The request has been registered. The documents have been checked. The reply has not been sent yet."
+    ],
+    "W": [
+      "Напишите статус проекта, используя три перфектных пассива.",
+      "The proposal has been approved. The funds have been allocated. The contract has not been signed yet."
+    ]
+  },
+  {
+    "en": "Future and modal passive",
+    "ru": "Будущий и модальный пассив",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "The report will ___ tomorrow. (be sent/is sent)",
+        "a": "be sent",
+        "why": "Will + be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "All forms must ___ before submission. (are signed/be signed)",
+        "a": "be signed",
+        "why": "Must + be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "The date can be ___. (changed/change)",
+        "a": "changed",
+        "why": "V3 changed.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "The device should ___ first. (been tested/be tested)",
+        "a": "be tested",
+        "why": "Should + be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "By Friday, the files will have ___. (been archived/being archived)",
+        "a": "been archived",
+        "why": "Future Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "All applications must be signed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "All",
+          "be",
+          "signed.",
+          "must",
+          "applications"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The documents will be scanned tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "documents",
+          "scanned",
+          "tomorrow.",
+          "will",
+          "be"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The fee can be paid online.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "can",
+          "The",
+          "online.",
+          "fee",
+          "paid",
+          "be"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The records should be kept for one year.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "year.",
+          "kept",
+          "records",
+          "should",
+          "for",
+          "The",
+          "be",
+          "one"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Пассив: The team will send the invitations.",
+        "a": "The invitations will be sent by the team.",
+        "why": "Will be sent.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Пассив: Staff must check the IDs.",
+        "a": "The IDs must be checked by staff.",
+        "why": "Must be checked.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Пассив без исполнителя: You can download the form.",
+        "a": "The form can be downloaded.",
+        "why": "Can be downloaded.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Пассив: They will have completed the audit by Friday.",
+        "a": "The audit will have been completed by them by Friday.",
+        "why": "Will have been completed.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "The report will [is sent] tomorrow. — замените только форму в скобках.",
+        "a": "be sent",
+        "why": "Will + be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "All forms must [are signed] before submission. — замените только форму в скобках.",
+        "a": "be signed",
+        "why": "Must + be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "The date can be [change]. — замените только форму в скобках.",
+        "a": "changed",
+        "why": "V3 changed.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What must be signed?",
+        "a": "all applications",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "When will the documents be scanned?",
+        "a": "tomorrow",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "How can the fee be paid?",
+        "a": "online",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "Who must review the contract?",
+        "a": "a lawyer",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "When will the reply be sent?",
+        "a": "on Thursday",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What can be postponed?",
+        "a": "the meeting",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "The fee may ___. (be waived/is waived)",
+        "a": "be waived",
+        "why": "May + be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "The results will be ___ next week. (publish/published)",
+        "a": "published",
+        "why": "Be + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "The instructions must be ___. (followed/follow)",
+        "a": "followed",
+        "why": "V3 followed.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The contract must be reviewed by a lawyer.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The report will",
+        "be sent tomorrow.",
+        "Will + be + V3."
+      ],
+      [
+        "All forms must",
+        "be signed before submission.",
+        "Must + be + V3."
+      ],
+      [
+        "The date",
+        "can be changed.",
+        "V3 changed."
+      ]
+    ],
+    "contrast": [
+      [
+        "The report will be sent tomorrow.",
+        "The report will is sent tomorrow.",
+        "Will + be + V3."
+      ],
+      [
+        "All forms must be signed before submission.",
+        "All forms must are signed before submission.",
+        "Must + be + V3."
+      ],
+      [
+        "The date can be changed.",
+        "The date can be change.",
+        "V3 changed."
+      ]
+    ],
+    "rule": "После will и модальных глаголов в простом пассиве употребляется be + V3: will be sent, must be checked, can be changed. Будущий перфектный пассив: will have been + V3. Модальный глагол передаёт обязанность, возможность, рекомендацию или вероятность.",
+    "reading": [
+      "New procedures",
+      "All applications must be signed. The documents will be scanned tomorrow. The fee can be paid online. The records should be kept for one year."
+    ],
+    "listening": "The contract must be reviewed by a lawyer. The reply will be sent on Thursday. The meeting can be postponed.",
+    "S": [
+      "Объясните обязательные и возможные действия перед совещанием.",
+      "The room must be booked. The agenda should be prepared. The time can be changed."
+    ],
+    "W": [
+      "Составьте инструкцию из четырёх пунктов с модальным пассивом.",
+      "The form must be completed. The ID must be checked. The fee can be paid online. A copy should be retained."
+    ]
+  },
+  {
+    "en": "Questions and negatives",
+    "ru": "Вопросы и отрицания в пассиве",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "___ the report sent yesterday? (Was/Did)",
+        "a": "Was",
+        "why": "Вопрос с was.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "___ the file been saved? (Does/Has)",
+        "a": "Has",
+        "why": "Present Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "The forms are ___ checked on Sundays. (not/no)",
+        "a": "not",
+        "why": "Not после are.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "___ the results be published tomorrow? (Do/Will)",
+        "a": "Will",
+        "why": "Will перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "Why was the meeting ___? (cancelled/cancel)",
+        "a": "cancelled",
+        "why": "V3 cancelled.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The request has not been approved.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "approved.",
+          "has",
+          "not",
+          "been",
+          "request"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The form was received on Tuesday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "form",
+          "received",
+          "was",
+          "The",
+          "Tuesday."
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The payment has been confirmed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "has",
+          "payment",
+          "been",
+          "confirmed.",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The decision will be announced tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "announced",
+          "will",
+          "be",
+          "tomorrow.",
+          "decision"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The file was saved.",
+        "a": "Was the file saved?",
+        "why": "Was перед subject.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: The form has been signed.",
+        "a": "The form has not been signed.",
+        "why": "Not после has.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The report will be sent.",
+        "a": "Will the report be sent?",
+        "why": "Will перед subject.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Задайте вопрос к by Mia: The forms were checked by Mia.",
+        "a": "Who were the forms checked by?",
+        "why": "Who + were; by в конце.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "[Did] the report sent yesterday? — замените только форму в скобках.",
+        "a": "Was",
+        "why": "Вопрос с was.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "[Does] the file been saved? — замените только форму в скобках.",
+        "a": "Has",
+        "why": "Present Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "The forms are [no] checked on Sundays. — замените только форму в скобках.",
+        "a": "not",
+        "why": "Not после are.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "Has the request been approved?",
+        "a": "no",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "When was the form received?",
+        "a": "on Tuesday",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Has the payment been confirmed?",
+        "a": "yes",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "Has the meeting been cancelled?",
+        "a": "no",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "When was the room booked?",
+        "a": "yesterday",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "When will the agenda be emailed?",
+        "a": "tonight",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "___ the documents signed? (Are/Do)",
+        "a": "Are",
+        "why": "Be перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "The request has ___ been approved. (no/not)",
+        "a": "not",
+        "why": "Not после has.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "___ the date be changed? (Can/Does)",
+        "a": "Can",
+        "why": "Can + subject + be.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The meeting has not been cancelled.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Was the",
+        "report sent yesterday?",
+        "Вопрос с was."
+      ],
+      [
+        "Has the",
+        "file been saved?",
+        "Present Perfect Passive."
+      ],
+      [
+        "The forms are",
+        "not checked on Sundays.",
+        "Not после are."
+      ]
+    ],
+    "contrast": [
+      [
+        "Was the report sent yesterday?",
+        "Did the report sent yesterday?",
+        "Вопрос с was."
+      ],
+      [
+        "Has the file been saved?",
+        "Does the file been saved?",
+        "Present Perfect Passive."
+      ],
+      [
+        "The forms are not checked on Sundays.",
+        "The forms are no checked on Sundays.",
+        "Not после are."
+      ]
+    ],
+    "rule": "Вопрос формируется переносом первого вспомогательного глагола перед подлежащим: Is it checked? Has it been checked? Will it be checked? Отрицание not ставится после первого вспомогательного глагола. Do/does/did в пассивных конструкциях с be не используются.",
+    "reading": [
+      "Checking a request",
+      "The request has not been approved. The form was received on Tuesday. The payment has been confirmed. The decision will be announced tomorrow."
+    ],
+    "listening": "The meeting has not been cancelled. The room was booked yesterday. The agenda will be emailed tonight.",
+    "S": [
+      "Уточните статус трёх документов вопросами в пассиве.",
+      "Has the file been saved? Was the form signed? When will the letter be sent?"
+    ],
+    "W": [
+      "Составьте переписку о неподтверждённой заявке.",
+      "Has my application been received? It has been received but has not been approved. When will it be reviewed?"
+    ]
+  },
+  {
+    "en": "Agent and instrument",
+    "ru": "Исполнитель, средство и фокус",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "The picture was painted ___ a local artist. (by/with)",
+        "a": "by",
+        "why": "By вводит автора.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The paper was cut ___ scissors. (tool) (by/with)",
+        "a": "with",
+        "why": "With вводит инструмент.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "The book was written ___ a historian. (by/with)",
+        "a": "by",
+        "why": "By обозначает автора.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "The door was opened ___ a key. (tool) (by/with)",
+        "a": "with",
+        "why": "Ключ — инструмент.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "The issue was resolved ___ the technical team. (agent) (by/with)",
+        "a": "by",
+        "why": "Команда — исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The painting was restored by a specialist.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "by",
+          "restored",
+          "painting",
+          "a",
+          "The",
+          "was",
+          "specialist."
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The frame was cleaned with a soft brush.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "was",
+          "frame",
+          "The",
+          "cleaned",
+          "brush.",
+          "soft",
+          "a",
+          "with"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The work was completed in May.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "May.",
+          "work",
+          "completed",
+          "was",
+          "in",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The painting is now on display.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "now",
+          "painting",
+          "display.",
+          "on",
+          "is",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Пассив: A specialist repaired the device.",
+        "a": "The device was repaired by a specialist.",
+        "why": "By + agent.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Пассив без исполнителя: Someone stole the bike.",
+        "a": "The bike was stolen.",
+        "why": "Исполнитель неизвестен.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Актив: The plan was approved by the board.",
+        "a": "The board approved the plan.",
+        "why": "Ответственность явна.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Пассив без исполнителя: Someone opened the box with a knife.",
+        "a": "The box was opened with a knife.",
+        "why": "With сохраняет инструмент.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "The picture was painted [with] a local artist. — замените только форму в скобках.",
+        "a": "by",
+        "why": "By вводит автора.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "The paper was cut [by] scissors. (tool) — замените только форму в скобках.",
+        "a": "with",
+        "why": "With вводит инструмент.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "The book was written [with] a historian. — замените только форму в скобках.",
+        "a": "by",
+        "why": "By обозначает автора.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "Who restored the painting?",
+        "a": "a specialist",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "What tool was used?",
+        "a": "a soft brush",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "When was the work completed?",
+        "a": "in May",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "Who wrote the report?",
+        "a": "Eva",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "What tool was used?",
+        "a": "a spreadsheet program",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "Who approved the final version?",
+        "a": "the director",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "The form was signed ___ the applicant. (by/with)",
+        "a": "by",
+        "why": "Applicant — исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "The box was sealed ___ tape. (material) (by/with)",
+        "a": "with",
+        "why": "With обозначает материал или средство.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "The decision was made ___ the committee. (agent) (by/with)",
+        "a": "by",
+        "why": "By + исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The report was written by Eva.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The picture was painted",
+        "by a local artist.",
+        "By вводит автора."
+      ],
+      [
+        "The paper was",
+        "cut with scissors.",
+        "With вводит инструмент."
+      ],
+      [
+        "The book was",
+        "written by a historian.",
+        "By обозначает автора."
+      ]
+    ],
+    "contrast": [
+      [
+        "The picture was painted by a local artist.",
+        "The picture was painted with a local artist.",
+        "By вводит автора."
+      ],
+      [
+        "The paper was cut with scissors. (tool)",
+        "The paper was cut by scissors. (tool)",
+        "With вводит инструмент."
+      ],
+      [
+        "The book was written by a historian.",
+        "The book was written with a historian.",
+        "By обозначает автора."
+      ]
+    ],
+    "rule": "By вводит исполнителя действия, with часто вводит инструмент. В пассиве исполнителя можно опустить, если он неизвестен, очевиден или неважен. Сохраняйте активный залог, когда важно прямо указать ответственность. Пассив не является автоматически более официальным или более точным.",
+    "reading": [
+      "A restoration project",
+      "The painting was restored by a specialist. The frame was cleaned with a soft brush. The work was completed in May. The painting is now on display."
+    ],
+    "listening": "The report was written by Eva. The charts were made with a spreadsheet program. The final version was approved by the director.",
+    "S": [
+      "Опишите процесс и явно назовите ответственного за один шаг.",
+      "The data was collected by our team. The figures were checked. The report was approved by the director."
+    ],
+    "W": [
+      "Перепишите краткий отчёт так, чтобы ответственность была ясна.",
+      "The team collected the data. The analyst checked the figures. The report was approved by the director."
+    ]
+  },
+  {
+    "en": "Two objects and prepositional passive",
+    "ru": "Два дополнения и предложный пассив",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "I was ___ a new badge. (given/gave)",
+        "a": "given",
+        "why": "Was + V3 given.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "A copy was sent ___ the client. (at/to)",
+        "a": "to",
+        "why": "Send something to someone.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "The complaint was dealt ___. (with/to)",
+        "a": "with",
+        "why": "Deal with сохраняет with.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "The children were ___ a meal. (offer/offered)",
+        "a": "offered",
+        "why": "Were + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "The guests were looked ___ by a host. (taken care of) (after/for)",
+        "a": "after",
+        "why": "Look after = заботиться.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "New employees were given badges.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "badges.",
+          "New",
+          "employees",
+          "given"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They were shown the meeting rooms.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "meeting",
+          "were",
+          "rooms.",
+          "shown",
+          "They",
+          "the"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A guide was sent to every employee.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "employee.",
+          "sent",
+          "to",
+          "guide",
+          "A",
+          "every",
+          "was"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Questions were dealt with after lunch.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "Questions",
+          "after",
+          "lunch.",
+          "with",
+          "dealt"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Пассив с получателем: They gave Nora a badge.",
+        "a": "Nora was given a badge.",
+        "why": "Nora становится подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Пассив с предметом: They sent Alex a letter.",
+        "a": "A letter was sent to Alex.",
+        "why": "Letter становится подлежащим; to Alex.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Пассив: The team dealt with the complaint.",
+        "a": "The complaint was dealt with by the team.",
+        "why": "With сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Пассив с получателем: The guide showed us the room.",
+        "a": "We were shown the room by the guide.",
+        "why": "We + were shown.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "I was [gave] a new badge. — замените только форму в скобках.",
+        "a": "given",
+        "why": "Was + V3 given.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "A copy was sent [at] the client. — замените только форму в скобках.",
+        "a": "to",
+        "why": "Send something to someone.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "The complaint was dealt [to]. — замените только форму в скобках.",
+        "a": "with",
+        "why": "Deal with сохраняет with.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What were the employees given?",
+        "a": "badges",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "What were they shown?",
+        "a": "the meeting rooms",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "Who received a guide?",
+        "a": "every employee",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "What was the visitor offered?",
+        "a": "a seat",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "Who received a map?",
+        "a": "the visitor",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What was looked for?",
+        "a": "the missing bag",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "The staff were ___ the new system. (shown/showed)",
+        "a": "shown",
+        "why": "Shown — V3.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "An explanation was given ___ the applicant. (recipient) (for/to)",
+        "a": "to",
+        "why": "To вводит получателя.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "The issue has been ___. (looked into/looked at into)",
+        "a": "looked into",
+        "why": "Look into = расследовать.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The visitor was offered a seat.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I was given",
+        "a new badge.",
+        "Was + V3 given."
+      ],
+      [
+        "A copy was",
+        "sent to the client.",
+        "Send something to someone."
+      ],
+      [
+        "The complaint",
+        "was dealt with.",
+        "Deal with сохраняет with."
+      ]
+    ],
+    "contrast": [
+      [
+        "I was given a new badge.",
+        "I was gave a new badge.",
+        "Was + V3 given."
+      ],
+      [
+        "A copy was sent to the client.",
+        "A copy was sent at the client.",
+        "Send something to someone."
+      ],
+      [
+        "The complaint was dealt with.",
+        "The complaint was dealt to.",
+        "Deal with сохраняет with."
+      ]
+    ],
+    "rule": "С глаголами give, send, offer получатель может стать подлежащим пассива: She was given a form. Возможен и пассив прямого дополнения: A form was given to her. Некоторые предложные глаголы сохраняют предлог: The issue was dealt with. Не переносите эту модель на любые глаголы.",
+    "reading": [
+      "Staff orientation",
+      "New employees were given badges. They were shown the meeting rooms. A guide was sent to every employee. Questions were dealt with after lunch."
+    ],
+    "listening": "The visitor was offered a seat. A map was given to the visitor. The missing bag was looked for.",
+    "S": [
+      "Расскажите, что вам предоставили при регистрации.",
+      "I was given a badge. I was shown the office. I was offered a seat."
+    ],
+    "W": [
+      "Опишите процедуру адаптации нового сотрудника.",
+      "The employee is given a guide. A laptop is assigned to the employee. Questions are dealt with by a mentor."
+    ]
+  },
+  {
+    "en": "Get passive and causative",
+    "ru": "Get-пассив и каузатив",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The window got ___ during the storm. (broken/break)",
+        "a": "broken",
+        "why": "Get + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "I had my laptop ___ by a technician. (repair/repaired)",
+        "a": "repaired",
+        "why": "Have + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "She got her hair ___ at the salon. (cut/cutting)",
+        "a": "cut",
+        "why": "Get + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "We will have the printer ___ tomorrow. (service/serviced)",
+        "a": "serviced",
+        "why": "Каузатив: V3.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "He got ___ during the game. (injured/injure)",
+        "a": "injured",
+        "why": "Get + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Mia had her laptop repaired.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Mia",
+          "had",
+          "laptop",
+          "repaired.",
+          "her"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Leo got his screen replaced.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "replaced.",
+          "got",
+          "screen",
+          "his",
+          "Leo"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The old printer got damaged during transport.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "damaged",
+          "printer",
+          "transport.",
+          "old",
+          "The",
+          "got",
+          "during"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The office ordered a new printer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "office",
+          "ordered",
+          "new",
+          "a",
+          "The",
+          "printer."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Каузатив с had: A technician repaired my laptop for me.",
+        "a": "I had my laptop repaired by a technician.",
+        "why": "Have + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Каузатив с get: A salon will cut my hair.",
+        "a": "I will get my hair cut.",
+        "why": "Get + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Замените was на got: The window was broken during the storm.",
+        "a": "The window got broken during the storm.",
+        "why": "Get-пассив в разговорной речи.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Каузатив с have: A company will clean our carpets.",
+        "a": "We will have our carpets cleaned.",
+        "why": "Have + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "The window got [break] during the storm. — замените только форму в скобках.",
+        "a": "broken",
+        "why": "Get + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "I had my laptop [repair] by a technician. — замените только форму в скобках.",
+        "a": "repaired",
+        "why": "Have + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "She got her hair [cutting] at the salon. — замените только форму в скобках.",
+        "a": "cut",
+        "why": "Get + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What did Mia have repaired?",
+        "a": "her laptop",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What did Leo get replaced?",
+        "a": "his screen",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What got damaged?",
+        "a": "the old printer",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "When was the bike serviced?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "What got damaged?",
+        "a": "my phone",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "When will the screen be replaced?",
+        "a": "tomorrow",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "I had the documents ___ by a professional. (translated/translate)",
+        "a": "translated",
+        "why": "Организованный перевод.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "The keys got ___ on the trip. (lose/lost)",
+        "a": "lost",
+        "why": "Get + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "They are having the roof ___ by workers. (repaired/repairing)",
+        "a": "repaired",
+        "why": "Have + object + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I had my bike serviced on Monday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The window got",
+        "broken during the storm.",
+        "Get + V3."
+      ],
+      [
+        "I had my laptop",
+        "repaired by a technician.",
+        "Have + object + V3."
+      ],
+      [
+        "She got her hair",
+        "cut at the salon.",
+        "Get + object + V3."
+      ]
+    ],
+    "contrast": [
+      [
+        "The window got broken during the storm.",
+        "The window got break during the storm.",
+        "Get + V3."
+      ],
+      [
+        "I had my laptop repaired by a technician.",
+        "I had my laptop repair by a technician.",
+        "Have + object + V3."
+      ],
+      [
+        "She got her hair cut at the salon.",
+        "She got her hair cutting at the salon.",
+        "Get + object + V3."
+      ]
+    ],
+    "rule": "Get + V3 иногда обозначает событие, особенно в разговорной речи: The window got broken. Have/get + object + V3 — каузатив: I had my laptop repaired (организовал ремонт). Это не равно I repaired my laptop (ремонтировал сам). Have something done может также описывать нежелательное событие в подходящем контексте.",
+    "reading": [
+      "Office repairs",
+      "Mia had her laptop repaired. Leo got his screen replaced. The old printer got damaged during transport. The office ordered a new printer."
+    ],
+    "listening": "I had my bike serviced on Monday. My phone got damaged yesterday. I will get the screen replaced tomorrow.",
+    "S": [
+      "Объясните, какие услуги вы заказали, а что сделали сами.",
+      "I had my bike repaired. I cleaned it myself. I will get the brakes checked."
+    ],
+    "W": [
+      "Напишите сообщение о трёх заказанных услугах.",
+      "We had the printer serviced. We got the screen replaced. We will have the carpets cleaned."
+    ]
+  },
+  {
+    "en": "Passive in professional writing",
+    "ru": "Пассив в документах и отчётах",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The results were ___ by an independent team. (verified/verify)",
+        "a": "verified",
+        "why": "Were + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "It is ___ that the service is available. (report/reported)",
+        "a": "reported",
+        "why": "It is reported that.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The proposal has been ___ for approval. (submitted/submit)",
+        "a": "submitted",
+        "why": "Has been + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The procedure must be ___. (document/documented)",
+        "a": "documented",
+        "why": "Must be + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The sample was ___ at random. (selected/select)",
+        "a": "selected",
+        "why": "Was + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The sample was selected in March.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "sample",
+          "was",
+          "in",
+          "March.",
+          "selected"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The results were verified by an independent reviewer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "reviewer.",
+          "by",
+          "independent",
+          "verified",
+          "results",
+          "The",
+          "an"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The recommendations have been submitted to the board.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "board.",
+          "been",
+          "have",
+          "recommendations",
+          "submitted",
+          "the",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The implementation plan will be published after approval.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "implementation",
+          "will",
+          "after",
+          "be",
+          "published",
+          "The",
+          "plan",
+          "approval."
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Пассив без исполнителя: Researchers collected the data in May.",
+        "a": "The data were collected in May.",
+        "why": "Сохраняем дату и академический plural data.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Актив с ответственным: The report was approved by the director.",
+        "a": "The director approved the report.",
+        "why": "Прямо называем ответственного.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Безличный пассив: People report that the service is available.",
+        "a": "It is reported that the service is available.",
+        "why": "It is reported that.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Пассив: The team will publish the results next week.",
+        "a": "The results will be published by the team next week.",
+        "why": "Will be + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The results were [verify] by an independent team. — замените только форму в скобках.",
+        "a": "verified",
+        "why": "Were + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "It is [report] that the service is available. — замените только форму в скобках.",
+        "a": "reported",
+        "why": "It is reported that.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The proposal has been [submit] for approval. — замените только форму в скобках.",
+        "a": "submitted",
+        "why": "Has been + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "When was the sample selected?",
+        "a": "in March",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "Who verified the results?",
+        "a": "an independent reviewer",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "Who received the recommendations?",
+        "a": "the board",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "When was the inspection completed?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "How many issues were identified?",
+        "a": "three",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "Who must resolve the issues?",
+        "a": "the maintenance team",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The findings will be ___ tomorrow. (presented/present)",
+        "a": "presented",
+        "why": "Will be + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "It was ___ that the system failed. (reporting/reported)",
+        "a": "reported",
+        "why": "It was reported that.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The application is being ___. (processed/process)",
+        "a": "processed",
+        "why": "Is being + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The inspection was completed on Monday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The results were verified",
+        "by an independent team.",
+        "Were + V3."
+      ],
+      [
+        "It is reported that",
+        "the service is available.",
+        "It is reported that."
+      ],
+      [
+        "The proposal has",
+        "been submitted for approval.",
+        "Has been + V3."
+      ]
+    ],
+    "contrast": [
+      [
+        "The results were verified by an independent team.",
+        "The results were verify by an independent team.",
+        "Were + V3."
+      ],
+      [
+        "It is reported that the service is available.",
+        "It is report that the service is available.",
+        "It is reported that."
+      ],
+      [
+        "The proposal has been submitted for approval.",
+        "The proposal has been submit for approval.",
+        "Has been + V3."
+      ]
+    ],
+    "rule": "В отчётах пассив помогает сосредоточиться на процедуре или результате: The data were collected in May. Актив предпочтителен, если важно указать, кто отвечает за действие. Безличные модели It is believed that и It was reported that передают источник оценки, но не заменяют проверяемое доказательство. Data может согласовываться как с множественным, так и с единственным числом в разных стилях.",
+    "reading": [
+      "Audit summary",
+      "The sample was selected in March. The results were verified by an independent reviewer. The recommendations have been submitted to the board. The implementation plan will be published after approval."
+    ],
+    "listening": "The inspection was completed on Monday. Three issues were identified. The maintenance team must resolve the issues.",
+    "S": [
+      "Доложите о проверке: что выполнено, кем и что предстоит.",
+      "The records have been reviewed. Two errors were identified by the analyst. The corrections will be checked tomorrow."
+    ],
+    "W": [
+      "Составьте отчёт: процедура, результат, ответственный и следующий шаг.",
+      "The records were checked yesterday. Two errors were found. The analyst will correct them. The revised report will be submitted on Friday."
+    ]
+  }
+]

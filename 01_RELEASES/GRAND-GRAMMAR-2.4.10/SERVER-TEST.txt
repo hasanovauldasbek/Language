@@ -1,0 +1,1 @@
+PASS loopback Python HTTP launcher: HTML HTTP 200; workbook PDF HTTP 200, valid signature. Browser navigation not tested (sandbox policy).

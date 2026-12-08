@@ -1,0 +1,1 @@
+Run python tools/restore_original_folders.py after RESTORE-ENGLISH-24.py. All loose files and standalone release entries are checked by SHA-256. Duplicate content is referenced, not copied. No existing differing file is overwritten. Historical MASTER snapshots are restored by tools/restore_split_snapshot.py.

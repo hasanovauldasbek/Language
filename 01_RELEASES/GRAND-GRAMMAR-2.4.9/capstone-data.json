@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Professional case — executive briefing",
+    "min": 100,
+    "minutes": 25,
+    "context": "Учебные данные: в понедельник поступило 18 заявок. К четвергу проверены 14; 4 остаются открытыми. Две из открытых заявок требуют подписи. Нора должна получить подписи к пятнице. Бен проверит оставшиеся две заявки к полудню пятницы. Причина задержки не установлена. Руководитель просит краткую записку о статусе, риске и следующих шагах.",
+    "prompt": "Write a 100–150-word briefing for the director. Distinguish facts, unresolved issues, responsibilities and deadlines. Do not invent causes.",
+    "checks": [
+      "Сохранены все существенные числа и факты",
+      "Исполнители и сроки указаны явно",
+      "Past Simple, Present Perfect и модальные формы употреблены по смыслу",
+      "Неустановленная причина не выдана за факт"
+    ],
+    "model": "As of Thursday, the team has checked 14 of the 18 applications received on Monday. Four applications remain open, two of which require signatures. The reason for the delay has not yet been established, so it would be premature to attribute the outstanding work to any particular cause.\n\nNora must obtain the two missing signatures by Friday. Ben is responsible for reviewing the other two applications and must complete his checks by noon on Friday. These actions should be recorded in the task register once they have been completed. If either action cannot be completed on time, the responsible person should notify the director. A further update will be needed after Friday's checks."
+  },
+  {
+    "title": "IELTS Academic Writing — Task 1",
+    "min": 150,
+    "minutes": 20,
+    "context": "Учебная диаграмма: число обработанных заявок (тыс.) в трёх отделах. A: 2010 — 40, 2015 — 60, 2020 — 80; B: 2010 — 60, 2015 — 55, 2020 — 50; C: 2010 — 20, 2015 — 35, 2020 — 35.",
+    "prompt": "The chart shows the number of applications processed by three departments in 2010, 2015 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+    "checks": [
+      "Есть общий обзор главных тенденций",
+      "Единицы, годы и числа соответствуют диаграмме",
+      "Сравнения и времена точны",
+      "Не добавлены причины, которых нет в данных"
+    ],
+    "model": "The chart compares the number of applications processed by three departments in 2010, 2015 and 2020, with the figures expressed in thousands.\n\nOverall, department A showed the largest increase and became the busiest of the three by the end of the period. In contrast, the figure for department B declined steadily, while department C experienced an initial rise followed by a period of stability.\n\nIn 2010, department B processed 60,000 applications, compared with 40,000 in department A and 20,000 in department C. Five years later, the total for A had risen to 60,000, whereas the figure for B had fallen slightly to 55,000. Department C also recorded an increase, reaching 35,000 applications in 2015.\n\nBy 2020, department A was processing 80,000 applications, twice its original figure and 30,000 more than department B. The latter recorded 50,000, a decline of 10,000 over the ten-year period. Meanwhile, department C remained at 35,000, unchanged from its 2015 level and still the smallest of the three departments."
+  },
+  {
+    "title": "IELTS Academic Writing — Task 2",
+    "min": 250,
+    "minutes": 40,
+    "context": "Учебная тема. Допускаются примеры из опыта или явно гипотетические ситуации. Не придумывайте статистику и ссылки на исследования.",
+    "prompt": "Some people think that public services should be delivered entirely online, while others believe that face-to-face services should remain available. Discuss both views and give your own opinion. Write at least 250 words.",
+    "checks": [
+      "Рассмотрены обе позиции и дана собственная",
+      "Аргументы развиты, примеры уместны",
+      "Связки, местоимения и пунктуация поддерживают ясность",
+      "Проверены согласование, артикли, времена и формы глаголов"
+    ],
+    "model": "The increasing availability of digital services has changed the way people interact with public institutions. While some argue that all services should be moved online, others believe that in-person assistance should be preserved. In my view, a mixed approach is more appropriate because it combines the convenience of digital access with support for those who cannot use it effectively.\n\nThere are clear advantages to providing services through online platforms. Residents can often submit applications without travelling to an office, which may reduce the time they spend on administrative tasks. Digital records can also make it easier for staff to track requests and identify missing information. For example, a resident who needs to renew a permit could upload the necessary documents from home rather than visit several offices. If the process is well designed, such arrangements may be convenient for both residents and employees.\n\nHowever, an entirely digital system could create difficulties for some groups. Not everyone has reliable internet access, and some people may struggle to understand a complicated online form. Face-to-face support allows staff to clarify requirements and respond to unusual circumstances. Although providing this option requires resources, removing it could make essential services less accessible. It is therefore important to consider not only efficiency but also whether people can obtain the assistance they need.\n\nA practical solution would be to make routine tasks available online while retaining in-person support for complex cases and residents who need additional help. This would allow institutions to benefit from technology without assuming that every user has the same abilities or resources.\n\nIn conclusion, digital services should be expanded where they improve access, but they should not replace all traditional channels. A flexible system is likely to serve a wider range of residents."
+  }
+]

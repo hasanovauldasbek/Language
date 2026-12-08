@@ -1,0 +1,370 @@
+# Active and passive|Действительный и страдательный залог
+R|В действительном залоге подлежащее выполняет действие. В пассиве подлежащее обозначает то, на что направлено действие: The team checks the files → The files are checked. Формула be в нужной форме + V3. Исполнитель с by необязателен. Не все глаголы допускают пассив: например, arrive не имеет прямого дополнения.
+C|The files are checked daily.|The files check daily.|Files — объект проверки; are + V3.
+C|The door is locked by the guard every evening.|The door lock by the guard every evening.|By the guard указывает исполнителя.
+C|The documents are signed by the director.|The documents are sign by the director.|После are нужна V3.
+V|The files|are checked daily.|Files — объект проверки; are + V3.
+V|The door is locked|by the guard every evening.|By the guard указывает исполнителя.
+V|The documents are|signed by the director.|После are нужна V3.
+F|The files ___ daily. (are checked/check)|are checked|Files — объект проверки; are + V3.
+F|The door ___ by the guard every evening. (lock/is locked)|is locked|By the guard указывает исполнителя.
+F|The documents are ___ by the director. (signed/sign)|signed|После are нужна V3.
+F|These reports ___ reviewed weekly. (is/are)|are|Reports во множественном числе.
+F|The letter ___ in English. (is written/is wrote)|is written|Written — V3.
+B|The assistant prepares the forms.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The forms are checked by a supervisor.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The signed forms are stored in a cabinet.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The process is repeated every week.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Преобразуйте в пассив: The team checks the list.|The list is checked by the team.|Сохраняем Present Simple и исполнителя.
+T|Преобразуйте в актив: The forms are signed by Nora.|Nora signs the forms.|Исполнитель становится подлежащим.
+T|Пассив без исполнителя: People use this room daily.|This room is used daily.|Исполнитель несущественен.
+T|Пассив: The guard locks the doors.|The doors are locked by the guard.|Doors + are + locked.
+E|The files [check] daily. — замените только форму в скобках.|are checked|Files — объект проверки; are + V3.
+E|The door [lock] by the guard every evening. — замените только форму в скобках.|is locked|By the guard указывает исполнителя.
+E|The documents are [sign] by the director. — замените только форму в скобках.|signed|После are нужна V3.
+READ|Office workflow|The assistant prepares the forms. The forms are checked by a supervisor. The signed forms are stored in a cabinet. The process is repeated every week.
+RQ|Who prepares the forms?|the assistant|Ответ по первому предложению текста.
+RQ|Who checks the forms?|a supervisor|Ответ по предложению 2 текста.
+RQ|Where are the forms stored?|in a cabinet|Ответ по предложению 3 текста.
+L|The report is reviewed by two managers. The final copy is sent to the client. A backup is kept on the server.
+LQ|Who reviews the report?|two managers|Ответ по предложению 1 аудио.
+LQ|Who receives the final copy?|the client|Ответ по предложению 2 аудио.
+LQ|Where is the backup kept?|on the server|Ответ по предложению 3 аудио.
+S|Расскажите о трёх действиях в офисе, используя пассив.|The mail is sorted. The forms are checked. The records are stored.
+W|Опишите процедуру регистрации из четырёх шагов.|A form is completed. The details are checked. A number is assigned. The record is saved.
+X|The results ___ by the institute. (are published/publish)|are published|Пассив: are published.
+X|The machine ___ every month. (is test/is tested)|is tested|Be + V3.
+X|The rooms ___ every morning. (are cleaned/is cleaned)|are cleaned|Согласование с rooms.
+# Present and past passive|Пассив в настоящем и прошлом
+R|Present Simple Passive: am/is/are + V3, Past Simple Passive: was/were + V3. Время выражает be, а смысловой глагол остаётся в форме причастия. При преобразовании сохраняйте временные обстоятельства и число нового подлежащего.
+C|The bridge was built in 1998.|The bridge is built in 1998.|Завершённое прошлое: was built.
+C|The invoices are checked every Monday as a routine.|The invoices were checked every Monday as a routine.|Регулярное действие: are checked.
+C|Two laptops were delivered yesterday.|Two laptops was delivered yesterday.|Two laptops + were.
+V|The bridge was|built in 1998.|Завершённое прошлое: was built.
+V|The invoices are checked|every Monday as a routine.|Регулярное действие: are checked.
+V|Two laptops|were delivered yesterday.|Two laptops + were.
+F|The bridge ___ in 1998. (was built/is built)|was built|Завершённое прошлое: was built.
+F|The invoices ___ every Monday as a routine. (were checked/are checked)|are checked|Регулярное действие: are checked.
+F|Two laptops ___ yesterday. (were delivered/was delivered)|were delivered|Two laptops + were.
+F|The package was ___ last night. (send/sent)|sent|V3 sent.
+F|The room ___ every day under the current policy. (is cleaned/was cleaned)|is cleaned|Текущая регулярная процедура.
+B|A printer was delivered on Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Two chairs were delivered on Tuesday.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The equipment is inspected every Friday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The delivery records are kept online.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив: The technician repaired the printer yesterday.|The printer was repaired by the technician yesterday.|Was + repaired.
+T|Пассив: The team reviews the applications weekly.|The applications are reviewed by the team weekly.|Are + reviewed.
+T|Актив: The order was approved by Sam.|Sam approved the order.|Past Simple.
+T|Пассив без исполнителя: Someone broke the window last night.|The window was broken last night.|Broken — V3.
+E|The bridge [is built] in 1998. — замените только форму в скобках.|was built|Завершённое прошлое: was built.
+E|The invoices [were checked] every Monday as a routine. — замените только форму в скобках.|are checked|Регулярное действие: are checked.
+E|Two laptops [was delivered] yesterday. — замените только форму в скобках.|were delivered|Two laptops + were.
+READ|Delivery log|A printer was delivered on Monday. Two chairs were delivered on Tuesday. The equipment is inspected every Friday. The delivery records are kept online.
+RQ|When was the printer delivered?|on Monday|Ответ по первому предложению текста.
+RQ|How many chairs were delivered?|two|Ответ по предложению 2 текста.
+RQ|When is the equipment inspected?|every Friday|Ответ по предложению 3 текста.
+L|Three files were received yesterday. One file was corrected this morning. The archive is updated every evening.
+LQ|How many files were received?|three|Ответ по предложению 1 аудио.
+LQ|How many files were corrected?|one|Ответ по предложению 2 аудио.
+LQ|When is the archive updated?|every evening|Ответ по предложению 3 аудио.
+S|Сравните ежедневную процедуру и два вчерашних события.|The files are checked daily. Yesterday, two files were corrected. A new folder was created.
+W|Напишите короткий журнал выполненных работ с датами.|The room was painted on Monday. The lights were installed on Tuesday. The building is inspected weekly.
+X|The contract ___ last Tuesday. (was signed/is signed)|was signed|Указана дата в прошлом.
+X|The machines ___ every week. (is inspected/are inspected)|are inspected|Множественное число.
+X|The email was ___ yesterday. (written/wrote)|written|Written — V3.
+# Continuous passive|Пассив длительного аспекта
+R|Для процесса используйте am/is/are being + V3 или was/were being + V3. Being отличает текущий процесс от регулярной процедуры или завершённого события. Не путайте is being repaired (ремонтируют сейчас) с is repaired (ремонтируется регулярно в подходящем контексте).
+C|The road is being repaired right now; work is still in progress.|The road is repaired right now; work is still in progress.|Текущий процесс: being repaired.
+C|The files are being checked at the moment.|The files is being checked at the moment.|Files + are.
+C|The hall was being cleaned when we arrived.|The hall was been cleaned when we arrived.|Past Continuous Passive.
+V|The road is being repaired right|now; work is still in progress.|Текущий процесс: being repaired.
+V|The files are being|checked at the moment.|Files + are.
+V|The hall was being|cleaned when we arrived.|Past Continuous Passive.
+F|The road is ___ right now; work is still in progress. (being repaired/repaired)|being repaired|Текущий процесс: being repaired.
+F|The files ___ at the moment. (is being checked/are being checked)|are being checked|Files + are.
+F|The hall was ___ when we arrived. (being cleaned/been cleaned)|being cleaned|Past Continuous Passive.
+F|The system is being ___ now. (test/tested)|tested|После being нужна V3.
+F|Two rooms ___ at noon yesterday. (were being painted/was being painted)|were being painted|Множественное число в прошлом.
+B|The main lift is being repaired.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The stairs are being cleaned.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The meeting room is available.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The work will finish at noon.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив: The engineers are testing the system.|The system is being tested by the engineers.|Present Continuous Passive.
+T|Пассив: Workers were painting the walls.|The walls were being painted by workers.|Past Continuous Passive.
+T|Актив: The room is being cleaned by Mia.|Mia is cleaning the room.|Present Continuous.
+T|Пассив без исполнителя: Someone is updating the website.|The website is being updated.|Is being + V3.
+E|The road is [repaired] right now; work is still in progress. — замените только форму в скобках.|being repaired|Текущий процесс: being repaired.
+E|The files [is being checked] at the moment. — замените только форму в скобках.|are being checked|Files + are.
+E|The hall was [been cleaned] when we arrived. — замените только форму в скобках.|being cleaned|Past Continuous Passive.
+READ|Maintenance update|The main lift is being repaired. The stairs are being cleaned. The meeting room is available. The work will finish at noon.
+RQ|What is being repaired?|the main lift|Ответ по первому предложению текста.
+RQ|What is being cleaned?|the stairs|Ответ по предложению 2 текста.
+RQ|Which room is available?|the meeting room|Ответ по предложению 3 текста.
+L|The server is being restarted. The files are being copied. The team expects a delay of ten minutes.
+LQ|What is being restarted?|the server|Ответ по предложению 1 аудио.
+LQ|What is being copied?|the files|Ответ по предложению 2 аудио.
+LQ|How long is the expected delay?|ten minutes|Ответ по предложению 3 аудио.
+S|Сообщите о трёх текущих работах в здании.|The windows are being replaced. The entrance is being painted. The lift is being tested.
+W|Напишите сообщение о ходе ремонта и доступности помещений.|The hall is being cleaned. The lift is being repaired. The office remains open.
+X|The car ___ now; it is not ready yet. (is being washed/is washed)|is being washed|Незавершённый процесс.
+X|The network was being ___ at midnight. (upgrade/upgraded)|upgraded|Being + V3.
+X|The documents ___ now. (are being scanned/is being scanned)|are being scanned|Documents + are.
+# Perfect passive|Пассив перфектного аспекта
+R|Present Perfect Passive: have/has been + V3; Past Perfect Passive: had been + V3. Перфектный пассив выражает результат относительно выбранной точки отсчёта. Been является V3 от be; после него ставится V3 смыслового глагола.
+C|The report has been approved already.|The report has being approved already.|Has been + V3.
+C|The documents have been sent to the client.|The documents has been sent to the client.|Documents + have.
+C|By the time we arrived, the room had been prepared.|By the time we arrived, the room had being prepared.|Past Perfect Passive.
+V|The report has|been approved already.|Has been + V3.
+V|The documents have been|sent to the client.|Documents + have.
+V|By the time we arrived,|the room had been prepared.|Past Perfect Passive.
+F|The report has ___ already. (been approved/being approved)|been approved|Has been + V3.
+F|The documents ___ to the client. (has been sent/have been sent)|have been sent|Documents + have.
+F|By the time we arrived, the room had ___. (been prepared/being prepared)|been prepared|Past Perfect Passive.
+F|The task has been ___. (did/done)|done|Done — V3.
+F|The forms had ___ before the meeting started. (passive) (been printed/printed)|been printed|Had been + V3.
+B|The budget has been approved.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The contract has been signed by both parties.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The invoices had been checked before the audit began.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team can now proceed.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив: The board has approved the plan.|The plan has been approved by the board.|Has been + V3.
+T|Пассив: The team had completed the checks.|The checks had been completed by the team.|Had been + V3.
+T|Актив: The file has been saved by Alex.|Alex has saved the file.|Present Perfect.
+T|Пассив без исполнителя: Someone has deleted the draft.|The draft has been deleted.|Has been deleted.
+E|The report has [being approved] already. — замените только форму в скобках.|been approved|Has been + V3.
+E|The documents [has been sent] to the client. — замените только форму в скобках.|have been sent|Documents + have.
+E|By the time we arrived, the room had [being prepared]. — замените только форму в скобках.|been prepared|Past Perfect Passive.
+READ|Approval status|The budget has been approved. The contract has been signed by both parties. The invoices had been checked before the audit began. The team can now proceed.
+RQ|What has been approved?|the budget|Ответ по первому предложению текста.
+RQ|Who signed the contract?|both parties|Ответ по предложению 2 текста.
+RQ|When had the invoices been checked?|before the audit began|Ответ по предложению 3 текста.
+L|The payment has been received. The receipt has been emailed to the customer. The goods have not been shipped yet.
+LQ|What has been received?|the payment|Ответ по предложению 1 аудио.
+LQ|Who received the receipt?|the customer|Ответ по предложению 2 аудио.
+LQ|Have the goods been shipped?|no|Ответ по предложению 3 аудио.
+S|Сообщите, какие результаты уже получены, а какие ещё нет.|The request has been registered. The documents have been checked. The reply has not been sent yet.
+W|Напишите статус проекта, используя три перфектных пассива.|The proposal has been approved. The funds have been allocated. The contract has not been signed yet.
+X|The application ___. (has been accepted/have been accepted)|has been accepted|Application + has.
+X|Before the audit, the records had been ___. (update/updated)|updated|V3 updated.
+X|The keys have ___. (been found/being found)|been found|Have been + V3.
+# Future and modal passive|Будущий и модальный пассив
+R|После will и модальных глаголов в простом пассиве употребляется be + V3: will be sent, must be checked, can be changed. Будущий перфектный пассив: will have been + V3. Модальный глагол передаёт обязанность, возможность, рекомендацию или вероятность.
+C|The report will be sent tomorrow.|The report will is sent tomorrow.|Will + be + V3.
+C|All forms must be signed before submission.|All forms must are signed before submission.|Must + be + V3.
+C|The date can be changed.|The date can be change.|V3 changed.
+V|The report will|be sent tomorrow.|Will + be + V3.
+V|All forms must|be signed before submission.|Must + be + V3.
+V|The date|can be changed.|V3 changed.
+F|The report will ___ tomorrow. (be sent/is sent)|be sent|Will + be + V3.
+F|All forms must ___ before submission. (are signed/be signed)|be signed|Must + be + V3.
+F|The date can be ___. (changed/change)|changed|V3 changed.
+F|The device should ___ first. (been tested/be tested)|be tested|Should + be + V3.
+F|By Friday, the files will have ___. (been archived/being archived)|been archived|Future Perfect Passive.
+B|All applications must be signed.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The documents will be scanned tomorrow.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The fee can be paid online.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The records should be kept for one year.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив: The team will send the invitations.|The invitations will be sent by the team.|Will be sent.
+T|Пассив: Staff must check the IDs.|The IDs must be checked by staff.|Must be checked.
+T|Пассив без исполнителя: You can download the form.|The form can be downloaded.|Can be downloaded.
+T|Пассив: They will have completed the audit by Friday.|The audit will have been completed by them by Friday.|Will have been completed.
+E|The report will [is sent] tomorrow. — замените только форму в скобках.|be sent|Will + be + V3.
+E|All forms must [are signed] before submission. — замените только форму в скобках.|be signed|Must + be + V3.
+E|The date can be [change]. — замените только форму в скобках.|changed|V3 changed.
+READ|New procedures|All applications must be signed. The documents will be scanned tomorrow. The fee can be paid online. The records should be kept for one year.
+RQ|What must be signed?|all applications|Ответ по первому предложению текста.
+RQ|When will the documents be scanned?|tomorrow|Ответ по предложению 2 текста.
+RQ|How can the fee be paid?|online|Ответ по предложению 3 текста.
+L|The contract must be reviewed by a lawyer. The reply will be sent on Thursday. The meeting can be postponed.
+LQ|Who must review the contract?|a lawyer|Ответ по предложению 1 аудио.
+LQ|When will the reply be sent?|on Thursday|Ответ по предложению 2 аудио.
+LQ|What can be postponed?|the meeting|Ответ по предложению 3 аудио.
+S|Объясните обязательные и возможные действия перед совещанием.|The room must be booked. The agenda should be prepared. The time can be changed.
+W|Составьте инструкцию из четырёх пунктов с модальным пассивом.|The form must be completed. The ID must be checked. The fee can be paid online. A copy should be retained.
+X|The fee may ___. (be waived/is waived)|be waived|May + be + V3.
+X|The results will be ___ next week. (publish/published)|published|Be + V3.
+X|The instructions must be ___. (followed/follow)|followed|V3 followed.
+# Questions and negatives|Вопросы и отрицания в пассиве
+R|Вопрос формируется переносом первого вспомогательного глагола перед подлежащим: Is it checked? Has it been checked? Will it be checked? Отрицание not ставится после первого вспомогательного глагола. Do/does/did в пассивных конструкциях с be не используются.
+C|Was the report sent yesterday?|Did the report sent yesterday?|Вопрос с was.
+C|Has the file been saved?|Does the file been saved?|Present Perfect Passive.
+C|The forms are not checked on Sundays.|The forms are no checked on Sundays.|Not после are.
+V|Was the|report sent yesterday?|Вопрос с was.
+V|Has the|file been saved?|Present Perfect Passive.
+V|The forms are|not checked on Sundays.|Not после are.
+F|___ the report sent yesterday? (Was/Did)|Was|Вопрос с was.
+F|___ the file been saved? (Does/Has)|Has|Present Perfect Passive.
+F|The forms are ___ checked on Sundays. (not/no)|not|Not после are.
+F|___ the results be published tomorrow? (Do/Will)|Will|Will перед подлежащим.
+F|Why was the meeting ___? (cancelled/cancel)|cancelled|V3 cancelled.
+B|The request has not been approved.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The form was received on Tuesday.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The payment has been confirmed.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The decision will be announced tomorrow.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте общий вопрос: The file was saved.|Was the file saved?|Was перед subject.
+T|Сделайте отрицание без сокращения: The form has been signed.|The form has not been signed.|Not после has.
+T|Сделайте общий вопрос: The report will be sent.|Will the report be sent?|Will перед subject.
+T|Задайте вопрос к by Mia: The forms were checked by Mia.|Who were the forms checked by?|Who + were; by в конце.
+E|[Did] the report sent yesterday? — замените только форму в скобках.|Was|Вопрос с was.
+E|[Does] the file been saved? — замените только форму в скобках.|Has|Present Perfect Passive.
+E|The forms are [no] checked on Sundays. — замените только форму в скобках.|not|Not после are.
+READ|Checking a request|The request has not been approved. The form was received on Tuesday. The payment has been confirmed. The decision will be announced tomorrow.
+RQ|Has the request been approved?|no|Ответ по первому предложению текста.
+RQ|When was the form received?|on Tuesday|Ответ по предложению 2 текста.
+RQ|Has the payment been confirmed?|yes|Ответ по предложению 3 текста.
+L|The meeting has not been cancelled. The room was booked yesterday. The agenda will be emailed tonight.
+LQ|Has the meeting been cancelled?|no|Ответ по предложению 1 аудио.
+LQ|When was the room booked?|yesterday|Ответ по предложению 2 аудио.
+LQ|When will the agenda be emailed?|tonight|Ответ по предложению 3 аудио.
+S|Уточните статус трёх документов вопросами в пассиве.|Has the file been saved? Was the form signed? When will the letter be sent?
+W|Составьте переписку о неподтверждённой заявке.|Has my application been received? It has been received but has not been approved. When will it be reviewed?
+X|___ the documents signed? (Are/Do)|Are|Be перед подлежащим.
+X|The request has ___ been approved. (no/not)|not|Not после has.
+X|___ the date be changed? (Can/Does)|Can|Can + subject + be.
+# Agent and instrument|Исполнитель, средство и фокус
+R|By вводит исполнителя действия, with часто вводит инструмент. В пассиве исполнителя можно опустить, если он неизвестен, очевиден или неважен. Сохраняйте активный залог, когда важно прямо указать ответственность. Пассив не является автоматически более официальным или более точным.
+C|The picture was painted by a local artist.|The picture was painted with a local artist.|By вводит автора.
+C|The paper was cut with scissors. (tool)|The paper was cut by scissors. (tool)|With вводит инструмент.
+C|The book was written by a historian.|The book was written with a historian.|By обозначает автора.
+V|The picture was painted|by a local artist.|By вводит автора.
+V|The paper was|cut with scissors.|With вводит инструмент.
+V|The book was|written by a historian.|By обозначает автора.
+F|The picture was painted ___ a local artist. (by/with)|by|By вводит автора.
+F|The paper was cut ___ scissors. (tool) (by/with)|with|With вводит инструмент.
+F|The book was written ___ a historian. (by/with)|by|By обозначает автора.
+F|The door was opened ___ a key. (tool) (by/with)|with|Ключ — инструмент.
+F|The issue was resolved ___ the technical team. (agent) (by/with)|by|Команда — исполнитель.
+B|The painting was restored by a specialist.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The frame was cleaned with a soft brush.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The work was completed in May.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The painting is now on display.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив: A specialist repaired the device.|The device was repaired by a specialist.|By + agent.
+T|Пассив без исполнителя: Someone stole the bike.|The bike was stolen.|Исполнитель неизвестен.
+T|Актив: The plan was approved by the board.|The board approved the plan.|Ответственность явна.
+T|Пассив без исполнителя: Someone opened the box with a knife.|The box was opened with a knife.|With сохраняет инструмент.
+E|The picture was painted [with] a local artist. — замените только форму в скобках.|by|By вводит автора.
+E|The paper was cut [by] scissors. (tool) — замените только форму в скобках.|with|With вводит инструмент.
+E|The book was written [with] a historian. — замените только форму в скобках.|by|By обозначает автора.
+READ|A restoration project|The painting was restored by a specialist. The frame was cleaned with a soft brush. The work was completed in May. The painting is now on display.
+RQ|Who restored the painting?|a specialist|Ответ по первому предложению текста.
+RQ|What tool was used?|a soft brush|Ответ по предложению 2 текста.
+RQ|When was the work completed?|in May|Ответ по предложению 3 текста.
+L|The report was written by Eva. The charts were made with a spreadsheet program. The final version was approved by the director.
+LQ|Who wrote the report?|Eva|Ответ по предложению 1 аудио.
+LQ|What tool was used?|a spreadsheet program|Ответ по предложению 2 аудио.
+LQ|Who approved the final version?|the director|Ответ по предложению 3 аудио.
+S|Опишите процесс и явно назовите ответственного за один шаг.|The data was collected by our team. The figures were checked. The report was approved by the director.
+W|Перепишите краткий отчёт так, чтобы ответственность была ясна.|The team collected the data. The analyst checked the figures. The report was approved by the director.
+X|The form was signed ___ the applicant. (by/with)|by|Applicant — исполнитель.
+X|The box was sealed ___ tape. (material) (by/with)|with|With обозначает материал или средство.
+X|The decision was made ___ the committee. (agent) (by/with)|by|By + исполнитель.
+# Two objects and prepositional passive|Два дополнения и предложный пассив
+R|С глаголами give, send, offer получатель может стать подлежащим пассива: She was given a form. Возможен и пассив прямого дополнения: A form was given to her. Некоторые предложные глаголы сохраняют предлог: The issue was dealt with. Не переносите эту модель на любые глаголы.
+C|I was given a new badge.|I was gave a new badge.|Was + V3 given.
+C|A copy was sent to the client.|A copy was sent at the client.|Send something to someone.
+C|The complaint was dealt with.|The complaint was dealt to.|Deal with сохраняет with.
+V|I was given|a new badge.|Was + V3 given.
+V|A copy was|sent to the client.|Send something to someone.
+V|The complaint|was dealt with.|Deal with сохраняет with.
+F|I was ___ a new badge. (given/gave)|given|Was + V3 given.
+F|A copy was sent ___ the client. (at/to)|to|Send something to someone.
+F|The complaint was dealt ___. (with/to)|with|Deal with сохраняет with.
+F|The children were ___ a meal. (offer/offered)|offered|Were + V3.
+F|The guests were looked ___ by a host. (taken care of) (after/for)|after|Look after = заботиться.
+B|New employees were given badges.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|They were shown the meeting rooms.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|A guide was sent to every employee.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Questions were dealt with after lunch.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив с получателем: They gave Nora a badge.|Nora was given a badge.|Nora становится подлежащим.
+T|Пассив с предметом: They sent Alex a letter.|A letter was sent to Alex.|Letter становится подлежащим; to Alex.
+T|Пассив: The team dealt with the complaint.|The complaint was dealt with by the team.|With сохраняется.
+T|Пассив с получателем: The guide showed us the room.|We were shown the room by the guide.|We + were shown.
+E|I was [gave] a new badge. — замените только форму в скобках.|given|Was + V3 given.
+E|A copy was sent [at] the client. — замените только форму в скобках.|to|Send something to someone.
+E|The complaint was dealt [to]. — замените только форму в скобках.|with|Deal with сохраняет with.
+READ|Staff orientation|New employees were given badges. They were shown the meeting rooms. A guide was sent to every employee. Questions were dealt with after lunch.
+RQ|What were the employees given?|badges|Ответ по первому предложению текста.
+RQ|What were they shown?|the meeting rooms|Ответ по предложению 2 текста.
+RQ|Who received a guide?|every employee|Ответ по предложению 3 текста.
+L|The visitor was offered a seat. A map was given to the visitor. The missing bag was looked for.
+LQ|What was the visitor offered?|a seat|Ответ по предложению 1 аудио.
+LQ|Who received a map?|the visitor|Ответ по предложению 2 аудио.
+LQ|What was looked for?|the missing bag|Ответ по предложению 3 аудио.
+S|Расскажите, что вам предоставили при регистрации.|I was given a badge. I was shown the office. I was offered a seat.
+W|Опишите процедуру адаптации нового сотрудника.|The employee is given a guide. A laptop is assigned to the employee. Questions are dealt with by a mentor.
+X|The staff were ___ the new system. (shown/showed)|shown|Shown — V3.
+X|An explanation was given ___ the applicant. (recipient) (for/to)|to|To вводит получателя.
+X|The issue has been ___. (looked into/looked at into)|looked into|Look into = расследовать.
+# Get passive and causative|Get-пассив и каузатив
+R|Get + V3 иногда обозначает событие, особенно в разговорной речи: The window got broken. Have/get + object + V3 — каузатив: I had my laptop repaired (организовал ремонт). Это не равно I repaired my laptop (ремонтировал сам). Have something done может также описывать нежелательное событие в подходящем контексте.
+C|The window got broken during the storm.|The window got break during the storm.|Get + V3.
+C|I had my laptop repaired by a technician.|I had my laptop repair by a technician.|Have + object + V3.
+C|She got her hair cut at the salon.|She got her hair cutting at the salon.|Get + object + V3.
+V|The window got|broken during the storm.|Get + V3.
+V|I had my laptop|repaired by a technician.|Have + object + V3.
+V|She got her hair|cut at the salon.|Get + object + V3.
+F|The window got ___ during the storm. (broken/break)|broken|Get + V3.
+F|I had my laptop ___ by a technician. (repair/repaired)|repaired|Have + object + V3.
+F|She got her hair ___ at the salon. (cut/cutting)|cut|Get + object + V3.
+F|We will have the printer ___ tomorrow. (service/serviced)|serviced|Каузатив: V3.
+F|He got ___ during the game. (injured/injure)|injured|Get + V3.
+B|Mia had her laptop repaired.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Leo got his screen replaced.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The old printer got damaged during transport.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The office ordered a new printer.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Каузатив с had: A technician repaired my laptop for me.|I had my laptop repaired by a technician.|Have + object + V3.
+T|Каузатив с get: A salon will cut my hair.|I will get my hair cut.|Get + object + V3.
+T|Замените was на got: The window was broken during the storm.|The window got broken during the storm.|Get-пассив в разговорной речи.
+T|Каузатив с have: A company will clean our carpets.|We will have our carpets cleaned.|Have + object + V3.
+E|The window got [break] during the storm. — замените только форму в скобках.|broken|Get + V3.
+E|I had my laptop [repair] by a technician. — замените только форму в скобках.|repaired|Have + object + V3.
+E|She got her hair [cutting] at the salon. — замените только форму в скобках.|cut|Get + object + V3.
+READ|Office repairs|Mia had her laptop repaired. Leo got his screen replaced. The old printer got damaged during transport. The office ordered a new printer.
+RQ|What did Mia have repaired?|her laptop|Ответ по первому предложению текста.
+RQ|What did Leo get replaced?|his screen|Ответ по предложению 2 текста.
+RQ|What got damaged?|the old printer|Ответ по предложению 3 текста.
+L|I had my bike serviced on Monday. My phone got damaged yesterday. I will get the screen replaced tomorrow.
+LQ|When was the bike serviced?|on Monday|Ответ по предложению 1 аудио.
+LQ|What got damaged?|my phone|Ответ по предложению 2 аудио.
+LQ|When will the screen be replaced?|tomorrow|Ответ по предложению 3 аудио.
+S|Объясните, какие услуги вы заказали, а что сделали сами.|I had my bike repaired. I cleaned it myself. I will get the brakes checked.
+W|Напишите сообщение о трёх заказанных услугах.|We had the printer serviced. We got the screen replaced. We will have the carpets cleaned.
+X|I had the documents ___ by a professional. (translated/translate)|translated|Организованный перевод.
+X|The keys got ___ on the trip. (lose/lost)|lost|Get + V3.
+X|They are having the roof ___ by workers. (repaired/repairing)|repaired|Have + object + V3.
+# Passive in professional writing|Пассив в документах и отчётах
+R|В отчётах пассив помогает сосредоточиться на процедуре или результате: The data were collected in May. Актив предпочтителен, если важно указать, кто отвечает за действие. Безличные модели It is believed that и It was reported that передают источник оценки, но не заменяют проверяемое доказательство. Data может согласовываться как с множественным, так и с единственным числом в разных стилях.
+C|The results were verified by an independent team.|The results were verify by an independent team.|Were + V3.
+C|It is reported that the service is available.|It is report that the service is available.|It is reported that.
+C|The proposal has been submitted for approval.|The proposal has been submit for approval.|Has been + V3.
+V|The results were verified|by an independent team.|Were + V3.
+V|It is reported that|the service is available.|It is reported that.
+V|The proposal has|been submitted for approval.|Has been + V3.
+F|The results were ___ by an independent team. (verified/verify)|verified|Were + V3.
+F|It is ___ that the service is available. (report/reported)|reported|It is reported that.
+F|The proposal has been ___ for approval. (submitted/submit)|submitted|Has been + V3.
+F|The procedure must be ___. (document/documented)|documented|Must be + V3.
+F|The sample was ___ at random. (selected/select)|selected|Was + V3.
+B|The sample was selected in March.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The results were verified by an independent reviewer.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The recommendations have been submitted to the board.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The implementation plan will be published after approval.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Пассив без исполнителя: Researchers collected the data in May.|The data were collected in May.|Сохраняем дату и академический plural data.
+T|Актив с ответственным: The report was approved by the director.|The director approved the report.|Прямо называем ответственного.
+T|Безличный пассив: People report that the service is available.|It is reported that the service is available.|It is reported that.
+T|Пассив: The team will publish the results next week.|The results will be published by the team next week.|Will be + V3.
+E|The results were [verify] by an independent team. — замените только форму в скобках.|verified|Were + V3.
+E|It is [report] that the service is available. — замените только форму в скобках.|reported|It is reported that.
+E|The proposal has been [submit] for approval. — замените только форму в скобках.|submitted|Has been + V3.
+READ|Audit summary|The sample was selected in March. The results were verified by an independent reviewer. The recommendations have been submitted to the board. The implementation plan will be published after approval.
+RQ|When was the sample selected?|in March|Ответ по первому предложению текста.
+RQ|Who verified the results?|an independent reviewer|Ответ по предложению 2 текста.
+RQ|Who received the recommendations?|the board|Ответ по предложению 3 текста.
+L|The inspection was completed on Monday. Three issues were identified. The maintenance team must resolve the issues.
+LQ|When was the inspection completed?|on Monday|Ответ по предложению 1 аудио.
+LQ|How many issues were identified?|three|Ответ по предложению 2 аудио.
+LQ|Who must resolve the issues?|the maintenance team|Ответ по предложению 3 аудио.
+S|Доложите о проверке: что выполнено, кем и что предстоит.|The records have been reviewed. Two errors were identified by the analyst. The corrections will be checked tomorrow.
+W|Составьте отчёт: процедура, результат, ответственный и следующий шаг.|The records were checked yesterday. Two errors were found. The analyst will correct them. The revised report will be submitted on Friday.
+X|The findings will be ___ tomorrow. (presented/present)|presented|Will be + V3.
+X|It was ___ that the system failed. (reporting/reported)|reported|It was reported that.
+X|The application is being ___. (processed/process)|processed|Is being + V3.

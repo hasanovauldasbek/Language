@@ -1,0 +1,209 @@
+wake|просыпаться|I wake at six.
+wash|мыть|I wash my hands.
+brush|чистить щёткой|I brush my teeth.
+dress|одеваться|I dress before breakfast.
+shower|душ|I have a shower.
+soap|мыло|The soap is on the shelf.
+towel|полотенце|I need a clean towel.
+teeth|зубы|My teeth are clean.
+face|лицо|Wash your face.
+hair|волосы|Her hair is wet.
+clean|чистый|My shirt is clean.
+routine|распорядок|My morning routine is simple.
+leave|уходить|I leave at eight.
+arrive|прибывать|I arrive at nine.
+return|возвращаться|I return home at six.
+rest|отдыхать|I rest after work.
+sleep|спать|I sleep for eight hours.
+always|всегда|I always eat breakfast.
+usually|обычно|I usually walk to work.
+sometimes|иногда|I sometimes take a bus.
+---
+Monday|понедельник|We meet on Monday.
+Tuesday|вторник|I work on Tuesday.
+Wednesday|среда|The class is on Wednesday.
+Thursday|четверг|Come on Thursday.
+Friday|пятница|The shop closes early on Friday.
+Saturday|суббота|I rest on Saturday.
+Sunday|воскресенье|We visit our parents on Sunday.
+weekend|выходные|I read at the weekend.
+month|месяц|It is the first month of the year.
+year|год|I study all year.
+calendar|календарь|Check the calendar.
+date|дата|Write the date here.
+appointment|назначенная встреча|I have an appointment at ten.
+meeting|совещание|The meeting starts at nine.
+free|свободный|I am free on Tuesday.
+busy|занятой|She is busy today.
+next|следующий|See you next week.
+last|прошлый|I was here last week.
+tomorrow|завтра|We meet tomorrow.
+yesterday|вчера|I was at home yesterday.
+---
+buy|покупать|I buy fruit at the market.
+sell|продавать|They sell shoes.
+pay|платить|I pay by card.
+price|цена|What is the price?
+cost|стоить|How much does it cost?
+money|деньги|I have some money.
+cash|наличные|Can I pay in cash?
+change|сдача|Here is your change.
+cheap|дешёвый|This bag is cheap.
+expensive|дорогой|That coat is expensive.
+size|размер|What size do you need?
+colour|цвет|What colour do you like?
+shirt|рубашка|The shirt is white.
+trousers|брюки|These trousers are black.
+shoe|туфля|This shoe is too small.
+coat|пальто|I need a warm coat.
+try|примерять; пробовать|Can I try this on?
+choose|выбирать|Choose a colour.
+receipt|чек|Keep the receipt.
+customer|покупатель|The customer pays in cash.
+---
+cook|готовить еду|I cook dinner.
+kitchen|кухня|The kitchen is small.
+meal|приём пищи|We have a hot meal.
+vegetable|овощ|A carrot is a vegetable.
+potato|картофель|I cook a potato.
+tomato|помидор|Put a tomato on the plate.
+onion|лук|I cut an onion.
+carrot|морковь|She eats a carrot.
+chicken|курица; курятина|We have chicken for lunch.
+fish|рыба|I like fish.
+meat|мясо|He does not eat meat.
+soup|суп|The soup is hot.
+salad|салат|I make a salad.
+cheese|сыр|I buy some cheese.
+sugar|сахар|Do you want sugar?
+salt|соль|Add a little salt.
+bottle|бутылка|A bottle of water, please.
+plate|тарелка|The apple is on the plate.
+knife|нож|Use a knife to cut the bread.
+menu|меню|Can I see the menu?
+---
+train|поезд|The train leaves at ten.
+ticket|билет|I buy a train ticket.
+travel|путешествовать|We travel by train.
+journey|поездка|The journey takes an hour.
+stop|остановка|The bus stop is near the school.
+road|дорога|The road is busy.
+turn|поворачивать|Turn right at the shop.
+straight|прямо|Go straight for two minutes.
+far|далеко|The station is not far.
+behind|позади|The park is behind the bank.
+between|между|The shop is between two banks.
+opposite|напротив|The cafe is opposite the station.
+across|через; на другой стороне|Walk across the street.
+corner|угол|The bus stops at the corner.
+centre|центр|The office is in the city centre.
+driver|водитель|Ask the driver.
+passenger|пассажир|The passenger has a ticket.
+platform|платформа|The train is at platform two.
+airport|аэропорт|We go to the airport.
+flight|авиарейс|The flight leaves at noon.
+---
+weather|погода|The weather is good today.
+rain|дождь|There is rain in the morning.
+snow|снег|There is snow on the road.
+wind|ветер|The wind is cold.
+sun|солнце|The sun is in the sky.
+cloud|облако|There is a dark cloud.
+hot|жаркий; горячий|It is hot today.
+cold|холодный|The water is cold.
+warm|тёплый|The room is warm.
+cool|прохладный|The evening is cool.
+wet|мокрый|My coat is wet.
+dry|сухой|My shoes are dry.
+spring|весна|It is warm in spring.
+summer|лето|Summer is hot here.
+autumn|осень|It rains in autumn.
+winter|зима|Winter is cold.
+umbrella|зонт|Take an umbrella.
+jacket|куртка|Wear a jacket.
+wear|носить одежду|I wear a coat in winter.
+outside|снаружи|It is cold outside.
+---
+job|работа; должность|I have a new job.
+company|компания|She works for a company.
+team|команда|Our team is small.
+manager|руководитель|The manager is in the office.
+colleague|коллега|I help my colleague.
+task|задача|This task is easy.
+list|список|Make a list of tasks.
+file|файл|Send me the file.
+document|документ|Read the document.
+report|отчёт|I write a short report.
+send|отправлять|Send the email today.
+receive|получать|I receive a message.
+call|звонить|Call me at ten.
+reply|отвечать|Please reply to the email.
+copy|копировать|Copy the text.
+print|печатать на принтере|Print the document.
+prepare|подготавливать|Prepare the report.
+complete|завершать|Complete the task today.
+important|важный|This meeting is important.
+urgent|срочный|The task is urgent.
+---
+body|тело|Move your body every day.
+head|голова|My head hurts.
+hand|кисть руки|Wash your hands.
+arm|рука|Raise your arm.
+leg|нога|My leg hurts.
+foot|ступня|My foot hurts.
+eye|глаз|Close one eye.
+ear|ухо|My ear hurts.
+mouth|рот|Open your mouth.
+doctor|врач|I need a doctor.
+nurse|медсестра; медбрат|The nurse is kind.
+hospital|больница|The hospital is near the park.
+pharmacy|аптека|Where is the pharmacy?
+medicine|лекарство|Ask the doctor about the medicine.
+health|здоровье|Sleep is important for health.
+ill|больной|He is ill today.
+well|здоровый; хорошо|I feel well today.
+hurt|болеть|Does your arm hurt?
+feel|чувствовать|I feel tired.
+tired|уставший|I am tired after work.
+---
+visit|посещать|I visit my friend on Sunday.
+invite|приглашать|We invite our neighbours.
+party|вечеринка|The party starts at six.
+birthday|день рождения|Today is her birthday.
+gift|подарок|This is a gift for you.
+music|музыка|I listen to music.
+song|песня|I like this song.
+film|фильм|We watch a film.
+cinema|кинотеатр|Let's go to the cinema.
+football|футбол|They play football.
+sport|спорт|Sport is fun.
+swim|плавать|I can swim.
+dance|танцевать|She can dance.
+draw|рисовать|I draw a picture.
+picture|изображение|Look at this picture.
+photo|фотография|Take a photo.
+fun|веселье|We have fun together.
+enjoy|получать удовольствие|I enjoy reading.
+prefer|предпочитать|I prefer tea to coffee.
+together|вместе|We study together.
+---
+think|думать|I think this is good.
+know|знать|I know the answer.
+understand|понимать|I understand the question.
+remember|помнить|Remember the new word.
+forget|забывать|Do not forget your bag.
+mean|значить|What does this word mean?
+explain|объяснять|Can you explain the rule?
+show|показывать|Show me the answer.
+example|пример|Give me an example.
+rule|правило|Read the rule.
+problem|проблема|We have a small problem.
+idea|идея|I have an idea.
+reason|причина|What is the reason?
+because|потому что|I study because I like English.
+but|но|It is hard, but I try.
+and|и|I read and write.
+or|или|Tea or coffee?
+so|поэтому|It is cold, so I wear a coat.
+better|лучше|I feel better today.
+goal|цель|My goal is to speak English.

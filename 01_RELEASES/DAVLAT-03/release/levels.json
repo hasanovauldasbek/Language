@@ -1,0 +1,1082 @@
+[
+  {
+    "id": 1,
+    "lot": {
+      "title": "Soʻz",
+      "ru": "Слово",
+      "rule": "Soʻz narsani, belgini yoki harakatni bildiradi. Kitobni koʻrsangiz, uning nomini aytasiz.",
+      "facts": "Kitob, daftar va qalam bor.",
+      "good": "Kitob.",
+      "excellent": "Bu kitob.",
+      "pro": "Stol ustida kitob, daftar va qalam bor.",
+      "task": "Uchta buyum nomini yozing va bittasini gapda ishlating.",
+      "correct": "Soʻz maʼno bildiradi.",
+      "wrong": "Soʻz doim butun hisobot boʻladi."
+    },
+    "cyr": {
+      "title": "Сўз",
+      "ru": "Слово",
+      "rule": "Сўз нарсани, белгини ёки ҳаракатни билдиради. Китобни кўрсангиз, унинг номини айтасиз.",
+      "facts": "Китоб, дафтар ва қалам бор.",
+      "good": "Китоб.",
+      "excellent": "Бу китоб.",
+      "pro": "Стол устида китоб, дафтар ва қалам бор.",
+      "task": "Учта буюм номини ёзинг ва биттасини гапда ишлатинг.",
+      "correct": "Сўз маъно билдиради.",
+      "wrong": "Сўз доим бутун ҳисобот бўлади."
+    }
+  },
+  {
+    "id": 2,
+    "lot": {
+      "title": "Harflar",
+      "ru": "Буквы",
+      "rule": "Harf tovushni yozishda yordam beradi. H va x harflarini aralashtirmang.",
+      "facts": "Xat va hujjat yozish kerak.",
+      "good": "Xat.",
+      "excellent": "Hujjat va xat.",
+      "pro": "Hujjat tayyorlandi, xat yozildi.",
+      "task": "Hujjat, xabar, hisob, xat soʻzlarini yoddan yozing.",
+      "correct": "Hujjat soʻzida h yoziladi.",
+      "wrong": "Hujjat soʻzida x yoziladi."
+    },
+    "cyr": {
+      "title": "Ҳарфлар",
+      "ru": "Буквы",
+      "rule": "Ҳарф товушни ёзишда ёрдам беради. Ҳ ва х ҳарфларини аралаштирманг.",
+      "facts": "Хат ва ҳужжат ёзиш керак.",
+      "good": "Хат.",
+      "excellent": "Ҳужжат ва хат.",
+      "pro": "Ҳужжат тайёрланди, хат ёзилди.",
+      "task": "Ҳужжат, хабар, ҳисоб, хат сўзларини ёддан ёзинг.",
+      "correct": "Ҳужжат сўзида ҳ ёзилади.",
+      "wrong": "Ҳужжат сўзида х ёзилади."
+    }
+  },
+  {
+    "id": 3,
+    "lot": {
+      "title": "Soʻz birikmasi",
+      "ru": "Словосочетание",
+      "rule": "Ikki soʻz birga kelib, bir narsani aniqroq aytishi mumkin.",
+      "facts": "Yangi daftar va eski kitob bor.",
+      "good": "Daftar.",
+      "excellent": "Yangi daftar.",
+      "pro": "Yangi daftar mashq uchun ajratildi.",
+      "task": "Kitob, xona va xat soʻzlariga mos belgi qoʻshing.",
+      "correct": "Yangi daftar — soʻz birikmasi.",
+      "wrong": "Yangi daftar — toʻliq hisobot."
+    },
+    "cyr": {
+      "title": "Сўз бирикмаси",
+      "ru": "Словосочетание",
+      "rule": "Икки сўз бирга келиб, бир нарсани аниқроқ айтиши мумкин.",
+      "facts": "Янги дафтар ва эски китоб бор.",
+      "good": "Дафтар.",
+      "excellent": "Янги дафтар.",
+      "pro": "Янги дафтар машқ учун ажратилди.",
+      "task": "Китоб, хона ва хат сўзларига мос белги қўшинг.",
+      "correct": "Янги дафтар — сўз бирикмаси.",
+      "wrong": "Янги дафтар — тўлиқ ҳисобот."
+    }
+  },
+  {
+    "id": 4,
+    "lot": {
+      "title": "Sodda gap",
+      "ru": "Простое предложение",
+      "rule": "Gap tugallangan fikrni bildiradi. Kim nima qildi degan savolga javob bering.",
+      "facts": "Ali xat yozdi.",
+      "good": "Ali yozdi.",
+      "excellent": "Ali xat yozdi.",
+      "pro": "Ali xatni yozib, oʻqituvchiga berdi.",
+      "task": "Kim? Nima qildi? savollariga javob beradigan uchta gap yozing.",
+      "correct": "Ali xat yozdi — tugallangan fikr.",
+      "wrong": "Ali xat — tugallangan fikr."
+    },
+    "cyr": {
+      "title": "Содда гап",
+      "ru": "Простое предложение",
+      "rule": "Гап тугалланган фикрни билдиради. Ким нима қилди деган саволга жавоб беринг.",
+      "facts": "Али хат ёзди.",
+      "good": "Али ёзди.",
+      "excellent": "Али хат ёзди.",
+      "pro": "Али хатни ёзиб, ўқитувчига берди.",
+      "task": "Ким? Нима қилди? саволларига жавоб берадиган учта гап ёзинг.",
+      "correct": "Али хат ёзди — тугалланган фикр.",
+      "wrong": "Али хат — тугалланган фикр."
+    }
+  },
+  {
+    "id": 5,
+    "lot": {
+      "title": "Imlo va tutuq belgisi",
+      "ru": "Правописание",
+      "rule": "Baʼzi soʻzlarda tutuq belgisi yoziladi: maʼlumot, eʼtibor, masʼul.",
+      "facts": "Maʼlumot tayyorlash kerak.",
+      "good": "Maʼlumot bor.",
+      "excellent": "Maʼlumot tayyorlandi.",
+      "pro": "Masʼul xodim maʼlumotni tekshirdi.",
+      "task": "Maʼno, eʼlon, masʼuliyat soʻzlarini yoddan yozing.",
+      "correct": "Masʼul soʻzida tutuq belgisi bor.",
+      "wrong": "Masul shakli toʻgʻri."
+    },
+    "cyr": {
+      "title": "Имло ва тутуқ белгиси",
+      "ru": "Правописание",
+      "rule": "Баъзи сўзларда тутуқ белгиси ёзилади: маълумот, эътибор, масъул.",
+      "facts": "Маълумот тайёрлаш керак.",
+      "good": "Маълумот бор.",
+      "excellent": "Маълумот тайёрланди.",
+      "pro": "Масъул ходим маълумотни текширди.",
+      "task": "Маъно, эълон, масъулият сўзларини ёддан ёзинг.",
+      "correct": "Масъул сўзида тутуқ белгиси бор.",
+      "wrong": "Масул шакли тўғри."
+    }
+  },
+  {
+    "id": 6,
+    "lot": {
+      "title": "Savol va javob",
+      "ru": "Вопрос и ответ",
+      "rule": "Savol maʼlumot soʻraydi, javob esa aynan shu maʼlumotni beradi.",
+      "facts": "Daftar dushanba kuni berildi.",
+      "good": "Daftar berildi.",
+      "excellent": "Daftar dushanba kuni berildi.",
+      "pro": "Daftar qachon berildi? Dushanba kuni.",
+      "task": "Kitobni kim olgani va qachon olganini soʻraydigan gaplar yozing.",
+      "correct": "Javob savolga mos boʻlishi kerak.",
+      "wrong": "Javobda mavzuni almashtirish kerak."
+    },
+    "cyr": {
+      "title": "Савол ва жавоб",
+      "ru": "Вопрос и ответ",
+      "rule": "Савол маълумот сўрайди, жавоб эса айнан шу маълумотни беради.",
+      "facts": "Дафтар душанба куни берилди.",
+      "good": "Дафтар берилди.",
+      "excellent": "Дафтар душанба куни берилди.",
+      "pro": "Дафтар қачон берилди? Душанба куни.",
+      "task": "Китобни ким олгани ва қачон олганини сўрайдиган гаплар ёзинг.",
+      "correct": "Жавоб саволга мос бўлиши керак.",
+      "wrong": "Жавобда мавзуни алмаштириш керак."
+    }
+  },
+  {
+    "id": 7,
+    "lot": {
+      "title": "Tartib va vaqt",
+      "ru": "Последовательность",
+      "rule": "Avval, keyin, soʻng soʻzlari ishning tartibini koʻrsatadi.",
+      "facts": "Xat yozildi, tekshirildi va yuborildi.",
+      "good": "Xat yuborildi.",
+      "excellent": "Avval xat yozildi, keyin yuborildi.",
+      "pro": "Xat avval yozildi, keyin tekshirildi va soʻng yuborildi.",
+      "task": "Kitob olish jarayonini uch qadamda yozing.",
+      "correct": "Qadamlar bajarilish tartibida yoziladi.",
+      "wrong": "Qadamlarni tasodifiy yozish kerak."
+    },
+    "cyr": {
+      "title": "Тартиб ва вақт",
+      "ru": "Последовательность",
+      "rule": "Аввал, кейин, сўнг сўзлари ишнинг тартибини кўрсатади.",
+      "facts": "Хат ёзилди, текширилди ва юборилди.",
+      "good": "Хат юборилди.",
+      "excellent": "Аввал хат ёзилди, кейин юборилди.",
+      "pro": "Хат аввал ёзилди, кейин текширилди ва сўнг юборилди.",
+      "task": "Китоб олиш жараёнини уч қадамда ёзинг.",
+      "correct": "Қадамлар бажарилиш тартибида ёзилади.",
+      "wrong": "Қадамларни тасодифий ёзиш керак."
+    }
+  },
+  {
+    "id": 8,
+    "lot": {
+      "title": "Kichik abzas",
+      "ru": "Малый абзац",
+      "rule": "Abzas bir asosiy fikr atrofida tuzilgan gaplar guruhidir.",
+      "facts": "Kutubxonada 20 ta kitob bor; bolalar kitob oʻqiydi.",
+      "good": "Kutubxonada kitob bor.",
+      "excellent": "Kutubxonada 20 ta kitob bor. Bolalar kitob oʻqiydi.",
+      "pro": "Kutubxonada 20 ta kitob mavjud. Ular bolalarning mustaqil oʻqishi uchun ajratilgan.",
+      "task": "Oʻquv xonasi haqida uchta bogʻlangan gap yozing.",
+      "correct": "Abzasda gaplar bitta fikrga bogʻlanadi.",
+      "wrong": "Abzasdagi gaplar aloqasiz boʻlishi kerak."
+    },
+    "cyr": {
+      "title": "Кичик абзац",
+      "ru": "Малый абзац",
+      "rule": "Абзац бир асосий фикр атрофида тузилган гаплар гуруҳидир.",
+      "facts": "Кутубхонада 20 та китоб бор; болалар китоб ўқийди.",
+      "good": "Кутубхонада китоб бор.",
+      "excellent": "Кутубхонада 20 та китоб бор. Болалар китоб ўқийди.",
+      "pro": "Кутубхонада 20 та китоб мавжуд. Улар болаларнинг мустақил ўқиши учун ажратилган.",
+      "task": "Ўқув хонаси ҳақида учта боғланган гап ёзинг.",
+      "correct": "Абзасда гаплар битта фикрга боғланади.",
+      "wrong": "Абзасдаги гаплар алоқасиз бўлиши керак."
+    }
+  },
+  {
+    "id": 9,
+    "lot": {
+      "title": "Kelishiklar",
+      "ru": "Падежи",
+      "rule": "Qoʻshimcha soʻzning gapdagi vazifasini koʻrsatadi: idoraga, idoradan, idorada.",
+      "facts": "Xodim idoraga bordi va idoradan qaytdi.",
+      "good": "Xodim bordi.",
+      "excellent": "Xodim idoraga bordi.",
+      "pro": "Xodim idoraga bordi va u yerdan qaytdi.",
+      "task": "Maktabga, maktabda, maktabdan soʻzlari bilan gap tuzing.",
+      "correct": "Idoraga yoʻnalishni bildiradi.",
+      "wrong": "Idoradan yoʻnalishning maqsadini bildiradi."
+    },
+    "cyr": {
+      "title": "Келишиклар",
+      "ru": "Падежи",
+      "rule": "Қўшимча сўзнинг гапдаги вазифасини кўрсатади: идорага, идорадан, идорада.",
+      "facts": "Ходим идорага борди ва идорадан қайтди.",
+      "good": "Ходим борди.",
+      "excellent": "Ходим идорага борди.",
+      "pro": "Ходим идорага борди ва у ердан қайтди.",
+      "task": "Мактабга, мактабда, мактабдан сўзлари билан гап тузинг.",
+      "correct": "Идорага йўналишни билдиради.",
+      "wrong": "Идорадан йўналишнинг мақсадини билдиради."
+    }
+  },
+  {
+    "id": 10,
+    "lot": {
+      "title": "Feʼl va zamon",
+      "ru": "Время глагола",
+      "rule": "Feʼl harakatni bildiradi. Zamon harakat qachon boʻlganini koʻrsatadi.",
+      "facts": "Kecha xat yozildi. Ertaga javob beriladi.",
+      "good": "Xat yozildi.",
+      "excellent": "Kecha xat yozildi.",
+      "pro": "Kecha xat yozildi, javob ertaga beriladi.",
+      "task": "Bugun, kecha va ertaga bilan uchta gap yozing.",
+      "correct": "Yozildi — oʻtgan zamon.",
+      "wrong": "Yozildi — kelasi zamon."
+    },
+    "cyr": {
+      "title": "Феъл ва замон",
+      "ru": "Время глагола",
+      "rule": "Феъл ҳаракатни билдиради. Замон ҳаракат қачон бўлганини кўрсатади.",
+      "facts": "Кеча хат ёзилди. Эртага жавоб берилади.",
+      "good": "Хат ёзилди.",
+      "excellent": "Кеча хат ёзилди.",
+      "pro": "Кеча хат ёзилди, жавоб эртага берилади.",
+      "task": "Бугун, кеча ва эртага билан учта гап ёзинг.",
+      "correct": "Ёзилди — ўтган замон.",
+      "wrong": "Ёзилди — келаси замон."
+    }
+  },
+  {
+    "id": 11,
+    "lot": {
+      "title": "Aniq soʻz",
+      "ru": "Точная лексика",
+      "rule": "Noaniq soʻz oʻrniga aniq buyum, ish yoki sonni ayting.",
+      "facts": "5 ta ariza qabul qilindi.",
+      "good": "Ish qilindi.",
+      "excellent": "Arizalar qabul qilindi.",
+      "pro": "Jami 5 ta ariza qabul qilindi.",
+      "task": "Yaxshi ish qilindi gapini oʻzingiz tanlagan aniq fakt bilan almashtiring.",
+      "correct": "Aniq son fikrni tekshirishga yordam beradi.",
+      "wrong": "Aniq sonni yashirish kerak."
+    },
+    "cyr": {
+      "title": "Аниқ сўз",
+      "ru": "Точная лексика",
+      "rule": "Ноаниқ сўз ўрнига аниқ буюм, иш ёки сонни айтинг.",
+      "facts": "5 та ариза қабул қилинди.",
+      "good": "Иш қилинди.",
+      "excellent": "Аризалар қабул қилинди.",
+      "pro": "Жами 5 та ариза қабул қилинди.",
+      "task": "Яхши иш қилинди гапини ўзингиз танлаган аниқ факт билан алмаштиринг.",
+      "correct": "Аниқ сон фикрни текширишга ёрдам беради.",
+      "wrong": "Аниқ сонни яшириш керак."
+    }
+  },
+  {
+    "id": 12,
+    "lot": {
+      "title": "Tinish belgilari",
+      "ru": "Пунктуация",
+      "rule": "Nuqta gapni tugatadi. Sanashda vergul soʻzlarni ajratadi.",
+      "facts": "Xat, ariza va maʼlumotnoma tayyorlandi.",
+      "good": "Xat tayyorlandi.",
+      "excellent": "Xat, ariza va maʼlumotnoma tayyorlandi.",
+      "pro": "Uch turdagi hujjat tayyorlandi: xat, ariza va maʼlumotnoma.",
+      "task": "Toʻrtta hujjat nomini sanab gap yozing.",
+      "correct": "Sanashda vergul ishlatilishi mumkin.",
+      "wrong": "Har bir soʻzdan keyin nuqta qoʻyiladi."
+    },
+    "cyr": {
+      "title": "Тиниш белгилари",
+      "ru": "Пунктуация",
+      "rule": "Нуқта гапни тугатади. Санашда вергул сўзларни ажратади.",
+      "facts": "Хат, ариза ва маълумотнома тайёрланди.",
+      "good": "Хат тайёрланди.",
+      "excellent": "Хат, ариза ва маълумотнома тайёрланди.",
+      "pro": "Уч турдаги ҳужжат тайёрланди: хат, ариза ва маълумотнома.",
+      "task": "Тўртта ҳужжат номини санаб гап ёзинг.",
+      "correct": "Санашда вергул ишлатилиши мумкин.",
+      "wrong": "Ҳар бир сўздан кейин нуқта қўйилади."
+    }
+  },
+  {
+    "id": 13,
+    "lot": {
+      "title": "Tashkilot nomi",
+      "ru": "Название учреждения",
+      "rule": "Tashkilot nomi kim haqida yozayotganimizni bildiradi. Rasmiy nomni manbadan tekshiring.",
+      "facts": "Oʻquv markazi til kurslarini tashkil etadi.",
+      "good": "Markaz ishlaydi.",
+      "excellent": "Oʻquv markazi til kurslarini tashkil etadi.",
+      "pro": "Oʻquv markazining oʻquv faoliyati til kurslarini tashkil etishdan iborat.",
+      "task": "Xayoliy kutubxona nomi va faoliyatini ikki gapda yozing.",
+      "correct": "Rasmiy nom tekshiriladi.",
+      "wrong": "Rasmiy nom taxmin qilinadi."
+    },
+    "cyr": {
+      "title": "Ташкилот номи",
+      "ru": "Название учреждения",
+      "rule": "Ташкилот номи ким ҳақида ёзаётганимизни билдиради. Расмий номни манбадан текширинг.",
+      "facts": "Ўқув маркази тил курсларини ташкил этади.",
+      "good": "Марказ ишлайди.",
+      "excellent": "Ўқув маркази тил курсларини ташкил этади.",
+      "pro": "Ўқув марказининг ўқув фаолияти тил курсларини ташкил этишдан иборат.",
+      "task": "Хаёлий кутубхона номи ва фаолиятини икки гапда ёзинг.",
+      "correct": "Расмий ном текширилади.",
+      "wrong": "Расмий ном тахмин қилинади."
+    }
+  },
+  {
+    "id": 14,
+    "lot": {
+      "title": "Vazifa va vakolat",
+      "ru": "Функции и полномочия",
+      "rule": "Vazifa bajariladigan ish; vakolat esa qonuniy huquq doirasidir.",
+      "facts": "Oʻquv markazi kurs jadvalini tuzadi; qaror qabul qilish huquqi haqida maʼlumot yoʻq.",
+      "good": "Markaz jadval tuzadi.",
+      "excellent": "Markaz kurs jadvalini shakllantiradi.",
+      "pro": "Markazning maʼlum vazifasi kurs jadvalini shakllantirishdir; boshqa vakolatlar tasdiqlovchi hujjat asosida aniqlanadi.",
+      "task": "Xayoliy boʻlimning vazifasini yozing, vakolatini taxmin qilmang.",
+      "correct": "Vakolat manba bilan tasdiqlanadi.",
+      "wrong": "Har qanday vazifa cheksiz vakolat beradi."
+    },
+    "cyr": {
+      "title": "Вазифа ва ваколат",
+      "ru": "Функции и полномочия",
+      "rule": "Вазифа бажариладиган иш; ваколат эса қонуний ҳуқуқ доирасидир.",
+      "facts": "Ўқув маркази курс жадвалини тузади; қарор қабул қилиш ҳуқуқи ҳақида маълумот йўқ.",
+      "good": "Марказ жадвал тузади.",
+      "excellent": "Марказ курс жадвалини шакллантиради.",
+      "pro": "Марказнинг маълум вазифаси курс жадвалини шакллантиришдир; бошқа ваколатлар тасдиқловчи ҳужжат асосида аниқланади.",
+      "task": "Хаёлий бўлимнинг вазифасини ёзинг, ваколатини тахмин қилманг.",
+      "correct": "Ваколат манба билан тасдиқланади.",
+      "wrong": "Ҳар қандай вазифа чексиз ваколат беради."
+    }
+  },
+  {
+    "id": 15,
+    "lot": {
+      "title": "Tarkibiy boʻlinma",
+      "ru": "Структура",
+      "rule": "Boʻlinma tashkilotning muayyan ishni bajaradigan qismidir.",
+      "facts": "Markazda oʻquv va axborot boʻlimlari bor.",
+      "good": "Ikki boʻlim bor.",
+      "excellent": "Markazda oʻquv va axborot boʻlimlari faoliyat yuritadi.",
+      "pro": "Markaz ikki boʻlimdan iborat: oʻquv boʻlimi kurslarni, axborot boʻlimi eʼlonlarni yuritadi (oʻquv misoli).",
+      "task": "Uch boʻlimli xayoliy tashkilot tuzilmasini tasvirlang.",
+      "correct": "Boʻlinmalar vazifasi alohida yoziladi.",
+      "wrong": "Barcha boʻlinmalar bir xil vazifa bajaradi."
+    },
+    "cyr": {
+      "title": "Таркибий бўлинма",
+      "ru": "Структура",
+      "rule": "Бўлинма ташкилотнинг муайян ишни бажарадиган қисмидир.",
+      "facts": "Марказда ўқув ва ахборот бўлимлари бор.",
+      "good": "Икки бўлим бор.",
+      "excellent": "Марказда ўқув ва ахборот бўлимлари фаолият юритади.",
+      "pro": "Марказ икки бўлимдан иборат: ўқув бўлими курсларни, ахборот бўлими эълонларни юритади (ўқув мисоли).",
+      "task": "Уч бўлимли хаёлий ташкилот тузилмасини тасвирланг.",
+      "correct": "Бўлинмалар вазифаси алоҳида ёзилади.",
+      "wrong": "Барча бўлинмалар бир хил вазифа бажаради."
+    }
+  },
+  {
+    "id": 16,
+    "lot": {
+      "title": "Rasmiy uslub",
+      "ru": "Официальный стиль",
+      "rule": "Rasmiy matnda hissiyot oʻrniga aniq, xolis fikr ishlatiladi.",
+      "facts": "Hisobotda ikki jadval yetishmaydi.",
+      "good": "Hisobot toʻliq emas.",
+      "excellent": "Hisobotga ikki jadval kiritilmagan.",
+      "pro": "Hisobotni toʻldirish uchun yetishmayotgan ikki jadvalni taqdim etish soʻraladi.",
+      "task": "Juda yomon yozilgan degan bahoni aniq kamchilik bilan almashtiring.",
+      "correct": "Kamchilik aniq koʻrsatiladi.",
+      "wrong": "Muallif shaxsiga baho beriladi."
+    },
+    "cyr": {
+      "title": "Расмий услуб",
+      "ru": "Официальный стиль",
+      "rule": "Расмий матнда ҳиссиёт ўрнига аниқ, холис фикр ишлатилади.",
+      "facts": "Ҳисоботда икки жадвал етишмайди.",
+      "good": "Ҳисобот тўлиқ эмас.",
+      "excellent": "Ҳисоботга икки жадвал киритилмаган.",
+      "pro": "Ҳисоботни тўлдириш учун етишмаётган икки жадвални тақдим этиш сўралади.",
+      "task": "Жуда ёмон ёзилган деган баҳони аниқ камчилик билан алмаштиринг.",
+      "correct": "Камчилик аниқ кўрсатилади.",
+      "wrong": "Муаллиф шахсига баҳо берилади."
+    }
+  },
+  {
+    "id": 17,
+    "lot": {
+      "title": "Xizmat xati",
+      "ru": "Служебное письмо",
+      "rule": "Xatda kimga, nima sababdan va nima soʻralayotgani aniq boʻlsin.",
+      "facts": "Boʻlimdan 5-dekabrga qadar oylik maʼlumot soʻraladi.",
+      "good": "Maʼlumot yuboring.",
+      "excellent": "Oylik maʼlumotni 5-dekabrga qadar yuboring.",
+      "pro": "Oylik hisobotni shakllantirish maqsadida boʻlimdan tegishli maʼlumotlarni 5-dekabrga qadar taqdim etish soʻraladi.",
+      "task": "Yangi muddat va boshqa maʼlumot turini tanlab soʻrov yozing.",
+      "correct": "Soʻrov va muddat aniq boʻladi.",
+      "wrong": "Muddat ataylab noaniq qoldiriladi."
+    },
+    "cyr": {
+      "title": "Хизмат хати",
+      "ru": "Служебное письмо",
+      "rule": "Хатда кимга, нима сабабдан ва нима сўралаётгани аниқ бўлсин.",
+      "facts": "Бўлимдан 5-декабрга қадар ойлик маълумот сўралади.",
+      "good": "Маълумот юборинг.",
+      "excellent": "Ойлик маълумотни 5-декабрга қадар юборинг.",
+      "pro": "Ойлик ҳисоботни шакллантириш мақсадида бўлимдан тегишли маълумотларни 5-декабрга қадар тақдим этиш сўралади.",
+      "task": "Янги муддат ва бошқа маълумот турини танлаб сўров ёзинг.",
+      "correct": "Сўров ва муддат аниқ бўлади.",
+      "wrong": "Муддат атайлаб ноаниқ қолдирилади."
+    }
+  },
+  {
+    "id": 18,
+    "lot": {
+      "title": "Javob xati",
+      "ru": "Ответное письмо",
+      "rule": "Javob xati soʻrovdagi masalani qamrab oladi va mavjud holatni tushuntiradi.",
+      "facts": "Soʻrovga uch jadvaldan ikkitasi tayyor; uchinchisi tekshirilmoqda.",
+      "good": "Ikki jadval tayyor.",
+      "excellent": "Soʻralgan uch jadvaldan ikkitasi tayyor, bittasi tekshirilmoqda.",
+      "pro": "Soʻrovga javoban ikki jadval taqdim etishga tayyorlangan. Uchinchi jadval tekshirilmoqda; uning taqdim etish muddati alohida kelishilishi lozim.",
+      "task": "Toʻrt hujjatdan uchtasi tayyor boʻlgan holatga javob yozing.",
+      "correct": "Tayyor boʻlmagan qism ham koʻrsatiladi.",
+      "wrong": "Tayyor boʻlmagan qism yashiriladi."
+    },
+    "cyr": {
+      "title": "Жавоб хати",
+      "ru": "Ответное письмо",
+      "rule": "Жавоб хати сўровдаги масалани қамраб олади ва мавжуд ҳолатни тушунтиради.",
+      "facts": "Сўровга уч жадвалдан иккитаси тайёр; учинчиси текширилмоқда.",
+      "good": "Икки жадвал тайёр.",
+      "excellent": "Сўралган уч жадвалдан иккитаси тайёр, биттаси текширилмоқда.",
+      "pro": "Сўровга жавобан икки жадвал тақдим этишга тайёрланган. Учинчи жадвал текширилмоқда; унинг тақдим этиш муддати алоҳида келишилиши лозим.",
+      "task": "Тўрт ҳужжатдан учтаси тайёр бўлган ҳолатга жавоб ёзинг.",
+      "correct": "Тайёр бўлмаган қисм ҳам кўрсатилади.",
+      "wrong": "Тайёр бўлмаган қисм яширилади."
+    }
+  },
+  {
+    "id": 19,
+    "lot": {
+      "title": "Maʼlumotnoma",
+      "ru": "Справка",
+      "rule": "Maʼlumotnoma muayyan masalaning holatini qisqa va aniq bayon qiladi.",
+      "facts": "Markazda 4 kurs, 80 tinglovchi bor.",
+      "good": "4 kurs bor.",
+      "excellent": "Markazda 4 kursda 80 tinglovchi oʻqiydi.",
+      "pro": "Oʻquv holati boʻyicha: markazda 4 kurs tashkil etilgan boʻlib, ularda jami 80 tinglovchi tahsil olmoqda.",
+      "task": "6 kurs va 120 tinglovchi haqidagi maʼlumotnoma yozing.",
+      "correct": "Maʼlumotnoma holatni faktlar bilan koʻrsatadi.",
+      "wrong": "Maʼlumotnoma faqat shaxsiy fikrdan iborat."
+    },
+    "cyr": {
+      "title": "Маълумотнома",
+      "ru": "Справка",
+      "rule": "Маълумотнома муайян масаланинг ҳолатини қисқа ва аниқ баён қилади.",
+      "facts": "Марказда 4 курс, 80 тингловчи бор.",
+      "good": "4 курс бор.",
+      "excellent": "Марказда 4 курсда 80 тингловчи ўқийди.",
+      "pro": "Ўқув ҳолати бўйича: марказда 4 курс ташкил этилган бўлиб, уларда жами 80 тингловчи таҳсил олмоқда.",
+      "task": "6 курс ва 120 тингловчи ҳақидаги маълумотнома ёзинг.",
+      "correct": "Маълумотнома ҳолатни фактлар билан кўрсатади.",
+      "wrong": "Маълумотнома фақат шахсий фикрдан иборат."
+    }
+  },
+  {
+    "id": 20,
+    "lot": {
+      "title": "Bildirish va muammo",
+      "ru": "Служебная записка",
+      "rule": "Muammo, uning taʼsiri va soʻralayotgan chorani ajrating.",
+      "facts": "Ikki printer ishlamayapti; hujjat bosish sekinlashdi.",
+      "good": "Printerlar ishlamayapti.",
+      "excellent": "Ikki printer nosozligi sababli hujjatlarni bosish sekinlashgan.",
+      "pro": "Ikki printer nosozligi qayd etildi. Hujjatlarni bosishdagi kechikishlarni kamaytirish uchun texnik koʻrik tashkil etish soʻraladi.",
+      "task": "Bitta skaner nosozligi haqida bildirgi yozing.",
+      "correct": "Muammo va taklif ajratiladi.",
+      "wrong": "Nosozlik sababi tekshiruvsiz aniq deb yoziladi."
+    },
+    "cyr": {
+      "title": "Билдириш ва муаммо",
+      "ru": "Служебная записка",
+      "rule": "Муаммо, унинг таъсири ва сўралаётган чорани ажратинг.",
+      "facts": "Икки принтер ишламаяпти; ҳужжат босиш секинлашди.",
+      "good": "Принтерлар ишламаяпти.",
+      "excellent": "Икки принтер носозлиги сабабли ҳужжатларни босиш секинлашган.",
+      "pro": "Икки принтер носозлиги қайд этилди. Ҳужжатларни босишдаги кечикишларни камайтириш учун техник кўрик ташкил этиш сўралади.",
+      "task": "Битта сканер носозлиги ҳақида билдирги ёзинг.",
+      "correct": "Муаммо ва таклиф ажратилади.",
+      "wrong": "Носозлик сабаби текширувсиз аниқ деб ёзилади."
+    }
+  },
+  {
+    "id": 21,
+    "lot": {
+      "title": "Bayonnoma",
+      "ru": "Протокол",
+      "rule": "Bayonnoma yigʻilishda koʻrilgan masala va kelishilgan qarorni qayd etadi.",
+      "facts": "Yigʻilishda jadval koʻrildi; uni yangilashga kelishildi.",
+      "good": "Jadval koʻrildi.",
+      "excellent": "Jadval muhokama qilindi va yangilashga kelishildi.",
+      "pro": "Kun tartibi: ish jadvali. Muhokama natijasi: jadvalni yangilashga kelishildi. Masʼul va muddat alohida belgilanadi.",
+      "task": "Xayoliy yigʻilish uchun kun tartibi va qaror yozing.",
+      "correct": "Faqat haqiqatan kelishilgan qaror qayd etiladi.",
+      "wrong": "Kelishilmagan qaror ham qabul qilingan deb yoziladi."
+    },
+    "cyr": {
+      "title": "Баённома",
+      "ru": "Протокол",
+      "rule": "Баённома йиғилишда кўрилган масала ва келишилган қарорни қайд этади.",
+      "facts": "Йиғилишда жадвал кўрилди; уни янгилашга келишилди.",
+      "good": "Жадвал кўрилди.",
+      "excellent": "Жадвал муҳокама қилинди ва янгилашга келишилди.",
+      "pro": "Кун тартиби: иш жадвали. Муҳокама натижаси: жадвални янгилашга келишилди. Масъул ва муддат алоҳида белгиланади.",
+      "task": "Хаёлий йиғилиш учун кун тартиби ва қарор ёзинг.",
+      "correct": "Фақат ҳақиқатан келишилган қарор қайд этилади.",
+      "wrong": "Келишилмаган қарор ҳам қабул қилинган деб ёзилади."
+    }
+  },
+  {
+    "id": 22,
+    "lot": {
+      "title": "Ijro nazorati",
+      "ru": "Контроль поручений",
+      "rule": "Topshiriqni nazorat qilish uchun vazifa, masʼul, muddat va holat kerak.",
+      "facts": "10 topshiriqdan 7 tasi bajarilgan, 3 tasi jarayonda.",
+      "good": "7 ta bajarildi.",
+      "excellent": "10 topshiriqdan 7 tasi bajarildi, 3 tasi jarayonda.",
+      "pro": "Nazoratdagi 10 topshiriqning 7 tasi bajarilgan. Qolgan 3 topshiriq boʻyicha muddat va masʼullarni jadvalda aniqlashtirish zarur.",
+      "task": "20 topshiriqdan 15 tasi bajarilgan holatni yozing.",
+      "correct": "Nazoratda muddat va holat boʻladi.",
+      "wrong": "Nazorat uchun faqat vazifa nomi kifoya."
+    },
+    "cyr": {
+      "title": "Ижро назорати",
+      "ru": "Контроль поручений",
+      "rule": "Топшириқни назорат қилиш учун вазифа, масъул, муддат ва ҳолат керак.",
+      "facts": "10 топшириқдан 7 таси бажарилган, 3 таси жараёнда.",
+      "good": "7 та бажарилди.",
+      "excellent": "10 топшириқдан 7 таси бажарилди, 3 таси жараёнда.",
+      "pro": "Назоратдаги 10 топшириқнинг 7 таси бажарилган. Қолган 3 топшириқ бўйича муддат ва масъулларни жадвалда аниқлаштириш зарур.",
+      "task": "20 топшириқдан 15 таси бажарилган ҳолатни ёзинг.",
+      "correct": "Назоратда муддат ва ҳолат бўлади.",
+      "wrong": "Назорат учун фақат вазифа номи кифоя."
+    }
+  },
+  {
+    "id": 23,
+    "lot": {
+      "title": "Dalil va fikr",
+      "ru": "Факт и мнение",
+      "rule": "Dalil tekshiriladigan maʼlumot. Fikr esa baho yoki izoh boʻlishi mumkin.",
+      "facts": "Bir oyda 50 murojaat kelgan; sifat oshganini koʻrsatuvchi dalil yoʻq.",
+      "good": "50 murojaat kelgan.",
+      "excellent": "Bir oyda 50 murojaat kelgan.",
+      "pro": "Bir oyda 50 murojaat qayd etilgan. Xizmat sifati oʻzgarganini baholash uchun qoʻshimcha koʻrsatkichlar kerak.",
+      "task": "30 murojaat haqidagi faktni va alohida taxminni yozing.",
+      "correct": "Fikrni dalil sifatida taqdim etmaslik kerak.",
+      "wrong": "Har qanday fikr tasdiqlangan dalildir."
+    },
+    "cyr": {
+      "title": "Далил ва фикр",
+      "ru": "Факт и мнение",
+      "rule": "Далил текшириладиган маълумот. Фикр эса баҳо ёки изоҳ бўлиши мумкин.",
+      "facts": "Бир ойда 50 мурожаат келган; сифат ошганини кўрсатувчи далил йўқ.",
+      "good": "50 мурожаат келган.",
+      "excellent": "Бир ойда 50 мурожаат келган.",
+      "pro": "Бир ойда 50 мурожаат қайд этилган. Хизмат сифати ўзгарганини баҳолаш учун қўшимча кўрсаткичлар керак.",
+      "task": "30 мурожаат ҳақидаги фактни ва алоҳида тахминни ёзинг.",
+      "correct": "Фикрни далил сифатида тақдим этмаслик керак.",
+      "wrong": "Ҳар қандай фикр тасдиқланган далилдир."
+    }
+  },
+  {
+    "id": 24,
+    "lot": {
+      "title": "Manba va sana",
+      "ru": "Источник и дата",
+      "rule": "Maʼlumot qayerdan va qachon olinganini yozish tekshirishni osonlashtiradi.",
+      "facts": "Oʻquv jadvali: noyabr oyida 60 ariza.",
+      "good": "60 ariza bor.",
+      "excellent": "Noyabrda 60 ariza qayd etilgan.",
+      "pro": "Oʻquv jadvalidagi noyabr oyi maʼlumotiga koʻra, 60 ariza qayd etilgan.",
+      "task": "Xayoliy jadvaldan bitta fakt yozing va manbasini belgilang.",
+      "correct": "Manba va davr koʻrsatiladi.",
+      "wrong": "Manba oʻrniga taxmin yoziladi."
+    },
+    "cyr": {
+      "title": "Манба ва сана",
+      "ru": "Источник и дата",
+      "rule": "Маълумот қаердан ва қачон олинганини ёзиш текширишни осонлаштиради.",
+      "facts": "Ўқув жадвали: ноябрь ойида 60 ариза.",
+      "good": "60 ариза бор.",
+      "excellent": "Ноябрда 60 ариза қайд этилган.",
+      "pro": "Ўқув жадвалидаги ноябрь ойи маълумотига кўра, 60 ариза қайд этилган.",
+      "task": "Хаёлий жадвалдан битта факт ёзинг ва манбасини белгиланг.",
+      "correct": "Манба ва давр кўрсатилади.",
+      "wrong": "Манба ўрнига тахмин ёзилади."
+    }
+  },
+  {
+    "id": 25,
+    "lot": {
+      "title": "Foiz va ulush",
+      "ru": "Доли и проценты",
+      "rule": "Ulush qismni jamiga boʻlib, 100 ga koʻpaytirish orqali foizda ifodalanadi.",
+      "facts": "100 arizadan 75 tasi oʻz vaqtida koʻrilgan.",
+      "good": "75 ta ariza koʻrilgan.",
+      "excellent": "Arizalarning 75 foizi oʻz vaqtida koʻrilgan.",
+      "pro": "100 arizadan 75 tasi (75 foizi) oʻz vaqtida koʻrilgan; qolgan 25 tasi oʻz vaqtida koʻrilmagan.",
+      "task": "80 arizadan 60 tasi oʻz vaqtida koʻrilgan: ulushni hisoblang va yozing.",
+      "correct": "60 / 80 × 100 = 75 foiz.",
+      "wrong": "60 / 80 × 100 = 80 foiz."
+    },
+    "cyr": {
+      "title": "Фоиз ва улуш",
+      "ru": "Доли и проценты",
+      "rule": "Улуш қисмни жамига бўлиб, 100 га кўпайтириш орқали фоизда ифодаланади.",
+      "facts": "100 аризадан 75 таси ўз вақтида кўрилган.",
+      "good": "75 та ариза кўрилган.",
+      "excellent": "Аризаларнинг 75 фоизи ўз вақтида кўрилган.",
+      "pro": "100 аризадан 75 таси (75 фоизи) ўз вақтида кўрилган; қолган 25 таси ўз вақтида кўрилмаган.",
+      "task": "80 аризадан 60 таси ўз вақтида кўрилган: улушни ҳисобланг ва ёзинг.",
+      "correct": "60 / 80 × 100 = 75 фоиз.",
+      "wrong": "60 / 80 × 100 = 80 фоиз."
+    }
+  },
+  {
+    "id": 26,
+    "lot": {
+      "title": "Dinamika",
+      "ru": "Динамика",
+      "rule": "Ikki davrni taqqoslashda bir xil koʻrsatkich va birlikdan foydalaning.",
+      "facts": "Birinchi oy 70%, ikkinchi oy 80%.",
+      "good": "Natija oshdi.",
+      "excellent": "Ulush 70 foizdan 80 foizga oshdi.",
+      "pro": "Koʻrsatkich 10 foiz bandga oshdi (70 foizdan 80 foizga). Sababini aniqlash uchun qoʻshimcha tahlil zarur.",
+      "task": "45 foizdan 60 foizga oʻzgarishni foiz bandda yozing.",
+      "correct": "60 − 45 = 15 foiz band.",
+      "wrong": "60 − 45 = 25 foiz band."
+    },
+    "cyr": {
+      "title": "Динамика",
+      "ru": "Динамика",
+      "rule": "Икки даврни таққослашда бир хил кўрсаткич ва бирликдан фойдаланинг.",
+      "facts": "Биринчи ой 70%, иккинчи ой 80%.",
+      "good": "Натижа ошди.",
+      "excellent": "Улуш 70 фоиздан 80 фоизга ошди.",
+      "pro": "Кўрсаткич 10 фоиз бандга ошди (70 фоиздан 80 фоизга). Сабабини аниқлаш учун қўшимча таҳлил зарур.",
+      "task": "45 фоиздан 60 фоизга ўзгаришни фоиз бандда ёзинг.",
+      "correct": "60 − 45 = 15 фоиз банд.",
+      "wrong": "60 − 45 = 25 фоиз банд."
+    }
+  },
+  {
+    "id": 27,
+    "lot": {
+      "title": "Taqqoslash",
+      "ru": "Сравнение",
+      "rule": "Taqqoslanadigan guruhlar uchun bir xil mezon qoʻllanadi.",
+      "facts": "A guruhda 40/50, B guruhda 60/100 ariza vaqtida koʻrilgan.",
+      "good": "B guruh koʻproq ariza koʻrgan.",
+      "excellent": "A guruh ulushi 80%, B guruh ulushi 60%.",
+      "pro": "A guruhning oʻz vaqtida koʻrib chiqish ulushi B guruhnikidan 20 foiz band yuqori; mutlaq sonlar boʻyicha B guruh yuqori.",
+      "task": "A: 18/20, B: 40/50. Ulushlarni taqqoslang.",
+      "correct": "A 90%, B 80%.",
+      "wrong": "A 18%, B 40%."
+    },
+    "cyr": {
+      "title": "Таққослаш",
+      "ru": "Сравнение",
+      "rule": "Таққосланадиган гуруҳлар учун бир хил мезон қўлланади.",
+      "facts": "А гуруҳда 40/50, Б гуруҳда 60/100 ариза вақтида кўрилган.",
+      "good": "Б гуруҳ кўпроқ ариза кўрган.",
+      "excellent": "А гуруҳ улуши 80%, Б гуруҳ улуши 60%.",
+      "pro": "А гуруҳнинг ўз вақтида кўриб чиқиш улуши Б гуруҳникидан 20 фоиз банд юқори; мутлақ сонлар бўйича Б гуруҳ юқори.",
+      "task": "А: 18/20, Б: 40/50. Улушларни таққосланг.",
+      "correct": "А 90%, Б 80%.",
+      "wrong": "А 18%, Б 40%."
+    }
+  },
+  {
+    "id": 28,
+    "lot": {
+      "title": "Sabab va oqibat",
+      "ru": "Причина и следствие",
+      "rule": "Ikki hodisa birga kuzatilishi sababni isbotlamaydi.",
+      "facts": "Yangi tizimdan keyin kechikish kamaydi; boshqa omillar tekshirilmagan.",
+      "good": "Kechikish kamaydi.",
+      "excellent": "Yangi tizim joriy etilgandan keyin kechikish kamaydi.",
+      "pro": "Kechikish kamayishi yangi tizim joriy etilgan davrga toʻgʻri kelgan. Sababiy bogʻliqlikni aniqlash uchun boshqa omillar ham tekshirilishi lozim.",
+      "task": "Xodimlar soni oshgan davrda murojaatlar kamaygan holatni ehtiyotkorlik bilan izohlang.",
+      "correct": "Birga kuzatilish sababni isbotlamaydi.",
+      "wrong": "Birga kuzatilish sababni toʻliq isbotlaydi."
+    },
+    "cyr": {
+      "title": "Сабаб ва оқибат",
+      "ru": "Причина и следствие",
+      "rule": "Икки ҳодиса бирга кузатилиши сабабни исботламайди.",
+      "facts": "Янги тизимдан кейин кечикиш камайди; бошқа омиллар текширилмаган.",
+      "good": "Кечикиш камайди.",
+      "excellent": "Янги тизим жорий этилгандан кейин кечикиш камайди.",
+      "pro": "Кечикиш камайиши янги тизим жорий этилган даврга тўғри келган. Сабабий боғлиқликни аниқлаш учун бошқа омиллар ҳам текширилиши лозим.",
+      "task": "Ходимлар сони ошган даврда мурожаатлар камайган ҳолатни эҳтиёткорлик билан изоҳланг.",
+      "correct": "Бирга кузатилиш сабабни исботламайди.",
+      "wrong": "Бирга кузатилиш сабабни тўлиқ исботлайди."
+    }
+  },
+  {
+    "id": 29,
+    "lot": {
+      "title": "Tahliliy abzas",
+      "ru": "Аналитический абзац",
+      "rule": "Avval fakt, keyin uning mazmuni, soʻng ehtiyotkor xulosa yoziladi.",
+      "facts": "90 topshiriqdan 18 tasi kechikkan.",
+      "good": "18 topshiriq kechikkan.",
+      "excellent": "Kechikkan topshiriqlar ulushi 20 foiz.",
+      "pro": "90 topshiriqning 18 tasi (20 foizi) kechikkan. Har beshinchi topshiriq muddatida bajarilmagan; sabablarni masʼullar kesimida oʻrganish taklif etiladi.",
+      "task": "150 topshiriqdan 30 tasi kechikkan holatni tahlil qiling.",
+      "correct": "30/150 = 20 foiz.",
+      "wrong": "30/150 = 30 foiz."
+    },
+    "cyr": {
+      "title": "Таҳлилий абзац",
+      "ru": "Аналитический абзац",
+      "rule": "Аввал факт, кейин унинг мазмуни, сўнг эҳтиёткор хулоса ёзилади.",
+      "facts": "90 топшириқдан 18 таси кечиккан.",
+      "good": "18 топшириқ кечиккан.",
+      "excellent": "Кечиккан топшириқлар улуши 20 фоиз.",
+      "pro": "90 топшириқнинг 18 таси (20 фоизи) кечиккан. Ҳар бешинчи топшириқ муддатида бажарилмаган; сабабларни масъуллар кесимида ўрганиш таклиф этилади.",
+      "task": "150 топшириқдан 30 таси кечиккан ҳолатни таҳлил қилинг.",
+      "correct": "30/150 = 20 фоиз.",
+      "wrong": "30/150 = 30 фоиз."
+    }
+  },
+  {
+    "id": 30,
+    "lot": {
+      "title": "Xulosa va taklif",
+      "ru": "Вывод и рекомендация",
+      "rule": "Xulosa dalildan kelib chiqadi. Taklif nima qilish kerakligini bildiradi.",
+      "facts": "Ikki boʻlimda maʼlumotlar turli shaklda yuritiladi.",
+      "good": "Shakllar turlicha.",
+      "excellent": "Turli shakllar taqqoslashni qiyinlashtirishi mumkin.",
+      "pro": "Ikki boʻlimdagi shakllar bir xil emas. Taqqoslashni soddalashtirish uchun yagona maydonlar roʻyxatini sinov tariqasida joriy etish taklif qilinadi.",
+      "task": "Uch boʻlimda turli sana shakllari bor. Xulosa va taklif yozing.",
+      "correct": "Taklif muammoga mos va amalga oshiriladigan boʻlsin.",
+      "wrong": "Taklif dalilga aloqasiz boʻlsin."
+    },
+    "cyr": {
+      "title": "Хулоса ва таклиф",
+      "ru": "Вывод и рекомендация",
+      "rule": "Хулоса далилдан келиб чиқади. Таклиф нима қилиш кераклигини билдиради.",
+      "facts": "Икки бўлимда маълумотлар турли шаклда юритилади.",
+      "good": "Шакллар турлича.",
+      "excellent": "Турли шакллар таққослашни қийинлаштириши мумкин.",
+      "pro": "Икки бўлимдаги шакллар бир хил эмас. Таққослашни соддалаштириш учун ягона майдонлар рўйхатини синов тариқасида жорий этиш таклиф қилинади.",
+      "task": "Уч бўлимда турли сана шакллари бор. Хулоса ва таклиф ёзинг.",
+      "correct": "Таклиф муаммога мос ва амалга ошириладиган бўлсин.",
+      "wrong": "Таклиф далилга алоқасиз бўлсин."
+    }
+  },
+  {
+    "id": 31,
+    "lot": {
+      "title": "Loyiha maqsadi",
+      "ru": "Цель проекта",
+      "rule": "Maqsad kerakli natijani, vazifa esa shu natijaga olib boruvchi ishni bildiradi.",
+      "facts": "Arizalarni topish qiyin; qidiruvni yaxshilash rejalashtirilgan.",
+      "good": "Qidiruvni yaxshilash kerak.",
+      "excellent": "Maqsad — arizalarni topishni osonlashtirish.",
+      "pro": "Maqsad — arizalarni raqam boʻyicha qidirish imkonini yaratish. Vazifa — qidiruv funksiyasini ishlab chiqish va sinash.",
+      "task": "Xayoliy kutubxona tizimi uchun maqsad va ikki vazifa yozing.",
+      "correct": "Maqsad va vazifa farqlanadi.",
+      "wrong": "Maqsad faqat ishlar roʻyxatidir."
+    },
+    "cyr": {
+      "title": "Лойиҳа мақсади",
+      "ru": "Цель проекта",
+      "rule": "Мақсад керакли натижани, вазифа эса шу натижага олиб борувчи ишни билдиради.",
+      "facts": "Аризаларни топиш қийин; қидирувни яхшилаш режалаштирилган.",
+      "good": "Қидирувни яхшилаш керак.",
+      "excellent": "Мақсад — аризаларни топишни осонлаштириш.",
+      "pro": "Мақсад — аризаларни рақам бўйича қидириш имконини яратиш. Вазифа — қидирув функциясини ишлаб чиқиш ва синаш.",
+      "task": "Хаёлий кутубхона тизими учун мақсад ва икки вазифа ёзинг.",
+      "correct": "Мақсад ва вазифа фарқланади.",
+      "wrong": "Мақсад фақат ишлар рўйхатидир."
+    }
+  },
+  {
+    "id": 32,
+    "lot": {
+      "title": "Texnik talab",
+      "ru": "Техническое требование",
+      "rule": "Talab bajarilganini tekshirish mumkin boʻlishi kerak.",
+      "facts": "Tizim arizaga raqam berishi kerak.",
+      "good": "Tizim yaxshi ishlasin.",
+      "excellent": "Tizim arizaga raqam bersin.",
+      "pro": "Ariza saqlanganda tizim unga takrorlanmaydigan raqam biriktirishi va raqamni ekranda koʻrsatishi kerak.",
+      "task": "Hisobotni sana boʻyicha filtrlash uchun tekshiriladigan talab yozing.",
+      "correct": "Talab kuzatiladigan natijani belgilaydi.",
+      "wrong": "Talab faqat qulay boʻlsin deydi."
+    },
+    "cyr": {
+      "title": "Техник талаб",
+      "ru": "Техническое требование",
+      "rule": "Талаб бажарилганини текшириш мумкин бўлиши керак.",
+      "facts": "Тизим аризага рақам бериши керак.",
+      "good": "Тизим яхши ишласин.",
+      "excellent": "Тизим аризага рақам берсин.",
+      "pro": "Ариза сақланганда тизим унга такрорланмайдиган рақам бириктириши ва рақамни экранда кўрсатиши керак.",
+      "task": "Ҳисоботни сана бўйича фильтрлаш учун текшириладиган талаб ёзинг.",
+      "correct": "Талаб кузатиладиган натижани белгилайди.",
+      "wrong": "Талаб фақат қулай бўлсин дейди."
+    }
+  },
+  {
+    "id": 33,
+    "lot": {
+      "title": "Qabul mezoni",
+      "ru": "Критерий приёмки",
+      "rule": "Sinov sharti, harakat va kutilgan natijani yozing.",
+      "facts": "Ariza raqam boʻyicha topilishi kerak.",
+      "good": "Qidiruv sinovdan oʻtkaziladi.",
+      "excellent": "Raqam kiritilganda ariza topilishi tekshiriladi.",
+      "pro": "Oldindan saqlangan ariza raqami qidiruv maydoniga kiritilganda tizim aynan shu arizani koʻrsatishi kerak.",
+      "task": "Mavjud boʻlmagan raqam uchun sinov va kutilgan natijani yozing.",
+      "correct": "Sinovda kutilgan natija aniq boʻladi.",
+      "wrong": "Sinov natijasi oldindan belgilanmaydi."
+    },
+    "cyr": {
+      "title": "Қабул мезони",
+      "ru": "Критерий приёмки",
+      "rule": "Синов шарти, ҳаракат ва кутилган натижани ёзинг.",
+      "facts": "Ариза рақам бўйича топилиши керак.",
+      "good": "Қидирув синовдан ўтказилади.",
+      "excellent": "Рақам киритилганда ариза топилиши текширилади.",
+      "pro": "Олдиндан сақланган ариза рақами қидирув майдонига киритилганда тизим айнан шу аризани кўрсатиши керак.",
+      "task": "Мавжуд бўлмаган рақам учун синов ва кутилган натижани ёзинг.",
+      "correct": "Синовда кутилган натижа аниқ бўлади.",
+      "wrong": "Синов натижаси олдиндан белгиланмайди."
+    }
+  },
+  {
+    "id": 34,
+    "lot": {
+      "title": "Xatar va choralar",
+      "ru": "Риски",
+      "rule": "Xatar kelajakda yuz berishi mumkin boʻlgan noxush holat; chora uni kamaytiradi.",
+      "facts": "Maʼlumot koʻchirishda yozuvlar yoʻqolishi mumkin.",
+      "good": "Maʼlumot yoʻqolishi mumkin.",
+      "excellent": "Maʼlumot koʻchirishda yoʻqotish xavfi bor.",
+      "pro": "Maʼlumotlarni koʻchirishda yozuvlar yoʻqolishi xavfi mavjud. Zaxira nusxa va yozuvlar sonini solishtirish orqali xavfni kamaytirish taklif etiladi.",
+      "task": "Xodimlar yangi tizimni bilmasligi xavfi uchun chora yozing.",
+      "correct": "Xatar ehtimoliy holatdir.",
+      "wrong": "Xatar doim sodir boʻlgan hodisadir."
+    },
+    "cyr": {
+      "title": "Хатар ва чоралар",
+      "ru": "Риски",
+      "rule": "Хатар келажакда юз бериши мумкин бўлган нохуш ҳолат; чора уни камайтиради.",
+      "facts": "Маълумот кўчиришда ёзувлар йўқолиши мумкин.",
+      "good": "Маълумот йўқолиши мумкин.",
+      "excellent": "Маълумот кўчиришда йўқотиш хавфи бор.",
+      "pro": "Маълумотларни кўчиришда ёзувлар йўқолиши хавфи мавжуд. Захира нусха ва ёзувлар сонини солиштириш орқали хавфни камайтириш таклиф этилади.",
+      "task": "Ходимлар янги тизимни билмаслиги хавфи учун чора ёзинг.",
+      "correct": "Хатар эҳтимолий ҳолатдир.",
+      "wrong": "Хатар доим содир бўлган ҳодисадир."
+    }
+  },
+  {
+    "id": 35,
+    "lot": {
+      "title": "Muqobil yechimlar",
+      "ru": "Альтернативы",
+      "rule": "Ikki yoki undan ortiq yechimni bir xil mezonlarda baholang.",
+      "facts": "A: 10 kun, 8 mln; B: 20 kun, 5 mln. Sifat tekshirilmagan.",
+      "good": "A tez, B arzon.",
+      "excellent": "A tezroq, B arzonroq.",
+      "pro": "A yechim 10 kun tezroq, B yechim 3 mln arzonroq. Sifat boʻyicha sinov natijalari yoʻqligi sababli yakuniy tanlov uchun qoʻshimcha baholash zarur.",
+      "task": "A: 12 kun, 9 mln; B: 18 kun, 6 mln. Taqqoslang.",
+      "correct": "Sifat nomaʼlum boʻlsa, buni yozish kerak.",
+      "wrong": "Arzon variant doim eng sifatli."
+    },
+    "cyr": {
+      "title": "Муқобил ечимлар",
+      "ru": "Альтернативы",
+      "rule": "Икки ёки ундан ортиқ ечимни бир хил мезонларда баҳоланг.",
+      "facts": "А: 10 кун, 8 млн; Б: 20 кун, 5 млн. Сифат текширилмаган.",
+      "good": "А тез, Б арзон.",
+      "excellent": "А тезроқ, Б арзонроқ.",
+      "pro": "А ечим 10 кун тезроқ, Б ечим 3 млн арзонроқ. Сифат бўйича синов натижалари йўқлиги сабабли якуний танлов учун қўшимча баҳолаш зарур.",
+      "task": "А: 12 кун, 9 млн; Б: 18 кун, 6 млн. Таққосланг.",
+      "correct": "Сифат номаълум бўлса, буни ёзиш керак.",
+      "wrong": "Арзон вариант доим энг сифатли."
+    }
+  },
+  {
+    "id": 36,
+    "lot": {
+      "title": "Rahbar uchun qisqa axborot",
+      "ru": "Резюме руководителю",
+      "rule": "Rahbar uchun asosiy holat, muammo va kerakli qarorni birinchi oʻringa qoʻying.",
+      "facts": "200 arizadan 40 tasi kechikkan; sabablar tekshirilmagan.",
+      "good": "40 ariza kechikkan.",
+      "excellent": "Arizalarning 20 foizi kechikkan.",
+      "pro": "Asosiy masala: 200 arizaning 40 tasi (20 foizi) kechikkan. Kechikish sabablarini oʻrganish va natijalar asosida chora belgilash boʻyicha topshiriq berish taklif etiladi.",
+      "task": "300 arizadan 45 tasi kechikkan: rahbar uchun 3 gap yozing.",
+      "correct": "45/300 = 15 foiz.",
+      "wrong": "45/300 = 45 foiz."
+    },
+    "cyr": {
+      "title": "Раҳбар учун қисқа ахборот",
+      "ru": "Резюме руководителю",
+      "rule": "Раҳбар учун асосий ҳолат, муаммо ва керакли қарорни биринчи ўринга қўйинг.",
+      "facts": "200 аризадан 40 таси кечиккан; сабаблар текширилмаган.",
+      "good": "40 ариза кечиккан.",
+      "excellent": "Аризаларнинг 20 фоизи кечиккан.",
+      "pro": "Асосий масала: 200 аризанинг 40 таси (20 фоизи) кечиккан. Кечикиш сабабларини ўрганиш ва натижалар асосида чора белгилаш бўйича топшириқ бериш таклиф этилади.",
+      "task": "300 аризадан 45 таси кечиккан: раҳбар учун 3 гап ёзинг.",
+      "correct": "45/300 = 15 фоиз.",
+      "wrong": "45/300 = 45 фоиз."
+    }
+  },
+  {
+    "id": 37,
+    "lot": {
+      "title": "Tadqiqot savoli",
+      "ru": "Исследовательский вопрос",
+      "rule": "Savol aniq, tekshiriladigan va chegaralangan boʻlishi kerak.",
+      "facts": "Murojaatlarni koʻrish muddati oʻrganiladi.",
+      "good": "Nega ish yomon?",
+      "excellent": "Kechikish sabablari qanday?",
+      "pro": "Soʻnggi ikki oyda murojaatlarni koʻrib chiqishning qaysi bosqichlarida kechikishlar koʻproq qayd etilgan?",
+      "task": "Boshqa xizmat turi uchun davr va koʻrsatkichni belgilab savol yozing.",
+      "correct": "Savol davr va oʻrganiladigan holatni chegaralaydi.",
+      "wrong": "Savolga oldindan xulosa kiritish kerak."
+    },
+    "cyr": {
+      "title": "Тадқиқот саволи",
+      "ru": "Исследовательский вопрос",
+      "rule": "Савол аниқ, текшириладиган ва чегараланган бўлиши керак.",
+      "facts": "Мурожаатларни кўриш муддати ўрганилади.",
+      "good": "Нега иш ёмон?",
+      "excellent": "Кечикиш сабаблари қандай?",
+      "pro": "Сўнгги икки ойда мурожаатларни кўриб чиқишнинг қайси босқичларида кечикишлар кўпроқ қайд этилган?",
+      "task": "Бошқа хизмат тури учун давр ва кўрсаткични белгилаб савол ёзинг.",
+      "correct": "Савол давр ва ўрганиладиган ҳолатни чегаралайди.",
+      "wrong": "Саволга олдиндан хулоса киритиш керак."
+    }
+  },
+  {
+    "id": 38,
+    "lot": {
+      "title": "Metodologiya",
+      "ru": "Методология",
+      "rule": "Metodologiya maʼlumot qanday yigʻilgani va tahlil qilinganini tushuntiradi.",
+      "facts": "Ikki oyda 120 yozuv oʻrganiladi; 10 yozuvda muddat yoʻq.",
+      "good": "120 yozuv oʻrganiladi.",
+      "excellent": "120 yozuvdan muddat maydoni mavjudlari tahlil qilinadi.",
+      "pro": "Tahlil ikki oylik 120 yozuvni qamrab oladi. Muddat maydoni yoʻq 10 yozuv alohida qayd etilib, muddat hisobidan chiqariladi; natija 110 yozuvga taalluqli.",
+      "task": "200 yozuvdan 15 tasida sana yoʻq. Usul va cheklovni yozing.",
+      "correct": "Muddat tahlili 185 yozuvga taalluqli.",
+      "wrong": "Muddat tahlili 200 toʻliq yozuvga taalluqli."
+    },
+    "cyr": {
+      "title": "Методология",
+      "ru": "Методология",
+      "rule": "Методология маълумот қандай йиғилгани ва таҳлил қилинганини тушунтиради.",
+      "facts": "Икки ойда 120 ёзув ўрганилади; 10 ёзувда муддат йўқ.",
+      "good": "120 ёзув ўрганилади.",
+      "excellent": "120 ёзувдан муддат майдони мавжудлари таҳлил қилинади.",
+      "pro": "Таҳлил икки ойлик 120 ёзувни қамраб олади. Муддат майдони йўқ 10 ёзув алоҳида қайд этилиб, муддат ҳисобидан чиқарилади; натижа 110 ёзувга тааллуқли.",
+      "task": "200 ёзувдан 15 тасида сана йўқ. Усул ва чекловни ёзинг.",
+      "correct": "Муддат таҳлили 185 ёзувга тааллуқли.",
+      "wrong": "Муддат таҳлили 200 тўлиқ ёзувга тааллуқли."
+    }
+  },
+  {
+    "id": 39,
+    "lot": {
+      "title": "Ilmiy matn va iqtibos",
+      "ru": "Научный текст и цитирование",
+      "rule": "Boshqa muallif fikridan foydalanganda manbani koʻrsating; oʻz natijangizni ajrating.",
+      "facts": "Oʻquv manbasi A usulni tavsiflaydi; mahalliy sinov hali yoʻq.",
+      "good": "A usul mavjud.",
+      "excellent": "A usul oʻquv manbasida tasvirlangan.",
+      "pro": "A usul oʻquv manbasida tavsiflangan. Uning mahalliy sharoitdagi samaradorligi boʻyicha sinov oʻtkazilmagan; shu sababli tatbiqdan oldin pilot baholash zarur.",
+      "task": "Xayoliy B manbasidan olingan fikrni oʻz taklifingizdan ajratib yozing.",
+      "correct": "Manba va oʻz fikri ajratiladi.",
+      "wrong": "Manbasiz koʻchirish mumkin."
+    },
+    "cyr": {
+      "title": "Илмий матн ва иқтибос",
+      "ru": "Научный текст и цитирование",
+      "rule": "Бошқа муаллиф фикридан фойдаланганда манбани кўрсатинг; ўз натижангизни ажратинг.",
+      "facts": "Ўқув манбаси А усулни тавсифлайди; маҳаллий синов ҳали йўқ.",
+      "good": "А усул мавжуд.",
+      "excellent": "А усул ўқув манбасида тасвирланган.",
+      "pro": "А усул ўқув манбасида тавсифланган. Унинг маҳаллий шароитдаги самарадорлиги бўйича синов ўтказилмаган; шу сабабли татбиқдан олдин пилот баҳолаш зарур.",
+      "task": "Хаёлий Б манбасидан олинган фикрни ўз таклифингиздан ажратиб ёзинг.",
+      "correct": "Манба ва ўз фикри ажратилади.",
+      "wrong": "Манбасиз кўчириш мумкин."
+    }
+  },
+  {
+    "id": 40,
+    "lot": {
+      "title": "Yakuniy tadqiqot",
+      "ru": "Итоговая исследовательская работа",
+      "rule": "Katta hisobot savol, usul, dalillar, tahlil, cheklov va tavsiyadan tuziladi.",
+      "facts": "Birinchi davr 800/1000, Ikkinchi davr 1020/1200 ariza oʻz vaqtida koʻrilgan; sabablar nomaʼlum.",
+      "good": "Natija yaxshilangan.",
+      "excellent": "Ulush 80 foizdan 85 foizga oshgan.",
+      "pro": "Ikki davr maʼlumotlari asosida oʻz vaqtida koʻrib chiqish ulushi 5 foiz bandga oshgani aniqlandi. Sababiy xulosa uchun bosqichlar kesimida maʼlumot zarur. Keyingi qadam — kechikishlar reyestrini tekshirish va sinov choralarini baholash.",
+      "task": "20 sahifalik oʻquv hisobotini rejalashtiring: muammo, savol, manbalar, usul, tahlil, cheklov, yechimlar, texnik talab, ijro rejasi va xulosa.",
+      "correct": "Hisobotdagi xulosalar dalillarga bogʻlanadi.",
+      "wrong": "Hisobot uzun boʻlsa, dalillar shart emas."
+    },
+    "cyr": {
+      "title": "Якуний тадқиқот",
+      "ru": "Итоговая исследовательская работа",
+      "rule": "Катта ҳисобот савол, усул, далиллар, таҳлил, чеклов ва тавсиядан тузилади.",
+      "facts": "Биринчи давр 800/1000, Иккинчи давр 1020/1200 ариза ўз вақтида кўрилган; сабаблар номаълум.",
+      "good": "Натижа яхшиланган.",
+      "excellent": "Улуш 80 фоиздан 85 фоизга ошган.",
+      "pro": "Икки давр маълумотлари асосида ўз вақтида кўриб чиқиш улуши 5 фоиз бандга ошгани аниқланди. Сабабий хулоса учун босқичлар кесимида маълумот зарур. Кейинги қадам — кечикишлар реестрини текшириш ва синов чораларини баҳолаш.",
+      "task": "20 саҳифалик ўқув ҳисоботини режалаштиринг: муаммо, савол, манбалар, усул, таҳлил, чеклов, ечимлар, техник талаб, ижро режаси ва хулоса.",
+      "correct": "Ҳисоботдаги хулосалар далилларга боғланади.",
+      "wrong": "Ҳисобот узун бўлса, далиллар шарт эмас."
+    }
+  }
+]

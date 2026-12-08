@@ -1,0 +1,2985 @@
+[
+  {
+    "en": "Academic register and precision",
+    "ru": "Академический регистр и точность",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "The study aims ___ the relationship. (to examine/examining to)",
+        "a": "to examine",
+        "why": "Aim + to.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "The researchers collected ___ from interviews. (evidences/evidence)",
+        "a": "evidence",
+        "why": "Evidence неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "The result is associated ___ the change. (with/of)",
+        "a": "with",
+        "why": "Associated with.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "The report provides ___ about the sample. (informations/information)",
+        "a": "information",
+        "why": "Information неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "Further research ___ required. (is/are)",
+        "a": "is",
+        "why": "Research неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The study aims to examine access to public services.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "to",
+          "public",
+          "services.",
+          "examine",
+          "aims",
+          "The",
+          "study",
+          "access"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The researchers collected evidence from interviews.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "from",
+          "researchers",
+          "collected",
+          "The",
+          "evidence",
+          "interviews."
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The sample included forty participants.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "included",
+          "participants.",
+          "forty",
+          "sample"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Further research is needed before making general claims.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "before",
+          "general",
+          "research",
+          "claims.",
+          "needed",
+          "Further",
+          "making",
+          "is"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Начните с The study aims to: The researchers want to examine access.",
+        "a": "The study aims to examine access.",
+        "why": "Формулировка цели.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Исправьте: We collected useful informations.",
+        "a": "We collected useful information.",
+        "why": "Неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Исправьте: The change is associated of higher costs.",
+        "a": "The change is associated with higher costs.",
+        "why": "Associated with.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Перепишите в пассиве: Researchers need further evidence.",
+        "a": "Further evidence is needed.",
+        "why": "Нейтральный академический стиль.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "The study aims [examining to] the relationship. — замените только форму в скобках.",
+        "a": "to examine",
+        "why": "Aim + to.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "The researchers collected [evidences] from interviews. — замените только форму в скобках.",
+        "a": "evidence",
+        "why": "Evidence неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "The result is associated [of] the change. — замените только форму в скобках.",
+        "a": "with",
+        "why": "Associated with.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What does the study examine?",
+        "a": "access to public services",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Where did the evidence come from?",
+        "a": "interviews",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "How many participants were included?",
+        "a": "forty",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "How many variables does it focus on?",
+        "a": "two",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "Where did the information come from?",
+        "a": "a survey",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "When was it completed?",
+        "a": "May",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The findings provide ___ of a change. (evidence/an evidence)",
+        "a": "evidence",
+        "why": "Evidence без a/an.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "The study seeks ___ key factors. (identifying to/to identify)",
+        "a": "to identify",
+        "why": "Seek + to.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The analysis focuses ___ two variables. (on/at)",
+        "a": "on",
+        "why": "Focus on.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The report focuses on two variables.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The study aims",
+        "to examine the relationship.",
+        "Aim + to."
+      ],
+      [
+        "The researchers collected",
+        "evidence from interviews.",
+        "Evidence неисчисляемое."
+      ],
+      [
+        "The result is",
+        "associated with the change.",
+        "Associated with."
+      ]
+    ],
+    "contrast": [
+      [
+        "The study aims to examine the relationship.",
+        "The study aims examining to the relationship.",
+        "Aim + to."
+      ],
+      [
+        "The researchers collected evidence from interviews.",
+        "The researchers collected evidences from interviews.",
+        "Evidence неисчисляемое."
+      ],
+      [
+        "The result is associated with the change.",
+        "The result is associated of the change.",
+        "Associated with."
+      ]
+    ],
+    "rule": "Академический текст требует ясности, проверяемых утверждений и точного значения слов. Используйте формальные, но естественные конструкции: aim to, evidence suggests, is associated with. Не считайте длинное предложение автоматически лучше короткого. Evidence, research, information обычно неисчисляемы.",
+    "reading": [
+      "A research objective",
+      "The study aims to examine access to public services. The researchers collected evidence from interviews. The sample included forty participants. Further research is needed before making general claims."
+    ],
+    "listening": "The report focuses on two variables. The researchers collected information from a survey. The study was completed in May.",
+    "S": [
+      "Объясните цель и ограничение учебного исследования.",
+      "The study aims to examine service access. However, the sample is limited, so further evidence is needed."
+    ],
+    "W": [
+      "Напишите введение из трёх предложений: тема, цель и ограничение.",
+      "Access to public services is an important issue. This study aims to examine barriers to digital access. The analysis focuses on one local sample."
+    ]
+  },
+  {
+    "en": "Task 1: trends and time",
+    "ru": "IELTS Academic Task 1: динамика и время",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "In 2010, the figure ___ at 40 units. (stood/has stood)",
+        "a": "stood",
+        "why": "Past Simple с завершённым годом.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "Output rose ___ 40 to 60 units. (by/from)",
+        "a": "from",
+        "why": "From + начало.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "The rate fell ___ ten percentage points. (разница) (by/to)",
+        "a": "by",
+        "why": "By + изменение.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "The figure remained ___ throughout 2015. (stably/stable)",
+        "a": "stable",
+        "why": "Remain + adjective.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "Output is projected ___ 90 units in 2030. (to reach/reaching to)",
+        "a": "to reach",
+        "why": "Projected to.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "In 2010, the figure stood at forty units.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "stood",
+          "2010,",
+          "units.",
+          "In",
+          "at",
+          "figure",
+          "forty"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "It rose to sixty units in 2015.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "sixty",
+          "units",
+          "in",
+          "rose",
+          "to",
+          "2015.",
+          "It"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "It remained stable until 2020.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "until",
+          "It",
+          "stable",
+          "remained",
+          "2020."
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Overall, the figure increased during the period.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "increased",
+          "the",
+          "period.",
+          "Overall,",
+          "the",
+          "during",
+          "figure"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Запишите разницу: The rate rose from 40% to 50%. Используйте by.",
+        "a": "The rate rose by ten percentage points.",
+        "why": "Разница долей.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Исправьте: The figure rose sharp.",
+        "a": "The figure rose sharply.",
+        "why": "Наречие.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Сделайте прогноз: Output reaches 90 units in 2030. Используйте is projected.",
+        "a": "Output is projected to reach 90 units in 2030.",
+        "why": "Прогноз.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Перепишите с remained: The figure did not change between 2015 and 2020.",
+        "a": "The figure remained stable between 2015 and 2020.",
+        "why": "Стабильность.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "In 2010, the figure [has stood] at 40 units. — замените только форму в скобках.",
+        "a": "stood",
+        "why": "Past Simple с завершённым годом.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "Output rose [by] 40 to 60 units. — замените только форму в скобках.",
+        "a": "from",
+        "why": "From + начало.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "The rate fell [to] ten percentage points. (разница) — замените только форму в скобках.",
+        "a": "by",
+        "why": "By + изменение.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What was the figure in 2010?",
+        "a": "forty units",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What was the figure in 2015?",
+        "a": "sixty units",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Until when did it remain stable?",
+        "a": "2020",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What was output in 2012?",
+        "a": "fifty units",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "What was the peak?",
+        "a": "eighty units",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "What was the figure in 2020?",
+        "a": "seventy units",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "In 2019, output ___ at 80 units. (peaked/has peaked)",
+        "a": "peaked",
+        "why": "Завершённый год.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "The figure rose ___ in 2018. (sharp/sharply)",
+        "a": "sharply",
+        "why": "Adverb.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "The rate increased ___ 75%. (конечное значение) (to/by)",
+        "a": "to",
+        "why": "To + конец.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "In 2012, output stood at fifty units.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "In 2010, the figure",
+        "stood at 40 units.",
+        "Past Simple с завершённым годом."
+      ],
+      [
+        "Output rose from",
+        "40 to 60 units.",
+        "From + начало."
+      ],
+      [
+        "The rate fell",
+        "by ten percentage points.",
+        "By + изменение."
+      ]
+    ],
+    "contrast": [
+      [
+        "In 2010, the figure stood at 40 units.",
+        "In 2010, the figure has stood at 40 units.",
+        "Past Simple с завершённым годом."
+      ],
+      [
+        "Output rose from 40 to 60 units.",
+        "Output rose by 40 to 60 units.",
+        "From + начало."
+      ],
+      [
+        "The rate fell by ten percentage points. (разница)",
+        "The rate fell to ten percentage points. (разница)",
+        "By + изменение."
+      ]
+    ],
+    "rule": "При описании графика выбирайте время по оси: завершённый период — Past Simple, прогноз — future forms или is projected to. Rose from A to B обозначает начало и конец; rose by X — разницу. Указывайте единицы. Не объясняйте причины, которых нет в данных. Для Task 1 нужен общий обзор ключевых особенностей.",
+    "reading": [
+      "A line chart summary",
+      "In 2010, the figure stood at forty units. It rose to sixty units in 2015. It remained stable until 2020. Overall, the figure increased during the period."
+    ],
+    "listening": "In 2012, output stood at fifty units. It peaked at eighty units in 2018. By 2020, it had fallen to seventy units.",
+    "S": [
+      "Опишите учебные данные: 2010 — 40, 2015 — 60, 2020 — 60 единиц.",
+      "The figure increased from forty to sixty units between 2010 and 2015. It then remained stable until 2020."
+    ],
+    "W": [
+      "Напишите обзор и два детальных предложения по учебным данным 2010 — 40, 2015 — 60, 2020 — 60. Не придумывайте причины.",
+      "Overall, the figure increased and then stabilised. It rose from 40 to 60 units between 2010 and 2015. No further change was recorded by 2020."
+    ]
+  },
+  {
+    "en": "Task 1: comparisons and proportions",
+    "ru": "IELTS Academic Task 1: сравнение и доли",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "The rate in A was ___ than in B. (higher/highest)",
+        "a": "higher",
+        "why": "Comparative + than.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "A accounted ___ 40% of the total. (of/for)",
+        "a": "for",
+        "why": "Account for.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "The figures were 20 and 30, ___. (respectively/respective)",
+        "a": "respectively",
+        "why": "Respectively связывает пары.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "A was twice as high ___ B. (than/as)",
+        "a": "as",
+        "why": "As ... as.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "A had 40 units, ___ B had 20. (whereas/despite of)",
+        "a": "whereas",
+        "why": "Whereas + clause.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Category A accounted for fifty percent of the total.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "for",
+          "Category",
+          "fifty",
+          "A",
+          "total.",
+          "the",
+          "percent",
+          "of",
+          "accounted"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Category B accounted for thirty percent.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "accounted",
+          "Category",
+          "percent.",
+          "B",
+          "thirty",
+          "for"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Category C made up twenty percent.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Category",
+          "C",
+          "up",
+          "made",
+          "twenty",
+          "percent."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Category A was the largest of the three categories.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "A",
+          "Category",
+          "largest",
+          "of",
+          "three",
+          "the",
+          "categories.",
+          "was"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Сравните A=40 и B=20 единиц через twice as many: A recorded 40 units. B recorded 20.",
+        "a": "A recorded twice as many units as B.",
+        "why": "As many as.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Исправьте: A was more higher than B.",
+        "a": "A was higher than B.",
+        "why": "Без двойной comparative.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Соедините с whereas: A accounted for 50%. B accounted for 30%.",
+        "a": "A accounted for 50%, whereas B accounted for 30%.",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Используйте respectively: A recorded 20 units. B recorded 30 units.",
+        "a": "A and B recorded 20 and 30 units, respectively.",
+        "why": "Порядок пар.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "The rate in A was [highest] than in B. — замените только форму в скобках.",
+        "a": "higher",
+        "why": "Comparative + than.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "A accounted [of] 40% of the total. — замените только форму в скобках.",
+        "a": "for",
+        "why": "Account for.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "The figures were 20 and 30, [respective]. — замените только форму в скобках.",
+        "a": "respectively",
+        "why": "Respectively связывает пары.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What share did A account for?",
+        "a": "fifty percent",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What share did B account for?",
+        "a": "thirty percent",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What share did C make up?",
+        "a": "twenty percent",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "How many units did A record?",
+        "a": "forty units",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "How many units did B record?",
+        "a": "twenty units",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "Which group recorded more units?",
+        "a": "group A",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "A was ___ than B. (more common/more commoner)",
+        "a": "more common",
+        "why": "Одна сравнительная форма.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "The two groups accounted ___ 60% of the total. (of/for)",
+        "a": "for",
+        "why": "Account for.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "A was the ___ of the three categories. (largest/larger than)",
+        "a": "largest",
+        "why": "Superlative.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Group A recorded forty units.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The rate in A",
+        "was higher than in B.",
+        "Comparative + than."
+      ],
+      [
+        "A accounted for",
+        "40% of the total.",
+        "Account for."
+      ],
+      [
+        "The figures were",
+        "20 and 30, respectively.",
+        "Respectively связывает пары."
+      ]
+    ],
+    "contrast": [
+      [
+        "The rate in A was higher than in B.",
+        "The rate in A was highest than in B.",
+        "Comparative + than."
+      ],
+      [
+        "A accounted for 40% of the total.",
+        "A accounted of 40% of the total.",
+        "Account for."
+      ],
+      [
+        "The figures were 20 and 30, respectively.",
+        "The figures were 20 and 30, respective.",
+        "Respectively связывает пары."
+      ]
+    ],
+    "rule": "Сравнивайте одинаковые показатели и периоды: higher than, twice as high as, accounted for, compared with, whereas. Twice as high as означает вдвое выше по величине (в два раза такой же высокий). Не используйте more higher. Respectively связывает значения с элементами в указанном порядке.",
+    "reading": [
+      "A comparison of three categories",
+      "Category A accounted for fifty percent of the total. Category B accounted for thirty percent. Category C made up twenty percent. Category A was the largest of the three categories."
+    ],
+    "listening": "Group A recorded forty units. Group B recorded twenty units. Group A recorded twice as many units as group B.",
+    "S": [
+      "Сравните три категории с долями 50%, 30%, 20%.",
+      "A was the largest category, accounting for fifty percent. B and C accounted for thirty and twenty percent, respectively."
+    ],
+    "W": [
+      "Опишите учебную диаграмму с тремя долями; включите обзор и два сравнения.",
+      "Overall, A accounted for the largest share. It made up 50% of the total, compared with 30% for B. C accounted for the remaining 20%."
+    ]
+  },
+  {
+    "en": "Task 1: processes and maps",
+    "ru": "IELTS Academic Task 1: процессы и карты",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The water is ___ before storage. (filtered/filtering)",
+        "a": "filtered",
+        "why": "Passive be + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "The material is then ___ to the factory. (transport/transported)",
+        "a": "transported",
+        "why": "Пассив процесса.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "In 2010, the road was ___. (extended/extend)",
+        "a": "extended",
+        "why": "Past Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "A new entrance has been ___ since 2010. (build/built)",
+        "a": "built",
+        "why": "Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The site is planned ___ a garden. (to include/include to)",
+        "a": "to include",
+        "why": "Planned to.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "First, used bottles are collected.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "collected.",
+          "are",
+          "bottles",
+          "used",
+          "First,"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Next, the bottles are washed and sorted.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Next,",
+          "washed",
+          "bottles",
+          "and",
+          "sorted.",
+          "are"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Finally, the material is transported to a recycling plant.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Finally,",
+          "plant.",
+          "a",
+          "to",
+          "material",
+          "is",
+          "recycling",
+          "transported",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The diagram shows three main stages.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "diagram",
+          "The",
+          "main",
+          "shows",
+          "three",
+          "stages."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Пассив: Workers collect the bottles.",
+        "a": "The bottles are collected.",
+        "why": "Present Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Пассив: Workers washed the bottles.",
+        "a": "The bottles were washed.",
+        "why": "Past Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Пассив: Workers have built a new entrance.",
+        "a": "A new entrance has been built.",
+        "why": "Perfect Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Соедините с before: The water is filtered. It is stored.",
+        "a": "The water is filtered before it is stored.",
+        "why": "Последовательность.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The water is [filtering] before storage. — замените только форму в скобках.",
+        "a": "filtered",
+        "why": "Passive be + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "The material is then [transport] to the factory. — замените только форму в скобках.",
+        "a": "transported",
+        "why": "Пассив процесса.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "In 2010, the road was [extend]. — замените только форму в скобках.",
+        "a": "extended",
+        "why": "Past Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "What is collected first?",
+        "a": "used bottles",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What happens after collection?",
+        "a": "the bottles are washed and sorted",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "Where is the material transported?",
+        "a": "a recycling plant",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What did the site contain in 2010?",
+        "a": "a car park",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "What replaced the car park?",
+        "a": "a garden",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Where was the entrance built?",
+        "a": "on the east side",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The bottles are ___ before filling. (washed/washing)",
+        "a": "washed",
+        "why": "Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "The old building was ___ by a hall. (replace/replaced)",
+        "a": "replaced",
+        "why": "Past Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "A new bridge will ___ next year. (be built/be building)",
+        "a": "be built",
+        "why": "Future Passive.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "In 2010, the site contained a car park.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The water is",
+        "filtered before storage.",
+        "Passive be + V3."
+      ],
+      [
+        "The material is then",
+        "transported to the factory.",
+        "Пассив процесса."
+      ],
+      [
+        "In 2010, the",
+        "road was extended.",
+        "Past Passive."
+      ]
+    ],
+    "contrast": [
+      [
+        "The water is filtered before storage.",
+        "The water is filtering before storage.",
+        "Passive be + V3."
+      ],
+      [
+        "The material is then transported to the factory.",
+        "The material is then transport to the factory.",
+        "Пассив процесса."
+      ],
+      [
+        "In 2010, the road was extended.",
+        "In 2010, the road was extend.",
+        "Past Passive."
+      ]
+    ],
+    "rule": "Процессы часто описываются Present Simple Passive: is collected, is transported. Для карт с завершённым прошлым используйте was built/replaced, для изменений к настоящему — has been built, для планов — will be built или is planned. Sequence markers first, then, finally обозначают порядок. Не добавляйте непоказанные этапы.",
+    "reading": [
+      "A simple recycling process",
+      "First, used bottles are collected. Next, the bottles are washed and sorted. Finally, the material is transported to a recycling plant. The diagram shows three main stages."
+    ],
+    "listening": "In 2010, the site contained a car park. The car park was replaced by a garden in 2020. A new entrance was built on the east side.",
+    "S": [
+      "Опишите учебный процесс: собрать бутылки, вымыть, перевезти.",
+      "First, the bottles are collected. Next, they are washed. Finally, they are transported to the plant."
+    ],
+    "W": [
+      "Опишите учебную карту: в 2010 парковка, в 2020 сад вместо парковки и новый восточный вход.",
+      "Overall, the site changed from a parking area into a garden with improved access. The car park was replaced by a garden in 2020. A new entrance was built on the east side."
+    ]
+  },
+  {
+    "en": "Task 2: thesis and argument",
+    "ru": "IELTS Task 2: тезис и аргументация",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "I believe ___ public transport should be improved. (that/that of)",
+        "a": "that",
+        "why": "That + content clause.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "This matters ___ many people rely on buses. (because of/because)",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "If services improve, more people may ___ them. (use/uses)",
+        "a": "use",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "Governments should ___ in accessible services. (invests/invest)",
+        "a": "invest",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "The policy could benefit ___ workers and students. (both/both of)",
+        "a": "both",
+        "why": "Both A and B.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The writer argues that public transport should be improved.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "writer",
+          "that",
+          "be",
+          "transport",
+          "improved.",
+          "should",
+          "public",
+          "argues"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Many workers rely on buses to reach their workplaces.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "workers",
+          "to",
+          "Many",
+          "rely",
+          "reach",
+          "workplaces.",
+          "on",
+          "buses",
+          "their"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The writer gives a local bus route as an example.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "route",
+          "The",
+          "local",
+          "an",
+          "a",
+          "writer",
+          "bus",
+          "example.",
+          "gives",
+          "as"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The essay recommends improving access rather than reducing services.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reducing",
+          "access",
+          "essay",
+          "recommends",
+          "rather",
+          "The",
+          "improving",
+          "than",
+          "services."
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Соедините с because: Public transport matters. Many people rely on it.",
+        "a": "Public transport matters because many people rely on it.",
+        "why": "Причина.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Начните с I believe that: Libraries should remain accessible.",
+        "a": "I believe that libraries should remain accessible.",
+        "why": "Позиция.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Соедините с if: Services improve. More people may use them.",
+        "a": "If services improve, more people may use them.",
+        "why": "Условие.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Исправьте: The policy may reduces congestion.",
+        "a": "The policy may reduce congestion.",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "I believe [that of] public transport should be improved. — замените только форму в скобках.",
+        "a": "that",
+        "why": "That + content clause.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "This matters [because of] many people rely on buses. — замените только форму в скобках.",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "If services improve, more people may [uses] them. — замените только форму в скобках.",
+        "a": "use",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What should be improved?",
+        "a": "public transport",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What do many workers rely on?",
+        "a": "buses",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "What example does the writer give?",
+        "a": "a local bus route",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What should remain accessible?",
+        "a": "libraries",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "Who benefits from the quiet place?",
+        "a": "students",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What may a library offer?",
+        "a": "free internet access",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "One reason is ___ travel costs are high. (that/that of)",
+        "a": "that",
+        "why": "That-clause.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "For example, a bus network may ___ congestion. (reduces/reduce)",
+        "a": "reduce",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "The proposal aims ___ access. (to improve/improving to)",
+        "a": "to improve",
+        "why": "Aim + to.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I believe that libraries should remain accessible.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I believe that public",
+        "transport should be improved.",
+        "That + content clause."
+      ],
+      [
+        "This matters because many",
+        "people rely on buses.",
+        "Because + clause."
+      ],
+      [
+        "If services improve, more",
+        "people may use them.",
+        "May + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "I believe that public transport should be improved.",
+        "I believe that of public transport should be improved.",
+        "That + content clause."
+      ],
+      [
+        "This matters because many people rely on buses.",
+        "This matters because of many people rely on buses.",
+        "Because + clause."
+      ],
+      [
+        "If services improve, more people may use them.",
+        "If services improve, more people may uses them.",
+        "May + V1."
+      ]
+    ],
+    "rule": "В эссе сформулируйте позицию, отвечающую на вопрос. Развивайте её через тезис, объяснение и пример. Use because + clause, for example, therefore; avoid fragments. Условные конструкции позволяют анализировать последствия. Не придумывайте исследования или статистику.",
+    "reading": [
+      "An argument for public transport",
+      "The writer argues that public transport should be improved. Many workers rely on buses to reach their workplaces. The writer gives a local bus route as an example. The essay recommends improving access rather than reducing services."
+    ],
+    "listening": "I believe that libraries should remain accessible. They provide a quiet place for students to study. For example, a local library may offer free internet access.",
+    "S": [
+      "Выскажите позицию о доступности общественных услуг и приведите пример.",
+      "I believe public services should be accessible. For example, a library may provide internet access to people who need it."
+    ],
+    "W": [
+      "Напишите абзац аргументации с тезисом, объяснением и учебным примером.",
+      "Public transport should receive adequate investment because many residents depend on it. For example, a reliable bus route can help workers reach their workplaces. Therefore, improving service frequency may make travel more convenient."
+    ]
+  },
+  {
+    "en": "Task 2: concession and balance",
+    "ru": "IELTS Task 2: контраргумент и баланс",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "___ the project is expensive, it may be useful. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "___ the high cost, the project may be useful. (Although/Despite)",
+        "a": "Despite",
+        "why": "Despite + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "The plan is costly. ___ it may be effective. (However/Because of)",
+        "a": "However",
+        "why": "However вводит контраст.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "While some people disagree, others ___ the policy. (supports/support)",
+        "a": "support",
+        "why": "Plural others.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "Even though the evidence is limited, the issue ___ attention. (deserves/deserve)",
+        "a": "deserves",
+        "why": "Singular issue.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Some people argue that online learning reduces travel costs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "costs.",
+          "learning",
+          "people",
+          "travel",
+          "Some",
+          "that",
+          "online",
+          "reduces",
+          "argue"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Others point out that some learners lack internet access.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "access.",
+          "some",
+          "lack",
+          "point",
+          "out",
+          "that",
+          "internet",
+          "learners",
+          "Others"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The writer supports a combination of online and classroom learning.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "online",
+          "of",
+          "combination",
+          "classroom",
+          "The",
+          "and",
+          "supports",
+          "learning.",
+          "writer"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The conclusion acknowledges both benefits and limitations.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "benefits",
+          "acknowledges",
+          "both",
+          "limitations.",
+          "and",
+          "conclusion"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Соедините с although: The plan is costly. It may be useful.",
+        "a": "Although the plan is costly, it may be useful.",
+        "why": "Уступка.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Замените although на despite: Although the cost is high, the plan may work.",
+        "a": "Despite the high cost, the plan may work.",
+        "why": "Despite + noun.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Исправьте: Although the sample is small, but the result is useful.",
+        "a": "Although the sample is small, the result is useful.",
+        "why": "Без двойной связки.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Соедините с however через точку: The plan has advantages. It has limitations.",
+        "a": "The plan has advantages. However, it has limitations.",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "[Despite] the project is expensive, it may be useful. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "[Although] the high cost, the project may be useful. — замените только форму в скобках.",
+        "a": "Despite",
+        "why": "Despite + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "The plan is costly. [Because of] it may be effective. — замените только форму в скобках.",
+        "a": "However",
+        "why": "However вводит контраст.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What costs may online learning reduce?",
+        "a": "travel costs",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What do some learners lack?",
+        "a": "internet access",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "What does the writer support?",
+        "a": "a combination of online and classroom learning",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What may the plan save later?",
+        "a": "time",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What are staff concerned about?",
+        "a": "training costs",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "What does the manager recommend?",
+        "a": "a small pilot",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "___ the sample was small, the result was interesting. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "In spite ___ the delay, the work continued. (to/of)",
+        "a": "of",
+        "why": "In spite of.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "The method has advantages. ___ it has limitations. (Nevertheless/Because of)",
+        "a": "Nevertheless",
+        "why": "Nevertheless — уступка.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Although the plan is costly, it may save time later.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Although the project is",
+        "expensive, it may be useful.",
+        "Although + clause."
+      ],
+      [
+        "Despite the high cost,",
+        "the project may be useful.",
+        "Despite + noun phrase."
+      ],
+      [
+        "The plan is costly.",
+        "However it may be effective.",
+        "However вводит контраст."
+      ]
+    ],
+    "contrast": [
+      [
+        "Although the project is expensive, it may be useful.",
+        "Despite the project is expensive, it may be useful.",
+        "Although + clause."
+      ],
+      [
+        "Despite the high cost, the project may be useful.",
+        "Although the high cost, the project may be useful.",
+        "Despite + noun phrase."
+      ],
+      [
+        "The plan is costly. However it may be effective.",
+        "The plan is costly. Because of it may be effective.",
+        "However вводит контраст."
+      ]
+    ],
+    "rule": "Although/even though + clause, despite/in spite of + noun/-ing, however вводит контраст между предложениями. Признавайте разумное возражение, затем объясняйте, почему ваша позиция сохраняется или меняется. Не объединяйте although и but для одной и той же связи.",
+    "reading": [
+      "A balanced argument",
+      "Some people argue that online learning reduces travel costs. Others point out that some learners lack internet access. The writer supports a combination of online and classroom learning. The conclusion acknowledges both benefits and limitations."
+    ],
+    "listening": "Although the plan is costly, it may save time later. Some staff are concerned about training costs. The manager recommends a small pilot.",
+    "S": [
+      "Назовите пользу и ограничение онлайн-обучения.",
+      "Although online learning is convenient, some students lack reliable internet access. A mixed approach may be more suitable."
+    ],
+    "W": [
+      "Напишите взвешенный абзац о цифровизации услуг с although и however.",
+      "Although digital services may save time, some residents need additional support. Online access can reduce travel. However, face-to-face options should remain available for people who need them."
+    ]
+  },
+  {
+    "en": "Evidence, hedging and reporting",
+    "ru": "Доказательства и осторожные выводы",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "The data ___ that the method may work. (suggest/suggests)",
+        "a": "suggest",
+        "why": "Plural data в выбранном стиле.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The method appears ___ effective. (be to/to be)",
+        "a": "to be",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "The findings are consistent ___ the hypothesis. (with/of)",
+        "a": "with",
+        "why": "Consistent with.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "The result may ___ a seasonal change. (reflects/reflect)",
+        "a": "reflect",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "This evidence does not ___ causation. (establish/establishes)",
+        "a": "establish",
+        "why": "Does not + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The trial suggests that the new method may reduce delays.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "method",
+          "reduce",
+          "trial",
+          "may",
+          "that",
+          "new",
+          "suggests",
+          "delays.",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The trial involved only fifteen cases.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cases.",
+          "trial",
+          "The",
+          "only",
+          "involved",
+          "fifteen"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The researchers requested additional evidence.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "evidence.",
+          "researchers",
+          "additional",
+          "requested",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The results do not establish a causal link.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "not",
+          "link.",
+          "The",
+          "establish",
+          "do",
+          "a",
+          "causal",
+          "results"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Смягчите через may: The policy reduces delays.",
+        "a": "The policy may reduce delays.",
+        "why": "Осторожный вывод.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Используйте appears to: The method works.",
+        "a": "The method appears to work.",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Исправьте: The findings suggests an improvement.",
+        "a": "The findings suggest an improvement.",
+        "why": "Plural subject.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Исправьте: The result is consistent of the hypothesis.",
+        "a": "The result is consistent with the hypothesis.",
+        "why": "Collocation.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "The data [suggests] that the method may work. — замените только форму в скобках.",
+        "a": "suggest",
+        "why": "Plural data в выбранном стиле.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "The method appears [be to] effective. — замените только форму в скобках.",
+        "a": "to be",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "The findings are consistent [of] the hypothesis. — замените только форму в скобках.",
+        "a": "with",
+        "why": "Consistent with.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What may the method reduce?",
+        "a": "delays",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "How many cases were involved?",
+        "a": "fifteen",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "What did they request?",
+        "a": "additional evidence",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What may have fallen?",
+        "a": "costs",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "How many departments were covered?",
+        "a": "one department",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What did the analyst recommend?",
+        "a": "a larger sample",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "The estimate is likely ___. (to change/change to)",
+        "a": "to change",
+        "why": "Likely to.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "The findings ___ a possible improvement. (indicates/indicate)",
+        "a": "indicate",
+        "why": "Plural findings.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "The policy might ___ delays. (reduce/reduces)",
+        "a": "reduce",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The findings indicate a possible reduction in costs.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The data suggest that",
+        "the method may work.",
+        "Plural data в выбранном стиле."
+      ],
+      [
+        "The method appears",
+        "to be effective.",
+        "Appear + to."
+      ],
+      [
+        "The findings are",
+        "consistent with the hypothesis.",
+        "Consistent with."
+      ]
+    ],
+    "contrast": [
+      [
+        "The data suggest that the method may work.",
+        "The data suggests that the method may work.",
+        "Plural data в выбранном стиле."
+      ],
+      [
+        "The method appears to be effective.",
+        "The method appears be to effective.",
+        "Appear + to."
+      ],
+      [
+        "The findings are consistent with the hypothesis.",
+        "The findings are consistent of the hypothesis.",
+        "Consistent with."
+      ]
+    ],
+    "rule": "Используйте suggest, indicate, may, appear, is consistent with для ограниченных выводов; prove уместно только при достаточном обосновании. According to требует указания реального источника, не выдумывайте ссылку. Отличайте reporting verbs и степень уверенности. Data допускает singular в ряде стилей; здесь используем plural academic convention.",
+    "reading": [
+      "A limited trial",
+      "The trial suggests that the new method may reduce delays. The trial involved only fifteen cases. The researchers requested additional evidence. The results do not establish a causal link."
+    ],
+    "listening": "The findings indicate a possible reduction in costs. The sample covered one department. The analyst recommended a larger sample.",
+    "S": [
+      "Объясните, почему маленькая выборка ограничивает вывод.",
+      "The data suggest a possible improvement. However, the sample is small, so the findings cannot establish a causal link."
+    ],
+    "W": [
+      "Напишите учебный вывод о пилоте, не выдумывая источников или причин.",
+      "The pilot suggests that the new approach may reduce delays. However, only fifteen cases were examined. Further evidence is needed before the findings can be generalised."
+    ]
+  },
+  {
+    "en": "Speaking: narrative and time",
+    "ru": "IELTS Speaking: рассказ и временные формы",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "I ___ the museum last year. (visited/have visited)",
+        "a": "visited",
+        "why": "Past Simple с last year.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "While I was ___, I read a book. (waited/waiting)",
+        "a": "waiting",
+        "why": "Past Continuous.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "I have never ___ such a display before. (seen/saw)",
+        "a": "seen",
+        "why": "Present Perfect + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "By the time I arrived, the talk had ___. (start/started)",
+        "a": "started",
+        "why": "Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "I usually ___ quiet places. (prefer/am prefer)",
+        "a": "prefer",
+        "why": "Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora visited a science museum last year.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "year.",
+          "last",
+          "museum",
+          "a",
+          "Nora",
+          "visited",
+          "science"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "While she was waiting, she read a guide.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "she",
+          "waiting,",
+          "read",
+          "was",
+          "she",
+          "While",
+          "guide."
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She joined a workshop on robotics.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "robotics.",
+          "workshop",
+          "on",
+          "joined",
+          "She",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She has since developed an interest in the subject.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "in",
+          "an",
+          "She",
+          "developed",
+          "has",
+          "since",
+          "subject.",
+          "the",
+          "interest"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Используйте yesterday: I have visited the museum.",
+        "a": "I visited the museum yesterday.",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Соедините через while: I was waiting. I read a guide.",
+        "a": "While I was waiting, I read a guide.",
+        "why": "Фон.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Исправьте: I have never saw such a display.",
+        "a": "I have never seen such a display.",
+        "why": "V3.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Используйте Past Perfect: The talk started before I arrived.",
+        "a": "The talk had started before I arrived.",
+        "why": "Предшествование.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "I [have visited] the museum last year. — замените только форму в скобках.",
+        "a": "visited",
+        "why": "Past Simple с last year.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "While I was [waited], I read a book. — замените только форму в скобках.",
+        "a": "waiting",
+        "why": "Past Continuous.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "I have never [saw] such a display before. — замените только форму в скобках.",
+        "a": "seen",
+        "why": "Present Perfect + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "Where did Nora go?",
+        "a": "a science museum",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "What did she read?",
+        "a": "a guide",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What was the workshop about?",
+        "a": "robotics",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "When did the speaker join the course?",
+        "a": "last summer",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "Who did the speaker meet?",
+        "a": "several new people",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What has the speaker learned?",
+        "a": "useful skills",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "I ___ my colleague yesterday. (met/have met)",
+        "a": "met",
+        "why": "Завершённое прошлое.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "I was reading when the phone ___. (rung/rang)",
+        "a": "rang",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "I have ___ several useful skills. (learned/learn)",
+        "a": "learned",
+        "why": "V3.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I joined a course last summer.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I visited the",
+        "museum last year.",
+        "Past Simple с last year."
+      ],
+      [
+        "While I was waiting,",
+        "I read a book.",
+        "Past Continuous."
+      ],
+      [
+        "I have never seen",
+        "such a display before.",
+        "Present Perfect + V3."
+      ]
+    ],
+    "contrast": [
+      [
+        "I visited the museum last year.",
+        "I have visited the museum last year.",
+        "Past Simple с last year."
+      ],
+      [
+        "While I was waiting, I read a book.",
+        "While I was waited, I read a book.",
+        "Past Continuous."
+      ],
+      [
+        "I have never seen such a display before.",
+        "I have never saw such a display before.",
+        "Present Perfect + V3."
+      ]
+    ],
+    "rule": "Speaking Part 2 требует связного ответа на заданную тему. Для прошлого опыта используйте Past Simple, для фонового процесса Past Continuous, для опыта без завершённой даты Present Perfect. Не вставляйте сложные времена ради сложности. Оценивайте понятность, точность и естественность, а не скорость любой ценой.",
+    "reading": [
+      "A memorable visit",
+      "Nora visited a science museum last year. While she was waiting, she read a guide. She joined a workshop on robotics. She has since developed an interest in the subject."
+    ],
+    "listening": "I joined a course last summer. While I was studying, I met several new people. I have learned useful skills since then.",
+    "S": [
+      "Учебная карточка Speaking Part 2: расскажите об интересном событии. Подготовка 1 минута, ответ до 2 минут.",
+      "Last year I visited a science museum. While I was waiting for a workshop, I read a guide. The workshop was interesting because it showed how robots work. Since then, I have been interested in robotics."
+    ],
+    "W": [
+      "Напишите план устного ответа об опыте, затем связный рассказ с тремя временами.",
+      "Last summer I joined a course. While I was studying, I met new people. I learned several practical skills and have used them at work since then."
+    ]
+  },
+  {
+    "en": "Speaking: abstract discussion",
+    "ru": "IELTS Speaking: обсуждение и гипотезы",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "Online courses may ___ more flexibility. (offer/offers)",
+        "a": "offer",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "A classroom can be ___ than a video. (interactiveer/more interactive)",
+        "a": "more interactive",
+        "why": "Comparative.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "If I had more time, I ___ another language. (would study/will studied)",
+        "a": "would study",
+        "why": "Гипотеза.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "People ___ work remotely may need quiet spaces. (which/who)",
+        "a": "who",
+        "why": "Who относится к людям.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "One advantage is ___ learners can study at home. (that/that of)",
+        "a": "that",
+        "why": "Content clause.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Some learners prefer online courses because they are flexible.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "prefer",
+          "learners",
+          "are",
+          "Some",
+          "online",
+          "courses",
+          "they",
+          "flexible.",
+          "because"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Others prefer classroom learning because they can ask questions directly.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "can",
+          "learning",
+          "prefer",
+          "questions",
+          "classroom",
+          "ask",
+          "directly.",
+          "they",
+          "because",
+          "Others"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The speaker suggests a combination of the two approaches.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "approaches.",
+          "combination",
+          "two",
+          "a",
+          "of",
+          "suggests",
+          "speaker",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Different learners may need different arrangements.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "learners",
+          "may",
+          "different",
+          "need",
+          "Different",
+          "arrangements."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Соедините с who: Some learners need support. They study online.",
+        "a": "Some learners who need support study online.",
+        "why": "Relative clause.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Сравните через more flexible: Online learning is flexible. Classroom learning is less flexible.",
+        "a": "Online learning is more flexible than classroom learning.",
+        "why": "Comparative.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Сделайте гипотезу: If I have more time, I will study.",
+        "a": "If I had more time, I would study.",
+        "why": "Second Conditional.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Исправьте: Digital services might helps residents.",
+        "a": "Digital services might help residents.",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "Online courses may [offers] more flexibility. — замените только форму в скобках.",
+        "a": "offer",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "A classroom can be [interactiveer] than a video. — замените только форму в скобках.",
+        "a": "more interactive",
+        "why": "Comparative.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "If I had more time, I [will studied] another language. — замените только форму в скобках.",
+        "a": "would study",
+        "why": "Гипотеза.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "Why do some learners prefer online courses?",
+        "a": "they are flexible",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "Why do others prefer classroom learning?",
+        "a": "they can ask questions directly",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What does the speaker suggest?",
+        "a": "a combination of the two approaches",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What may online services reduce?",
+        "a": "travel time",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "What do some residents prefer?",
+        "a": "face-to-face support",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "What approach could meet both needs?",
+        "a": "a mixed approach",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "If services improve, more people may ___. (benefit/benefits)",
+        "a": "benefit",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "This method is ___ than the old one. (flexibler/more flexible)",
+        "a": "more flexible",
+        "why": "Comparative.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "People who need support ___ it. (should receive/should receives)",
+        "a": "should receive",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Online services may reduce travel time.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Online courses may",
+        "offer more flexibility.",
+        "Modal + V1."
+      ],
+      [
+        "A classroom can be",
+        "more interactive than a video.",
+        "Comparative."
+      ],
+      [
+        "If I had more time,",
+        "I would study another language.",
+        "Гипотеза."
+      ]
+    ],
+    "contrast": [
+      [
+        "Online courses may offer more flexibility.",
+        "Online courses may offers more flexibility.",
+        "Modal + V1."
+      ],
+      [
+        "A classroom can be more interactive than a video.",
+        "A classroom can be interactiveer than a video.",
+        "Comparative."
+      ],
+      [
+        "If I had more time, I would study another language.",
+        "If I had more time, I will studied another language.",
+        "Гипотеза."
+      ]
+    ],
+    "rule": "Speaking Part 3 предполагает объяснение мнения, сравнение и обсуждение более общих вопросов. Используйте comparatives, modals, conditionals и относительные конструкции по смыслу. Допускайте естественные паузы и самокоррекцию. Не заучивайте готовые ответы дословно.",
+    "reading": [
+      "A discussion about learning",
+      "Some learners prefer online courses because they are flexible. Others prefer classroom learning because they can ask questions directly. The speaker suggests a combination of the two approaches. Different learners may need different arrangements."
+    ],
+    "listening": "Online services may reduce travel time. Some residents prefer face-to-face support. A mixed approach could meet both needs.",
+    "S": [
+      "Обсудите: Should public services become entirely digital? Приведите два аргумента и ограничение.",
+      "Digital services may reduce travel time, but some residents need face-to-face support. If all services moved online, people without internet access might face difficulties."
+    ],
+    "W": [
+      "Напишите тезисы для обсуждения преимуществ и ограничений дистанционного обучения.",
+      "Online courses may be more flexible. However, learners who need immediate feedback may prefer classrooms. A mixed approach could meet both needs."
+    ]
+  },
+  {
+    "en": "Grammar accuracy and range",
+    "ru": "Итоговая грамматическая редактура IELTS",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The number of applicants ___ increased. (has/have)",
+        "a": "has",
+        "why": "Number singular.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "Although the cost is high, the plan may ___. (works/work)",
+        "a": "work",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "We recommend ___ the evidence. (reviewing/to reviewing)",
+        "a": "reviewing",
+        "why": "Recommend + -ing.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The report, ___ was published in May, contains data. (that/which)",
+        "a": "which",
+        "why": "Non-defining relative.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The data suggest that further research ___ needed. (is/are)",
+        "a": "is",
+        "why": "Research неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The first draft contained three agreement errors.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "first",
+          "draft",
+          "agreement",
+          "three",
+          "errors.",
+          "contained"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The student corrected the verb forms and added a clear overview.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "overview.",
+          "and",
+          "a",
+          "corrected",
+          "verb",
+          "student",
+          "clear",
+          "added",
+          "the",
+          "The",
+          "forms"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The tutor recommended practising complex sentences in context.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "sentences",
+          "context.",
+          "practising",
+          "recommended",
+          "tutor",
+          "complex",
+          "in",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The revised draft was clearer, but further practice was needed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "revised",
+          "was",
+          "draft",
+          "clearer,",
+          "further",
+          "needed.",
+          "The",
+          "but",
+          "practice",
+          "was"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Исправьте: The number of students have increased.",
+        "a": "The number of students has increased.",
+        "why": "Number singular.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Исправьте: Although the cost is high, but the policy may work.",
+        "a": "Although the cost is high, the policy may work.",
+        "why": "Одна уступительная связка.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Исправьте: We recommend to collecting data.",
+        "a": "We recommend collecting data.",
+        "why": "Recommend + -ing.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Исправьте: The report, that was published yesterday, is useful.",
+        "a": "The report, which was published yesterday, is useful.",
+        "why": "Non-defining relative.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The number of applicants [have] increased. — замените только форму в скобках.",
+        "a": "has",
+        "why": "Number singular.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "Although the cost is high, the plan may [works]. — замените только форму в скобках.",
+        "a": "work",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "We recommend [to reviewing] the evidence. — замените только форму в скобках.",
+        "a": "reviewing",
+        "why": "Recommend + -ing.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "How many agreement errors were there?",
+        "a": "three",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What did the student add?",
+        "a": "a clear overview",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What did the tutor recommend practising?",
+        "a": "complex sentences in context",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What was the essay about?",
+        "a": "transport",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "How many unclear references were identified?",
+        "a": "two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "What did the student revise?",
+        "a": "the paragraph",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The method aims to reduce costs and ___ quality. (improve/improving)",
+        "a": "improve",
+        "why": "Параллелизм.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The figure increased ___ in 2018. (sharp/sharply)",
+        "a": "sharply",
+        "why": "Adverb.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The results ___ reported yesterday. (were/was)",
+        "a": "were",
+        "why": "Plural subject.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The student wrote an essay about transport.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The number of",
+        "applicants has increased.",
+        "Number singular."
+      ],
+      [
+        "Although the cost is",
+        "high, the plan may work.",
+        "Modal + V1."
+      ],
+      [
+        "We recommend",
+        "reviewing the evidence.",
+        "Recommend + -ing."
+      ]
+    ],
+    "contrast": [
+      [
+        "The number of applicants has increased.",
+        "The number of applicants have increased.",
+        "Number singular."
+      ],
+      [
+        "Although the cost is high, the plan may work.",
+        "Although the cost is high, the plan may works.",
+        "Modal + V1."
+      ],
+      [
+        "We recommend reviewing the evidence.",
+        "We recommend to reviewing the evidence.",
+        "Recommend + -ing."
+      ]
+    ],
+    "rule": "Grammatical Range and Accuracy — один из критериев IELTS Writing и Speaking; важны диапазон уместных структур и точность, а не количество длинных предложений. Проверяйте согласование, артикли, времена, формы глаголов, пунктуацию и смысл. Этот курс не выставляет официальный band score и не заменяет оценивание полного экзамена.",
+    "reading": [
+      "A final review",
+      "The first draft contained three agreement errors. The student corrected the verb forms and added a clear overview. The tutor recommended practising complex sentences in context. The revised draft was clearer, but further practice was needed."
+    ],
+    "listening": "The student wrote an essay about transport. The teacher identified two unclear references. The student revised the paragraph before submitting it.",
+    "S": [
+      "Ответьте на вопрос о пользе обучения языкам, затем повторите ответ после самопроверки.",
+      "Learning languages can improve communication. Although progress takes time, regular practice may help learners become more confident. People who use a language at work have opportunities to practise."
+    ],
+    "W": [
+      "Учебное эссе Task 2: Some people think public services should be available online, while others prefer face-to-face services. Discuss both views and give your opinion. Напишите не менее 250 слов на отдельном листе. Ниже — образец одного абзаца, не полного эссе.",
+      "Although online services can save time, they may create difficulties for residents who lack reliable internet access. Face-to-face support therefore remains important. A mixed system could provide greater flexibility while ensuring that essential services remain accessible."
+    ]
+  }
+]

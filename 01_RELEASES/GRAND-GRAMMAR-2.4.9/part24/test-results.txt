@@ -1,0 +1,384 @@
+382 checks passed
+PASS Grammar-24-Professional-Grammar-100p.pdf: 100 pages
+PASS Grammar-24-Professional-Grammar-100p.pdf page 1 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 2 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 3 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 4 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 5 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 6 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 7 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 8 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 9 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 10 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 11 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 12 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 13 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 14 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 15 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 16 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 17 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 18 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 19 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 20 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 21 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 22 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 23 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 24 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 25 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 26 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 27 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 28 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 29 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 30 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 31 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 32 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 33 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 34 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 35 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 36 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 37 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 38 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 39 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 40 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 41 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 42 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 43 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 44 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 45 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 46 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 47 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 48 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 49 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 50 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 51 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 52 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 53 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 54 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 55 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 56 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 57 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 58 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 59 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 60 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 61 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 62 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 63 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 64 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 65 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 66 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 67 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 68 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 69 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 70 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 71 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 72 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 73 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 74 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 75 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 76 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 77 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 78 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 79 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 80 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 81 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 82 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 83 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 84 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 85 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 86 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 87 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 88 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 89 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 90 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 91 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 92 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 93 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 94 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 95 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 96 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 97 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 98 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 99 text bounds
+PASS Grammar-24-Professional-Grammar-100p.pdf page 100 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf: 20 pages
+PASS Grammar-24-Answer-Key-20p.pdf page 1 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 2 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 3 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 4 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 5 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 6 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 7 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 8 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 9 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 10 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 11 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 12 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 13 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 14 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 15 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 16 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 17 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 18 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 19 text bounds
+PASS Grammar-24-Answer-Key-20p.pdf page 20 text bounds
+PASS 260 unique exercise IDs
+PASS 30 distinct exam items
+PASS 10 audio files
+PASS overview loads in Chromium set_content
+PASS 25 catalogue entries
+PASS all 25 parts released
+PASS wrong-answer feedback
+PASS wrong answer immediately due
+PASS review success
+PASS first attempt immutable and due advances
+PASS practice u01-01
+PASS practice u01-02
+PASS practice u01-03
+PASS practice u01-04
+PASS practice u01-05
+PASS practice u01-06
+PASS practice u01-07
+PASS practice u01-08
+PASS practice u01-09
+PASS practice u01-10
+PASS practice u01-11
+PASS practice u01-12
+PASS practice u01-13
+PASS practice u01-14
+PASS practice u01-15
+PASS practice u01-16
+PASS practice u01-17
+PASS practice u01-18
+PASS practice u01-19
+PASS practice u01-20
+PASS practice u01-21
+PASS practice u01-22
+PASS practice u01-26
+PASS practice u02-01
+PASS practice u02-02
+PASS practice u02-03
+PASS practice u02-04
+PASS practice u02-05
+PASS practice u02-06
+PASS practice u02-07
+PASS practice u02-08
+PASS practice u02-09
+PASS practice u02-10
+PASS practice u02-11
+PASS practice u02-12
+PASS practice u02-13
+PASS practice u02-14
+PASS practice u02-15
+PASS practice u02-16
+PASS practice u02-17
+PASS practice u02-18
+PASS practice u02-19
+PASS practice u02-20
+PASS practice u02-21
+PASS practice u02-22
+PASS practice u02-26
+PASS practice u03-01
+PASS practice u03-02
+PASS practice u03-03
+PASS practice u03-04
+PASS practice u03-05
+PASS practice u03-06
+PASS practice u03-07
+PASS practice u03-08
+PASS practice u03-09
+PASS practice u03-10
+PASS practice u03-11
+PASS practice u03-12
+PASS practice u03-13
+PASS practice u03-14
+PASS practice u03-15
+PASS practice u03-16
+PASS practice u03-17
+PASS practice u03-18
+PASS practice u03-19
+PASS practice u03-20
+PASS practice u03-21
+PASS practice u03-22
+PASS practice u03-26
+PASS practice u04-01
+PASS practice u04-02
+PASS practice u04-03
+PASS practice u04-04
+PASS practice u04-05
+PASS practice u04-06
+PASS practice u04-07
+PASS practice u04-08
+PASS practice u04-09
+PASS practice u04-10
+PASS practice u04-11
+PASS practice u04-12
+PASS practice u04-13
+PASS practice u04-14
+PASS practice u04-15
+PASS practice u04-16
+PASS practice u04-17
+PASS practice u04-18
+PASS practice u04-19
+PASS practice u04-20
+PASS practice u04-21
+PASS practice u04-22
+PASS practice u04-26
+PASS practice u05-01
+PASS practice u05-02
+PASS practice u05-03
+PASS practice u05-04
+PASS practice u05-05
+PASS practice u05-06
+PASS practice u05-07
+PASS practice u05-08
+PASS practice u05-09
+PASS practice u05-10
+PASS practice u05-11
+PASS practice u05-12
+PASS practice u05-13
+PASS practice u05-14
+PASS practice u05-15
+PASS practice u05-16
+PASS practice u05-17
+PASS practice u05-18
+PASS practice u05-19
+PASS practice u05-20
+PASS practice u05-21
+PASS practice u05-22
+PASS practice u05-26
+PASS practice u06-01
+PASS practice u06-02
+PASS practice u06-03
+PASS practice u06-04
+PASS practice u06-05
+PASS practice u06-06
+PASS practice u06-07
+PASS practice u06-08
+PASS practice u06-09
+PASS practice u06-10
+PASS practice u06-11
+PASS practice u06-12
+PASS practice u06-13
+PASS practice u06-14
+PASS practice u06-15
+PASS practice u06-16
+PASS practice u06-17
+PASS practice u06-18
+PASS practice u06-19
+PASS practice u06-20
+PASS practice u06-21
+PASS practice u06-22
+PASS practice u06-26
+PASS practice u07-01
+PASS practice u07-02
+PASS practice u07-03
+PASS practice u07-04
+PASS practice u07-05
+PASS practice u07-06
+PASS practice u07-07
+PASS practice u07-08
+PASS practice u07-09
+PASS practice u07-10
+PASS practice u07-11
+PASS practice u07-12
+PASS practice u07-13
+PASS practice u07-14
+PASS practice u07-15
+PASS practice u07-16
+PASS practice u07-17
+PASS practice u07-18
+PASS practice u07-19
+PASS practice u07-20
+PASS practice u07-21
+PASS practice u07-22
+PASS practice u07-26
+PASS practice u08-01
+PASS practice u08-02
+PASS practice u08-03
+PASS practice u08-04
+PASS practice u08-05
+PASS practice u08-06
+PASS practice u08-07
+PASS practice u08-08
+PASS practice u08-09
+PASS practice u08-10
+PASS practice u08-11
+PASS practice u08-12
+PASS practice u08-13
+PASS practice u08-14
+PASS practice u08-15
+PASS practice u08-16
+PASS practice u08-17
+PASS practice u08-18
+PASS practice u08-19
+PASS practice u08-20
+PASS practice u08-21
+PASS practice u08-22
+PASS practice u08-26
+PASS practice u09-01
+PASS practice u09-02
+PASS practice u09-03
+PASS practice u09-04
+PASS practice u09-05
+PASS practice u09-06
+PASS practice u09-07
+PASS practice u09-08
+PASS practice u09-09
+PASS practice u09-10
+PASS practice u09-11
+PASS practice u09-12
+PASS practice u09-13
+PASS practice u09-14
+PASS practice u09-15
+PASS practice u09-16
+PASS practice u09-17
+PASS practice u09-18
+PASS practice u09-19
+PASS practice u09-20
+PASS practice u09-21
+PASS practice u09-22
+PASS practice u09-26
+PASS practice u10-01
+PASS practice u10-02
+PASS practice u10-03
+PASS practice u10-04
+PASS practice u10-05
+PASS practice u10-06
+PASS practice u10-07
+PASS practice u10-08
+PASS practice u10-09
+PASS practice u10-10
+PASS practice u10-11
+PASS practice u10-12
+PASS practice u10-13
+PASS practice u10-14
+PASS practice u10-15
+PASS practice u10-16
+PASS practice u10-17
+PASS practice u10-18
+PASS practice u10-19
+PASS practice u10-20
+PASS practice u10-21
+PASS practice u10-22
+PASS practice u10-26
+PASS all practice items exercised
+PASS embedded audio decodes
+PASS speed control
+PASS speech draft save
+PASS writing draft save
+PASS feynman draft save
+PASS exam incomplete blocked
+PASS all exam answers score 30/30
+PASS exam pass threshold
+PASS exam per-topic threshold independent of total
+PASS profile completeness
+PASS simulated storage restoration on fresh render
+PASS JSON export contains all practice records
+PASS JSON export contains 3 drafts
+PASS invalid backup rejected
+PASS valid backup import
+PASS different part backup rejected
+PASS mixed practice 15 questions
+PASS mobile page no horizontal overflow
+PASS no browser JS errors: []
+Test environment: Chromium set_content; localStorage and download simulated. Local HTTP blocked by administrator. Not tested: physical microphone, Windows file://, external audio streaming, real printer, expert linguistic review.

@@ -1,0 +1,47 @@
+46 checks passed. Browser: set_content with emulated localStorage. No microphone, printer or full legacy regression tested.
+PASS Foundation opens
+PASS 10 lesson choices
+PASS 20 cards for first unit
+PASS Unfinished mastery blocked
+PASS Wrong answer feedback
+PASS Wrong answer queued
+PASS Successful review scheduled
+PASS Correct answer counted
+PASS 20 words individually tested
+PASS Reading exact answers checked
+PASS Listening exact answers checked
+PASS Embedded audio control present
+PASS Grammar exact answers checked
+PASS Mastery gates met
+PASS Mastery recorded
+PASS Unit 2: 20 cards
+PASS Unit 2: audio source
+PASS Unit 3: 20 cards
+PASS Unit 3: audio source
+PASS Unit 4: 20 cards
+PASS Unit 4: audio source
+PASS Unit 5: 20 cards
+PASS Unit 5: audio source
+PASS Unit 6: 20 cards
+PASS Unit 6: audio source
+PASS Unit 7: 20 cards
+PASS Unit 7: audio source
+PASS Unit 8: 20 cards
+PASS Unit 8: audio source
+PASS Unit 9: 20 cards
+PASS Unit 9: audio source
+PASS Unit 10: 20 cards
+PASS Unit 10: audio source
+PASS Draft restored after switching units
+PASS Prior center route opens
+PASS Prior center daily opens
+PASS Prior center words opens
+PASS Prior center unit opens
+PASS Prior center sources opens
+PASS Mobile width
+PASS No uncaught JavaScript errors
+PASS English-International-Foundation-100p.pdf page count
+PASS English-International-Foundation-100p.pdf text bounds
+PASS English-Foundation-Answer-Key-10p.pdf page count
+PASS English-Foundation-Answer-Key-10p.pdf text bounds
+PASS 200 unique word entries

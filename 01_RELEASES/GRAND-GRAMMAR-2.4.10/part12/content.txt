@@ -1,0 +1,190 @@
+# Present Perfect: result|Результат к настоящему
+R|Have/has + V3 связывает прошлое событие с настоящим. При акценте на результате точное завершённое время обычно не называется: I have lost my key. Have согласуется с подлежащим; V3 не меняется. В британском английском Perfect часто употребляется с just/already/yet; в американском также возможен Past Simple.
+F|She [has sent/has send] the email.|Has + V3.
+F|We [have finished/has finished] the report.|We + have.
+F|I have [lost/lose] my key.|Lose → lost.
+F|He [has broken/has broke] his phone.|Break → broken.
+F|They [have arrived/have arrive] safely.|Have + V3.
+X|The team [has completed/has complete] the task.|Has + V3.
+X|I have [written/wrote] the letter.|Write → written.
+X|She [has found/has find] the document.|Find → found.
+READ|The report is ready|We have finished the report.|What have they finished?|the report
+R2|Lina has checked the figures.|What has Lina checked?|the figures
+R2|The manager has approved the final version.|Who has approved the version?|the manager
+R4|We can send it now.
+L|I have received the application.|What has the speaker received?|the application
+L2|I have checked the address.|What has the speaker checked?|the address
+L2|The system has saved the file.|What has the system saved?|the file
+S|Назовите три завершённых дела, результат которых важен сейчас.|I have checked the report. I have sent the email. We have prepared the room.
+W|Напишите статус готовности с Present Perfect.|We have collected the data. We have checked the figures. The manager has approved the report.
+# Experience and ever/never|Опыт: ever и never
+R|Present Perfect описывает опыт до настоящего без указания конкретного завершённого момента. Ever часто в вопросе; never — отрицательное значение без not. Been to означает посещение и возвращение, gone to — человек ушёл и обычно ещё не вернулся. При точной дате используйте Past Simple.
+F|Have you ever [been/went] to London?|Have + V3.
+F|I have [never/not never] tried this dish.|Never уже отрицание.
+F|She has [visited/visit] three countries.|V3.
+F|He has [gone/been] to the bank; he is still there.|Gone — ещё не вернулся.
+F|We [went/have gone] to Bukhara in 2021.|Завершённый момент.
+X|Have they ever [seen/saw] snow?|See → seen.
+X|I have never [driven/drove] a truck.|Drive → driven.
+X|She has [been/gone] to Paris twice and is back home now.|Been to — посещение.
+READ|Learning through experience|Nora has attended three conferences.|How many conferences has Nora attended?|three
+R2|She has never spoken at a large conference.|Has she spoken at a large conference?|no
+R2|Her colleague has been to London twice.|How many times has her colleague been to London?|twice
+R4|They hope to travel together next year.
+L|I have visited four museums.|How many museums has the speaker visited?|four
+L2|I have never visited Rome.|Has the speaker visited Rome?|no
+L2|My sister has been there twice.|How many times has the sister been there?|twice
+S|Расскажите о своём опыте и задайте партнёру вопросы с ever.|I have attended a workshop. I have never spoken on television. Have you ever visited London?
+W|Напишите краткий профессиональный профиль с достижениями без точных дат.|I have organised several meetings. I have prepared reports and attended training courses.
+# Already, yet, just|Результат, ожидание и недавность
+R|Already обычно отмечает уже достигнутый результат; yet — ожидание результата в вопросах и отрицаниях; just — недавнее действие. В Present Perfect наречия already/just часто между have и V3, yet в конце. Позиции могут варьировать; в заданиях отрабатываем нейтральный порядок.
+F|I have already [sent/send] the file.|Have + V3.
+F|Have you finished [yet/never]? (уже?)|Yet в вопросе.
+F|She has [just arrived/just arrive].|Just + V3.
+F|We haven't received a reply [yet/already]. (ещё нет)|Yet в отрицании.
+F|He has [already checked/already check] the figures.|Already + V3.
+X|The team has just [finished/finish] the meeting.|V3.
+X|Has she called [yet/never]? (уже?)|Yet.
+X|I haven't printed it [yet/already].|Ещё не.
+READ|An update before the meeting|We have already printed the agenda.|What have they printed?|the agenda
+R2|The director has just arrived.|Who has just arrived?|the director
+R2|We haven't received the slides yet.|What haven't they received?|the slides
+R4|We are waiting for the speaker.
+L|I have just called the supplier.|Who has the speaker called?|the supplier
+L2|The supplier has already sent the invoice.|What has the supplier sent?|the invoice
+L2|We haven't paid it yet.|Have they paid it?|no
+S|Дайте статус трёх поручений: already, just, yet.|I have already checked the file. I have just called the client. I haven't sent the report yet.
+W|Напишите сообщение о подготовке с already, just и yet.|We have already prepared the room. The guests have just arrived. We haven't received the slides yet.
+# For and since|Длительность и начало периода
+R|For + длительность (for three years); since + начальная точка (since 2020). Present Perfect с продолжающимся состоянием показывает связь прошлого с настоящим. Для завершённого периода Past Simple: I lived there for two years. Не все предложения с for требуют Perfect.
+F|I have known her [for/since] five years.|For + длительность.
+F|We have lived here [since/for] 2020.|Since + точка.
+F|She has owned the flat [since/for] June.|Since + начало.
+F|They have been friends [for/since] a long time.|For + длительность.
+F|I [lived/have lived] there for two years and then moved away.|Завершённый период.
+X|He has worked here [since/for] Monday.|Since + точка.
+X|We have known him [for/since] ten months.|For + период.
+X|She has been ill [since/for] yesterday.|Since + начало.
+READ|A long partnership|We have known our supplier since 2020.|Since when have they known the supplier?|since 2020
+R2|We have worked together for six years.|How long have they worked together?|six years
+R2|Our manager has been responsible for the contract since June.|Since when has the manager been responsible?|since June
+R4|The partnership continues today.
+L|I have lived here since 2021.|Since when has the speaker lived here?|since 2021
+L2|My brother has lived here for two years.|How long has the brother lived here?|two years
+L2|We have known our neighbours since May.|Since when have they known the neighbours?|since May
+S|Опишите длительность трёх продолжающихся состояний с since и for.|I have known Ali for two years. I have lived here since May.
+W|Напишите короткий профиль сотрудничества с двумя точками начала и двумя периодами.|We have known the client since 2020. We have worked together for six years. Our manager has led the team since June.
+# Present Perfect Continuous|Продолжающийся процесс
+R|Have/has been + V-ing показывает длительность процесса до настоящего или его видимый недавний след: I've been running. Процесс может продолжаться или только что прекратиться. С состояниями вроде know, own обычно используют Simple Perfect. For/since уточняют период.
+F|I have been [studying/study] for two hours.|Been + V-ing.
+F|She [has been/have been] working since nine.|She + has.
+F|They have [been waiting/be waiting] for a reply.|Have been + V-ing.
+F|He has been [running/runing] since six.|Run → running.
+F|I have [known/been knowing] her for years.|Know — состояние.
+X|We [have been testing/has been testing] the system.|We + have.
+X|She has been [writing/write] since noon.|V-ing.
+X|How long [have/has] you been waiting?|You + have.
+READ|A long morning|I have been studying since eight.|Since when has the speaker been studying?|since eight
+R2|Mina has been practising pronunciation for an hour.|How long has Mina been practising?|an hour
+R2|We have been working on grammar together.|What have they been working on?|grammar
+R4|We need a short break.
+L|We have been testing the system for two hours.|How long have they been testing?|two hours
+L2|The technician has been checking the screen.|What has the technician been checking?|the screen
+L2|I have been writing notes since noon.|Since when has the speaker been writing?|since noon
+S|Расскажите, чем занимаетесь в последнее время и как долго.|I have been learning English for two months. I have been practising speaking since May.
+W|Напишите статус текущей работы, указывая длительность.|We have been testing the new form since Monday. I have been collecting feedback for two days.
+# Perfect Simple versus Continuous|Результат и процесс
+R|Perfect Simple часто выделяет завершённый результат или количество: I've written three reports. Perfect Continuous выделяет деятельность/длительность: I've been writing reports all morning. Оба могут выражать продолжающуюся ситуацию (live/work). Если задано число завершённых объектов, Simple естественнее.
+F|I [have written/have been writing] three complete reports today. (готовое число)|Результат и количество.
+F|I [have been writing/have written] reports all morning and am still working. (акцент на процессе)|Длительность.
+F|She [has repaired/has been repairing] the printer; it works now. (готовый результат)|Результат.
+F|He [has been running/has run] for an hour and is still running. (процесс)|Длительность.
+F|We [have known/have been knowing] him for years.|Know — состояние.
+X|I [have read/have been reading] all five chapters. (количество законченных)|Результат.
+X|She [has been painting/has painted] the room all day and is still painting. (процесс)|Длительность.
+X|They [have owned/have been owning] this building since 2020.|Own — состояние.
+READ|A progress update|We have completed three tests.|How many tests have they completed?|three
+R2|We have been testing the system since nine.|Since when have they been testing?|since nine
+R2|Lina has written two summaries.|How many summaries has Lina written?|two
+R4|She has been editing the final report all morning.
+L|I have sent four emails.|How many emails has the speaker sent?|four
+L2|I have been working since seven.|Since when has the speaker been working?|since seven
+L2|My colleague has completed the presentation.|What has the colleague completed?|the presentation
+S|Сравните результат и длительность двух задач.|I have written three pages. I have been writing since nine.
+W|Подготовьте статус с результатом и длительностью для двух процессов.|We have checked twelve forms. We have been checking forms since Monday. We have sent two summaries.
+# Past Perfect|Предшествование в прошлом
+R|Had + V3 описывает действие до другого прошлого ориентира: When I arrived, she had left. Past Perfect не нужен для каждого раннего события, если порядок уже ясен. Он подчёркивает предшествование. Форма had одинакова для всех лиц.
+F|When I arrived, she [had left/had leave].|Had + V3.
+F|By noon we [had finished/had finish] the task.|Результат к прошлому сроку.
+F|He had [written/wrote] the report before the meeting.|Write → written.
+F|They [had not received/had not receive] the reply by then.|Had not + V3.
+F|[Had/Did] she completed the work before you arrived?|Had + V3.
+X|When we called, he had [gone/went] home.|Go → gone.
+X|The team [had checked/had check] the forms before the meeting.|Had + V3.
+X|I had [seen/saw] the film before.|See → seen.
+READ|Before the conference|When we arrived, the team had prepared the room.|What had the team prepared?|the room
+R2|The assistant had printed the agenda before ten.|What had the assistant printed?|the agenda
+R2|The guests had already taken their seats.|Who had taken their seats?|the guests
+R4|The meeting started on time.
+L|By noon I had finished the report.|When had the speaker finished the report?|by noon
+L2|My colleague had sent the slides earlier.|What had the colleague sent?|the slides
+L2|The manager arrived at one.|When did the manager arrive?|at one
+S|Объясните, что уже произошло до вашего вчерашнего прихода.|When I arrived, the team had printed the agenda. The guests had taken their seats.
+W|Напишите хронологию с тремя действиями до совещания.|By the time the manager arrived, we had prepared the room, printed the agenda and checked the screen.
+# Past Perfect Continuous|Длительность до прошлого момента
+R|Had been + V-ing показывает процесс, длившийся до прошлого ориентира. Может объяснять прошлый результат: She was tired because she had been working. Состояния обычно требуют Past Perfect Simple. Сочетание с for/since уточняет длительность.
+F|I had been [working/work] for two hours when she called.|Had been + V-ing.
+F|They [had been waiting/had be waiting] for an hour before the bus came.|Длительность.
+F|He was tired because he had been [running/runing].|Run → running.
+F|We had [known/been knowing] him for years before he moved.|Know — состояние.
+F|She [had been writing/had been wrote] since nine when the computer failed.|V-ing.
+X|He [had been driving/had been drive] for hours before the break.|Длительность.
+X|We had been [testing/test] the system before it stopped.|V-ing.
+X|They had [owned/been owning] the flat for ten years before selling it.|Own — состояние.
+READ|Before the interruption|We had been testing the system for two hours when it stopped.|How long had they been testing?|two hours
+R2|The technician had been checking the network since nine.|Since when had the technician been checking?|since nine
+R2|I had been recording the results.|What had the speaker been recording?|the results
+R4|We resumed the work after lunch.
+L|I had been travelling for six hours before I arrived.|How long had the speaker been travelling?|six hours
+L2|My colleague had been waiting at the station.|Where had the colleague been waiting?|at the station
+L2|We met at noon.|When did they meet?|at noon
+S|Опишите причину усталости или задержки в прошлом через had been.|I was tired because I had been working all morning.
+W|Напишите отчёт о процессе до инцидента.|We had been testing the system for two hours before the screen froze. The technician had been monitoring the network since nine.
+# Perfect in future reference|Perfect к будущему моменту
+R|Future Perfect: will have + V3; Future Perfect Continuous: will have been + V-ing. Первый подчёркивает результат к будущему сроку, второй — длительность процесса до него. Состояния обычно используют Simple: will have known. By — ориентир, for — период.
+F|By Friday we [will have sent/will have send] the report.|Результат.
+F|By noon I [will have been working/will have been work] for four hours.|Длительность.
+F|By June she [will have known/will have been knowing] him for a year.|Know — состояние.
+F|They will have [completed/complete] the review by Tuesday.|V3.
+F|He will have been [studying/study] for a month by then.|V-ing.
+X|By six we [will have finished/will have finish] the work.|Результат.
+X|By May she [will have been teaching/will have been teach] for a year.|Длительность.
+X|Will you [have read/has read] the contract by then?|Will + have.
+READ|A future milestone|By May we will have completed the first phase.|What will they have completed?|the first phase
+R2|We will have been testing for three months by then.|How long will they have been testing?|three months
+R2|The manager will have reviewed the results by Friday.|Who will have reviewed the results?|the manager
+R4|We will present the findings in June.
+L|By noon I will have prepared the slides.|What will the speaker have prepared?|the slides
+L2|I will have been working for five hours.|How long will the speaker have been working?|five hours
+L2|We will take a break at one.|When will they take a break?|at one
+S|Сравните будущий результат и длительность к сроку.|By Friday I will have finished the course. By then I will have been studying for six months.
+W|Напишите план контрольной точки проекта с результатом и длительностью.|By June we will have completed the pilot. We will have been testing for three months. We will present the results in July.
+# Perfect integration|Система Perfect в отчётах
+R|Определите ориентир: настоящее (have/has), прошлое (had), будущее (will have). Затем определите результат или процесс. У всех Simple Perfect используется V3; у Perfect Continuous — been + V-ing. Past Simple предпочтителен при законченном времени, например yesterday.
+F|We [have completed/have complete] the report; it is ready now.|Результат сейчас.
+F|We [had completed/had complete] it before the meeting yesterday.|Предшествование в прошлом.
+F|We [will have completed/will have complete] it by Friday.|Результат к будущему сроку.
+F|I have been [working/work] on it since morning.|Длительность до настоящего.
+F|I [sent/have sent] it yesterday at ten.|Завершённое время.
+X|She had [written/wrote] the draft before I arrived.|V3.
+X|By June we will have been [testing/test] for six months.|V-ing.
+X|They [have known/have been knowing] the client for years.|Состояние.
+READ|Three reference points|We have finished the first draft.|What have they finished?|the first draft
+R2|Before the meeting yesterday, we had checked the data.|What had they checked?|the data
+R2|By next Monday we will have prepared the final version.|When will the final version be ready?|by next Monday
+R4|We have been discussing the changes all morning.
+L|I have just sent the file.|What has the speaker sent?|the file
+L2|I had checked it before sending it.|What had the speaker done before sending?|checked it
+L2|By Friday I will have received a reply.|When does the speaker expect a reply by?|by Friday
+S|Объясните три результата: к настоящему, к прошлому и к будущему.|I have finished the report. I had checked the figures before the meeting. By Friday I will have sent the final version.
+W|Напишите статус проекта с тремя ориентирами и одним длительным процессом.|We have completed the draft. Before yesterday's meeting we had checked the data. We have been discussing changes since morning. By Friday we will have sent the final version.

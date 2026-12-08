@@ -1,0 +1,151 @@
+﻿path	matched_source
+01_RELEASES/LINGUA-01/original_archives/Lingua-Studio-1-source.zip	00_FIRST_STEPS/01_LINGUA_1/original_archives/Lingua-Studio-1-source.zip
+01_RELEASES/LINGUA-01/release/Lingua-Studio-1.html	00_FIRST_STEPS/01_LINGUA_1/release/index.html
+01_RELEASES/LINGUA-01/release/README.md	00_FIRST_STEPS/01_LINGUA_1/release/README.md
+01_RELEASES/LINGUA-01/release/content.json	00_FIRST_STEPS/01_LINGUA_1/release/content.json
+01_RELEASES/LINGUA-01/release/content.py	00_FIRST_STEPS/01_LINGUA_1/release/content.py
+01_RELEASES/LINGUA-01/release/index.html	00_FIRST_STEPS/01_LINGUA_1/release/index.html
+01_RELEASES/LINGUA-01/release/test.py	00_FIRST_STEPS/01_LINGUA_1/release/test.py
+01_RELEASES/LINGUA-01/standalone/Lingua-Studio-1.html	00_FIRST_STEPS/01_LINGUA_1/release/index.html
+01_RELEASES/LINGUA-02/original_archives/Lingua-Studio-2-source.zip	00_FIRST_STEPS/02_LINGUA_2/original_archives/Lingua-Studio-2-source.zip
+01_RELEASES/LINGUA-02/release/Lingua-Studio-2.html	00_FIRST_STEPS/02_LINGUA_2/release/index.html
+01_RELEASES/LINGUA-02/release/README.md	00_FIRST_STEPS/02_LINGUA_2/release/README.md
+01_RELEASES/LINGUA-02/release/base.html	00_FIRST_STEPS/01_LINGUA_1/release/index.html
+01_RELEASES/LINGUA-02/release/build.py	00_FIRST_STEPS/02_LINGUA_2/release/build.py
+01_RELEASES/LINGUA-02/release/content.json	00_FIRST_STEPS/01_LINGUA_1/release/content.json
+01_RELEASES/LINGUA-02/release/content.py	00_FIRST_STEPS/01_LINGUA_1/release/content.py
+01_RELEASES/LINGUA-02/release/diagnostic.json	00_FIRST_STEPS/02_LINGUA_2/release/diagnostic.json
+01_RELEASES/LINGUA-02/release/diagnostic.py	00_FIRST_STEPS/02_LINGUA_2/release/diagnostic.py
+01_RELEASES/LINGUA-02/release/grammar.json	00_FIRST_STEPS/02_LINGUA_2/release/grammar.json
+01_RELEASES/LINGUA-02/release/index.html	00_FIRST_STEPS/02_LINGUA_2/release/index.html
+01_RELEASES/LINGUA-02/release/objectives.json	00_FIRST_STEPS/02_LINGUA_2/release/objectives.json
+01_RELEASES/LINGUA-02/release/test.py	00_FIRST_STEPS/02_LINGUA_2/release/test.py
+01_RELEASES/LINGUA-02/release/upgrade.css	00_FIRST_STEPS/02_LINGUA_2/release/upgrade.css
+01_RELEASES/LINGUA-02/release/upgrade.js	00_FIRST_STEPS/02_LINGUA_2/release/upgrade.js
+01_RELEASES/LINGUA-02/standalone/Lingua-Studio-2.html	00_FIRST_STEPS/02_LINGUA_2/release/index.html
+01_RELEASES/LINGUA-02/supplemental/lingua-studio-2/README.md	00_FIRST_STEPS/02_LINGUA_2/release/README.md
+01_RELEASES/LINGUA-02/supplemental/lingua-studio-2/base.html	00_FIRST_STEPS/01_LINGUA_1/release/index.html
+01_RELEASES/LINGUA-02/supplemental/lingua-studio-2/index.html	00_FIRST_STEPS/02_LINGUA_2/release/index.html
+01_RELEASES/LINGUA-03/release/Lingua-Studio-3-Workbook-30p.pdf	00_FIRST_STEPS/03_HANDWRITING_3/release/Lingua-Studio-3-Workbook-30p.pdf
+01_RELEASES/LINGUA-03/release/Lingua-Studio-3.html	00_FIRST_STEPS/03_HANDWRITING_3/release/Lingua-Studio-3.html
+01_RELEASES/LINGUA-03/release/check-06.png	00_FIRST_STEPS/03_HANDWRITING_3/release/check-06.png
+01_RELEASES/LINGUA-03/release/contact.jpg	00_FIRST_STEPS/03_HANDWRITING_3/release/contact.jpg
+01_RELEASES/LINGUA-03/standalone/Lingua-Studio-3-Workbook-30p.pdf	00_FIRST_STEPS/03_HANDWRITING_3/release/Lingua-Studio-3-Workbook-30p.pdf
+01_RELEASES/LINGUA-03/standalone/Lingua-Studio-3.html	00_FIRST_STEPS/03_HANDWRITING_3/release/Lingua-Studio-3.html
+01_RELEASES/LINGUA-03/supplemental/work3/check-06.png	00_FIRST_STEPS/03_HANDWRITING_3/release/check-06.png
+01_RELEASES/LINGUA-03/supplemental/work3/contact.jpg	00_FIRST_STEPS/03_HANDWRITING_3/release/contact.jpg
+01_RELEASES/LINGUA-04/original_archives/Lingua-Studio-4-complete.zip	00_FIRST_STEPS/04_WRITING_LAB_4/original_archives/Lingua-Studio-4-complete.zip
+01_RELEASES/LINGUA-04/release/Lingua-4-Error-Log.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-Error-Log.pdf
+01_RELEASES/LINGUA-04/release/Lingua-4-Guidelines.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-Guidelines.pdf
+01_RELEASES/LINGUA-04/release/Lingua-4-ru-30p.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-ru-30p.pdf
+01_RELEASES/LINGUA-04/release/Lingua-4-uz-30p.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-uz-30p.pdf
+01_RELEASES/LINGUA-04/release/Lingua-4-uzc-30p.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-uzc-30p.pdf
+01_RELEASES/LINGUA-04/release/Lingua-Studio-4.html	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-Studio-4.html
+01_RELEASES/LINGUA-04/release/contact-final.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/contact-final.png
+01_RELEASES/LINGUA-04/release/contact.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/contact.png
+01_RELEASES/LINGUA-04/release/final-example.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/final-example.png
+01_RELEASES/LINGUA-04/release/source/README.md	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/README.md
+01_RELEASES/LINGUA-04/release/source/base.html	00_FIRST_STEPS/03_HANDWRITING_3/release/Lingua-Studio-3.html
+01_RELEASES/LINGUA-04/release/source/build.py	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/build.py
+01_RELEASES/LINGUA-04/release/source/build_app.py	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/build_app.py
+01_RELEASES/LINGUA-04/release/source/content.txt	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/content.txt
+01_RELEASES/LINGUA-04/release/source/courses.json	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/courses.json
+01_RELEASES/LINGUA-04/release/source/module.js	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/module.js
+01_RELEASES/LINGUA-04/release/source/rules.json	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/rules.json
+01_RELEASES/LINGUA-04/release/source/test.py	00_FIRST_STEPS/04_WRITING_LAB_4/release/source/test.py
+01_RELEASES/LINGUA-04/release/updated.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/updated.png
+01_RELEASES/LINGUA-04/standalone/Lingua-4-Error-Log.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-Error-Log.pdf
+01_RELEASES/LINGUA-04/standalone/Lingua-4-Guidelines.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-Guidelines.pdf
+01_RELEASES/LINGUA-04/standalone/Lingua-4-ru-30p.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-ru-30p.pdf
+01_RELEASES/LINGUA-04/standalone/Lingua-4-uz-30p.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-uz-30p.pdf
+01_RELEASES/LINGUA-04/standalone/Lingua-4-uzc-30p.pdf	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-4-uzc-30p.pdf
+01_RELEASES/LINGUA-04/standalone/Lingua-Studio-4.html	00_FIRST_STEPS/04_WRITING_LAB_4/release/Lingua-Studio-4.html
+01_RELEASES/LINGUA-04/supplemental/lingua4/contact-final.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/contact-final.png
+01_RELEASES/LINGUA-04/supplemental/lingua4/contact.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/contact.png
+01_RELEASES/LINGUA-04/supplemental/lingua4/final-example.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/final-example.png
+01_RELEASES/LINGUA-04/supplemental/lingua4/updated.png	00_FIRST_STEPS/04_WRITING_LAB_4/release/updated.png
+02_EVIDENCE/upload_snapshots/256de1cb763347aea86c89e8235c0a64/mnt/data/davlat-pro-2/LOT-model-preview.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/256de1cb763347aea86c89e8235c0a64/mnt/data/davlat-pro-2/LOT-model-preview.png
+02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/Lingua-4-uz-30p-30.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/Lingua-4-uz-30p-30.png
+02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/app-desktop.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/app-desktop.png
+02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/example-1-100.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/example-1-100.png
+02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua6/sample-expert.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua6/sample-expert.png
+02_EVIDENCE/upload_snapshots/92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/Davlat-PRO-3-LOT-Research-20p-p9.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/Davlat-PRO-3-LOT-Research-20p-p9.png
+02_EVIDENCE/upload_snapshots/92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/app-preview.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/app-preview.png
+02_EVIDENCE/upload_snapshots/9d520dbb4778491eb2db99e4b5b877c0/mnt/data/davlat-pro/check-LOT-113.png	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 02_EVIDENCE/upload_snapshots/9d520dbb4778491eb2db99e4b5b877c0/mnt/data/davlat-pro/check-LOT-113.png
+03_MANAGEMENT/AUDIT-1.1/AUDIT-MASTER-1.1.md	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/AUDIT-1.1/AUDIT-MASTER-1.1.md
+03_MANAGEMENT/AUDIT-1.1/audit.json	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/AUDIT-1.1/audit.json
+03_MANAGEMENT/AUDIT-1.1/audit.py	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/AUDIT-1.1/audit.py
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.12.md	01_RELEASES/GRAND-GRAMMAR-2.4.1/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.13.md	01_RELEASES/GRAND-GRAMMAR-2.4.2/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.14.md	01_RELEASES/GRAND-GRAMMAR-2.4.3/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.15.md	01_RELEASES/GRAND-GRAMMAR-2.4.4/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.16.md	01_RELEASES/GRAND-GRAMMAR-2.4.5/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.17.md	01_RELEASES/GRAND-GRAMMAR-2.4.6/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.18.md	01_RELEASES/GRAND-GRAMMAR-2.4.7/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.19.md	01_RELEASES/GRAND-GRAMMAR-2.4.8/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.20.md	01_RELEASES/GRAND-GRAMMAR-2.4.10/GRAMMAR-ROADMAP.md
+03_MANAGEMENT/GRAMMAR-ROADMAP-1.21.md	01_RELEASES/GRAND-GRAMMAR-2.4.10/GRAMMAR-ROADMAP-2.4.10.md
+03_MANAGEMENT/RELEASE_POLICY.md	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/RELEASE_POLICY.md
+03_MANAGEMENT/ROADMAP.md	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/ROADMAP.md
+03_MANAGEMENT/SHA256SUMS-1.1.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.1.txt
+03_MANAGEMENT/SHA256SUMS-1.10.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.11.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.12.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.13.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.14.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.15.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.16.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.17.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.18.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.19.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.2.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.2.txt
+03_MANAGEMENT/SHA256SUMS-1.20.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS-1.3.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.3.txt
+03_MANAGEMENT/SHA256SUMS-1.4.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.4.txt
+03_MANAGEMENT/SHA256SUMS-1.5.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.5.txt
+03_MANAGEMENT/SHA256SUMS-1.6.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.6.txt
+03_MANAGEMENT/SHA256SUMS-1.7.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.7.txt
+03_MANAGEMENT/SHA256SUMS-1.8.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS-1.8.txt
+03_MANAGEMENT/SHA256SUMS-1.9.txt	baseline/snapshot-index.json + baseline/verified-hashes.json
+03_MANAGEMENT/SHA256SUMS.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/SHA256SUMS.txt
+03_MANAGEMENT/archive-summary.json	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/archive-summary.json
+03_MANAGEMENT/archive-validation.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/archive-validation.txt
+03_MANAGEMENT/original-archives.json	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/original-archives.json
+03_MANAGEMENT/pdf-inventory.csv	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/pdf-inventory.csv
+03_MANAGEMENT/release-catalog.json	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/release-catalog.json
+03_MANAGEMENT/upload-snapshots.json	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/upload-snapshots.json
+03_MANAGEMENT/variant-notes.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/variant-notes.txt
+03_MANAGEMENT/verify.py	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/verify.py
+READ-ME-FIRST-1.1.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.1.txt
+READ-ME-FIRST-1.10.txt	READ-ME-FIRST template verified against baseline/verified-hashes.json
+READ-ME-FIRST-1.11.txt	READ-ME-FIRST template verified against baseline/verified-hashes.json
+READ-ME-FIRST-1.2.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.2.txt
+READ-ME-FIRST-1.3.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.3.txt
+READ-ME-FIRST-1.4.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.4.txt
+READ-ME-FIRST-1.5.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.5.txt
+READ-ME-FIRST-1.6.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.6.txt
+READ-ME-FIRST-1.7.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.7.txt
+READ-ME-FIRST-1.8.txt	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > READ-ME-FIRST-1.8.txt
+READ-ME-FIRST-1.9.txt	READ-ME-FIRST template verified against baseline/verified-hashes.json
+README.md	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > README.md
+START-1.1.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.1.html
+START-1.2.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.2.html
+START-1.3.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.3.html
+START-1.4.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.4.html
+START-1.5.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.5.html
+START-1.6.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.6.html
+START-1.7.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.7.html
+START-1.8.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START-1.8.html
+START.html	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > START.html
+evidence/ENGLISH-INTERNATIONAL-ROADMAP.md	01_RELEASES/ENGLISH-GRAMMAR-2.4/ENGLISH-INTERNATIONAL-ROADMAP.md
+evidence/GRAMMAR-ROADMAP-2.4.10.md	01_RELEASES/GRAND-GRAMMAR-2.4.10/GRAMMAR-ROADMAP-2.4.10.md
+evidence/ORIGINAL-RELEASE-POLICY.md	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/RELEASE_POLICY.md
+evidence/ORIGINAL-ROADMAP.md	baseline/originals/LINGUA-STUDIO-MASTER-1.8.zip > 03_MANAGEMENT/ROADMAP.md
+evidence/README-2.4.10.md	01_RELEASES/GRAND-GRAMMAR-2.4.10/README-2.4.10.md
+evidence/REGRESSION-COURSES.txt	01_RELEASES/GRAND-GRAMMAR-2.4.10/REGRESSION-COURSES.txt
+evidence/REGRESSION-LABS.txt	01_RELEASES/GRAND-GRAMMAR-2.4.10/REGRESSION-LABS.txt
+evidence/SERVER-TEST.txt	01_RELEASES/GRAND-GRAMMAR-2.4.10/SERVER-TEST.txt
+evidence/UNIFIED-TESTS.txt	01_RELEASES/GRAND-GRAMMAR-2.4.10/UNIFIED-TESTS.txt
+evidence/unified-analytics-preview.png	01_RELEASES/GRAND-GRAMMAR-2.4.10/unified-analytics-preview.png
+evidence/unified-graph-preview.png	01_RELEASES/GRAND-GRAMMAR-2.4.10/unified-graph-preview.png
+evidence/unified-preview.png	01_RELEASES/GRAND-GRAMMAR-2.4.10/unified-preview.png

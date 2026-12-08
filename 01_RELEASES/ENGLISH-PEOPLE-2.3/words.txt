@@ -1,0 +1,209 @@
+neighbour|сосед|Our neighbour is friendly.
+adult|взрослый|Every adult can join.
+teenager|подросток|The teenager is reading.
+relative|родственник|A relative is staying with us.
+cousin|двоюродный брат или сестра|My cousin lives nearby.
+uncle|дядя|My uncle is visiting us.
+aunt|тётя|Her aunt is a nurse.
+nephew|племянник|His nephew is eight.
+niece|племянница|My niece loves music.
+grandparent|бабушка или дедушка|A grandparent is coming to dinner.
+grandson|внук|Their grandson is at school.
+granddaughter|внучка|Their granddaughter is drawing.
+partner|партнёр|Her partner works here.
+couple|пара|The couple is moving house.
+stranger|незнакомец|A stranger is asking for directions.
+friendship|дружба|Their friendship is strong.
+relationship|отношения|We have a good relationship.
+familiar|знакомый|That voice sounds familiar.
+friendly|дружелюбный|Our new colleague is friendly.
+sociable|общительный|He is sociable and kind.
+---
+tall|высокий|Her brother is tall.
+slim|стройный|The man in the photo is slim.
+curly|кудрявый|She has curly hair.
+blond|светловолосый|He has blond hair.
+beard|борода|My uncle has a beard.
+moustache|усы|The driver has a moustache.
+glasses|очки|She is wearing glasses.
+appearance|внешность|Describe the person's appearance.
+personality|характер|He has a calm personality.
+cheerful|жизнерадостный|Our neighbour is cheerful.
+shy|застенчивый|The child is shy at first.
+polite|вежливый|Please be polite to visitors.
+honest|честный|She is honest about her mistakes.
+patient|терпеливый|He is patient with children.
+helpful|отзывчивый|The new clerk is helpful.
+generous|щедрый|My aunt is generous.
+serious|серьёзный|He looks serious today.
+calm|спокойный|Stay calm during the meeting.
+confident|уверенный|She sounds confident.
+careful|внимательный|Be careful with the details.
+---
+conversation|разговор|We are having a conversation.
+discussion|обсуждение|The discussion is about travel.
+chat|непринуждённая беседа|We had a chat after class.
+introduce|представлять|Let me introduce my cousin.
+greet|приветствовать|Greet the guests politely.
+welcome|приветствовать|We welcome new members.
+mention|упоминать|Please mention the date.
+suggest|предлагать|I suggest a short break.
+agree|соглашаться|I agree with your idea.
+disagree|не соглашаться|We disagree about the time.
+opinion|мнение|What is your opinion?
+point|мысль, довод|That is a useful point.
+topic|тема|Choose a topic for the discussion.
+interrupt|перебивать|Try not to interrupt the speaker.
+clarify|уточнять|Could you clarify the question?
+pronounce|произносить|How do you pronounce this word?
+accent|акцент|She speaks with a different accent.
+voice|голос|Speak in a clear voice.
+aloud|вслух|Read the message aloud.
+expression|выражение|Learn this polite expression.
+---
+invitation|приглашение|Thank you for the invitation.
+occasion|событие, повод|This is a special occasion.
+celebration|празднование|The celebration is on Sunday.
+ceremony|церемония|The ceremony starts at noon.
+festival|фестиваль|We are going to a festival.
+event|мероприятие|The event is in May.
+host|хозяин мероприятия|The host welcomes everyone.
+attend|посещать|Can you attend the event?
+join|присоединяться|Would you like to join us?
+accept|принимать|I accept your invitation.
+decline|отклонять|She must decline the invitation.
+excuse|причина для отказа|He gives an excuse for leaving early.
+promise|обещать|I promise to reply tomorrow.
+bring|приносить|Please bring a small gift.
+share|делиться|We share a meal.
+surprise|сюрприз|The party is a surprise.
+celebrate|праздновать|We are celebrating her birthday.
+decorate|украшать|They are decorating the room.
+gather|собираться|We gather at six.
+cheerful greeting|радостное приветствие|She gives everyone a cheerful greeting.
+---
+schedule|график|Check your schedule for next week.
+agenda|повестка|The agenda has three items.
+arrangement|договорённость|We have an arrangement for Monday.
+organise|организовывать|I am going to organise the meeting.
+reschedule|переносить на другое время|Could we reschedule the call?
+postpone|откладывать|We need to postpone the event.
+remind|напоминать|Please remind me on Friday.
+reminder|напоминание|I set a reminder for noon.
+slot|временной интервал|The morning slot is free.
+flexible|гибкий|My schedule is flexible.
+convenient|удобный|Is Tuesday convenient for you?
+suitable|подходящий|Find a suitable time.
+alternative|альтернатива|Thursday is an alternative.
+option|вариант|We have another option.
+priority|приоритет|This meeting is our priority.
+postpone until|отложить до|Can we postpone until Friday?
+ahead|заранее|We need to think ahead.
+later|позже|I will call you later.
+meanwhile|тем временем|Meanwhile, I will read the agenda.
+eventually|в конце концов|We eventually agree on a date.
+---
+feeling|чувство|Describe your feeling in one sentence.
+emotion|эмоция|Fear is an emotion.
+worried|обеспокоенный|She is worried about the exam.
+nervous|нервничающий|I feel nervous before the talk.
+excited|взволнованный в хорошем смысле|They are excited about the trip.
+pleased|довольный|I am pleased with the result.
+proud|гордый|She is proud of her progress.
+upset|расстроенный|He is upset about the delay.
+disappointed|разочарованный|We are disappointed with the result.
+embarrassed|смущённый|I feel embarrassed about my mistake.
+bored|скучающий|The children are bored.
+boring|скучный|The speech is boring.
+interested|заинтересованный|I am interested in the course.
+interesting|интересный|It is an interesting topic.
+surprised|удивлённый|She is surprised by the news.
+surprising|удивительный|That is a surprising result.
+relaxed|расслабленный|I feel relaxed after a walk.
+relaxing|расслабляющий|The music is relaxing.
+uncomfortable|неуютный|This chair is uncomfortable.
+grateful|благодарный|I am grateful for your help.
+---
+advice|совет|Thank you for your advice.
+advise|советовать|I advise you to check the date.
+recommend|рекомендовать|I recommend this course.
+proposal|предложение|We are discussing a proposal.
+propose|предлагать|I propose a different time.
+decision|решение|We need to make a decision.
+decide|решать|Let's decide together.
+choice|выбор|This is a difficult choice.
+compare|сравнивать|Compare the two options.
+advantage|преимущество|The main advantage is the price.
+disadvantage|недостаток|The disadvantage is the distance.
+benefit|польза|The course has a clear benefit.
+concern|опасение|I have one concern about the plan.
+risk|риск|We need to discuss the risk.
+compromise|компромисс|We can reach a compromise.
+negotiate|вести переговоры|They are learning to negotiate.
+offer|предлагать|I can offer another time.
+consider|рассматривать|Please consider this option.
+select|выбирать|Select the best date.
+settle|урегулировать|Let's settle the question today.
+---
+online|онлайн|The meeting is online.
+offline|офлайн|The course works offline.
+screen|экран|Can you see my screen?
+keyboard|клавиатура|Use the keyboard to type.
+microphone|микрофон|Check your microphone.
+camera|камера|Please turn on your camera.
+speaker|динамик|The speaker is not working.
+volume|громкость|Turn down the volume.
+mute|выключить звук|Please mute your microphone.
+unmute|включить звук|Unmute when you speak.
+link|ссылка|I will send the link.
+attachment|вложение|The attachment contains the agenda.
+attach|прикреплять|Please attach the document.
+download|скачивать|Download the file before class.
+upload|загружать|Upload your answer here.
+password|пароль|Do not share your password.
+username|имя пользователя|Enter your username.
+access|доступ|I need access to the file.
+connect|подключаться|Connect to the meeting.
+disconnect|отключаться|Do not disconnect yet.
+---
+future|будущее|We are discussing the future.
+intend|намереваться|I intend to study abroad.
+intention|намерение|My intention is to learn English.
+hope|надеяться|I hope to see you soon.
+expect|ожидать|We expect ten guests.
+predict|предсказывать|It is hard to predict the weather.
+prediction|прогноз|Her prediction is surprising.
+possibility|возможность|There is a possibility of rain.
+possible|возможный|Is a later meeting possible?
+probably|вероятно|I will probably attend.
+perhaps|возможно|Perhaps we can meet online.
+certainly|безусловно|I will certainly help.
+aim|стремиться|We aim to finish on Monday.
+objective|цель|Our objective is clear.
+progress|прогресс|We are making progress.
+improve|улучшать|I want to improve my speaking.
+develop|развивать|We are going to develop a course.
+achieve|достигать|She wants to achieve her goal.
+effort|усилие|Learning takes effort.
+opportunity|возможность|This is a good opportunity to practise.
+---
+responsibility|ответственность|Each member has a responsibility.
+responsible|ответственный|Who is responsible for the agenda?
+participant|участник|Every participant gets a link.
+member|член группы|Each member has a task.
+leader|руководитель|The leader opens the meeting.
+coordinate|координировать|I will coordinate the arrangements.
+cooperation|сотрудничество|Good cooperation saves time.
+support|поддерживать|We support the new plan.
+assist|помогать|Can you assist the organiser?
+organiser|организатор|The organiser sends the invitation.
+assign|назначать|The leader will assign the tasks.
+accept responsibility|принять ответственность|I accept responsibility for the report.
+action|действие|We need to take action.
+follow through|довести до конца|We must follow through on the plan.
+check progress|проверять ход работы|We check progress every Friday.
+record|записывать|Please record the decisions.
+summary|краткое изложение|Send a short summary after the call.
+summarise|обобщать|Could you summarise the discussion?
+feedback|обратная связь|We welcome your feedback.
+achievement|достижение|Finishing the course is an achievement.

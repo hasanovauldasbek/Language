@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 1,
+    "title": "A / an / the / zero",
+    "rule": "A или an вводит один неспецифический исчисляемый предмет. An выбирают перед гласным звуком, не буквой: an hour, a university. The указывает на известный или однозначно определённый предмет. Множественные и неисчисляемые существительные в общем смысле обычно без артикля. My и this уже определяют предмет.",
+    "contrasts": [
+      [
+        "An artist / a university",
+        "Слушайте первый звук, а не смотрите только на букву."
+      ],
+      [
+        "A device / the device",
+        "Первое неспецифическое упоминание и известный предмет."
+      ],
+      [
+        "Books are useful / The books on my desk are useful",
+        "Общее утверждение и конкретный набор."
+      ],
+      [
+        "My bag / the bag",
+        "Не ставьте the рядом с my. Если нужен владелец, используйте possessive."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0101",
+        "unit": 1,
+        "q": "I bought ___ umbrella. (one unspecified umbrella)",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": 1,
+        "why": "Перед гласным звуком /ʌ/ нужен an."
+      },
+      {
+        "id": "g0102",
+        "unit": 1,
+        "q": "She is ___ university lecturer.",
+        "options": [
+          "a",
+          "an",
+          "—"
+        ],
+        "answer": 0,
+        "why": "University начинается со звука /j/, поэтому a."
+      },
+      {
+        "id": "g0103",
+        "unit": 1,
+        "q": "___ water is essential for life. (water in general)",
+        "options": [
+          "A",
+          "The",
+          "—"
+        ],
+        "answer": 2,
+        "why": "В общем смысле water не требует артикля."
+      },
+      {
+        "id": "g0104",
+        "unit": 1,
+        "q": "I saw a cat. ___ cat was black.",
+        "options": [
+          "A",
+          "The",
+          "—"
+        ],
+        "answer": 1,
+        "why": "При повторном упоминании предмет уже определён."
+      },
+      {
+        "id": "g0105",
+        "unit": 1,
+        "q": "This is ___ my bag.",
+        "options": [
+          "a",
+          "the",
+          "—"
+        ],
+        "answer": 2,
+        "why": "My уже является определителем; второй не нужен."
+      },
+      {
+        "id": "g0106",
+        "unit": 1,
+        "q": "We waited for ___ hour.",
+        "options": [
+          "a",
+          "an",
+          "—"
+        ],
+        "answer": 1,
+        "why": "H в hour не произносится; первый звук гласный."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "She is an university student.",
+        "correct": "She is a university student.",
+        "why": "Первый звук university — /j/."
+      },
+      {
+        "wrong": "I bought a book. A book is on my desk. (та же книга)",
+        "correct": "I bought a book. The book is on my desk.",
+        "why": "Повторная определённая ссылка."
+      }
+    ],
+    "transfer": "Describe a new object, then refer to the same object in a second sentence."
+  },
+  {
+    "id": 2,
+    "title": "Countable and uncountable",
+    "rule": "Исчисляемые: a chair, two chairs. Неисчисляемые в данном значении: information, equipment, furniture, research. Не добавляйте -s и a/an. Для подсчёта используйте a piece of equipment, a loaf of bread. Смысл может меняться: paper — материал, a paper — статья.",
+    "contrasts": [
+      [
+        "Wood / a piece of wood",
+        "Материал против отдельной единицы."
+      ],
+      [
+        "Paper / a paper",
+        "Материал против статьи: смысл определяет исчисляемость."
+      ],
+      [
+        "Equipment is / tools are",
+        "Неисчисляемое согласуется с единственным числом."
+      ],
+      [
+        "A bottle of water / water",
+        "Считать можно бутылки, а не water в этом смысле."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0201",
+        "unit": 2,
+        "q": "We need some ___.",
+        "options": [
+          "furnitures",
+          "furniture",
+          "a furniture"
+        ],
+        "answer": 1,
+        "why": "Furniture неисчисляемое в обычном значении."
+      },
+      {
+        "id": "g0202",
+        "unit": 2,
+        "q": "She gave me two ___ of advice.",
+        "options": [
+          "pieces",
+          "advices",
+          "piece"
+        ],
+        "answer": 0,
+        "why": "Счёт через pieces; advice не получает -s."
+      },
+      {
+        "id": "g0203",
+        "unit": 2,
+        "q": "The equipment ___ ready.",
+        "options": [
+          "are",
+          "were",
+          "is"
+        ],
+        "answer": 2,
+        "why": "Equipment согласуется с единственным числом."
+      },
+      {
+        "id": "g0204",
+        "unit": 2,
+        "q": "I bought three ___ of bread.",
+        "options": [
+          "loaf",
+          "loaves",
+          "breads"
+        ],
+        "answer": 1,
+        "why": "Loaf — исчисляемая единица, plural loaves."
+      },
+      {
+        "id": "g0205",
+        "unit": 2,
+        "q": "We need ___ paper for the printer. (material)",
+        "options": [
+          "some",
+          "a",
+          "an"
+        ],
+        "answer": 0,
+        "why": "Paper как материал неисчисляемое."
+      },
+      {
+        "id": "g0206",
+        "unit": 2,
+        "q": "He wrote two ___ for a journal. (articles)",
+        "options": [
+          "paper",
+          "pieces paper",
+          "papers"
+        ],
+        "answer": 2,
+        "why": "Paper в значении научной статьи исчисляемо."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "We need three informations.",
+        "correct": "We need three pieces of information.",
+        "why": "Information неисчисляемое."
+      },
+      {
+        "wrong": "The furniture are new.",
+        "correct": "The furniture is new.",
+        "why": "Единственное число согласования."
+      }
+    ],
+    "transfer": "Make an inventory using two countable and two uncountable nouns."
+  },
+  {
+    "id": 3,
+    "title": "Quantifiers",
+    "rule": "Many и a few относятся к исчисляемым во множественном числе; much и a little — к неисчисляемым. A few и a little означают некоторое количество, few и little подчёркивают нехватку. Enough ставится перед существительным, но после прилагательного. Some в просьбах и предложениях часто естественно.",
+    "contrasts": [
+      [
+        "A few chairs / few chairs",
+        "Некоторые стулья против недостаточного количества."
+      ],
+      [
+        "A little time / little time",
+        "Немного времени против почти отсутствия времени."
+      ],
+      [
+        "Enough money / large enough",
+        "Позиция до noun, после adjective."
+      ],
+      [
+        "Many tickets / much information",
+        "Сначала определите тип существительного. A lot of подходит обоим."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0301",
+        "unit": 3,
+        "q": "How ___ information is available?",
+        "options": [
+          "many",
+          "much",
+          "few"
+        ],
+        "answer": 1,
+        "why": "Information неисчисляемое."
+      },
+      {
+        "id": "g0302",
+        "unit": 3,
+        "q": "We have ___ chairs, so everyone can sit. (some, sufficient)",
+        "options": [
+          "a few",
+          "little",
+          "few"
+        ],
+        "answer": 0,
+        "why": "A few обозначает некоторое количество; контекст положительный."
+      },
+      {
+        "id": "g0303",
+        "unit": 3,
+        "q": "We have very ___ time, so hurry.",
+        "options": [
+          "few",
+          "a few",
+          "little"
+        ],
+        "answer": 2,
+        "why": "Time в смысле времени неисчисляемое, little — нехватка."
+      },
+      {
+        "id": "g0304",
+        "unit": 3,
+        "q": "The hall is big ___.",
+        "options": [
+          "enough",
+          "too enough",
+          "enough big"
+        ],
+        "answer": 0,
+        "why": "Enough после прилагательного."
+      },
+      {
+        "id": "g0305",
+        "unit": 3,
+        "q": "We need ___ cups, not more cups.",
+        "options": [
+          "less",
+          "fewer",
+          "little"
+        ],
+        "answer": 1,
+        "why": "Fewer с исчисляемыми cups."
+      },
+      {
+        "id": "g0306",
+        "unit": 3,
+        "q": "Would you like ___ tea?",
+        "options": [
+          "many",
+          "few",
+          "some"
+        ],
+        "answer": 2,
+        "why": "Some естественно в предложении чего-либо."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "There are much chairs.",
+        "correct": "There are many chairs.",
+        "why": "Many + множественное исчисляемое."
+      },
+      {
+        "wrong": "The hall is enough large.",
+        "correct": "The hall is large enough.",
+        "why": "Enough после adjective."
+      }
+    ],
+    "transfer": "Explain a shortage and propose a specific quantity to solve it."
+  },
+  {
+    "id": 4,
+    "title": "Pronouns / possessives / reflexives",
+    "rule": "My, your, his, her, our, their стоят перед существительным. Mine, yours, his, hers, ours, theirs заменяют всю именную группу. Me, him, her, us, them — объект. Myself, yourself и другие возвратные формы нужны при совпадении субъекта и объекта или для усиления: I did it myself.",
+    "contrasts": [
+      [
+        "My folder / mine",
+        "Определитель перед noun против самостоятельной формы."
+      ],
+      [
+        "She sees him / he sees her",
+        "Субъект и объект имеют разные формы."
+      ],
+      [
+        "I did it / I did it myself",
+        "Myself подчёркивает самостоятельность."
+      ],
+      [
+        "She hurt herself / She helped her",
+        "Один и тот же человек против другого человека."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0401",
+        "unit": 4,
+        "q": "Is that notebook ___?",
+        "options": [
+          "your",
+          "yours",
+          "you"
+        ],
+        "answer": 1,
+        "why": "Yours заменяет всю именную группу."
+      },
+      {
+        "id": "g0402",
+        "unit": 4,
+        "q": "Please give ___ the keys.",
+        "options": [
+          "I",
+          "my",
+          "me"
+        ],
+        "answer": 2,
+        "why": "Me — объектная форма."
+      },
+      {
+        "id": "g0403",
+        "unit": 4,
+        "q": "They built the shelf ___.",
+        "options": [
+          "themselves",
+          "their",
+          "themselfs"
+        ],
+        "answer": 0,
+        "why": "Themselves подчёркивает самостоятельность."
+      },
+      {
+        "id": "g0404",
+        "unit": 4,
+        "q": "___ printer is broken.",
+        "options": [
+          "Ours",
+          "Our",
+          "Us"
+        ],
+        "answer": 1,
+        "why": "Our перед существительным."
+      },
+      {
+        "id": "g0405",
+        "unit": 4,
+        "q": "The dog hurt ___ during the jump.",
+        "options": [
+          "its",
+          "it",
+          "itself"
+        ],
+        "answer": 2,
+        "why": "Объект и субъект совпадают."
+      },
+      {
+        "id": "g0406",
+        "unit": 4,
+        "q": "These papers belong to ___.",
+        "options": [
+          "us",
+          "ours",
+          "our"
+        ],
+        "answer": 0,
+        "why": "После to — объектная форма us."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "This is mine notebook.",
+        "correct": "This is my notebook.",
+        "why": "My перед noun; mine без noun."
+      },
+      {
+        "wrong": "Give the document to I.",
+        "correct": "Give the document to me.",
+        "why": "После to объектное me."
+      }
+    ],
+    "transfer": "Explain who owns three items in a shared room."
+  },
+  {
+    "id": 5,
+    "title": "Adjectives / adverbs",
+    "rule": "Прилагательное описывает предмет или состояние после be, look, seem: a clear answer, the answer is clear. Наречие описывает действие: speak clearly. Не все наречия заканчиваются на -ly: fast, hard, well. Friendly — прилагательное. Hardly значит едва, а не усердно.",
+    "contrasts": [
+      [
+        "A careful worker / works carefully",
+        "Описание предмета против способа действия."
+      ],
+      [
+        "The answer is clear / explain clearly",
+        "После be прилагательное; после explain наречие."
+      ],
+      [
+        "Work hard / hardly work",
+        "Усердно работать против почти не работать."
+      ],
+      [
+        "A fast train / moves fast",
+        "Fast бывает adjective и adverb без -ly."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0501",
+        "unit": 5,
+        "q": "The answer is ___.",
+        "options": [
+          "clearly",
+          "clear",
+          "clearfully"
+        ],
+        "answer": 1,
+        "why": "После be прилагательное описывает answer."
+      },
+      {
+        "id": "g0502",
+        "unit": 5,
+        "q": "He drives ___.",
+        "options": [
+          "careful",
+          "care",
+          "carefully"
+        ],
+        "answer": 2,
+        "why": "Наречие описывает drives."
+      },
+      {
+        "id": "g0503",
+        "unit": 5,
+        "q": "She works ___ every day. (усердно)",
+        "options": [
+          "hard",
+          "hardly",
+          "hardful"
+        ],
+        "answer": 0,
+        "why": "Hard = усердно; hardly = едва."
+      },
+      {
+        "id": "g0504",
+        "unit": 5,
+        "q": "The train moves very ___.",
+        "options": [
+          "fastly",
+          "fast",
+          "fasting"
+        ],
+        "answer": 1,
+        "why": "Fast может быть наречием без -ly."
+      },
+      {
+        "id": "g0505",
+        "unit": 5,
+        "q": "She is a ___ colleague.",
+        "options": [
+          "friendlily",
+          "friend",
+          "friendly"
+        ],
+        "answer": 2,
+        "why": "Friendly — прилагательное."
+      },
+      {
+        "id": "g0506",
+        "unit": 5,
+        "q": "The soup smells ___.",
+        "options": [
+          "good",
+          "wellly",
+          "goodly"
+        ],
+        "answer": 0,
+        "why": "Smell здесь глагол-связка; нужен adjective."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "He speaks very clear.",
+        "correct": "He speaks very clearly.",
+        "why": "Наречие способа действия."
+      },
+      {
+        "wrong": "She works hardly every day. (усердно)",
+        "correct": "She works hard every day.",
+        "why": "Hardly означает едва."
+      }
+    ],
+    "transfer": "Describe one good worker using two adjectives and two adverbs."
+  },
+  {
+    "id": 6,
+    "title": "Comparatives and superlatives",
+    "rule": "Короткие прилагательные обычно получают -er/-est: wide, wider, widest; heavy, heavier, heaviest. Длинные обычно с more/most. Good — better — best, bad — worse — worst. Than вводит объект сравнения; as ... as выражает равенство. Не соединяйте more и -er.",
+    "contrasts": [
+      [
+        "Heavy / heavier / heaviest",
+        "Y превращается в i перед суффиксом."
+      ],
+      [
+        "Reliable / more reliable / most reliable",
+        "Длинное adjective обычно с more/most."
+      ],
+      [
+        "Good / better / best",
+        "Неправильные формы нужно запомнить."
+      ],
+      [
+        "As cheap as / cheaper than",
+        "Равенство против неравенства."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0601",
+        "unit": 6,
+        "q": "This box is ___ than the other one.",
+        "options": [
+          "more heavy",
+          "heavier",
+          "heaviest"
+        ],
+        "answer": 1,
+        "why": "Heavy → heavier: y меняется на i."
+      },
+      {
+        "id": "g0602",
+        "unit": 6,
+        "q": "Of the three routes, this is the ___.",
+        "options": [
+          "shorter",
+          "more short",
+          "shortest"
+        ],
+        "answer": 2,
+        "why": "Превосходная степень для группы из трёх."
+      },
+      {
+        "id": "g0603",
+        "unit": 6,
+        "q": "The new tool is ___ useful than the old one.",
+        "options": [
+          "more",
+          "most",
+          "usefuller"
+        ],
+        "answer": 0,
+        "why": "Для useful используем more."
+      },
+      {
+        "id": "g0604",
+        "unit": 6,
+        "q": "This result is ___ than yesterday's. (good)",
+        "options": [
+          "best",
+          "better",
+          "gooder"
+        ],
+        "answer": 1,
+        "why": "Good → better → best."
+      },
+      {
+        "id": "g0605",
+        "unit": 6,
+        "q": "Both tables are the same height. Table A is ___ tall ___ B.",
+        "options": [
+          "more / than",
+          "the / most",
+          "as / as"
+        ],
+        "answer": 2,
+        "why": "As ... as обозначает равенство."
+      },
+      {
+        "id": "g0606",
+        "unit": 6,
+        "q": "The red bag is ___ expensive than the blue one.",
+        "options": [
+          "less",
+          "least",
+          "more cheaper"
+        ],
+        "answer": 0,
+        "why": "Less expensive — меньшая степень признака."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "This room is more cheaper.",
+        "correct": "This room is cheaper.",
+        "why": "Не удваиваем сравнительную форму."
+      },
+      {
+        "wrong": "This is the most good option.",
+        "correct": "This is the best option.",
+        "why": "Good имеет неправильные формы."
+      }
+    ],
+    "transfer": "Compare two routes on price, time and comfort. Recommend one."
+  },
+  {
+    "id": 7,
+    "title": "Must / have to / should / can",
+    "rule": "Must и have to выражают необходимость, часто взаимозаменяемы. Must not — запрет; do not have to — отсутствие обязанности. Should — совет; can — возможность или разрешение. После модальных глаголов базовая форма без to. В прошлом для обязанности обычно had to.",
+    "contrasts": [
+      [
+        "Must not enter / don't have to enter",
+        "Запрет против отсутствия обязанности."
+      ],
+      [
+        "Must register / should register",
+        "Обязанность против рекомендации."
+      ],
+      [
+        "Can use / is allowed to use",
+        "Модальный глагол без to; конструкция с allowed требует to."
+      ],
+      [
+        "Have to / had to",
+        "Настоящая и прошлая необходимость; must не имеет отдельной формы прошлого."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0701",
+        "unit": 7,
+        "q": "You ___ enter this room. Entry is forbidden.",
+        "options": [
+          "don't have to",
+          "mustn't",
+          "should"
+        ],
+        "answer": 1,
+        "why": "Mustn't выражает запрет."
+      },
+      {
+        "id": "g0702",
+        "unit": 7,
+        "q": "You ___ pay; the event is free.",
+        "options": [
+          "mustn't",
+          "must",
+          "don't have to"
+        ],
+        "answer": 2,
+        "why": "Нет обязанности платить."
+      },
+      {
+        "id": "g0703",
+        "unit": 7,
+        "q": "She can ___ the device.",
+        "options": [
+          "use",
+          "to use",
+          "uses"
+        ],
+        "answer": 0,
+        "why": "После can — базовая форма."
+      },
+      {
+        "id": "g0704",
+        "unit": 7,
+        "q": "Yesterday we ___ register before entering.",
+        "options": [
+          "must to",
+          "had to",
+          "have to"
+        ],
+        "answer": 1,
+        "why": "Для прошлой необходимости had to."
+      },
+      {
+        "id": "g0705",
+        "unit": 7,
+        "q": "You ___ rest if you feel tired. (advice)",
+        "options": [
+          "mustn't",
+          "don't have to",
+          "should"
+        ],
+        "answer": 2,
+        "why": "Should выражает рекомендацию."
+      },
+      {
+        "id": "g0706",
+        "unit": 7,
+        "q": "Does he ___ wear a uniform?",
+        "options": [
+          "have to",
+          "has to",
+          "must to"
+        ],
+        "answer": 0,
+        "why": "После does — have, не has."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "You must to show ID.",
+        "correct": "You must show ID.",
+        "why": "После must без to."
+      },
+      {
+        "wrong": "You mustn't bring your laptop. (ноутбук необязателен)",
+        "correct": "You don't have to bring your laptop.",
+        "why": "Отсутствие обязанности, а не запрет."
+      }
+    ],
+    "transfer": "Write four rules: obligation, prohibition, optional action and advice."
+  },
+  {
+    "id": 8,
+    "title": "Do / does / did / be / modals",
+    "rule": "С be и модальными глаголами меняем порядок: Is she ready? Can he come? С обычным глаголом Present Simple используем do/does, Past Simple — did; затем базовая форма. Вопрос к подлежащему: Who called? Обычно без do. В косвенном вопросе порядок прямой: where the office is.",
+    "contrasts": [
+      [
+        "Does he work? / He works.",
+        "После does исчезает -s основного глагола."
+      ],
+      [
+        "Did she go? / She went.",
+        "После did — базовая форма, а не прошедшая."
+      ],
+      [
+        "Who called? / Who did you call?",
+        "Первый вопрос к субъекту, второй к объекту."
+      ],
+      [
+        "Where is it? / Tell me where it is.",
+        "В косвенном вопросе прямой порядок слов."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0801",
+        "unit": 8,
+        "q": "___ your sister live here?",
+        "options": [
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "answer": 1,
+        "why": "Present Simple, третье лицо: does."
+      },
+      {
+        "id": "g0802",
+        "unit": 8,
+        "q": "Where did you ___ the file?",
+        "options": [
+          "saved",
+          "saving",
+          "save"
+        ],
+        "answer": 2,
+        "why": "После did базовая форма."
+      },
+      {
+        "id": "g0803",
+        "unit": 8,
+        "q": "Who ___ the window? (ask about the person who did it)",
+        "options": [
+          "opened",
+          "did opened",
+          "does opened"
+        ],
+        "answer": 0,
+        "why": "Вопрос к подлежащему: Who opened?"
+      },
+      {
+        "id": "g0804",
+        "unit": 8,
+        "q": "Could you tell me when the train ___?",
+        "options": [
+          "does leave",
+          "leaves",
+          "leave it"
+        ],
+        "answer": 1,
+        "why": "В косвенном вопросе прямой порядок слов."
+      },
+      {
+        "id": "g0805",
+        "unit": 8,
+        "q": "They ___ working today.",
+        "options": [
+          "doesn't",
+          "don't are",
+          "aren't"
+        ],
+        "answer": 2,
+        "why": "Отрицание Present Continuous через be."
+      },
+      {
+        "id": "g0806",
+        "unit": 8,
+        "q": "___ you help me, please?",
+        "options": [
+          "Could",
+          "Do can",
+          "Are can"
+        ],
+        "answer": 0,
+        "why": "Модальный глагол перед подлежащим."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "Where does she works?",
+        "correct": "Where does she work?",
+        "why": "После does базовая форма."
+      },
+      {
+        "wrong": "Could you tell me where is the station?",
+        "correct": "Could you tell me where the station is?",
+        "why": "Косвенный вопрос: прямой порядок слов."
+      }
+    ],
+    "transfer": "Write five questions about a training programme, including one indirect question."
+  },
+  {
+    "id": 9,
+    "title": "Prepositions",
+    "rule": "At — точка или точное время, on — поверхность или день, in — внутри или месяц. Into/onto обозначают движение внутрь/на поверхность. During + событие, for + длительность, since + начальный момент, until + конечный момент, by + крайний срок. Сочетания учите в контексте.",
+    "contrasts": [
+      [
+        "At noon / on Monday / in June",
+        "Момент, день, месяц."
+      ],
+      [
+        "By Friday / until Friday",
+        "Срок завершения против продолжения до момента."
+      ],
+      [
+        "For two hours / during the lesson",
+        "Длительность против события."
+      ],
+      [
+        "In the room / into the room",
+        "Положение внутри против движения внутрь."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g0901",
+        "unit": 9,
+        "q": "We meet ___ Tuesday.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": 1,
+        "why": "On с днями недели."
+      },
+      {
+        "id": "g0902",
+        "unit": 9,
+        "q": "Send the form ___ noon. (no later than noon)",
+        "options": [
+          "until",
+          "during",
+          "by"
+        ],
+        "answer": 2,
+        "why": "By задаёт крайний срок."
+      },
+      {
+        "id": "g0903",
+        "unit": 9,
+        "q": "I waited ___ twenty minutes.",
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "answer": 0,
+        "why": "For с длительностью."
+      },
+      {
+        "id": "g0904",
+        "unit": 9,
+        "q": "Walk ___ the tunnel to reach the other side.",
+        "options": [
+          "on",
+          "through",
+          "at"
+        ],
+        "answer": 1,
+        "why": "Through обозначает движение сквозь."
+      },
+      {
+        "id": "g0905",
+        "unit": 9,
+        "q": "The office stays open ___ six. (continues to six)",
+        "options": [
+          "by",
+          "for",
+          "until"
+        ],
+        "answer": 2,
+        "why": "Until обозначает продолжение до момента."
+      },
+      {
+        "id": "g0906",
+        "unit": 9,
+        "q": "Do not speak ___ the presentation.",
+        "options": [
+          "during",
+          "for the time of two",
+          "since"
+        ],
+        "answer": 0,
+        "why": "During + название события."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "We meet in Monday.",
+        "correct": "We meet on Monday.",
+        "why": "On + день недели."
+      },
+      {
+        "wrong": "Please send the report until Friday. (не позднее пятницы)",
+        "correct": "Please send the report by Friday.",
+        "why": "By — срок завершения."
+      }
+    ],
+    "transfer": "Write route instructions and three deadlines or durations."
+  },
+  {
+    "id": 10,
+    "title": "To-infinitive / -ing",
+    "rule": "Want, plan, decide, refuse, manage обычно требуют to + глагол. Enjoy, avoid, finish, consider требуют -ing. После предлога тоже -ing: capable of working. Stop doing — прекратить действие, stop to do — остановиться ради другого действия. У некоторых глаголов возможны обе модели.",
+    "contrasts": [
+      [
+        "Decide to read / enjoy reading",
+        "Модель зависит от конкретного глагола."
+      ],
+      [
+        "Stop talking / stop to talk",
+        "Прекратить действие против остановки ради действия."
+      ],
+      [
+        "Capable of working / want to work",
+        "После предлога -ing, после want — to."
+      ],
+      [
+        "Avoid making / manage to make",
+        "Не переводите модель буквально с русского."
+      ]
+    ],
+    "questions": [
+      {
+        "id": "g1001",
+        "unit": 10,
+        "q": "He enjoys ___ short stories.",
+        "options": [
+          "to read",
+          "reading",
+          "read"
+        ],
+        "answer": 1,
+        "why": "Enjoy + -ing."
+      },
+      {
+        "id": "g1002",
+        "unit": 10,
+        "q": "We decided ___ early.",
+        "options": [
+          "leaving",
+          "leave",
+          "to leave"
+        ],
+        "answer": 2,
+        "why": "Decide + to-infinitive."
+      },
+      {
+        "id": "g1003",
+        "unit": 10,
+        "q": "Avoid ___ the password publicly.",
+        "options": [
+          "sharing",
+          "to share",
+          "share"
+        ],
+        "answer": 0,
+        "why": "Avoid + -ing."
+      },
+      {
+        "id": "g1004",
+        "unit": 10,
+        "q": "She is capable of ___ the project.",
+        "options": [
+          "to manage",
+          "managing",
+          "manage"
+        ],
+        "answer": 1,
+        "why": "После предлога of форма -ing."
+      },
+      {
+        "id": "g1005",
+        "unit": 10,
+        "q": "He stopped ___ his phone. (перестал проверять)",
+        "options": [
+          "to check",
+          "check",
+          "checking"
+        ],
+        "answer": 2,
+        "why": "Stop doing — прекратить действие."
+      },
+      {
+        "id": "g1006",
+        "unit": 10,
+        "q": "I stopped ___ a glass of water. (остановился, чтобы выпить)",
+        "options": [
+          "to drink",
+          "drinking",
+          "drink"
+        ],
+        "answer": 0,
+        "why": "Stop to do — прервать действие ради цели."
+      }
+    ],
+    "correction": [
+      {
+        "wrong": "I enjoy to read.",
+        "correct": "I enjoy reading.",
+        "why": "Enjoy + -ing."
+      },
+      {
+        "wrong": "He decided leaving early.",
+        "correct": "He decided to leave early.",
+        "why": "Decide + to-infinitive."
+      }
+    ],
+    "transfer": "Write a plan using intend to, avoid, enjoy and consider."
+  }
+]

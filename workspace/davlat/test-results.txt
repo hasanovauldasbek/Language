@@ -1,0 +1,49 @@
+Storage: simulated localStorage
+PASS 19 navigation tabs
+PASS 40 level options
+PASS level 40 cannot bypass level 1
+PASS incomplete level cannot pass
+PASS wrong answer rejected
+PASS correct answer accepted
+PASS three models appear
+PASS level completion after required steps
+PASS review scheduled
+PASS review interval advances
+PASS separate Latin progress
+PASS Cyrillic progress retained
+PASS research registry saves source
+PASS research limits shown
+PASS research deletion works
+PASS research report draft stored
+PASS 20 research sections
+PASS assembled report includes draft
+PASS print includes exercise
+PASS render home
+PASS render fRoute
+PASS render fExplain
+PASS render fRevision
+PASS render fResearch
+PASS render lab
+PASS render drills
+PASS render wizard
+PASS render paper2
+PASS render portfolio
+PASS render diag
+PASS render lesson
+PASS render vocab
+PASS render typing
+PASS render models
+PASS render editor
+PASS render evidence
+PASS render capstone
+PASS render history
+PASS mobile width
+PASS no JS errors
+PASS Davlat-PRO-3-CYR-160p.pdf page count
+PASS Davlat-PRO-3-CYR-160p.pdf all text within margins
+PASS Davlat-PRO-3-LOT-160p.pdf page count
+PASS Davlat-PRO-3-LOT-160p.pdf all text within margins
+PASS Davlat-PRO-3-LOT-Research-20p.pdf page count
+PASS Davlat-PRO-3-LOT-Research-20p.pdf all text within margins
+PASS Davlat-PRO-3-CYR-Research-20p.pdf page count
+PASS Davlat-PRO-3-CYR-Research-20p.pdf all text within margins

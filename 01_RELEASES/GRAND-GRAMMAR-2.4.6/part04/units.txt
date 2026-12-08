@@ -1,0 +1,370 @@
+# Subject and object pronouns|Личные и объектные местоимения
+R|I, you, he, she, it, we, they обозначают подлежащее. Me, you, him, her, it, us, them употребляются как дополнение после глагола или предлога. Не заменяйте подлежащее объектной формой. You и it совпадают по форме в обеих ролях; I всегда пишется с заглавной буквы.
+C|She calls him.|Her calls he.|She выполняет действие; him обозначает получателя звонка.
+C|They help us.|Them help we.|They — подлежащее, us — дополнение.
+C|This is for me.|This is for I.|После for требуется объектная форма.
+F|___ am ready. (I/Me)|I|Подлежащее перед am.
+F|I know Anna. I know ___. (she/her)|her|Дополнение после know.
+F|The boys arrived. ___ are here. (They/Them)|They|Подлежащее во множественном числе.
+F|Please call Tom and me. Call ___. (we/us)|us|Tom and me образуют объектную группу.
+F|Send the file to Mark. Send it to ___. (he/him)|him|После to объектная форма.
+T|Anna checks the list. → замените Anna на местоимение|She checks the list.|She заменяет Anna.
+T|I see the children. → замените the children|I see them.|Them — объектная форма.
+T|Tom and I work here. → замените Tom and I|We work here.|We — подлежащее.
+T|The manager thanks Anna and me. → замените Anna and me|The manager thanks us.|Us — объектная форма.
+READ|At reception|Lena greets a visitor. She asks him to wait. He gives her a card. They discuss the appointment.
+RQ|Who greets the visitor? (Lena/Mark)|Lena|Первое предложение.
+RQ|Who receives a card? (Lena/the visitor)|Lena|Her относится к Lena.
+RQ|What do they discuss? (the appointment/the price)|the appointment|Последнее предложение.
+L|I called Sam. He sent me a message. We met him at noon.
+LQ|Who did I call? (Sam/Ben)|Sam|Первое предложение.
+LQ|What did he send? (a message/a letter)|a message|Второе предложение.
+LQ|When did we meet? (at noon/at night)|at noon|Последнее предложение.
+S|Расскажите, кто работает с вами и кому вы помогаете. Используйте we, they, him или her, us.|We work together. They send us updates. I help them. My colleague calls me.
+W|Напишите четыре предложения о рабочем контакте; замените повторяющиеся имена местоимениями.|Mira calls Dan. She asks him a question. He answers her. They agree on a time.
+X|Ben and Eva are here. ___ are ready. (They/Them)|They|Подлежащее.
+X|This gift is for ___. (she/her)|her|Объект после предлога.
+X|I met Alex and Mia. I met ___. (they/them)|them|Объектное множественное.
+V|She|calls him.|She выполняет действие; him обозначает получателя звонка.
+V|They|help us.|They — подлежащее, us — дополнение.
+V|This is|for me.|После for требуется объектная форма.
+B|Lena greets a visitor.|Восстановите предложение 1 из текста урока по памяти.
+B|She asks him to wait.|Восстановите предложение 2 из текста урока по памяти.
+B|He gives her a card.|Восстановите предложение 3 из текста урока по памяти.
+B|They discuss the appointment.|Восстановите предложение 4 из текста урока по памяти.
+E|[Me] am ready. — замените форму в квадратных скобках.|I|Подлежащее перед am.
+E|I know Anna. I know [she]. — замените форму в квадратных скобках.|her|Дополнение после know.
+E|The boys arrived. [Them] are here. — замените форму в квадратных скобках.|They|Подлежащее во множественном числе.
+# Possessive determiners|Притяжательные определители
+R|My, your, his, her, its, our, their стоят перед существительным: my desk. Они согласуются с владельцем, а не с количеством предметов. His подходит для владельца-мужчины, her — для женщины, its — для животного или предмета без указания пола. Its без апострофа; it's означает it is или it has.
+C|her keys|she keys|Her стоит перед существительным.
+C|their office|them office|Their обозначает принадлежность.
+C|its screen|it's screen|Its — принадлежность, it's — сокращение.
+F|I have a desk. This is ___ desk. (my/me)|my|Определитель перед desk.
+F|We own a printer. This is ___ printer. (our/us)|our|Владелец we.
+F|Tom has a bike. ___ bike is red. (His/He)|His|Принадлежность Tom.
+F|The laptop has a lid. ___ lid is open. (Its/It's)|Its|Притяжательная форма без апострофа.
+F|They have a room. This is ___ room. (their/them)|their|Принадлежность группе.
+T|The bag belongs to me. → This is ...|This is my bag.|My перед bag.
+T|The keys belong to Sara. → These are ...|These are her keys.|Her перед keys.
+T|The plan belongs to us. → This is ...|This is our plan.|Our перед plan.
+T|The car belongs to them. → This is ...|This is their car.|Their перед car.
+READ|A shared office|My desk is near the window. Sara puts her bag on a chair. Tom opens his laptop. Our team shares a printer.
+RQ|Where is my desk? (near the window/near the door)|near the window|Первое предложение.
+RQ|Whose bag is on the chair? (Sara's/Tom's)|Sara's|Her относится к Sara.
+RQ|What does the team share? (a printer/a phone)|a printer|Последнее предложение.
+L|Our room is small. My chair is blue. Their table is white.
+LQ|Is our room small or large?|small|Первое предложение.
+LQ|What colour is my chair? (blue/green)|blue|Второе предложение.
+LQ|What colour is their table? (white/black)|white|Последнее предложение.
+S|Опишите своё рабочее место и место коллеги. Используйте my, his или her, our, their.|My desk is clean. Her chair is new. Our office is quiet. Their room is next door.
+W|Составьте сообщение о принадлежности четырёх предметов, затем замените владельца одного предмета.|My folder is here. Her pen is blue. Our printer works. Their files are ready. His pen is blue.
+X|The dog has a bowl. ___ bowl is empty. (Its/It's)|Its|Притяжательный определитель.
+X|You have a ticket. Show ___ ticket. (your/you)|your|Перед ticket.
+X|Mia and I have a project. ___ project is new. (Our/Us)|Our|Владелец we.
+V|her|keys|Her стоит перед существительным.
+V|their|office|Their обозначает принадлежность.
+V|its|screen|Its — принадлежность, it's — сокращение.
+B|My desk is near the window.|Восстановите предложение 1 из текста урока по памяти.
+B|Sara puts her bag on a chair.|Восстановите предложение 2 из текста урока по памяти.
+B|Tom opens his laptop.|Восстановите предложение 3 из текста урока по памяти.
+B|Our team shares a printer.|Восстановите предложение 4 из текста урока по памяти.
+E|I have a desk. This is [me] desk. — замените форму в квадратных скобках.|my|Определитель перед desk.
+E|We own a printer. This is [us] printer. — замените форму в квадратных скобках.|our|Владелец we.
+E|Tom has a bike. [He] bike is red. — замените форму в квадратных скобках.|His|Принадлежность Tom.
+# Possessive pronouns|Самостоятельные притяжательные формы
+R|Mine, yours, his, hers, ours, theirs заменяют целую именную группу: This is my pen → This is mine. Перед существительным нужны my, your, his, her, our, their. У самостоятельных форм hers, ours, theirs нет апострофа. His имеет одну форму в обеих ролях; самостоятельное its редко используется.
+C|This folder is mine.|This folder is my.|Mine заменяет my folder.
+C|Her phone is new.|Hers phone is new.|Перед phone нужна her.
+C|These seats are theirs.|These seats are their's.|Theirs пишется без апострофа.
+F|That is my bag. It is ___. (my/mine)|mine|Самостоятельная форма.
+F|Those are your keys. They are ___. (your/yours)|yours|Заменяет your keys.
+F|This is her chair. It is ___. (her/hers)|hers|Заменяет her chair.
+F|These are our tickets. They are ___. (our/ours)|ours|Заменяет our tickets.
+F|That is their car. It is ___. (their/theirs)|theirs|Заменяет their car.
+T|This is my notebook. → This notebook is ...|This notebook is mine.|Mine вместо my notebook.
+T|These are her shoes. → These shoes are ...|These shoes are hers.|Hers вместо her shoes.
+T|That is his coat. → That coat is ...|That coat is his.|His не изменяется.
+T|These are our documents. → These documents are ...|These documents are ours.|Ours вместо our documents.
+READ|Lost property|This black bag is mine. The blue umbrella is hers. These keys are yours. The brown boxes are theirs.
+RQ|Which bag is mine? (black/blue)|black|Первое предложение.
+RQ|What is hers? (the umbrella/the keys)|the umbrella|Второе предложение.
+RQ|What belongs to them? (the boxes/the bag)|the boxes|Последнее предложение.
+L|The red pen is yours. This notebook is mine. The other books are ours.
+LQ|What colour is your pen? (red/black)|red|Первое предложение.
+LQ|What is mine? (the notebook/the pen)|the notebook|Второе предложение.
+LQ|Whose are the other books? (ours/theirs)|ours|Последнее предложение.
+S|Разыграйте ситуацию в бюро находок. Назовите владельцев четырёх предметов с mine, yours, hers, ours.|This bag is mine. Is that pen yours? The phone is hers. These books are ours.
+W|Опишите четыре предмета двумя способами: с определителем и самостоятельным местоимением.|This is my pen. It is mine. That is her bag. It is hers. These are our keys. They are ours. Those are their books. They are theirs.
+X|These gloves are ___. (her/hers)|hers|Самостоятельная форма.
+X|Is this ___ phone? (yours/your)|your|Перед существительным.
+X|That bicycle is ___. (his/he)|his|His заменяет his bicycle.
+V|This folder|is mine.|Mine заменяет my folder.
+V|Her phone|is new.|Перед phone нужна her.
+V|These seats|are theirs.|Theirs пишется без апострофа.
+B|This black bag is mine.|Восстановите предложение 1 из текста урока по памяти.
+B|The blue umbrella is hers.|Восстановите предложение 2 из текста урока по памяти.
+B|These keys are yours.|Восстановите предложение 3 из текста урока по памяти.
+B|The brown boxes are theirs.|Восстановите предложение 4 из текста урока по памяти.
+E|That is my bag. It is [my]. — замените форму в квадратных скобках.|mine|Самостоятельная форма.
+E|Those are your keys. They are [your]. — замените форму в квадратных скобках.|yours|Заменяет your keys.
+E|This is her chair. It is [her]. — замените форму в квадратных скобках.|hers|Заменяет her chair.
+# Reflexive pronouns|Возвратные местоимения
+R|Myself, yourself, himself, herself, itself, ourselves, yourselves, themselves обозначают совпадение подлежащего и объекта: She taught herself. By myself означает без помощи или в одиночку. Возвратная форма может усиливать подлежащее: I did it myself. Не используйте myself вместо обычного me в списке получателей.
+C|He hurt himself.|He hurt hisself.|Нормативная форма himself.
+C|We prepared it ourselves.|We prepared it ourself.|Для we используется ourselves.
+C|Please contact me.|Please contact myself.|Получатель не совпадает с подлежащим you.
+F|I taught ___. (myself/me)|myself|Объект совпадает с I.
+F|She introduced ___. (herself/himself)|herself|Подлежащее she.
+F|The children dressed ___. (themselves/ourselves)|themselves|Подлежащее they.
+F|We did it by ___. (ourselves/ourself)|ourselves|Форма для we.
+F|You two can help ___. (yourselves/yourself)|yourselves|Множественное you.
+T|I made it without help. → use by myself|I made it by myself.|By myself = самостоятельно.
+T|She completed it without help. → use by herself|She completed it by herself.|By herself.
+T|We solved it without help. → use by ourselves|We solved it by ourselves.|By ourselves.
+T|They organised it without help. → use by themselves|They organised it by themselves.|By themselves.
+READ|Learning independently|I taught myself to type. Nina trained herself to speak clearly. We prepared the slides ourselves. The children made cards by themselves.
+RQ|What did I learn? (to type/to cook)|to type|Первое предложение.
+RQ|What did Nina practise? (speaking/drawing)|speaking|Второе предложение.
+RQ|What did the children make? (cards/slides)|cards|Последнее предложение.
+L|I checked the file myself. Leo introduced himself. We finished the work ourselves.
+LQ|What did I check? (the file/the door)|the file|Первое предложение.
+LQ|Who introduced himself? (Leo/Tim)|Leo|Второе предложение.
+LQ|Who finished the work? (we/they)|we|Последнее предложение.
+S|Расскажите, чему вы научились самостоятельно, и что ваша команда сделала без помощи.|I taught myself to type. We prepared the report ourselves. I checked it myself.
+W|Напишите четыре примера с возвратным местоимением: совпадение объекта, усиление, by + форма, множественное число.|She introduced herself. I wrote it myself. He works by himself. They taught themselves.
+X|Ben looked at ___ in the mirror. (himself/hisself)|himself|Возвратная форма he.
+X|Please send it to ___. (me/myself)|me|Подлежащее просьбы you.
+X|We enjoyed ___ at the party. (ourselves/ourself)|ourselves|Форма для we.
+V|He|hurt himself.|Нормативная форма himself.
+V|We prepared|it ourselves.|Для we используется ourselves.
+V|Please|contact me.|Получатель не совпадает с подлежащим you.
+B|I taught myself to type.|Восстановите предложение 1 из текста урока по памяти.
+B|Nina trained herself to speak clearly.|Восстановите предложение 2 из текста урока по памяти.
+B|We prepared the slides ourselves.|Восстановите предложение 3 из текста урока по памяти.
+B|The children made cards by themselves.|Восстановите предложение 4 из текста урока по памяти.
+E|I taught [me]. — замените форму в квадратных скобках.|myself|Объект совпадает с I.
+E|She introduced [himself]. — замените форму в квадратных скобках.|herself|Подлежащее she.
+E|The children dressed [ourselves]. — замените форму в квадратных скобках.|themselves|Подлежащее they.
+# Demonstratives|Указательные формы
+R|This/these обычно обозначают близкие предметы или текущую ситуацию, that/those — более удалённые или ранее упомянутые. This и that сочетаются с единственным числом и неисчисляемыми существительными; these и those — с множественным. Формы работают перед существительным и самостоятельно. Контекст важнее физического расстояния.
+C|this folder|these folder|Единственное число требует this.
+C|those chairs|that chairs|Множественное число требует those.
+C|These are ready.|These is ready.|These требует are.
+F|___ book here is mine. (This/These)|This|Близкий предмет в единственном числе.
+F|___ boxes here are heavy. (This/These)|These|Близкие предметы во множественном.
+F|___ tree over there is tall. (That/Those)|That|Один дальний предмет.
+F|___ seats over there are free. (That/Those)|Those|Дальние предметы во множественном.
+F|___ information here is useful. (This/These)|This|Information неисчисляемое.
+T|This ticket is valid. → plural|These tickets are valid.|These + plural + are.
+T|That folder is closed. → plural|Those folders are closed.|Those + plural + are.
+T|These phones are new. → singular|This phone is new.|This + singular + is.
+T|Those boxes are open. → singular|That box is open.|That + singular + is.
+READ|Choosing supplies|This pen is blue. These notebooks are cheap. That shelf is high. Those folders are on the bottom shelf.
+RQ|What colour is this pen? (blue/red)|blue|Первое предложение.
+RQ|Are these notebooks cheap or expensive?|cheap|Второе предложение.
+RQ|Where are those folders? (on the bottom shelf/on the table)|on the bottom shelf|Последнее предложение.
+L|This chair is comfortable. Those desks are new. These lamps are bright.
+LQ|What is comfortable? (the chair/the desk)|the chair|Первое предложение.
+LQ|Are those desks old or new?|new|Второе предложение.
+LQ|What is bright? (the lamps/the chairs)|the lamps|Последнее предложение.
+S|Покажите четыре предмета рядом и вдали, используя this, that, these, those.|This is my desk. These are my notes. That is a door. Those are the chairs.
+W|Опишите помещение четырьмя указательными конструкциями; преобразуйте одну во множественное число.|This chair is free. That desk is clean. These files are ready. Those lamps are new. These chairs are free.
+X|___ shoes here fit me. (This/These)|These|Plural и близость.
+X|___ water here is cold. (This/These)|This|Неисчисляемое.
+X|Those books ___ useful. (is/are)|are|Plural.
+V|this|folder|Единственное число требует this.
+V|those|chairs|Множественное число требует those.
+V|These|are ready.|These требует are.
+B|This pen is blue.|Восстановите предложение 1 из текста урока по памяти.
+B|These notebooks are cheap.|Восстановите предложение 2 из текста урока по памяти.
+B|That shelf is high.|Восстановите предложение 3 из текста урока по памяти.
+B|Those folders are on the bottom shelf.|Восстановите предложение 4 из текста урока по памяти.
+E|[These] book here is mine. — замените форму в квадратных скобках.|This|Близкий предмет в единственном числе.
+E|[This] boxes here are heavy. — замените форму в квадратных скобках.|These|Близкие предметы во множественном.
+E|[Those] tree over there is tall. — замените форму в квадратных скобках.|That|Один дальний предмет.
+# Indefinite pronouns|Неопределённые местоимения
+R|Someone, anyone, no one, everyone обозначают людей; something, anything, nothing, everything — предметы и явления. Обычно some- используется в утверждениях, any- в нейтральных вопросах и отрицаниях; no- уже несёт отрицание. Эти формы требуют глагола в единственном числе. Прилагательное ставится после: something useful. Singular they может далее обозначать человека неизвестного пола.
+C|Everyone is ready.|Everyone are ready.|Everyone согласуется с singular verb.
+C|I know nothing.|I don't know nothing.|В стандартном английском не удваиваем отрицание.
+C|something useful|useful something|Прилагательное после something.
+F|___ is at the door. (Someone/Something)|Someone|Речь о человеке.
+F|Is there ___ in the box? (anything/anyone) (предмет)|anything|Неопределённый предмет.
+F|Everyone ___ here. (is/are)|is|Единственное число.
+F|I need something ___. (useful/use)|useful|Прилагательное после something.
+F|No one ___ the answer. (knows/know)|knows|No one + singular.
+T|I don't see anything. → use nothing without don't|I see nothing.|No- уже отрицает.
+T|I didn't hear anyone. → use no one without didn't|I heard no one.|Одно отрицание.
+T|All the people are ready. → use everyone|Everyone is ready.|Singular verb.
+T|All the things are clean. → use everything|Everything is clean.|Singular verb.
+READ|A quiet office|Someone left a note. Everyone is at lunch. Nothing is on the desk. Everything is ready for the meeting.
+RQ|What did someone leave? (a note/a key)|a note|Первое предложение.
+RQ|Where is everyone? (at lunch/at home)|at lunch|Второе предложение.
+RQ|Is everything ready? (yes/no)|yes|Последнее предложение.
+L|Someone called at nine. Nobody answered the phone. Everything is fine now.
+LQ|When did someone call? (at nine/at ten)|at nine|Первое предложение.
+LQ|Did anybody answer? (yes/no)|no|Второе предложение.
+LQ|Is everything fine now? (yes/no)|yes|Последнее предложение.
+S|Расскажите о ситуации, когда кто-то оставил сообщение, никто не ответил и всё разрешилось.|Someone called me. Nobody answered. I found something useful. Everything is fine now.
+W|Напишите четыре фразы о подготовке встречи с someone, anyone, nothing, everyone.|Someone sent an email. Did anyone read it? Nothing is missing. Everyone is ready.
+X|Something ___ wrong. (is/are)|is|Singular.
+X|I didn't find ___. (anything/nothing)|anything|После didn't нейтральное any-.
+X|We need someone ___. (reliable/reliably)|reliable|Прилагательное после someone.
+V|Everyone|is ready.|Everyone согласуется с singular verb.
+V|I|know nothing.|В стандартном английском не удваиваем отрицание.
+V|something|useful|Прилагательное после something.
+B|Someone left a note.|Восстановите предложение 1 из текста урока по памяти.
+B|Everyone is at lunch.|Восстановите предложение 2 из текста урока по памяти.
+B|Nothing is on the desk.|Восстановите предложение 3 из текста урока по памяти.
+B|Everything is ready for the meeting.|Восстановите предложение 4 из текста урока по памяти.
+E|[Something] is at the door. — замените форму в квадратных скобках.|Someone|Речь о человеке.
+E|Is there [anyone] in the box?  (предмет) — замените форму в квадратных скобках.|anything|Неопределённый предмет.
+E|Everyone [are] here. — замените форму в квадратных скобках.|is|Единственное число.
+# Relative pronouns|Относительные местоимения
+R|Who связывает определительное придаточное с человеком, which — с предметом или животным; that может заменять who/which в ограничительных придаточных. Whose обозначает принадлежность. В уточняющих придаточных с запятыми that не употребляется. Объектное относительное местоимение в ограничительной конструкции иногда опускается, подлежащное — нет.
+C|The woman who called is here.|The woman which called is here.|Who для человека.
+C|The laptop, which is new, works.|The laptop, that is new, works.|В уточняющем придаточном that не используется.
+C|a man whose car broke down|a man who's car broke down|Whose — принадлежность, who's = who is/has.
+F|The person ___ helped me is here. (who/which)|who|Человек.
+F|The file, ___ is large, is ready. (which/that)|which|Запятые исключают that.
+F|The student ___ bag is lost is here. (whose/who's)|whose|Принадлежность.
+F|The machine ___ stopped is old. (which/who)|which|Предмет.
+F|My sister, ___ lives in Rome, is visiting. (who/that)|who|Уточняющее придаточное.
+T|The man called. He is my boss. → use who|The man who called is my boss.|Who — подлежащее придаточного.
+T|The printer broke. It is old. → use which|The printer which broke is old.|Which относится к printer.
+T|The woman owns the shop. She is here. → use who after The woman|The woman who owns the shop is here.|Who связывает предложения.
+T|The book is on the desk. I bought it. → use that after The book|The book that I bought is on the desk.|That — объект придаточного.
+READ|A new colleague|The woman who joined our team is a designer. She uses a laptop which belongs to the company. Her colleague, who is an engineer, helps her. The project that they manage is small.
+RQ|What is the woman's job? (designer/engineer)|designer|Первое предложение.
+RQ|Who owns the laptop? (the company/the woman)|the company|Второе предложение.
+RQ|Is the project small or large?|small|Последнее предложение.
+L|The man who called is a technician. The device that he fixed is ready. The customer whose device broke is waiting.
+LQ|What is the man's job? (technician/driver)|technician|Первое предложение.
+LQ|Is the device ready? (yes/no)|yes|Второе предложение.
+LQ|Who is waiting? (the customer/the technician)|the customer|Последнее предложение.
+S|Опишите человека, предмет и владельца с who, which, whose.|I know a person who speaks French. I use a tool which saves time. I met a woman whose team won.
+W|Соедините четыре пары простых предложений в три-четыре предложения с relative clauses.|I have a colleague who designs websites. The phone that I use is old. My boss, who lives nearby, walks to work. The man whose bag is lost needs help.
+X|The team member ___ wrote this is absent. (who/which)|who|Человек.
+X|The bridge, ___ opened last year, is busy. (which/that)|which|Уточнение с запятыми.
+X|The person ___ ticket is missing is here. (whose/who's)|whose|Принадлежность.
+V|The woman who|called is here.|Who для человека.
+V|The laptop, which|is new, works.|В уточняющем придаточном that не используется.
+V|a man whose|car broke down|Whose — принадлежность, who's = who is/has.
+B|The woman who joined our team is a designer.|Восстановите предложение 1 из текста урока по памяти.
+B|She uses a laptop which belongs to the company.|Восстановите предложение 2 из текста урока по памяти.
+B|Her colleague, who is an engineer, helps her.|Восстановите предложение 3 из текста урока по памяти.
+B|The project that they manage is small.|Восстановите предложение 4 из текста урока по памяти.
+E|The person [which] helped me is here. — замените форму в квадратных скобках.|who|Человек.
+E|The file, [that] is large, is ready. — замените форму в квадратных скобках.|which|Запятые исключают that.
+E|The student [who's] bag is lost is here. — замените форму в квадратных скобках.|whose|Принадлежность.
+# Interrogative pronouns|Вопросительные местоимения
+R|Who спрашивает о человеке, what — о предмете или открытом выборе, which — о выборе из ограниченного набора, whose — о принадлежности. Whom — формальная объектная форма; в разговоре обычно who. В вопросе к подлежащему who не требует do/does: Who called? В вопросе к объекту нужен обычный вопросительный порядок: Who did you call?
+C|Who called you?|Who did call you? (нейтральный вопрос)|Вопрос к подлежащему без вспомогательного do.
+C|Whose bag is this?|Who's bag is this?|Whose спрашивает о владельце.
+C|What happened?|What did happen? (нейтральный вопрос)|What является подлежащим; do не нужно.
+F|___ called you? (Who/Whose)|Who|Вопрос о человеке.
+F|___ is this jacket? (Whose/Who's)|Whose|Принадлежность.
+F|___ of these two is yours? (Which/Who)|Which|Ограниченный выбор предметов.
+F|___ happened yesterday? (What/Whose)|What|Вопрос о событии.
+F|Who ___ you invite yesterday? (did/do)|did|Past Simple, вопрос к объекту.
+T|Sara called me. → ask about Sara|Who called me?|Who — подлежащее.
+T|I called Sara. → ask about Sara|Who did I call?|Вопрос к объекту в прошлом.
+T|This is Tom's bag. → ask whose bag|Whose bag is this?|Whose + noun.
+T|The red one is mine. → ask which one|Which one is mine?|Which при выборе.
+READ|Asking for help|Who runs the service desk? What does the service cost? Which form do I need? Whose signature is required?
+RQ|Which question asks about a person? (Who/What)|Who|Первый вопрос.
+RQ|Which question asks about a price? (What/Whose)|What|Второй вопрос.
+RQ|Which question asks about ownership? (Whose/Which)|Whose|Последний вопрос.
+L|Who sent the form? Which file is correct? Whose phone is ringing?
+LQ|What was sent? (the form/the card)|the form|Первый вопрос.
+LQ|What must be correct? (the file/the number)|the file|Второй вопрос.
+LQ|What is ringing? (the phone/the bell)|the phone|Последний вопрос.
+S|Задайте четыре вопроса в офисе: о человеке, предмете, выборе из двух и владельце.|Who called? What is missing? Which form do we need? Whose bag is this?
+W|Напишите вопросы к субъекту и объекту, затем два вопроса о выборе и принадлежности.|Who sent the letter? Who did you call? Which file is correct? Whose name is on it?
+X|___ lives here? (Who/Whom)|Who|Вопрос к подлежащему.
+X|___ keys are these? (Whose/Who's)|Whose|Принадлежность.
+X|Which of these two ___ you prefer? (do/does)|do|You + do.
+V|Who|called you?|Вопрос к подлежащему без вспомогательного do.
+V|Whose bag|is this?|Whose спрашивает о владельце.
+V|What|happened?|What является подлежащим; do не нужно.
+B|Who runs the service desk?|Восстановите предложение 1 из текста урока по памяти.
+B|What does the service cost?|Восстановите предложение 2 из текста урока по памяти.
+B|Which form do I need?|Восстановите предложение 3 из текста урока по памяти.
+B|Whose signature is required?|Восстановите предложение 4 из текста урока по памяти.
+E|[Whose] called you? — замените форму в квадратных скобках.|Who|Вопрос о человеке.
+E|[Who's] is this jacket? — замените форму в квадратных скобках.|Whose|Принадлежность.
+E|[Who] of these two is yours? — замените форму в квадратных скобках.|Which|Ограниченный выбор предметов.
+# Reciprocal and substitute forms|Взаимные и замещающие формы
+R|Each other и one another выражают взаимное действие: They help each other. Themselves означает действие на самих себя, не обязательно друг на друга. One/ones заменяют ранее названное исчисляемое существительное; one — singular, ones — plural. Не заменяйте неисчисляемое information формой one. В формальном тексте повтор существительного иногда яснее местоимения.
+C|They help each other.|They help themselves. (иной смысл)|В первом случае помогают друг другу, во втором — самим себе.
+C|the red one|the red ones (один предмет)|One для одного исчисляемого предмета.
+C|the small ones|the small one (несколько предметов)|Ones для нескольких предметов.
+F|The two friends trust ___. (each other/itself)|each other|Взаимное действие.
+F|I want the green ___. (one/ones) (один блокнот)|one|Единственное число.
+F|Which shoes? The blue ___. (one/ones)|ones|Plural.
+F|We write to ___. (each other/itself)|each other|Взаимное общение.
+F|This pen is broken. I need a new ___. (one/ones)|one|Заменяет pen.
+T|I want the small bag. → replace bag with one|I want the small one.|One заменяет bag.
+T|I prefer the red shoes. → replace shoes with ones|I prefer the red ones.|Ones заменяет shoes.
+T|Anna helps Ben and Ben helps Anna. → They ...|They help each other.|Взаимное действие.
+T|We call one another every week. → use each other|We call each other every week.|Обе взаимные формы допустимы.
+READ|Two partners|Mira and Dan help each other. They compare two laptops. Mira prefers the small one. Dan likes the larger one.
+RQ|Who helps Dan? (Mira/Leo)|Mira|Взаимное действие.
+RQ|How many laptops? (two/three)|two|Второе предложение.
+RQ|Which one does Mira prefer? (the small one/the larger one)|the small one|Третье предложение.
+L|We know each other well. I chose the red one. Sara chose the blue ones.
+LQ|Do we know each other? (yes/no)|yes|Первое предложение.
+LQ|Which colour did I choose? (red/blue)|red|Второе предложение.
+LQ|Did Sara choose one or more than one? (one/more than one)|more than one|Ones — plural.
+S|Расскажите о сотрудничестве двух коллег и выборе двух предметов, используя each other, one, ones.|We help each other. I prefer the small one. My colleague likes the large ones.
+W|Напишите короткий диалог о выборе товаров и взаимопомощи; используйте one, ones, each other.|We need pens. I prefer the black ones. Which notebook? The blue one. We can help each other choose.
+X|The two teams support ___. (each other/itself)|each other|Взаимное действие.
+X|I prefer the cheaper ___. (one/ones) (один билет)|one|Singular.
+X|These chairs are old. We need new ___. (one/ones)|ones|Plural.
+V|They help|each other.|В первом случае помогают друг другу, во втором — самим себе.
+V|the|red one|One для одного исчисляемого предмета.
+V|the|small ones|Ones для нескольких предметов.
+B|Mira and Dan help each other.|Восстановите предложение 1 из текста урока по памяти.
+B|They compare two laptops.|Восстановите предложение 2 из текста урока по памяти.
+B|Mira prefers the small one.|Восстановите предложение 3 из текста урока по памяти.
+B|Dan likes the larger one.|Восстановите предложение 4 из текста урока по памяти.
+E|The two friends trust [itself]. — замените форму в квадратных скобках.|each other|Взаимное действие.
+E|I want the green [ones].  (один блокнот) — замените форму в квадратных скобках.|one|Единственное число.
+E|Which shoes? The blue [one]. — замените форму в квадратных скобках.|ones|Plural.
+# Reference in professional writing|Ясность местоимений в документах
+R|Местоимение должно иметь понятный референт. Если рядом два возможных лица или предмета, повторите имя или существительное: Mira told Lena that Mira would call. It используется для предмета, they — для множественного числа и человека неизвестного пола; singular they согласуется с are/have. This + существительное помогает ясно обозначить ранее описанное событие. В официальном тексте избегайте необоснованной двусмысленности.
+C|The delay affected the schedule. This delay was unexpected.|The delay affected the schedule. It was unexpected. (неясно, что именно)|This delay явно указывает на задержку.
+C|Each applicant should bring their ID.|Each applicant should bring they're ID.|Their — притяжательная форма, they're = they are.
+C|The printer stopped. It needs repair.|The printer stopped. He needs repair.|It обозначает предмет без персонификации.
+F|The printer is broken. ___ needs repair. (It/He)|It|Предмет.
+F|The applicants are waiting. ___ have tickets. (They/It)|They|Plural.
+F|An applicant called. They ___ a question. (have/has)|have|Singular they + have.
+F|The plan changed. This ___ affects the budget. (change/changed)|change|This + noun уточняет событие.
+F|The team sent its report. ___ report is ready. (Its/It's)|Its|Притяжательная форма.
+T|The system failed. It caused a delay. → replace It with This failure|The system failed. This failure caused a delay.|Явный референт.
+T|The deadline moved. It affects the team. → replace It with This change|The deadline moved. This change affects the team.|Уточнение смысла.
+T|The applicant has a question. → use They as next sentence subject: need help|They need help.|Singular they + base verb.
+T|Mira told Lena she would call. → clarify that Mira would call|Mira told Lena that Mira would call.|Убираем двусмысленность.
+READ|A project update|The team found a problem. This problem affects the website. The technicians are checking it. They will send an update tomorrow.
+RQ|What does the problem affect? (the website/the printer)|the website|Второе предложение.
+RQ|Who is checking the website? (the technicians/the customers)|the technicians|Третье предложение.
+RQ|When will they send an update? (tomorrow/today)|tomorrow|Последнее предложение.
+L|The application failed. This failure delayed the work. The engineer is fixing it.
+LQ|What failed? (the application/the printer)|the application|Первое предложение.
+LQ|What did the failure delay? (the work/the call)|the work|Второе предложение.
+LQ|Who is fixing it? (the engineer/the visitor)|the engineer|Последнее предложение.
+S|Дайте краткий статус проекта: проблема, её последствия, ответственные, следующее действие. Используйте ясные референты.|The server failed. This failure delayed the launch. The engineers are fixing it. They will report tomorrow.
+W|Напишите статус из пяти предложений. Проверьте, что каждое it, they, this указывает на однозначный объект.|The report is ready. It contains three tables. The managers have reviewed it. They requested one change. This change will be made today.
+X|A caller left a message. They ___ a reply. (need/needs)|need|Singular they согласуется как they.
+X|The file is missing. ___ needs to be found. (It/They)|It|Singular предмет.
+X|The figures changed. This ___ affects our plan. (change/changing)|change|Явная именная группа.
+V|The delay affected the|schedule. This delay was unexpected.|This delay явно указывает на задержку.
+V|Each applicant should|bring their ID.|Their — притяжательная форма, they're = they are.
+V|The printer stopped.|It needs repair.|It обозначает предмет без персонификации.
+B|The team found a problem.|Восстановите предложение 1 из текста урока по памяти.
+B|This problem affects the website.|Восстановите предложение 2 из текста урока по памяти.
+B|The technicians are checking it.|Восстановите предложение 3 из текста урока по памяти.
+B|They will send an update tomorrow.|Восстановите предложение 4 из текста урока по памяти.
+E|The printer is broken. [He] needs repair. — замените форму в квадратных скобках.|It|Предмет.
+E|The applicants are waiting. [It] have tickets. — замените форму в квадратных скобках.|They|Plural.
+E|An applicant called. They [has] a question. — замените форму в квадратных скобках.|have|Singular they + have.

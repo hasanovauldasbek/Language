@@ -1,0 +1,370 @@
+# Time: at, on, in|Время: at, on, in
+R|At обычно обозначает точку времени (at nine, at noon), on — день или дату, in — месяц, год, сезон и часть дня. On Monday morning сочетает день и часть дня. At night — устойчивое сочетание; in the night может обозначать отдельное событие ночью. В британском английском at the weekend, в американском on the weekend. Перед next, last, every обычно нет предлога.
+C|at eight|in eight hours|Точка времени и интервал до события.
+C|on Monday|in May|День и месяц.
+C|in the morning|on Monday morning|Часть дня и конкретный день.
+V|at|eight|Точка времени и интервал до события.
+V|on|Monday|День и месяц.
+V|in|the morning|Часть дня и конкретный день.
+F|The meeting begins ___ nine. (at/in)|at|Точка времени.
+F|We meet ___ Tuesday. (at/on)|on|День недели.
+F|The course starts ___ September. (in/on)|in|Месяц.
+F|We will call ___ Friday morning. (in/on)|on|Конкретный день.
+F|She works ___ night. (at/on)|at|Устойчивое at night.
+B|The meeting starts at ten.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The workshop is on Wednesday.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The next course begins in June.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will send the agenda on Tuesday morning.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|nine o'clock (add time preposition)|at nine o'clock|Точка.
+T|Monday evening (add time preposition)|on Monday evening|День.
+T|the afternoon (add time preposition)|in the afternoon|Часть дня.
+T|July (add time preposition)|in July|Месяц.
+E|The meeting begins [in] nine. — замените форму в скобках согласно условию.|at|Точка времени.
+E|We meet [at] Tuesday. — замените форму в скобках согласно условию.|on|День недели.
+E|The course starts [on] September. — замените форму в скобках согласно условию.|in|Месяц.
+READ|A weekly schedule|The meeting starts at ten. The workshop is on Wednesday. The next course begins in June. We will send the agenda on Tuesday morning.
+RQ|When does the meeting start?|at ten|Ответ в первом предложении текста.
+RQ|When is the workshop?|on Wednesday|Ответ в предложении 2 текста.
+RQ|When does the course begin?|in June|Ответ в предложении 3 текста.
+L|The train leaves at six. The visit is on Thursday. The exhibition opens in April.
+LQ|When does the train leave?|at six|Ответ в предложении 1 аудио.
+LQ|When is the visit?|on Thursday|Ответ в предложении 2 аудио.
+LQ|When does the exhibition open?|in April|Ответ в предложении 3 аудио.
+S|Расскажите о трёх событиях календаря, используя at, on, in.|The meeting is at nine. The training is on Friday. The course starts in May.
+W|Напишите уведомление о встрече с временем, датой и месяцем следующего мероприятия.|The meeting begins at ten on Monday. Our next training session is in June. Please arrive on time.
+X|The report is due ___ 15 March. (on/at)|on|Дата.
+X|The office opened ___ 2020. (on/in)|in|Год.
+X|We meet ___ noon. (at/in)|at|Точка времени.
+# Place: at, on, in|Место: at, on, in
+R|At рассматривает место как точку или место события; in — внутри области или объёма; on — на поверхности или вдоль линии. Выбор зависит от смысла: at the station означает местонахождение в районе станции, in the station — внутри здания. On the bus обычно обозначает поездку, in the car — нахождение в машине. Не переводите русское «в» одним предлогом.
+C|at the station|in the station|Место в целом или внутри.
+C|on the table|in the drawer|Поверхность или внутреннее пространство.
+C|at a meeting|in a room|Событие или помещение.
+V|at|the station|Место в целом или внутри.
+V|on|the table|Поверхность или внутреннее пространство.
+V|at|a meeting|Событие или помещение.
+F|The keys are ___ the table. (на поверхности) (on/in)|on|On.
+F|The documents are ___ the closed drawer. (on/in)|in|Внутри.
+F|Meet me ___ the entrance. (at/on)|at|Точка встречи.
+F|She is ___ the car. (внутри машины) (on/in)|in|In the car.
+F|We are ___ the bus. (едем в автобусе) (on/at)|on|On the bus.
+B|The blue folder is on the desk.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The contracts are in the cabinet.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The visitor is at the entrance.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The receptionist will show him the room.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|the surface of the desk (use on)|on the desk|Поверхность.
+T|inside the cabinet (use in)|in the cabinet|Внутреннее пространство.
+T|the entrance as a meeting point (use at)|at the entrance|Точка.
+T|inside the car (use in)|in the car|Внутри.
+E|The keys are [in] the table. (на поверхности) — замените форму в скобках согласно условию.|on|On.
+E|The documents are [on] the closed drawer. — замените форму в скобках согласно условию.|in|Внутри.
+E|Meet me [on] the entrance. — замените форму в скобках согласно условию.|at|Точка встречи.
+READ|Finding the files|The blue folder is on the desk. The contracts are in the cabinet. The visitor is at the entrance. The receptionist will show him the room.
+RQ|Where is the blue folder?|on the desk|Ответ в первом предложении текста.
+RQ|Where are the contracts?|in the cabinet|Ответ в предложении 2 текста.
+RQ|Where is the visitor?|at the entrance|Ответ в предложении 3 текста.
+L|The keys are in the drawer. The bag is on the chair. The driver is at the gate.
+LQ|Where are the keys?|in the drawer|Ответ в предложении 1 аудио.
+LQ|Where is the bag?|on the chair|Ответ в предложении 2 аудио.
+LQ|Where is the driver?|at the gate|Ответ в предложении 3 аудио.
+S|Опишите положение пяти вещей в комнате, меняя точку, поверхность и объём.|My bag is on the chair. The keys are in the drawer. The visitor is at the entrance.
+W|Составьте инструкцию посетителю, где найти документы и где встретиться.|The application form is on the desk. The supporting papers are in the folder. Please meet us at the entrance.
+X|The picture is ___ the wall. (висит) (on/in)|on|On.
+X|The books are ___ the box. (внутри) (at/in)|in|In.
+X|Wait ___ the reception desk. (точка) (at/on)|at|At.
+# Movement and direction|Движение и направление
+R|To обозначает цель движения, from — источник, into — движение внутрь, out of — выход наружу, onto — движение на поверхность, off — удаление с неё. Across — с одной стороны на другую, through — через внутреннее пространство, along — вдоль. In/on могут также употребляться после ряда глаголов движения, но into/onto подчёркивают переход границы.
+C|She walked into the room.|She was in the room.|Движение внутрь или положение.
+C|We walked across the square.|We walked along the river.|Пересечение или движение вдоль.
+C|He came from the office.|He went to the office.|Источник или цель.
+V|She walked|into the room.|Движение внутрь или положение.
+V|We walked|across the square.|Пересечение или движение вдоль.
+V|He came|from the office.|Источник или цель.
+F|She went ___ the room. (вошла) (into/in front of)|into|Into.
+F|The train comes ___ London. (из) (to/from)|from|From.
+F|We walked ___ the bridge. (на другой берег) (across/along)|across|Across.
+F|They drove ___ the tunnel. (через тоннель) (on/through)|through|Through.
+F|Take the book ___ the shelf. (с полки) (off/onto)|off|Off.
+B|We walked across the square.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We went through a short tunnel.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We walked along the river.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Finally, we went into the museum.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|She entered the room. (walked into)|She walked into the room.|Переход внутрь.
+T|He left the building. (went out of)|He went out of the building.|Выход.
+T|We crossed the road on foot. (walked across)|We walked across the road.|Пересечение.
+T|They followed the river path on foot. (walked along)|They walked along the river path.|Движение вдоль.
+E|She went [in front of] the room. (вошла) — замените форму в скобках согласно условию.|into|Into.
+E|The train comes [to] London. (из) — замените форму в скобках согласно условию.|from|From.
+E|We walked [along] the bridge. (на другой берег) — замените форму в скобках согласно условию.|across|Across.
+READ|A walk to the museum|We walked across the square. We went through a short tunnel. We walked along the river. Finally, we went into the museum.
+RQ|What did we cross?|the square|Ответ в первом предложении текста.
+RQ|What did we go through?|a short tunnel|Ответ в предложении 2 текста.
+RQ|What did we walk along?|the river|Ответ в предложении 3 текста.
+L|The bus comes from the airport. It goes to the station. Passengers walk through the main hall.
+LQ|Where does the bus come from?|the airport|Ответ в предложении 1 аудио.
+LQ|Where does it go?|the station|Ответ в предложении 2 аудио.
+LQ|What do passengers walk through?|the main hall|Ответ в предложении 3 аудио.
+S|Объясните воображаемый маршрут с across, along, through и into.|Walk across the square, along the river, through the gate and into the museum.
+W|Напишите инструкцию по перемещению предметов между комнатами.|Take the boxes out of the storeroom. Carry them through the hall. Put them onto the table.
+X|Put the bag ___ the table. (на поверхность) (onto/out of)|onto|Onto.
+X|We walked ___ the river path. (вдоль) (into/along)|along|Along.
+X|The cat jumped ___ the box. (наружу) (out of/into)|out of|Out of.
+# Spatial relationships|Пространственные отношения
+R|Above и below обозначают более высокий или низкий уровень, over и under часто выражают непосредственное положение или покрытие. Between употребляется при отдельных различимых элементах, among — внутри группы без выделения отдельных элементов. Beside означает рядом, besides — кроме того. Opposite — напротив, in front of — перед, behind — позади. Уточняйте ориентир.
+C|above the door|under the desk|Вертикальная позиция.
+C|between two chairs|among the visitors|Отдельные ориентиры и группа.
+C|beside the window|besides this point|Рядом и кроме того.
+V|above|the door|Вертикальная позиция.
+V|between|two chairs|Отдельные ориентиры и группа.
+V|beside|the window|Рядом и кроме того.
+F|The lamp is ___ the desk. (выше) (above/below)|above|Above.
+F|The box is ___ the chair. (под) (above/under)|under|Under.
+F|The table is ___ two chairs. (между двумя) (between/among)|between|Between.
+F|She stood ___ the crowd. (среди толпы) (between/among)|among|Among.
+F|The bank is ___ the station. (напротив) (opposite/behind)|opposite|Opposite.
+B|The clock is above the door.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The table is between two chairs.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The cabinet is beside the window.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|A small box is under the table.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|next to the window (use beside)|beside the window|Соседство.
+T|on the other side facing the bank (use opposite)|opposite the bank|Напротив.
+T|in the space separating two desks (use between)|between two desks|Между.
+T|in a crowd of guests (use among)|among the guests|Среди группы.
+E|The lamp is [below] the desk. (выше) — замените форму в скобках согласно условию.|above|Above.
+E|The box is [above] the chair. (под) — замените форму в скобках согласно условию.|under|Under.
+E|The table is [among] two chairs. (между двумя) — замените форму в скобках согласно условию.|between|Between.
+READ|Arranging a room|The clock is above the door. The table is between two chairs. The cabinet is beside the window. A small box is under the table.
+RQ|Where is the clock?|above the door|Ответ в первом предложении текста.
+RQ|Where is the table?|between two chairs|Ответ в предложении 2 текста.
+RQ|Where is the cabinet?|beside the window|Ответ в предложении 3 текста.
+L|The café is opposite the bank. The car park is behind the office. The sign is above the entrance.
+LQ|Where is the café?|opposite the bank|Ответ в предложении 1 аудио.
+LQ|Where is the car park?|behind the office|Ответ в предложении 2 аудио.
+LQ|Where is the sign?|above the entrance|Ответ в предложении 3 аудио.
+S|Опишите расположение предметов так, чтобы слушатель мог нарисовать схему.|The table is between two chairs. The clock is above the door. A bag is under the table.
+W|Напишите схему размещения оборудования словами, используя точные ориентиры.|The printer is beside the window. The cabinet is opposite the door. The spare cables are under the desk.
+X|Sit ___ me. (рядом) (beside/besides)|beside|Beside.
+X|The car is ___ the building. (позади) (in front of/behind)|behind|Behind.
+X|The clock is ___ the door. (над) (above/below)|above|Above.
+# Duration: for, since, during|Продолжительность
+R|For обозначает длительность, since — начальную точку периода, продолжающегося до момента отсчёта, during — событие или период, внутри которого что-то происходит. During не вводит целое предложение с подлежащим и сказуемым: для этого употребляют while. For может сочетаться и с завершённым прошлым, и с настоящим. Since часто используется с perfect.
+C|for three years|since 2023|Длительность или начало.
+C|during the meeting|while we were meeting|Предлог + именная группа или союз + предложение.
+C|We stayed for two hours.|We stayed during the storm.|Длина пребывания или событие, в течение которого оно происходило.
+V|for|three years|Длительность или начало.
+V|during|the meeting|Предлог + именная группа или союз + предложение.
+V|We stayed|for two hours.|Длина пребывания или событие, в течение которого оно происходило.
+F|We have lived here ___ five years. (for/since)|for|Длительность.
+F|She has worked here ___ 2021. (for/since)|since|Начальная точка.
+F|He called ___ the meeting. (во время) (during/for)|during|During.
+F|We waited ___ twenty minutes. (since/for)|for|Длительность.
+F|I took notes ___ she spoke. (while/during)|while|While + предложение.
+B|Nora has studied here for six months.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Sam has worked here since May.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|They discussed the task during lunch.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They practised for one hour afterwards.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|three months of work (use for)|for three months|Длительность.
+T|from 2020 up to now (use since)|since 2020|Начальная точка.
+T|in the course of the lesson (use during)|during the lesson|Внутри события.
+T|during her talk (use while she ...)|while she was speaking|Союз + clause.
+E|We have lived here [since] five years. — замените форму в скобках согласно условию.|for|Длительность.
+E|She has worked here [for] 2021. — замените форму в скобках согласно условию.|since|Начальная точка.
+E|He called [for] the meeting. (во время) — замените форму в скобках согласно условию.|during|During.
+READ|Training records|Nora has studied here for six months. Sam has worked here since May. They discussed the task during lunch. They practised for one hour afterwards.
+RQ|How long has Nora studied here?|for six months|Ответ в первом предложении текста.
+RQ|Since when has Sam worked here?|since May|Ответ в предложении 2 текста.
+RQ|When did they discuss the task?|during lunch|Ответ в предложении 3 текста.
+L|I have lived here since June. I waited for ten minutes. We spoke during the break.
+LQ|Since when has the speaker lived here?|since June|Ответ в предложении 1 аудио.
+LQ|How long did the speaker wait?|for ten minutes|Ответ в предложении 2 аудио.
+LQ|When did we speak?|during the break|Ответ в предложении 3 аудио.
+S|Расскажите о своём опыте обучения с for, since и during.|I have studied English for six months. I have used this app since June. I practise during lunch.
+W|Опишите длительность проекта, начальную дату и событие внутри периода.|We have worked on the project since May. The test lasted for two hours. We found two issues during the test.
+X|They have known each other ___ Monday. (since/for)|since|Начало периода.
+X|We stayed there ___ two days. (since/for)|for|Длительность.
+X|No calls arrived ___ the break. (during/while)|during|During + noun.
+# Deadlines and intervals|Сроки и интервалы
+R|By обозначает крайний срок (не позднее), until — продолжение до момента, before — раньше момента, after — позже. Within обозначает предел интервала (within two days). In two days может обозначать момент через два дня; for two days — продолжительность. From ... to задаёт границы. By Friday включает пятницу, если не указан более точный срок; before Friday обычно исключает её.
+C|Send it by Friday.|Work until Friday.|Срок достижения результата и продолжительность.
+C|before noon|after noon|Раньше и позже.
+C|within two days|for two days|Предел ожидания и длительность.
+V|Send it|by Friday.|Срок достижения результата и продолжительность.
+V|before|noon|Раньше и позже.
+V|within|two days|Предел ожидания и длительность.
+F|Submit the form ___ Friday. (не позднее) (by/until)|by|By.
+F|The shop stays open ___ six. (до шести) (by/until)|until|Until.
+F|Finish ___ noon. (раньше) (before/after)|before|Before.
+F|Reply ___ two days. (в пределах) (for/within)|within|Within.
+F|The office is open ___ nine to five. (from/within)|from|Начало интервала.
+B|Please send the invoice by Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The office is open until six.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will reply within two days.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The shipment will leave after the meeting.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|no later than Tuesday (use by)|by Tuesday|Дедлайн.
+T|continue working up to five (use until)|work until five|Продолжение.
+T|in no more than three days (use within)|within three days|Предел.
+T|earlier than noon (use before)|before noon|Раньше.
+E|Submit the form [until] Friday. (не позднее) — замените форму в скобках согласно условию.|by|By.
+E|The shop stays open [by] six. (до шести) — замените форму в скобках согласно условию.|until|Until.
+E|Finish [after] noon. (раньше) — замените форму в скобках согласно условию.|before|Before.
+READ|A delivery plan|Please send the invoice by Monday. The office is open until six. We will reply within two days. The shipment will leave after the meeting.
+RQ|What is due by Monday?|the invoice|Ответ в первом предложении текста.
+RQ|Until when is the office open?|until six|Ответ в предложении 2 текста.
+RQ|How soon will we reply?|within two days|Ответ в предложении 3 текста.
+L|Submit the report by noon. We will wait until three. The reply will arrive within a week.
+LQ|What is due by noon?|the report|Ответ в предложении 1 аудио.
+LQ|Until when will we wait?|until three|Ответ в предложении 2 аудио.
+LQ|How soon will the reply arrive?|within a week|Ответ в предложении 3 аудио.
+S|Сообщите три дедлайна и время окончания работы.|Send the form by Tuesday. Reply within two days. The office stays open until six.
+W|Напишите деловое уведомление, исключив двусмысленность сроков.|Please submit the documents by 4 p.m. on Friday. We will respond within two working days. The help desk remains open until five.
+X|Please pay ___ Monday. (крайний срок) (by/until)|by|By.
+X|Wait here ___ noon. (продолжайте ждать) (by/until)|until|Until.
+X|We will call ___ the meeting. (после) (after/before)|after|After.
+# Verb + preposition|Глаголы и предлоги
+R|Многие глаголы образуют устойчивые сочетания: depend on, listen to, wait for, apply for, agree with a person, agree on a plan, ask for help. Некоторые русские конструкции провоцируют лишний предлог: discuss the problem, enter the room, contact the manager. Учите глагол вместе с дополнением и смыслом. После предлога может стоять форма -ing.
+C|listen to music|hear music|Listen требует to, hear обычно прямое дополнение.
+C|agree with a colleague|agree on a plan|Человек или предмет согласования.
+C|discuss the issue|discuss about the issue|Discuss обычно без about.
+V|listen|to music|Listen требует to, hear обычно прямое дополнение.
+V|agree with|a colleague|Человек или предмет согласования.
+V|discuss|the issue|Discuss обычно без about.
+F|We depend ___ the supplier. (on/of)|on|Depend on.
+F|Please listen ___ the recording. (at/to)|to|Listen to.
+F|I am waiting ___ a reply. (for/to)|for|Wait for.
+F|She applied ___ the job. (on/for)|for|Apply for.
+F|We agreed ___ a date. (on/at)|on|Agree on.
+B|We agreed on a date.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We applied for funding.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team is waiting for a reply.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The decision depends on the budget.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|We need a reply and are waiting. (wait for)|We are waiting for a reply.|Wait for.
+T|She wants the job and submitted an application. (applied for)|She applied for the job.|Apply for.
+T|We are discussing about the issue. (remove the extra word)|We are discussing the issue.|Discuss + object.
+T|Our decision relies on the data. (depends on)|Our decision depends on the data.|Depend on.
+E|We depend [of] the supplier. — замените форму в скобках согласно условию.|on|Depend on.
+E|Please listen [at] the recording. — замените форму в скобках согласно условию.|to|Listen to.
+E|I am waiting [to] a reply. — замените форму в скобках согласно условию.|for|Wait for.
+READ|Planning a project|We agreed on a date. We applied for funding. The team is waiting for a reply. The decision depends on the budget.
+RQ|What did we agree on?|a date|Ответ в первом предложении текста.
+RQ|What did we apply for?|funding|Ответ в предложении 2 текста.
+RQ|What is the team waiting for?|a reply|Ответ в предложении 3 текста.
+L|I asked for help. I listened to the recording. We agreed on a new schedule.
+LQ|What did the speaker ask for?|help|Ответ в предложении 1 аудио.
+LQ|What did the speaker listen to?|the recording|Ответ в предложении 2 аудио.
+LQ|What did we agree on?|a new schedule|Ответ в предложении 3 аудио.
+S|Разыграйте звонок о проекте с wait for, agree on, depend on.|We are waiting for the reply. Can we agree on a date? It depends on the budget.
+W|Составьте статус переговоров с четырьмя глагольно-предложными сочетаниями.|We agreed on a date and applied for funding. We are waiting for a reply. The final plan depends on the budget.
+X|He asked ___ help. (for/to)|for|Ask for.
+X|I agree ___ your colleague. (of/with)|with|Agree with.
+X|Please ___ the manager. (contact/contact to)|contact|Contact + object.
+# Adjective and noun complements|Прилагательные и существительные с предлогами
+R|Устойчивые группы включают interested in, responsible for, aware of, familiar with, similar to, different from, access to, reason for, effect on, solution to. Предлог зависит от конкретного значения: a report on a topic, a request for information. Different from — распространённый нейтральный вариант; different to и different than встречаются в разных разновидностях английского.
+C|responsible for the work|responsible of the work|For.
+C|access to the file|access of the file|Access to.
+C|the reason for the delay|the effect on the schedule|Причина или воздействие.
+V|responsible for|the work|For.
+V|access to|the file|Access to.
+V|the reason|for the delay|Причина или воздействие.
+F|She is interested ___ the course. (in/on)|in|Interested in.
+F|He is responsible ___ the budget. (of/for)|for|Responsible for.
+F|We need access ___ the system. (to/at)|to|Access to.
+F|This is a solution ___ the problem. (of/to)|to|Solution to.
+F|They are aware ___ the risk. (of/on)|of|Aware of.
+B|The team needs access to the system.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Mira is responsible for security.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager is aware of the risk.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We need a solution to the problem.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|She knows the process well. (familiar with)|She is familiar with the process.|Familiar with.
+T|He manages the calendar. (responsible for)|He is responsible for the calendar.|Responsible for.
+T|We can enter the system. (have access to)|We have access to the system.|Access to.
+T|This method resembles the old one. (similar to)|This method is similar to the old one.|Similar to.
+E|She is interested [on] the course. — замените форму в скобках согласно условию.|in|Interested in.
+E|He is responsible [of] the budget. — замените форму в скобках согласно условию.|for|Responsible for.
+E|We need access [at] the system. — замените форму в скобках согласно условию.|to|Access to.
+READ|An internal request|The team needs access to the system. Mira is responsible for security. The manager is aware of the risk. We need a solution to the problem.
+RQ|What does the team need access to?|the system|Ответ в первом предложении текста.
+RQ|Who is responsible for security?|Mira|Ответ в предложении 2 текста.
+RQ|What is the manager aware of?|the risk|Ответ в предложении 3 текста.
+L|I am interested in the course. The delay had an effect on the schedule. We need a reason for the change.
+LQ|What is the speaker interested in?|the course|Ответ в предложении 1 аудио.
+LQ|What was affected?|the schedule|Ответ в предложении 2 аудио.
+LQ|What do we need a reason for?|the change|Ответ в предложении 3 аудио.
+S|Объясните обязанности, доступ и причину задержки.|I am responsible for the report. I need access to the data. We need a reason for the delay.
+W|Напишите краткий запрос на предоставление доступа к учебному сервису.|Our team needs access to the system. I am responsible for testing. We are aware of the security rules. Please confirm the procedure.
+X|What is the reason ___ the delay? (for/of)|for|Reason for.
+X|The change had an effect ___ the schedule. (to/on)|on|Effect on.
+X|This method is similar ___ the old one. (to/with)|to|Similar to.
+# Means, cause and purpose|Средство, причина и цель
+R|By показывает способ или исполнителя: by train, by email, written by Anna. With обозначает инструмент или сопровождение: with a key, with a colleague. For часто выражает назначение или получателя; because of + существительное выражает причину. Because + предложение. On behalf of обозначает представительство. By и with не взаимозаменяемы во всех контекстах.
+C|by train|with a colleague|Способ и сопровождение.
+C|opened with a key|opened by a technician|Инструмент и исполнитель.
+C|because of the rain|because it rained|Предлог и союз.
+V|by|train|Способ и сопровождение.
+V|opened with|a key|Инструмент и исполнитель.
+V|because of|the rain|Предлог и союз.
+F|We travelled ___ train. (by/with)|by|Способ.
+F|Open the door ___ a key. (инструмент) (by/with)|with|With.
+F|The note was written ___ Anna. (автор) (by/with)|by|By.
+F|The event was cancelled ___ the storm. (because/because of)|because of|Because of + noun.
+F|This room is ___ meetings. (назначение) (for/by)|for|For.
+B|The assistant sent the report by email.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|It was prepared by the team.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The visit was cancelled because of the snow.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The report is for the director.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|We used the train to travel. (by train)|We travelled by train.|Способ.
+T|The rain caused the cancellation. (because of)|The event was cancelled because of the rain.|Причина.
+T|Anna wrote the report. (written by)|The report was written by Anna.|Исполнитель.
+T|We used a key to open the door. (with a key)|We opened the door with a key.|Инструмент.
+E|We travelled [with] train. — замените форму в скобках согласно условию.|by|Способ.
+E|Open the door [by] a key. (инструмент) — замените форму в скобках согласно условию.|with|With.
+E|The note was written [with] Anna. (автор) — замените форму в скобках согласно условию.|by|By.
+READ|Sending a document|The assistant sent the report by email. It was prepared by the team. The visit was cancelled because of the snow. The report is for the director.
+RQ|How was the report sent?|by email|Ответ в первом предложении текста.
+RQ|Who prepared it?|the team|Ответ в предложении 2 текста.
+RQ|Why was the visit cancelled?|because of the snow|Ответ в предложении 3 текста.
+L|We travelled by bus. We came with our manager. The meeting was delayed because of traffic.
+LQ|How did we travel?|by bus|Ответ в предложении 1 аудио.
+LQ|Who came with us?|our manager|Ответ в предложении 2 аудио.
+LQ|Why was the meeting delayed?|because of traffic|Ответ в предложении 3 аудио.
+S|Расскажите о поездке: способ, сопровождающий и причина задержки.|We travelled by train with our manager. We arrived late because of snow.
+W|Напишите уведомление от имени команды о способе отправки и причине переноса.|I am writing on behalf of the team. We sent the report by email. The meeting was postponed because of a technical issue.
+X|Send the file ___ email. (способ) (by/with)|by|By.
+X|He came ___ his colleague. (вместе) (by/with)|with|With.
+X|I am writing ___ the team. (on behalf of/in behalf to)|on behalf of|Представительство.
+# Prepositions in professional documents|Предлоги в документах
+R|В официальных текстах важна точность устойчивых выражений: in accordance with (в соответствии с), in response to (в ответ на), with regard to (относительно), in addition to (в дополнение), subject to (при условии), prior to (до). Не используйте длинные конструкции ради формальности: before часто яснее prior to. Проверяйте, какой документ, срок или условие относится к выражению.
+C|in accordance with the policy|in response to the request|Соответствие правилу или ответ на обращение.
+C|subject to approval|approved|Условие ещё не означает полученного разрешения.
+C|prior to the meeting|before the meeting|Сходный смысл; before проще.
+V|in accordance|with the policy|Соответствие правилу или ответ на обращение.
+V|subject|to approval|Условие ещё не означает полученного разрешения.
+V|prior to|the meeting|Сходный смысл; before проще.
+F|We acted in accordance ___ the policy. (with/to)|with|In accordance with.
+F|This letter is in response ___ your request. (with/to)|to|In response to.
+F|The plan is subject ___ approval. (to/with)|to|Subject to.
+F|In addition ___ the report, attach the table. (with/to)|to|In addition to.
+F|With regard ___ the schedule, please confirm the date. (to/of)|to|With regard to.
+B|We revised the plan in response to your request.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We checked the document in accordance with the contract.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The schedule is subject to approval.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Please send comments prior to the meeting.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|following the requirements of the policy (use in accordance with)|in accordance with the policy|Соответствие.
+T|as an answer to your request (use in response to)|in response to your request|Ответ.
+T|if approval is granted (use subject to)|subject to approval|Условие.
+T|before the meeting (use prior to)|prior to the meeting|Срок до события.
+E|We acted in accordance [to] the policy. — замените форму в скобках согласно условию.|with|In accordance with.
+E|This letter is in response [with] your request. — замените форму в скобках согласно условию.|to|In response to.
+E|The plan is subject [with] approval. — замените форму в скобках согласно условию.|to|Subject to.
+READ|A formal update|We revised the plan in response to your request. We checked the document in accordance with the contract. The schedule is subject to approval. Please send comments prior to the meeting.
+RQ|Why was the plan revised?|in response to your request|Ответ в первом предложении текста.
+RQ|Which agreement guided the check?|the contract|Ответ в предложении 2 текста.
+RQ|What is subject to approval?|the schedule|Ответ в предложении 3 текста.
+L|The delivery is subject to approval. We wrote in response to your letter. Please reply prior to the visit.
+LQ|What is subject to approval?|the delivery|Ответ в предложении 1 аудио.
+LQ|What did we respond to?|your letter|Ответ в предложении 2 аудио.
+LQ|When should you reply?|prior to the visit|Ответ в предложении 3 аудио.
+S|Объясните статус плана и основания его изменения двумя формальными конструкциями.|We revised the plan in response to your request. The schedule is subject to approval.
+W|Напишите короткий официальный ответ, указав основание, условие и срок.|In response to your request, we revised the schedule. The plan is subject to approval. Please send comments before the meeting.
+X|Please read the guide prior ___ the meeting. (to/with)|to|Prior to.
+X|The changes were made in accordance ___ the rules. (on/with)|with|In accordance with.
+X|The project is subject ___ review. (to/for)|to|Subject to.

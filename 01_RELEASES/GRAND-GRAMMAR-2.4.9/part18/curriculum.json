@@ -1,0 +1,3030 @@
+[
+  {
+    "en": "Zero conditional",
+    "ru": "Общие закономерности",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "If you heat ice, it ___. (melts/melt)",
+        "a": "melts",
+        "why": "Ice — единственное число.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "If the code is wrong, the door ___. (do not open/does not open)",
+        "a": "does not open",
+        "why": "Present Simple, door + does.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "When the alarm sounds, the employees ___ the room. (leave/leaves)",
+        "a": "leave",
+        "why": "Employees — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "If water ___, it expands. (freeze/freezes)",
+        "a": "freezes",
+        "why": "Water + freezes.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "If you ___ this button, the screen lights up. (routine) (press/pressed)",
+        "a": "press",
+        "why": "Обычная закономерность.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If a visitor enters the correct code, the door opens.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "enters",
+          "code,",
+          "the",
+          "door",
+          "the",
+          "visitor",
+          "If",
+          "a",
+          "correct",
+          "opens."
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the code is wrong, the screen shows a warning.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "wrong,",
+          "the",
+          "is",
+          "the",
+          "screen",
+          "code",
+          "a",
+          "warning.",
+          "If",
+          "shows"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "When a card expires, the system rejects it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "card",
+          "When",
+          "a",
+          "system",
+          "it.",
+          "rejects",
+          "the",
+          "expires,"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Staff check the logs every morning.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "every",
+          "morning.",
+          "the",
+          "logs",
+          "Staff",
+          "check"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Соедините через if: The code is correct. The door opens.",
+        "a": "If the code is correct, the door opens.",
+        "why": "Условие + закономерность.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Перенесите условие в конец: If it rains, the ground gets wet.",
+        "a": "The ground gets wet if it rains.",
+        "why": "Запятая обычно не нужна.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Замените when на if: When the sensor detects motion, the light comes on.",
+        "a": "If the sensor detects motion, the light comes on.",
+        "why": "If выражает условие.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Исправьте согласование: If the light turns red, the car stop.",
+        "a": "If the light turns red, the car stops.",
+        "why": "Car + stops.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "If you heat ice, it [melt]. — замените только форму в скобках.",
+        "a": "melts",
+        "why": "Ice — единственное число.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "If the code is wrong, the door [do not open]. — замените только форму в скобках.",
+        "a": "does not open",
+        "why": "Present Simple, door + does.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "When the alarm sounds, the employees [leaves] the room. — замените только форму в скобках.",
+        "a": "leave",
+        "why": "Employees — множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What opens if the code is correct?",
+        "a": "the door",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "What does the screen show?",
+        "a": "a warning",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "What happens to an expired card?",
+        "a": "the system rejects it",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "What starts?",
+        "a": "the fan",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "What flashes?",
+        "a": "a light",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "What goes dark?",
+        "a": "the screen",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "When the sensor detects smoke, the alarm ___. (sounds/sound)",
+        "a": "sounds",
+        "why": "Alarm + sounds.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "If a file is too large, the app ___ it. (reject/rejects)",
+        "a": "rejects",
+        "why": "App + rejects.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "If you ___ red and blue paint, you get purple. (general rule) (mix/mixed)",
+        "a": "mix",
+        "why": "Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If the temperature rises, the fan starts.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If you heat",
+        "ice, it melts.",
+        "Ice — единственное число."
+      ],
+      [
+        "If the code is wrong,",
+        "the door does not open.",
+        "Present Simple, door + does."
+      ],
+      [
+        "When the alarm sounds,",
+        "the employees leave the room.",
+        "Employees — множественное число."
+      ]
+    ],
+    "contrast": [
+      [
+        "If you heat ice, it melts.",
+        "If you heat ice, it melt.",
+        "Ice — единственное число."
+      ],
+      [
+        "If the code is wrong, the door does not open.",
+        "If the code is wrong, the door do not open.",
+        "Present Simple, door + does."
+      ],
+      [
+        "When the alarm sounds, the employees leave the room.",
+        "When the alarm sounds, the employees leaves the room.",
+        "Employees — множественное число."
+      ]
+    ],
+    "rule": "Zero conditional: if/when + Present Simple, Present Simple. Описывает закономерность, правило или повторяемую связь, а не отдельный прогноз. При условном придаточном в начале обычно ставится запятая. В реальности закономерность может зависеть от дополнительных условий.",
+    "reading": [
+      "A simple access system",
+      "If a visitor enters the correct code, the door opens. If the code is wrong, the screen shows a warning. When a card expires, the system rejects it. Staff check the logs every morning."
+    ],
+    "listening": "If the temperature rises, the fan starts. If the door is open, a light flashes. When the power fails, the screen goes dark.",
+    "S": [
+      "Объясните три правила работы знакомого устройства.",
+      "If I press this button, the screen lights up. If the battery is low, a warning appears. When I close the lid, the screen goes dark."
+    ],
+    "W": [
+      "Напишите три правила обработки заявки.",
+      "If a form is incomplete, the system rejects it. If the details are correct, it accepts the form. When a request arrives, the system records it."
+    ]
+  },
+  {
+    "en": "First conditional",
+    "ru": "Реальное будущее условие",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "If it rains tomorrow, we ___ inside. (will stay/stayed)",
+        "a": "will stay",
+        "why": "Возможное будущее.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "If she ___ early, we will start. (will arrive/arrives)",
+        "a": "arrives",
+        "why": "Present Simple в if-clause.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "If the client agrees, we ___ the contract. (will sign/will signed)",
+        "a": "will sign",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "If you need help, ___ me. (called/call)",
+        "a": "call",
+        "why": "Главная часть — инструкция.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "If he ___, we will call him. (does not reply/will not replies)",
+        "a": "does not reply",
+        "why": "Does not + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the test passes, the team will release the update.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "update.",
+          "If",
+          "test",
+          "the",
+          "team",
+          "passes,",
+          "the",
+          "the",
+          "release",
+          "will"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the test fails, they will investigate the error.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "fails,",
+          "investigate",
+          "error.",
+          "they",
+          "the",
+          "will",
+          "test",
+          "the",
+          "If"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the client agrees, the team will send the contract.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "contract.",
+          "the",
+          "the",
+          "send",
+          "team",
+          "If",
+          "client",
+          "agrees,",
+          "the"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The decision is expected on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Friday.",
+          "expected",
+          "The",
+          "decision",
+          "on",
+          "is"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Соедините: The client approves the design. We will start work.",
+        "a": "If the client approves the design, we will start work.",
+        "why": "If + Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Условие в конце: If it snows, we will cancel the trip.",
+        "a": "We will cancel the trip if it snows.",
+        "why": "Main clause before if.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Исправьте: If she will arrive early, we will start.",
+        "a": "If she arrives early, we will start.",
+        "why": "Убираем will из условия.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Инструкция: If the file is missing, you should call me. Используйте imperative.",
+        "a": "If the file is missing, call me.",
+        "why": "Call — повелительная форма.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "If it rains tomorrow, we [stayed] inside. — замените только форму в скобках.",
+        "a": "will stay",
+        "why": "Возможное будущее.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "If she [will arrive] early, we will start. — замените только форму в скобках.",
+        "a": "arrives",
+        "why": "Present Simple в if-clause.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "If the client agrees, we [will signed] the contract. — замените только форму в скобках.",
+        "a": "will sign",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What will the team release?",
+        "a": "the update",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What will they investigate?",
+        "a": "the error",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "What will the team send?",
+        "a": "the contract",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What will we book?",
+        "a": "the room",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "How will we meet?",
+        "a": "online",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "Who will I email?",
+        "a": "the guests",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "If the delivery ___ today, I will check it. (comes/will come)",
+        "a": "comes",
+        "why": "Present Simple после if.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "If the test succeeds, we will ___ the service. (launched/launch)",
+        "a": "launch",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "If you see an error, ___ me. (tell/told)",
+        "a": "tell",
+        "why": "Возможное условие и инструкция.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If the manager approves the plan, we will book the room.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If it rains tomorrow,",
+        "we will stay inside.",
+        "Возможное будущее."
+      ],
+      [
+        "If she arrives",
+        "early, we will start.",
+        "Present Simple в if-clause."
+      ],
+      [
+        "If the client agrees,",
+        "we will sign the contract.",
+        "Will + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "If it rains tomorrow, we will stay inside.",
+        "If it rains tomorrow, we stayed inside.",
+        "Возможное будущее."
+      ],
+      [
+        "If she arrives early, we will start.",
+        "If she will arrive early, we will start.",
+        "Present Simple в if-clause."
+      ],
+      [
+        "If the client agrees, we will sign the contract.",
+        "If the client agrees, we will signed the contract.",
+        "Will + V1."
+      ]
+    ],
+    "rule": "First conditional: if + Present Simple, will + V1. Говорим о возможной будущей ситуации и её следствии. В главной части могут быть can, may или повелительная форма. Will обычно не употребляется в придаточном условия для простого обозначения будущего.",
+    "reading": [
+      "A project decision",
+      "If the test passes, the team will release the update. If the test fails, they will investigate the error. If the client agrees, the team will send the contract. The decision is expected on Friday."
+    ],
+    "listening": "If the manager approves the plan, we will book the room. If the room is unavailable, we will meet online. If the time changes, I will email the guests.",
+    "S": [
+      "Назовите три возможных условия и решения для встречи.",
+      "If the director agrees, we will book the room. If the room is full, we will meet online. If the time changes, I will notify everyone."
+    ],
+    "W": [
+      "Напишите план B для проекта.",
+      "If the supplier is late, we will use our reserve stock. If the reserve is insufficient, we will contact another supplier. If the date changes, we will update the schedule."
+    ]
+  },
+  {
+    "en": "Unless and alternative conditions",
+    "ru": "Unless, as long as, provided that",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "___ you hurry, you will miss the train. (if you do not hurry) (Unless/If)",
+        "a": "Unless",
+        "why": "Unless = if not.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "You can enter ___ you have a pass. (providing of/provided that)",
+        "a": "provided that",
+        "why": "Provided that вводит условие.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "Take an umbrella ___ it rains. (precaution) (in case/unless)",
+        "a": "in case",
+        "why": "In case — на случай.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "We will wait ___ you need us to. (duration) (as soon as/as long as)",
+        "a": "as long as",
+        "why": "As long as — пока нужно.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Unless she ___, we will leave at six. (calls/will calls)",
+        "a": "calls",
+        "why": "Present Simple после unless.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "You may use the room provided that you have a reservation.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reservation.",
+          "the",
+          "You",
+          "provided",
+          "have",
+          "may",
+          "you",
+          "room",
+          "that",
+          "a",
+          "use"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Unless you cancel by noon, a fee applies.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Unless",
+          "applies.",
+          "by",
+          "a",
+          "cancel",
+          "you",
+          "noon,",
+          "fee"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Keep your receipt in case a problem arises.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Keep",
+          "arises.",
+          "your",
+          "in",
+          "receipt",
+          "a",
+          "problem",
+          "case"
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The office closes at six.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "closes",
+          "at",
+          "six.",
+          "office"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Замените if not на unless: If you do not pay, the order will be cancelled.",
+        "a": "Unless you pay, the order will be cancelled.",
+        "why": "Unless содержит отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Замените unless на if not без сокращения: Unless he calls, I will leave.",
+        "a": "If he does not call, I will leave.",
+        "why": "If + does not.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Соедините с provided that: You may enter. You have a pass.",
+        "a": "You may enter provided that you have a pass.",
+        "why": "Условие разрешения.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Выразите предосторожность: Take a charger because the battery may run out. Используйте in case.",
+        "a": "Take a charger in case the battery runs out.",
+        "why": "In case + Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "[If] you hurry, you will miss the train. (if you do not hurry) — замените только форму в скобках.",
+        "a": "Unless",
+        "why": "Unless = if not.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "You can enter [providing of] you have a pass. — замените только форму в скобках.",
+        "a": "provided that",
+        "why": "Provided that вводит условие.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "Take an umbrella [unless] it rains. (precaution) — замените только форму в скобках.",
+        "a": "in case",
+        "why": "In case — на случай.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What do you need?",
+        "a": "a reservation",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "When must you cancel to avoid the fee?",
+        "a": "by noon",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What should you keep?",
+        "a": "your receipt",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "When must you return the laptop?",
+        "a": "today",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What do you need to enter?",
+        "a": "a badge",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What should you save?",
+        "a": "the number",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "___ the payment arrives, we will cancel the order. (if it does not arrive) (Unless/If)",
+        "a": "Unless",
+        "why": "Unless выражает отрицательное условие.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "Keep a copy ___ the original is lost. (precaution) (if not/in case)",
+        "a": "in case",
+        "why": "In case — предосторожность.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "You may use the room provided that you ___ it clean. (leave/will leaves)",
+        "a": "leave",
+        "why": "Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "You may borrow the laptop as long as you return it today.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Unless you hurry, you",
+        "will miss the train.",
+        "Unless = if not."
+      ],
+      [
+        "You can enter provided",
+        "that you have a pass.",
+        "Provided that вводит условие."
+      ],
+      [
+        "Take an umbrella",
+        "in case it rains.",
+        "In case — на случай."
+      ]
+    ],
+    "contrast": [
+      [
+        "Unless you hurry, you will miss the train. (if you do not hurry)",
+        "If you hurry, you will miss the train. (if you do not hurry)",
+        "Unless = if not."
+      ],
+      [
+        "You can enter provided that you have a pass.",
+        "You can enter providing of you have a pass.",
+        "Provided that вводит условие."
+      ],
+      [
+        "Take an umbrella in case it rains. (precaution)",
+        "Take an umbrella unless it rains. (precaution)",
+        "In case — на случай."
+      ]
+    ],
+    "rule": "Unless обычно означает if not: Unless you hurry, you will be late. As long as и provided that вводят достаточное или обязательное условие в контексте. Не добавляйте лишнее отрицание после unless, если смысл уже отрицательный. In case обозначает предосторожность, а не то же самое, что if.",
+    "reading": [
+      "Booking rules",
+      "You may use the room provided that you have a reservation. Unless you cancel by noon, a fee applies. Keep your receipt in case a problem arises. The office closes at six."
+    ],
+    "listening": "You may borrow the laptop as long as you return it today. Unless you have a badge, you cannot enter. Save the number in case you need support.",
+    "S": [
+      "Объясните условия доступа к ресурсу и одну предосторожность.",
+      "You can use the room provided that you book it. Unless you cancel in time, you may pay a fee. Save your receipt in case there is a problem."
+    ],
+    "W": [
+      "Напишите три условия предоставления услуги.",
+      "We can deliver today provided that the payment arrives. Unless you confirm the address, we cannot dispatch the parcel. Keep the receipt in case you need support."
+    ]
+  },
+  {
+    "en": "Second conditional",
+    "ru": "Гипотетическое настоящее и будущее",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "If I had more time, I ___ French. (would study/will studied)",
+        "a": "would study",
+        "why": "Гипотетический результат.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "If she ___ the answer, she would tell us. (hypothetical) (knows/knew)",
+        "a": "knew",
+        "why": "Past form for hypothetical condition.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "If I ___ you, I would check the figures. (were/am)",
+        "a": "were",
+        "why": "Устойчивый совет If I were you.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "We would ___ the device if it were cheaper. (bought/buy)",
+        "a": "buy",
+        "why": "Would + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "If the office were closer, I ___ to work. (would walk/will walked)",
+        "a": "would walk",
+        "why": "Нереальное или отдалённое условие.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the office were closer, Maya would walk to work.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "the",
+          "to",
+          "Maya",
+          "closer,",
+          "work.",
+          "would",
+          "walk",
+          "office",
+          "If"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If she had a larger desk, she would use two screens.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "would",
+          "had",
+          "a",
+          "use",
+          "she",
+          "If",
+          "desk,",
+          "larger",
+          "two",
+          "screens.",
+          "she"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the team had more space, it would hold meetings there.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "would",
+          "meetings",
+          "If",
+          "space,",
+          "had",
+          "hold",
+          "team",
+          "it",
+          "more",
+          "the",
+          "there."
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "For now, the office remains unchanged.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "now,",
+          "For",
+          "remains",
+          "the",
+          "office",
+          "unchanged."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Гипотеза: I do not have a car. I cannot drive to work. Используйте had и would.",
+        "a": "If I had a car, I would drive to work.",
+        "why": "Гипотетическое настоящее.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Совет с If I were you: Check the numbers.",
+        "a": "If I were you, I would check the numbers.",
+        "why": "Формула совета.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Замените результат на could: If we had more time, we would finish the report.",
+        "a": "If we had more time, we could finish the report.",
+        "why": "Could передаёт возможность.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Условие в конце: If the price were lower, I would buy it.",
+        "a": "I would buy it if the price were lower.",
+        "why": "Main clause first.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "If I had more time, I [will studied] French. — замените только форму в скобках.",
+        "a": "would study",
+        "why": "Гипотетический результат.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "If she [knows] the answer, she would tell us. (hypothetical) — замените только форму в скобках.",
+        "a": "knew",
+        "why": "Past form for hypothetical condition.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "If I [am] you, I would check the figures. — замените только форму в скобках.",
+        "a": "were",
+        "why": "Устойчивый совет If I were you.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "How would Maya travel?",
+        "a": "walk to work",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "How many screens would she use?",
+        "a": "two",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What would the team hold there?",
+        "a": "meetings",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What would I buy?",
+        "a": "a new printer",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "What would we add?",
+        "a": "a table",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "What support could we offer?",
+        "a": "evening support",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "If he ___ a car, he would drive here. (hypothetical) (had/has)",
+        "a": "had",
+        "why": "Past form.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "If I were free, I would ___ you. (joined/join)",
+        "a": "join",
+        "why": "Would + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "If we lived nearby, we ___ often. (would visit/will visited)",
+        "a": "would visit",
+        "why": "Second conditional.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If I had a bigger budget, I would buy a new printer.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If I had more",
+        "time, I would study French.",
+        "Гипотетический результат."
+      ],
+      [
+        "If she knew the",
+        "answer, she would tell us.",
+        "Past form for hypothetical condition."
+      ],
+      [
+        "If I were you,",
+        "I would check the figures.",
+        "Устойчивый совет If I were you."
+      ]
+    ],
+    "contrast": [
+      [
+        "If I had more time, I would study French.",
+        "If I had more time, I will studied French.",
+        "Гипотетический результат."
+      ],
+      [
+        "If she knew the answer, she would tell us. (hypothetical)",
+        "If she knows the answer, she would tell us. (hypothetical)",
+        "Past form for hypothetical condition."
+      ],
+      [
+        "If I were you, I would check the figures.",
+        "If I am you, I would check the figures.",
+        "Устойчивый совет If I were you."
+      ]
+    ],
+    "rule": "Second conditional: if + Past Simple, would + V1. Прошедшая форма выражает дистанцию от действительности, а не обязательно прошлое время. Для be в формальном гипотетическом условии часто используют were, особенно If I were you. Was встречается в менее формальной речи.",
+    "reading": [
+      "An alternative workplace",
+      "If the office were closer, Maya would walk to work. If she had a larger desk, she would use two screens. If the team had more space, it would hold meetings there. For now, the office remains unchanged."
+    ],
+    "listening": "If I had a bigger budget, I would buy a new printer. If the room were larger, we would add a table. If we had more staff, we could offer evening support.",
+    "S": [
+      "Расскажите, что изменили бы в своей работе при дополнительных ресурсах.",
+      "If I had more time, I would improve the reports. If we had a better system, we could reduce errors. If I were the manager, I would simplify the process."
+    ],
+    "W": [
+      "Составьте три гипотетических предложения по улучшению офиса.",
+      "If we had more space, we would add a meeting room. If the budget were larger, we could buy new equipment. If staff had more training, errors might decrease."
+    ]
+  },
+  {
+    "en": "Third conditional",
+    "ru": "Нереализованное прошлое",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "If I had left earlier, I ___ the train yesterday. (would have caught/would catch)",
+        "a": "would have caught",
+        "why": "Альтернативный прошлый результат.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "If they ___ the file, they would have found the error. (would have checked/had checked)",
+        "a": "had checked",
+        "why": "Past Perfect в условии.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "She would have ___ sooner if she had known. (written/wrote)",
+        "a": "written",
+        "why": "Would have + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "If we had booked in advance, we ___ money. (could saved/could have saved)",
+        "a": "could have saved",
+        "why": "Could have + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "If he had ___ the sign, he would have stopped. (seen/saw)",
+        "a": "seen",
+        "why": "Had + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the courier had called, the office would have opened the gate.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "office",
+          "the",
+          "If",
+          "have",
+          "gate.",
+          "had",
+          "would",
+          "the",
+          "opened",
+          "the",
+          "called,",
+          "courier"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the address had been correct, the parcel would have arrived.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "If",
+          "had",
+          "arrived.",
+          "correct,",
+          "have",
+          "the",
+          "address",
+          "would",
+          "the",
+          "been",
+          "parcel"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The sender arranged another delivery for Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "arranged",
+          "The",
+          "Friday.",
+          "sender",
+          "for",
+          "delivery",
+          "another"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team recorded the reasons for the delay.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "delay.",
+          "reasons",
+          "team",
+          "recorded",
+          "for",
+          "The",
+          "the",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Альтернативное прошлое: We did not check the figures. We missed the error. Используйте would have.",
+        "a": "If we had checked the figures, we would have found the error.",
+        "why": "Had + V3 / would have + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Альтернативное прошлое: She did not leave early. She missed the train.",
+        "a": "If she had left early, she would have caught the train.",
+        "why": "Нереализованное условие.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Замените would have на might have: If I had called, they would have helped.",
+        "a": "If I had called, they might have helped.",
+        "why": "Менее уверенный результат.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Исправьте: If he had knew, he would have called.",
+        "a": "If he had known, he would have called.",
+        "why": "Known — V3.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "If I had left earlier, I [would catch] the train yesterday. — замените только форму в скобках.",
+        "a": "would have caught",
+        "why": "Альтернативный прошлый результат.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "If they [would have checked] the file, they would have found the error. — замените только форму в скобках.",
+        "a": "had checked",
+        "why": "Past Perfect в условии.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "She would have [wrote] sooner if she had known. — замените только форму в скобках.",
+        "a": "written",
+        "why": "Would have + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What would the office have opened?",
+        "a": "the gate",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What would have arrived?",
+        "a": "the parcel",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "When is the next delivery?",
+        "a": "on Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What would we have avoided?",
+        "a": "the mistake",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What could we have printed?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "How late did the meeting start?",
+        "a": "ten minutes late",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "If the team had acted earlier, it would have ___ the delay. (avoided/avoid)",
+        "a": "avoided",
+        "why": "V3 avoided.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "If I ___ the email, I would have replied. (would have received/had received)",
+        "a": "had received",
+        "why": "If + Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "They might have ___ if they had trained more. (won/win)",
+        "a": "won",
+        "why": "Might have + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If we had checked the date, we would have avoided the mistake.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If I had left earlier, I",
+        "would have caught the train yesterday.",
+        "Альтернативный прошлый результат."
+      ],
+      [
+        "If they had checked the file,",
+        "they would have found the error.",
+        "Past Perfect в условии."
+      ],
+      [
+        "She would have written",
+        "sooner if she had known.",
+        "Would have + V3."
+      ]
+    ],
+    "contrast": [
+      [
+        "If I had left earlier, I would have caught the train yesterday.",
+        "If I had left earlier, I would catch the train yesterday.",
+        "Альтернативный прошлый результат."
+      ],
+      [
+        "If they had checked the file, they would have found the error.",
+        "If they would have checked the file, they would have found the error.",
+        "Past Perfect в условии."
+      ],
+      [
+        "She would have written sooner if she had known.",
+        "She would have wrote sooner if she had known.",
+        "Would have + V3."
+      ]
+    ],
+    "rule": "Third conditional: if + Past Perfect, would have + V3. Описываем альтернативное прошлое и его возможный результат. Could have и might have выражают возможность вместо уверенного результата. Не смешивайте форму had + V3 с would have в обычном условном придаточном.",
+    "reading": [
+      "A missed delivery",
+      "If the courier had called, the office would have opened the gate. If the address had been correct, the parcel would have arrived. The sender arranged another delivery for Friday. The team recorded the reasons for the delay."
+    ],
+    "listening": "If we had checked the date, we would have avoided the mistake. If the printer had worked, we could have printed the agenda. The meeting started ten minutes late.",
+    "S": [
+      "Расскажите о прошлом затруднении и возможной альтернативе.",
+      "If I had checked the address, I would have arrived on time. If I had called earlier, I might have avoided the delay."
+    ],
+    "W": [
+      "Напишите ретроспективу проекта с двумя нереализованными условиями.",
+      "If we had tested the system earlier, we might have identified the fault. If the team had shared the schedule, we could have avoided confusion."
+    ]
+  },
+  {
+    "en": "Mixed conditionals",
+    "ru": "Смешанные условия",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "If I had accepted the offer, I ___ there now. (would work/would have worked)",
+        "a": "would work",
+        "why": "Результат относится к настоящему.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "If she were more careful, she ___ that mistake yesterday. (would not make/would not have made)",
+        "a": "would not have made",
+        "why": "Прошлый результат.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "If we had saved more money, we ___ enough now. (would have/would have had)",
+        "a": "would have",
+        "why": "Настоящее следствие.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "If he ___ generally more patient, he would not have interrupted yesterday. (current trait) (had been/were)",
+        "a": "were",
+        "why": "Were — устойчивое качество в гипотезе.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "If they had repaired the lift, it ___ now. (would work/would have worked)",
+        "a": "would work",
+        "why": "Настоящий результат прошлой причины.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If we had bought a backup server, we would have more capacity now.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "more",
+          "backup",
+          "bought",
+          "capacity",
+          "now.",
+          "If",
+          "we",
+          "we",
+          "would",
+          "server,",
+          "have",
+          "had"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the team were better trained, it would have solved yesterday's problem faster.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "better",
+          "faster.",
+          "would",
+          "the",
+          "have",
+          "solved",
+          "were",
+          "team",
+          "yesterday's",
+          "it",
+          "trained,",
+          "If",
+          "problem"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager plans a training session next week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "training",
+          "a",
+          "session",
+          "plans",
+          "week.",
+          "The",
+          "next",
+          "manager"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team has identified two areas for improvement.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "for",
+          "improvement.",
+          "two",
+          "identified",
+          "team",
+          "areas",
+          "has"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Смешанное условие: I did not learn English. I cannot work abroad now. Используйте could.",
+        "a": "If I had learned English, I could work abroad now.",
+        "why": "Прошлая причина, настоящее следствие.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Смешанное условие: I am not organised. I missed yesterday's deadline. Используйте were и would have.",
+        "a": "If I were organised, I would have met yesterday's deadline.",
+        "why": "Состояние и прошлый результат.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Перенесите результат в настоящее: If I had taken the job, I would have worked there last year.",
+        "a": "If I had taken the job, I would work there now.",
+        "why": "Would + V1 для настоящего.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Исправьте V3: If we had chose the other option, we would be ready now.",
+        "a": "If we had chosen the other option, we would be ready now.",
+        "why": "Chosen — V3.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "If I had accepted the offer, I [would have worked] there now. — замените только форму в скобках.",
+        "a": "would work",
+        "why": "Результат относится к настоящему.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "If she were more careful, she [would not make] that mistake yesterday. — замените только форму в скобках.",
+        "a": "would not have made",
+        "why": "Прошлый результат.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "If we had saved more money, we [would have had] enough now. — замените только форму в скобках.",
+        "a": "would have",
+        "why": "Настоящее следствие.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What would we have now?",
+        "a": "more capacity",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What would the team have solved faster?",
+        "a": "yesterday's problem",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "When is the training planned?",
+        "a": "next week",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "Where could I work now?",
+        "a": "in Paris",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "Where would I have spoken?",
+        "a": "at yesterday's meeting",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "How often do I plan to practise?",
+        "a": "every day",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "If I had taken the course, I ___ the answer now. (would know/would have known)",
+        "a": "would know",
+        "why": "Настоящий результат.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "If she spoke English fluently, she ___ the speech yesterday. (past result) (would understand/would have understood)",
+        "a": "would have understood",
+        "why": "Would have + V3.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "If we had left earlier, we ___ here now. (would be/would have been)",
+        "a": "would be",
+        "why": "Настоящая точка отсчёта.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If I had learned French, I could work in Paris now.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If I had accepted the",
+        "offer, I would work there now.",
+        "Результат относится к настоящему."
+      ],
+      [
+        "If she were more careful, she",
+        "would not have made that mistake yesterday.",
+        "Прошлый результат."
+      ],
+      [
+        "If we had saved more",
+        "money, we would have enough now.",
+        "Настоящее следствие."
+      ]
+    ],
+    "contrast": [
+      [
+        "If I had accepted the offer, I would work there now.",
+        "If I had accepted the offer, I would have worked there now.",
+        "Результат относится к настоящему."
+      ],
+      [
+        "If she were more careful, she would not have made that mistake yesterday.",
+        "If she were more careful, she would not make that mistake yesterday.",
+        "Прошлый результат."
+      ],
+      [
+        "If we had saved more money, we would have enough now.",
+        "If we had saved more money, we would have had enough now.",
+        "Настоящее следствие."
+      ]
+    ],
+    "rule": "Смешанные конструкции связывают разные точки времени: If I had studied medicine, I would be a doctor now (прошлое условие, настоящий результат). If I were more organised, I would have met yesterday's deadline (состояние сейчас и в прошлом, прошлый результат). Выбирайте форму по времени каждого компонента.",
+    "reading": [
+      "Lessons from a project",
+      "If we had bought a backup server, we would have more capacity now. If the team were better trained, it would have solved yesterday's problem faster. The manager plans a training session next week. The team has identified two areas for improvement."
+    ],
+    "listening": "If I had learned French, I could work in Paris now. If I were more confident, I would have spoken at yesterday's meeting. I plan to practise speaking every day.",
+    "S": [
+      "Опишите одно прошлое решение и его возможное влияние на настоящее.",
+      "If I had taken the course, I would speak English better now. If I were more organised, I would have completed yesterday's work on time."
+    ],
+    "W": [
+      "Напишите два смешанных условия для анализа проекта.",
+      "If the company had invested earlier, it would have a better system now. If we were more experienced, we might have avoided the last error."
+    ]
+  },
+  {
+    "en": "Wish and if only",
+    "ru": "Желания и сожаления",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "I wish I ___ the answer. (I do not know it) (knew/know)",
+        "a": "knew",
+        "why": "Past form для нереального настоящего.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "I wish I ___ yesterday. (have called/had called)",
+        "a": "had called",
+        "why": "Сожаление о прошлом.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "If only we ___ more space now. (had/have)",
+        "a": "had",
+        "why": "Гипотетическое настоящее.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "I wish the printer ___ making that noise. (will stop/would stop)",
+        "a": "would stop",
+        "why": "Желаемое изменение поведения устройства.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "I ___ the delivery arrives tomorrow. (real possibility) (hope/wish)",
+        "a": "hope",
+        "why": "Hope + Present Simple для надежды.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora wishes she had a quieter office.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "had",
+          "wishes",
+          "quieter",
+          "Nora",
+          "she",
+          "office."
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She wishes she had checked the schedule yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "she",
+          "wishes",
+          "She",
+          "had",
+          "yesterday.",
+          "schedule",
+          "the",
+          "checked"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She hopes the new schedule will help.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "hopes",
+          "help.",
+          "will",
+          "new",
+          "the",
+          "schedule",
+          "She"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team is discussing improvements.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "discussing",
+          "improvements.",
+          "team",
+          "is",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Выразите желание: I do not know the answer.",
+        "a": "I wish I knew the answer.",
+        "why": "Wish + Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Выразите сожаление: I did not check the address.",
+        "a": "I wish I had checked the address.",
+        "why": "Wish + Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Замените I wish на If only: I wish I had more time.",
+        "a": "If only I had more time.",
+        "why": "Усиленное желание.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Выразите реальную надежду: The delivery may arrive tomorrow.",
+        "a": "I hope the delivery arrives tomorrow.",
+        "why": "Hope для возможного события.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "I wish I [know] the answer. (I do not know it) — замените только форму в скобках.",
+        "a": "knew",
+        "why": "Past form для нереального настоящего.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "I wish I [have called] yesterday. — замените только форму в скобках.",
+        "a": "had called",
+        "why": "Сожаление о прошлом.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "If only we [have] more space now. — замените только форму в скобках.",
+        "a": "had",
+        "why": "Гипотетическое настоящее.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What does Nora wish she had?",
+        "a": "a quieter office",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "What does she regret not checking?",
+        "a": "the schedule",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "What does she hope will help?",
+        "a": "the new schedule",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What do I wish I had?",
+        "a": "more time",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "What do I regret not sending?",
+        "a": "the form",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "When do I hope the office is open?",
+        "a": "tomorrow",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "She wishes she ___ taller. (hypothetical) (were/is)",
+        "a": "were",
+        "why": "Were в формальном варианте.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "If only I had ___ the file yesterday. (check/checked)",
+        "a": "checked",
+        "why": "Had + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "I wish you ___ more carefully. (would listen/will listen)",
+        "a": "would listen",
+        "why": "Wish + would для желаемого изменения.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I wish I had more time today.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I wish I",
+        "knew the answer.",
+        "Past form для нереального настоящего."
+      ],
+      [
+        "I wish I",
+        "had called yesterday.",
+        "Сожаление о прошлом."
+      ],
+      [
+        "If only we",
+        "had more space now.",
+        "Гипотетическое настоящее."
+      ]
+    ],
+    "contrast": [
+      [
+        "I wish I knew the answer. (I do not know it)",
+        "I wish I know the answer. (I do not know it)",
+        "Past form для нереального настоящего."
+      ],
+      [
+        "I wish I had called yesterday.",
+        "I wish I have called yesterday.",
+        "Сожаление о прошлом."
+      ],
+      [
+        "If only we had more space now.",
+        "If only we have more space now.",
+        "Гипотетическое настоящее."
+      ]
+    ],
+    "rule": "Wish + Past Simple выражает желание изменить настоящее: I wish I knew. Wish + Past Perfect — сожаление о прошлом. Wish + would часто выражает желание изменения поведения или ситуации, обычно вне прямого контроля говорящего. If only усиливает значение. Для достижимого будущего часто подходит hope.",
+    "reading": [
+      "A busy office",
+      "Nora wishes she had a quieter office. She wishes she had checked the schedule yesterday. She hopes the new schedule will help. The team is discussing improvements."
+    ],
+    "listening": "I wish I had more time today. If only I had sent the form yesterday. I hope the office is open tomorrow.",
+    "S": [
+      "Назовите желание о настоящем и сожаление о прошлом.",
+      "I wish I had more time. I wish I had studied harder last year. I hope I can improve this year."
+    ],
+    "W": [
+      "Напишите три предложения о профессиональном развитии.",
+      "I wish I knew more about data analysis. I wish I had attended the workshop. I hope I can take another course soon."
+    ]
+  },
+  {
+    "en": "Conditional inversion",
+    "ru": "Инверсия в условных конструкциях",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "___ I known, I would have called. (Had/Did)",
+        "a": "Had",
+        "why": "Had + subject + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "___ you need help, contact us. (formal inversion) (Do/Should)",
+        "a": "Should",
+        "why": "Should you need = if you should need.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "___ I in your position, I would wait. (formal inversion) (Were/Was)",
+        "a": "Were",
+        "why": "Were + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "Had we ___ the files, we would have found the error. (check/checked)",
+        "a": "checked",
+        "why": "Had + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "Were the price ___, we might buy the device. (to fall/falls)",
+        "a": "to fall",
+        "why": "Were + subject + to V1.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Should you need support, contact the help desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "support,",
+          "contact",
+          "help",
+          "the",
+          "need",
+          "Should",
+          "you",
+          "desk."
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Should your address change, notify the office.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "your",
+          "office.",
+          "address",
+          "notify",
+          "Should",
+          "change,"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Had we received the update earlier, we would have replied on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "replied",
+          "Monday.",
+          "have",
+          "Had",
+          "we",
+          "would",
+          "on",
+          "update",
+          "the",
+          "received",
+          "we",
+          "earlier,"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The office will respond within two days.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "within",
+          "The",
+          "two",
+          "office",
+          "days.",
+          "respond",
+          "will"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Уберите if через инверсию: If I had known, I would have called.",
+        "a": "Had I known, I would have called.",
+        "why": "Had + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Уберите if: If you should need help, contact us.",
+        "a": "Should you need help, contact us.",
+        "why": "Should + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Уберите if: If I were to leave, I would notify you.",
+        "a": "Were I to leave, I would notify you.",
+        "why": "Were + subject + to.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Восстановите if: Had we checked the date, we would have arrived on time.",
+        "a": "If we had checked the date, we would have arrived on time.",
+        "why": "Прямой порядок после if.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "[Did] I known, I would have called. — замените только форму в скобках.",
+        "a": "Had",
+        "why": "Had + subject + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "[Do] you need help, contact us. (formal inversion) — замените только форму в скобках.",
+        "a": "Should",
+        "why": "Should you need = if you should need.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "[Was] I in your position, I would wait. (formal inversion) — замените только форму в скобках.",
+        "a": "Were",
+        "why": "Were + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "Whom should you contact?",
+        "a": "the help desk",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "Whom should you notify?",
+        "a": "the office",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "When would we have replied?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "Whom should you contact?",
+        "a": "reception",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "Who would we notify?",
+        "a": "all guests",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What would we have booked?",
+        "a": "another room",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "___ she arrived earlier, she would have met him. (Had/Have)",
+        "a": "Had",
+        "why": "Past Perfect inversion.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "Should the client ___, please explain the procedure. (asks/ask)",
+        "a": "ask",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "Were I ___ the offer, I would move. (to accept/accepted)",
+        "a": "to accept",
+        "why": "Were + to V1.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Should you require a receipt, contact reception.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Had I known,",
+        "I would have called.",
+        "Had + subject + V3."
+      ],
+      [
+        "Should you need",
+        "help, contact us.",
+        "Should you need = if you should need."
+      ],
+      [
+        "Were I in your",
+        "position, I would wait.",
+        "Were + subject."
+      ]
+    ],
+    "contrast": [
+      [
+        "Had I known, I would have called.",
+        "Did I known, I would have called.",
+        "Had + subject + V3."
+      ],
+      [
+        "Should you need help, contact us. (formal inversion)",
+        "Do you need help, contact us. (formal inversion)",
+        "Should you need = if you should need."
+      ],
+      [
+        "Were I in your position, I would wait. (formal inversion)",
+        "Was I in your position, I would wait. (formal inversion)",
+        "Were + subject."
+      ]
+    ],
+    "rule": "В формальном стиле if иногда опускается, а вспомогательный глагол переносится вперёд: Had I known = If I had known; Were I to leave = If I were to leave; Should you need help = If you should need help. Это не вопрос. Отрицание обычно остаётся после подлежащего: Had I not known.",
+    "reading": [
+      "A formal notice",
+      "Should you need support, contact the help desk. Should your address change, notify the office. Had we received the update earlier, we would have replied on Monday. The office will respond within two days."
+    ],
+    "listening": "Should you require a receipt, contact reception. Were the date to change, we would notify all guests. Had we known about the delay, we would have booked another room.",
+    "S": [
+      "Произнесите два вежливых формальных условия для клиентов.",
+      "Should you need assistance, please call us. Should your plans change, let us know."
+    ],
+    "W": [
+      "Составьте короткое официальное уведомление с should-inversion.",
+      "Should you require further information, contact our office. Should your address change, please update your details."
+    ]
+  },
+  {
+    "en": "Conditions and risk",
+    "ru": "Условия, вероятность и риски",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "If the supplier is late tomorrow, production ___. (may stop/may stopped)",
+        "a": "may stop",
+        "why": "May + V1, возможный риск.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "If we had a backup plan now, we ___ the risk. (could reduced/could reduce)",
+        "a": "could reduce",
+        "why": "Гипотетическое настоящее.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "If the team had tested the system, it might have ___ the fault. (found/find)",
+        "a": "found",
+        "why": "Альтернативное прошлое.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "If the costs rise next month, we ___ the budget. (would have reviewed/will review)",
+        "a": "will review",
+        "why": "Возможное будущее.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "If demand were higher, the company ___ more staff. (would need/will needed)",
+        "a": "would need",
+        "why": "Гипотеза.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the supplier is late, the team may use reserve stock.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "team",
+          "supplier",
+          "use",
+          "is",
+          "the",
+          "If",
+          "late,",
+          "may",
+          "reserve",
+          "the",
+          "stock."
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the reserve runs out, the team will contact another supplier.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "supplier.",
+          "runs",
+          "will",
+          "another",
+          "reserve",
+          "contact",
+          "team",
+          "the",
+          "the",
+          "out,",
+          "If"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team will review the risk on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "review",
+          "Monday.",
+          "risk",
+          "the",
+          "will",
+          "team",
+          "The",
+          "on"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The forecast is not a guarantee.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "forecast",
+          "is",
+          "a",
+          "not",
+          "The",
+          "guarantee."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Сформулируйте риск с may: The server may fail. The service may stop.",
+        "a": "If the server fails, the service may stop.",
+        "why": "Возможное будущее.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Сформулируйте гипотезу: We do not have enough staff. We cannot finish early. Используйте had и could.",
+        "a": "If we had enough staff, we could finish early.",
+        "why": "Second conditional.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Сформулируйте прошлую альтернативу: We did not test the backup. We missed the fault. Используйте might have found.",
+        "a": "If we had tested the backup, we might have found the fault.",
+        "why": "Third conditional, неопределённость.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Замените will на may: If demand rises, we will need more staff.",
+        "a": "If demand rises, we may need more staff.",
+        "why": "May показывает неопределённость.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "If the supplier is late tomorrow, production [may stopped]. — замените только форму в скобках.",
+        "a": "may stop",
+        "why": "May + V1, возможный риск.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "If we had a backup plan now, we [could reduced] the risk. — замените только форму в скобках.",
+        "a": "could reduce",
+        "why": "Гипотетическое настоящее.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "If the team had tested the system, it might have [find] the fault. — замените только форму в скобках.",
+        "a": "found",
+        "why": "Альтернативное прошлое.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What may the team use?",
+        "a": "reserve stock",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "Whom will the team contact?",
+        "a": "another supplier",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "When will the team review the risk?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What may we delay?",
+        "a": "the launch",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "What resource would help?",
+        "a": "more engineers",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "When will we update the risk register?",
+        "a": "tomorrow",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "If the budget is approved tomorrow, we ___ work. (can start/can started)",
+        "a": "can start",
+        "why": "Can + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "If they had checked the supplier, they might have ___ the loss. (avoid/avoided)",
+        "a": "avoided",
+        "why": "Might have + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "If the system were faster, it ___ more requests. (could handle/could handled)",
+        "a": "could handle",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If the test fails, we may delay the launch.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If the supplier is",
+        "late tomorrow, production may stop.",
+        "May + V1, возможный риск."
+      ],
+      [
+        "If we had a backup plan",
+        "now, we could reduce the risk.",
+        "Гипотетическое настоящее."
+      ],
+      [
+        "If the team had tested the",
+        "system, it might have found the fault.",
+        "Альтернативное прошлое."
+      ]
+    ],
+    "contrast": [
+      [
+        "If the supplier is late tomorrow, production may stop.",
+        "If the supplier is late tomorrow, production may stopped.",
+        "May + V1, возможный риск."
+      ],
+      [
+        "If we had a backup plan now, we could reduce the risk.",
+        "If we had a backup plan now, we could reduced the risk.",
+        "Гипотетическое настоящее."
+      ],
+      [
+        "If the team had tested the system, it might have found the fault.",
+        "If the team had tested the system, it might have find the fault.",
+        "Альтернативное прошлое."
+      ]
+    ],
+    "rule": "В сценарном анализе различайте возможное будущее (if + Present Simple), гипотезу (if + Past Simple) и альтернативное прошлое (if + Past Perfect). May, might, could в результате позволяют показать неопределённость. Не выдавайте условный прогноз за установленный факт.",
+    "reading": [
+      "Risk review",
+      "If the supplier is late, the team may use reserve stock. If the reserve runs out, the team will contact another supplier. The team will review the risk on Monday. The forecast is not a guarantee."
+    ],
+    "listening": "If the test fails, we may delay the launch. If we had more engineers, we could test faster. We will update the risk register tomorrow.",
+    "S": [
+      "Представьте три сценария риска и меры реагирования.",
+      "If the supplier is late, we may use reserves. If we had more stock, we could reduce the risk. If the test fails, we will postpone the launch."
+    ],
+    "W": [
+      "Напишите короткую аналитическую записку: условие, риск, мера.",
+      "If the system fails, users may lose access. If the backup works, the team can restore the service. If the fault continues, we will contact the provider."
+    ]
+  },
+  {
+    "en": "Conditional integration",
+    "ru": "Интеграция условий в речи и письме",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "If the device overheats, it ___ off automatically. (routine) (switches/switch)",
+        "a": "switches",
+        "why": "Zero conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "If you finish tomorrow, I ___ the report. (would have reviewed/will review)",
+        "a": "will review",
+        "why": "First conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "If I were you, I ___ for clarification. (would ask/will asked)",
+        "a": "would ask",
+        "why": "Second conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "If we had known yesterday, we ___ yesterday. (would act now/would have acted)",
+        "a": "would have acted",
+        "why": "Third conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "I asked if she ___ ready. (was/were)",
+        "a": "was",
+        "why": "If означает whether в косвенном вопросе.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the client approves the proposal, we will start next week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "If",
+          "approves",
+          "week.",
+          "client",
+          "proposal,",
+          "the",
+          "next",
+          "start",
+          "we",
+          "will"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If we had a larger team, we could finish sooner.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "larger",
+          "sooner.",
+          "we",
+          "had",
+          "we",
+          "finish",
+          "could",
+          "a",
+          "If",
+          "team,"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If we had checked the costs earlier, we might have avoided the error.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "we",
+          "might",
+          "earlier,",
+          "costs",
+          "we",
+          "error.",
+          "the",
+          "checked",
+          "avoided",
+          "the",
+          "had",
+          "have",
+          "If"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager asked if the plan was ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "manager",
+          "if",
+          "was",
+          "the",
+          "plan",
+          "The",
+          "asked",
+          "ready."
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Условие-правило: The sensor detects smoke. The alarm sounds.",
+        "a": "If the sensor detects smoke, the alarm sounds.",
+        "why": "Zero conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Возможное будущее: The client approves tomorrow. We will send the contract.",
+        "a": "If the client approves tomorrow, we will send the contract.",
+        "why": "First conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Гипотеза: I do not have the authority. I cannot approve the plan. Используйте had и could.",
+        "a": "If I had the authority, I could approve the plan.",
+        "why": "Second conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Альтернативное прошлое: We did not read the instructions. We made a mistake. Используйте would have avoided.",
+        "a": "If we had read the instructions, we would have avoided the mistake.",
+        "why": "Third conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "If the device overheats, it [switch] off automatically. (routine) — замените только форму в скобках.",
+        "a": "switches",
+        "why": "Zero conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "If you finish tomorrow, I [would have reviewed] the report. — замените только форму в скобках.",
+        "a": "will review",
+        "why": "First conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "If I were you, I [will asked] for clarification. — замените только форму в скобках.",
+        "a": "would ask",
+        "why": "Second conditional.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "When will we start?",
+        "a": "next week",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What would help us finish sooner?",
+        "a": "a larger team",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What might we have avoided?",
+        "a": "the error",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What will we shorten?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "What would I begin with?",
+        "a": "the main issue",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "Who could have prepared?",
+        "a": "the guests",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "If the client calls tomorrow, we ___. (will reply/would have replied)",
+        "a": "will reply",
+        "why": "Возможное будущее.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "If he had saved the file, he would ___ the changes. (kept/have kept)",
+        "a": "have kept",
+        "why": "Would have + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "If we had invested earlier, we ___ more capacity now. (would have/would have had)",
+        "a": "would have",
+        "why": "Mixed: настоящее следствие.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If the meeting starts late, we will shorten the agenda.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If the device overheats,",
+        "it switches off automatically.",
+        "Zero conditional."
+      ],
+      [
+        "If you finish tomorrow,",
+        "I will review the report.",
+        "First conditional."
+      ],
+      [
+        "If I were you,",
+        "I would ask for clarification.",
+        "Second conditional."
+      ]
+    ],
+    "contrast": [
+      [
+        "If the device overheats, it switches off automatically. (routine)",
+        "If the device overheats, it switch off automatically. (routine)",
+        "Zero conditional."
+      ],
+      [
+        "If you finish tomorrow, I will review the report.",
+        "If you finish tomorrow, I would have reviewed the report.",
+        "First conditional."
+      ],
+      [
+        "If I were you, I would ask for clarification.",
+        "If I were you, I will asked for clarification.",
+        "Second conditional."
+      ]
+    ],
+    "rule": "Определяйте смысл до выбора формы: регулярное правило, возможное будущее, гипотетическое настоящее, альтернативное прошлое или смешанное условие. If не всегда вводит условие: в I asked if she was ready оно означает «ли». Согласовывайте форму результата с контекстом, а не только с маркером if.",
+    "reading": [
+      "A decision memo",
+      "If the client approves the proposal, we will start next week. If we had a larger team, we could finish sooner. If we had checked the costs earlier, we might have avoided the error. The manager asked if the plan was ready."
+    ],
+    "listening": "If the meeting starts late, we will shorten the agenda. If I were the chair, I would begin with the main issue. If we had sent the agenda earlier, the guests could have prepared.",
+    "S": [
+      "Проведите устный разбор решения: правило, прогноз, гипотеза и прошлый урок.",
+      "If the file is incomplete, the system rejects it. If we finish tomorrow, we will send it. If we had more time, we could improve it. If we had checked earlier, we would have avoided the error."
+    ],
+    "W": [
+      "Подготовьте четыре условных предложения для управленческой записки.",
+      "If a request is incomplete, we return it. If the budget is approved, we will proceed. If we had more staff, we could finish sooner. If we had planned better, we might have avoided the delay."
+    ]
+  }
+]

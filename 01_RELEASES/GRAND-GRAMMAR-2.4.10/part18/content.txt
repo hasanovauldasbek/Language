@@ -1,0 +1,230 @@
+# Zero conditional|Общие закономерности
+R|Zero conditional: if/when + Present Simple, Present Simple. Описывает закономерность, правило или повторяемую связь, а не отдельный прогноз. При условном придаточном в начале обычно ставится запятая. В реальности закономерность может зависеть от дополнительных условий.
+F|If you heat ice, it [melts/melt].|Ice — единственное число.
+F|If the code is wrong, the door [does not open/do not open].|Present Simple, door + does.
+F|When the alarm sounds, the employees [leave/leaves] the room.|Employees — множественное число.
+F|If water [freezes/freeze], it expands.|Water + freezes.
+F|If you [press/pressed] this button, the screen lights up. (routine)|Обычная закономерность.
+X|When the sensor detects smoke, the alarm [sounds/sound].|Alarm + sounds.
+X|If a file is too large, the app [rejects/reject] it.|App + rejects.
+X|If you [mix/mixed] red and blue paint, you get purple. (general rule)|Present Simple.
+READ|A simple access system|If a visitor enters the correct code, the door opens.|What opens if the code is correct?|the door
+R2|If the code is wrong, the screen shows a warning.|What does the screen show?|a warning
+R2|When a card expires, the system rejects it.|What happens to an expired card?|the system rejects it
+R4|Staff check the logs every morning.
+L|If the temperature rises, the fan starts.|What starts?|the fan
+L2|If the door is open, a light flashes.|What flashes?|a light
+L2|When the power fails, the screen goes dark.|What goes dark?|the screen
+T|Соедините через if: The code is correct. The door opens.|If the code is correct, the door opens.|Условие + закономерность.
+T|Перенесите условие в конец: If it rains, the ground gets wet.|The ground gets wet if it rains.|Запятая обычно не нужна.
+T|Замените when на if: When the sensor detects motion, the light comes on.|If the sensor detects motion, the light comes on.|If выражает условие.
+T|Исправьте согласование: If the light turns red, the car stop.|If the light turns red, the car stops.|Car + stops.
+S|Объясните три правила работы знакомого устройства.|If I press this button, the screen lights up. If the battery is low, a warning appears. When I close the lid, the screen goes dark.
+W|Напишите три правила обработки заявки.|If a form is incomplete, the system rejects it. If the details are correct, it accepts the form. When a request arrives, the system records it.
+# First conditional|Реальное будущее условие
+R|First conditional: if + Present Simple, will + V1. Говорим о возможной будущей ситуации и её следствии. В главной части могут быть can, may или повелительная форма. Will обычно не употребляется в придаточном условия для простого обозначения будущего.
+F|If it rains tomorrow, we [will stay/stayed] inside.|Возможное будущее.
+F|If she [arrives/will arrive] early, we will start.|Present Simple в if-clause.
+F|If the client agrees, we [will sign/will signed] the contract.|Will + V1.
+F|If you need help, [call/called] me.|Главная часть — инструкция.
+F|If he [does not reply/will not replies], we will call him.|Does not + V1.
+X|If the delivery [comes/will come] today, I will check it.|Present Simple после if.
+X|If the test succeeds, we will [launch/launched] the service.|Will + V1.
+X|If you see an error, [tell/told] me.|Возможное условие и инструкция.
+READ|A project decision|If the test passes, the team will release the update.|What will the team release?|the update
+R2|If the test fails, they will investigate the error.|What will they investigate?|the error
+R2|If the client agrees, the team will send the contract.|What will the team send?|the contract
+R4|The decision is expected on Friday.
+L|If the manager approves the plan, we will book the room.|What will we book?|the room
+L2|If the room is unavailable, we will meet online.|How will we meet?|online
+L2|If the time changes, I will email the guests.|Who will I email?|the guests
+T|Соедините: The client approves the design. We will start work.|If the client approves the design, we will start work.|If + Present Simple.
+T|Условие в конце: If it snows, we will cancel the trip.|We will cancel the trip if it snows.|Main clause before if.
+T|Исправьте: If she will arrive early, we will start.|If she arrives early, we will start.|Убираем will из условия.
+T|Инструкция: If the file is missing, you should call me. Используйте imperative.|If the file is missing, call me.|Call — повелительная форма.
+S|Назовите три возможных условия и решения для встречи.|If the director agrees, we will book the room. If the room is full, we will meet online. If the time changes, I will notify everyone.
+W|Напишите план B для проекта.|If the supplier is late, we will use our reserve stock. If the reserve is insufficient, we will contact another supplier. If the date changes, we will update the schedule.
+# Unless and alternative conditions|Unless, as long as, provided that
+R|Unless обычно означает if not: Unless you hurry, you will be late. As long as и provided that вводят достаточное или обязательное условие в контексте. Не добавляйте лишнее отрицание после unless, если смысл уже отрицательный. In case обозначает предосторожность, а не то же самое, что if.
+F|[Unless/If] you hurry, you will miss the train. (if you do not hurry)|Unless = if not.
+F|You can enter [provided that/providing of] you have a pass.|Provided that вводит условие.
+F|Take an umbrella [in case/unless] it rains. (precaution)|In case — на случай.
+F|We will wait [as long as/as soon as] you need us to. (duration)|As long as — пока нужно.
+F|Unless she [calls/will calls], we will leave at six.|Present Simple после unless.
+X|[Unless/If] the payment arrives, we will cancel the order. (if it does not arrive)|Unless выражает отрицательное условие.
+X|Keep a copy [in case/if not] the original is lost. (precaution)|In case — предосторожность.
+X|You may use the room provided that you [leave/will leaves] it clean.|Present Simple.
+READ|Booking rules|You may use the room provided that you have a reservation.|What do you need?|a reservation
+R2|Unless you cancel by noon, a fee applies.|When must you cancel to avoid the fee?|by noon
+R2|Keep your receipt in case a problem arises.|What should you keep?|your receipt
+R4|The office closes at six.
+L|You may borrow the laptop as long as you return it today.|When must you return the laptop?|today
+L2|Unless you have a badge, you cannot enter.|What do you need to enter?|a badge
+L2|Save the number in case you need support.|What should you save?|the number
+T|Замените if not на unless: If you do not pay, the order will be cancelled.|Unless you pay, the order will be cancelled.|Unless содержит отрицание.
+T|Замените unless на if not без сокращения: Unless he calls, I will leave.|If he does not call, I will leave.|If + does not.
+T|Соедините с provided that: You may enter. You have a pass.|You may enter provided that you have a pass.|Условие разрешения.
+T|Выразите предосторожность: Take a charger because the battery may run out. Используйте in case.|Take a charger in case the battery runs out.|In case + Present Simple.
+S|Объясните условия доступа к ресурсу и одну предосторожность.|You can use the room provided that you book it. Unless you cancel in time, you may pay a fee. Save your receipt in case there is a problem.
+W|Напишите три условия предоставления услуги.|We can deliver today provided that the payment arrives. Unless you confirm the address, we cannot dispatch the parcel. Keep the receipt in case you need support.
+# Second conditional|Гипотетическое настоящее и будущее
+R|Second conditional: if + Past Simple, would + V1. Прошедшая форма выражает дистанцию от действительности, а не обязательно прошлое время. Для be в формальном гипотетическом условии часто используют were, особенно If I were you. Was встречается в менее формальной речи.
+F|If I had more time, I [would study/will studied] French.|Гипотетический результат.
+F|If she [knew/knows] the answer, she would tell us. (hypothetical)|Past form for hypothetical condition.
+F|If I [were/am] you, I would check the figures.|Устойчивый совет If I were you.
+F|We would [buy/bought] the device if it were cheaper.|Would + V1.
+F|If the office were closer, I [would walk/will walked] to work.|Нереальное или отдалённое условие.
+X|If he [had/has] a car, he would drive here. (hypothetical)|Past form.
+X|If I were free, I would [join/joined] you.|Would + V1.
+X|If we lived nearby, we [would visit/will visited] often.|Second conditional.
+READ|An alternative workplace|If the office were closer, Maya would walk to work.|How would Maya travel?|walk to work
+R2|If she had a larger desk, she would use two screens.|How many screens would she use?|two
+R2|If the team had more space, it would hold meetings there.|What would the team hold there?|meetings
+R4|For now, the office remains unchanged.
+L|If I had a bigger budget, I would buy a new printer.|What would I buy?|a new printer
+L2|If the room were larger, we would add a table.|What would we add?|a table
+L2|If we had more staff, we could offer evening support.|What support could we offer?|evening support
+T|Гипотеза: I do not have a car. I cannot drive to work. Используйте had и would.|If I had a car, I would drive to work.|Гипотетическое настоящее.
+T|Совет с If I were you: Check the numbers.|If I were you, I would check the numbers.|Формула совета.
+T|Замените результат на could: If we had more time, we would finish the report.|If we had more time, we could finish the report.|Could передаёт возможность.
+T|Условие в конце: If the price were lower, I would buy it.|I would buy it if the price were lower.|Main clause first.
+S|Расскажите, что изменили бы в своей работе при дополнительных ресурсах.|If I had more time, I would improve the reports. If we had a better system, we could reduce errors. If I were the manager, I would simplify the process.
+W|Составьте три гипотетических предложения по улучшению офиса.|If we had more space, we would add a meeting room. If the budget were larger, we could buy new equipment. If staff had more training, errors might decrease.
+# Third conditional|Нереализованное прошлое
+R|Third conditional: if + Past Perfect, would have + V3. Описываем альтернативное прошлое и его возможный результат. Could have и might have выражают возможность вместо уверенного результата. Не смешивайте форму had + V3 с would have в обычном условном придаточном.
+F|If I had left earlier, I [would have caught/would catch] the train yesterday.|Альтернативный прошлый результат.
+F|If they [had checked/would have checked] the file, they would have found the error.|Past Perfect в условии.
+F|She would have [written/wrote] sooner if she had known.|Would have + V3.
+F|If we had booked in advance, we [could have saved/could saved] money.|Could have + V3.
+F|If he had [seen/saw] the sign, he would have stopped.|Had + V3.
+X|If the team had acted earlier, it would have [avoided/avoid] the delay.|V3 avoided.
+X|If I [had received/would have received] the email, I would have replied.|If + Past Perfect.
+X|They might have [won/win] if they had trained more.|Might have + V3.
+READ|A missed delivery|If the courier had called, the office would have opened the gate.|What would the office have opened?|the gate
+R2|If the address had been correct, the parcel would have arrived.|What would have arrived?|the parcel
+R2|The sender arranged another delivery for Friday.|When is the next delivery?|on Friday
+R4|The team recorded the reasons for the delay.
+L|If we had checked the date, we would have avoided the mistake.|What would we have avoided?|the mistake
+L2|If the printer had worked, we could have printed the agenda.|What could we have printed?|the agenda
+L2|The meeting started ten minutes late.|How late did the meeting start?|ten minutes late
+T|Альтернативное прошлое: We did not check the figures. We missed the error. Используйте would have.|If we had checked the figures, we would have found the error.|Had + V3 / would have + V3.
+T|Альтернативное прошлое: She did not leave early. She missed the train.|If she had left early, she would have caught the train.|Нереализованное условие.
+T|Замените would have на might have: If I had called, they would have helped.|If I had called, they might have helped.|Менее уверенный результат.
+T|Исправьте: If he had knew, he would have called.|If he had known, he would have called.|Known — V3.
+S|Расскажите о прошлом затруднении и возможной альтернативе.|If I had checked the address, I would have arrived on time. If I had called earlier, I might have avoided the delay.
+W|Напишите ретроспективу проекта с двумя нереализованными условиями.|If we had tested the system earlier, we might have identified the fault. If the team had shared the schedule, we could have avoided confusion.
+# Mixed conditionals|Смешанные условия
+R|Смешанные конструкции связывают разные точки времени: If I had studied medicine, I would be a doctor now (прошлое условие, настоящий результат). If I were more organised, I would have met yesterday's deadline (состояние сейчас и в прошлом, прошлый результат). Выбирайте форму по времени каждого компонента.
+F|If I had accepted the offer, I [would work/would have worked] there now.|Результат относится к настоящему.
+F|If she were more careful, she [would not have made/would not make] that mistake yesterday.|Прошлый результат.
+F|If we had saved more money, we [would have/would have had] enough now.|Настоящее следствие.
+F|If he [were/had been] generally more patient, he would not have interrupted yesterday. (current trait)|Were — устойчивое качество в гипотезе.
+F|If they had repaired the lift, it [would work/would have worked] now.|Настоящий результат прошлой причины.
+X|If I had taken the course, I [would know/would have known] the answer now.|Настоящий результат.
+X|If she spoke English fluently, she [would have understood/would understand] the speech yesterday. (past result)|Would have + V3.
+X|If we had left earlier, we [would be/would have been] here now.|Настоящая точка отсчёта.
+READ|Lessons from a project|If we had bought a backup server, we would have more capacity now.|What would we have now?|more capacity
+R2|If the team were better trained, it would have solved yesterday's problem faster.|What would the team have solved faster?|yesterday's problem
+R2|The manager plans a training session next week.|When is the training planned?|next week
+R4|The team has identified two areas for improvement.
+L|If I had learned French, I could work in Paris now.|Where could I work now?|in Paris
+L2|If I were more confident, I would have spoken at yesterday's meeting.|Where would I have spoken?|at yesterday's meeting
+L2|I plan to practise speaking every day.|How often do I plan to practise?|every day
+T|Смешанное условие: I did not learn English. I cannot work abroad now. Используйте could.|If I had learned English, I could work abroad now.|Прошлая причина, настоящее следствие.
+T|Смешанное условие: I am not organised. I missed yesterday's deadline. Используйте were и would have.|If I were organised, I would have met yesterday's deadline.|Состояние и прошлый результат.
+T|Перенесите результат в настоящее: If I had taken the job, I would have worked there last year.|If I had taken the job, I would work there now.|Would + V1 для настоящего.
+T|Исправьте V3: If we had chose the other option, we would be ready now.|If we had chosen the other option, we would be ready now.|Chosen — V3.
+S|Опишите одно прошлое решение и его возможное влияние на настоящее.|If I had taken the course, I would speak English better now. If I were more organised, I would have completed yesterday's work on time.
+W|Напишите два смешанных условия для анализа проекта.|If the company had invested earlier, it would have a better system now. If we were more experienced, we might have avoided the last error.
+# Wish and if only|Желания и сожаления
+R|Wish + Past Simple выражает желание изменить настоящее: I wish I knew. Wish + Past Perfect — сожаление о прошлом. Wish + would часто выражает желание изменения поведения или ситуации, обычно вне прямого контроля говорящего. If only усиливает значение. Для достижимого будущего часто подходит hope.
+F|I wish I [knew/know] the answer. (I do not know it)|Past form для нереального настоящего.
+F|I wish I [had called/have called] yesterday.|Сожаление о прошлом.
+F|If only we [had/have] more space now.|Гипотетическое настоящее.
+F|I wish the printer [would stop/will stop] making that noise.|Желаемое изменение поведения устройства.
+F|I [hope/wish] the delivery arrives tomorrow. (real possibility)|Hope + Present Simple для надежды.
+X|She wishes she [were/is] taller. (hypothetical)|Were в формальном варианте.
+X|If only I had [checked/check] the file yesterday.|Had + V3.
+X|I wish you [would listen/will listen] more carefully.|Wish + would для желаемого изменения.
+READ|A busy office|Nora wishes she had a quieter office.|What does Nora wish she had?|a quieter office
+R2|She wishes she had checked the schedule yesterday.|What does she regret not checking?|the schedule
+R2|She hopes the new schedule will help.|What does she hope will help?|the new schedule
+R4|The team is discussing improvements.
+L|I wish I had more time today.|What do I wish I had?|more time
+L2|If only I had sent the form yesterday.|What do I regret not sending?|the form
+L2|I hope the office is open tomorrow.|When do I hope the office is open?|tomorrow
+T|Выразите желание: I do not know the answer.|I wish I knew the answer.|Wish + Past Simple.
+T|Выразите сожаление: I did not check the address.|I wish I had checked the address.|Wish + Past Perfect.
+T|Замените I wish на If only: I wish I had more time.|If only I had more time.|Усиленное желание.
+T|Выразите реальную надежду: The delivery may arrive tomorrow.|I hope the delivery arrives tomorrow.|Hope для возможного события.
+S|Назовите желание о настоящем и сожаление о прошлом.|I wish I had more time. I wish I had studied harder last year. I hope I can improve this year.
+W|Напишите три предложения о профессиональном развитии.|I wish I knew more about data analysis. I wish I had attended the workshop. I hope I can take another course soon.
+# Conditional inversion|Инверсия в условных конструкциях
+R|В формальном стиле if иногда опускается, а вспомогательный глагол переносится вперёд: Had I known = If I had known; Were I to leave = If I were to leave; Should you need help = If you should need help. Это не вопрос. Отрицание обычно остаётся после подлежащего: Had I not known.
+F|[Had/Did] I known, I would have called.|Had + subject + V3.
+F|[Should/Do] you need help, contact us. (formal inversion)|Should you need = if you should need.
+F|[Were/Was] I in your position, I would wait. (formal inversion)|Were + subject.
+F|Had we [checked/check] the files, we would have found the error.|Had + V3.
+F|Were the price [to fall/falls], we might buy the device.|Were + subject + to V1.
+X|[Had/Have] she arrived earlier, she would have met him.|Past Perfect inversion.
+X|Should the client [ask/asks], please explain the procedure.|Should + V1.
+X|Were I [to accept/accepted] the offer, I would move.|Were + to V1.
+READ|A formal notice|Should you need support, contact the help desk.|Whom should you contact?|the help desk
+R2|Should your address change, notify the office.|Whom should you notify?|the office
+R2|Had we received the update earlier, we would have replied on Monday.|When would we have replied?|on Monday
+R4|The office will respond within two days.
+L|Should you require a receipt, contact reception.|Whom should you contact?|reception
+L2|Were the date to change, we would notify all guests.|Who would we notify?|all guests
+L2|Had we known about the delay, we would have booked another room.|What would we have booked?|another room
+T|Уберите if через инверсию: If I had known, I would have called.|Had I known, I would have called.|Had + subject.
+T|Уберите if: If you should need help, contact us.|Should you need help, contact us.|Should + subject.
+T|Уберите if: If I were to leave, I would notify you.|Were I to leave, I would notify you.|Were + subject + to.
+T|Восстановите if: Had we checked the date, we would have arrived on time.|If we had checked the date, we would have arrived on time.|Прямой порядок после if.
+S|Произнесите два вежливых формальных условия для клиентов.|Should you need assistance, please call us. Should your plans change, let us know.
+W|Составьте короткое официальное уведомление с should-inversion.|Should you require further information, contact our office. Should your address change, please update your details.
+# Conditions and risk|Условия, вероятность и риски
+R|В сценарном анализе различайте возможное будущее (if + Present Simple), гипотезу (if + Past Simple) и альтернативное прошлое (if + Past Perfect). May, might, could в результате позволяют показать неопределённость. Не выдавайте условный прогноз за установленный факт.
+F|If the supplier is late tomorrow, production [may stop/may stopped].|May + V1, возможный риск.
+F|If we had a backup plan now, we [could reduce/could reduced] the risk.|Гипотетическое настоящее.
+F|If the team had tested the system, it might have [found/find] the fault.|Альтернативное прошлое.
+F|If the costs rise next month, we [will review/would have reviewed] the budget.|Возможное будущее.
+F|If demand were higher, the company [would need/will needed] more staff.|Гипотеза.
+X|If the budget is approved tomorrow, we [can start/can started] work.|Can + V1.
+X|If they had checked the supplier, they might have [avoided/avoid] the loss.|Might have + V3.
+X|If the system were faster, it [could handle/could handled] more requests.|Could + V1.
+READ|Risk review|If the supplier is late, the team may use reserve stock.|What may the team use?|reserve stock
+R2|If the reserve runs out, the team will contact another supplier.|Whom will the team contact?|another supplier
+R2|The team will review the risk on Monday.|When will the team review the risk?|on Monday
+R4|The forecast is not a guarantee.
+L|If the test fails, we may delay the launch.|What may we delay?|the launch
+L2|If we had more engineers, we could test faster.|What resource would help?|more engineers
+L2|We will update the risk register tomorrow.|When will we update the risk register?|tomorrow
+T|Сформулируйте риск с may: The server may fail. The service may stop.|If the server fails, the service may stop.|Возможное будущее.
+T|Сформулируйте гипотезу: We do not have enough staff. We cannot finish early. Используйте had и could.|If we had enough staff, we could finish early.|Second conditional.
+T|Сформулируйте прошлую альтернативу: We did not test the backup. We missed the fault. Используйте might have found.|If we had tested the backup, we might have found the fault.|Third conditional, неопределённость.
+T|Замените will на may: If demand rises, we will need more staff.|If demand rises, we may need more staff.|May показывает неопределённость.
+S|Представьте три сценария риска и меры реагирования.|If the supplier is late, we may use reserves. If we had more stock, we could reduce the risk. If the test fails, we will postpone the launch.
+W|Напишите короткую аналитическую записку: условие, риск, мера.|If the system fails, users may lose access. If the backup works, the team can restore the service. If the fault continues, we will contact the provider.
+# Conditional integration|Интеграция условий в речи и письме
+R|Определяйте смысл до выбора формы: регулярное правило, возможное будущее, гипотетическое настоящее, альтернативное прошлое или смешанное условие. If не всегда вводит условие: в I asked if she was ready оно означает «ли». Согласовывайте форму результата с контекстом, а не только с маркером if.
+F|If the device overheats, it [switches/switch] off automatically. (routine)|Zero conditional.
+F|If you finish tomorrow, I [will review/would have reviewed] the report.|First conditional.
+F|If I were you, I [would ask/will asked] for clarification.|Second conditional.
+F|If we had known yesterday, we [would have acted/would act now] yesterday.|Third conditional.
+F|I asked if she [was/were] ready.|If означает whether в косвенном вопросе.
+X|If the client calls tomorrow, we [will reply/would have replied].|Возможное будущее.
+X|If he had saved the file, he would [have kept/kept] the changes.|Would have + V3.
+X|If we had invested earlier, we [would have/would have had] more capacity now.|Mixed: настоящее следствие.
+READ|A decision memo|If the client approves the proposal, we will start next week.|When will we start?|next week
+R2|If we had a larger team, we could finish sooner.|What would help us finish sooner?|a larger team
+R2|If we had checked the costs earlier, we might have avoided the error.|What might we have avoided?|the error
+R4|The manager asked if the plan was ready.
+L|If the meeting starts late, we will shorten the agenda.|What will we shorten?|the agenda
+L2|If I were the chair, I would begin with the main issue.|What would I begin with?|the main issue
+L2|If we had sent the agenda earlier, the guests could have prepared.|Who could have prepared?|the guests
+T|Условие-правило: The sensor detects smoke. The alarm sounds.|If the sensor detects smoke, the alarm sounds.|Zero conditional.
+T|Возможное будущее: The client approves tomorrow. We will send the contract.|If the client approves tomorrow, we will send the contract.|First conditional.
+T|Гипотеза: I do not have the authority. I cannot approve the plan. Используйте had и could.|If I had the authority, I could approve the plan.|Second conditional.
+T|Альтернативное прошлое: We did not read the instructions. We made a mistake. Используйте would have avoided.|If we had read the instructions, we would have avoided the mistake.|Third conditional.
+S|Проведите устный разбор решения: правило, прогноз, гипотеза и прошлый урок.|If the file is incomplete, the system rejects it. If we finish tomorrow, we will send it. If we had more time, we could improve it. If we had checked earlier, we would have avoided the error.
+W|Подготовьте четыре условных предложения для управленческой записки.|If a request is incomplete, we return it. If the budget is approved, we will proceed. If we had more staff, we could finish sooner. If we had planned better, we might have avoided the delay.

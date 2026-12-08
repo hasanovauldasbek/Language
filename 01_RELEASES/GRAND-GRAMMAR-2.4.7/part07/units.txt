@@ -1,0 +1,370 @@
+# Manner and form|Образ действия и форма
+R|Наречие образа действия уточняет, как происходит действие. Многие образуются от прилагательных с -ly: careful → carefully, easy → easily. Good соответствует well, fast и hard могут быть наречиями без -ly. После связочного глагола обычно прилагательное: The plan looks good. Наречие образа действия часто следует за дополнением, а не между глаголом и коротким дополнением.
+C|a careful worker|She works carefully.|Прилагательное описывает человека, наречие — действие.
+C|He speaks well.|He is a good speaker.|Well — наречие; good — прилагательное.
+C|They work hard.|They hardly work.|Hard — усердно; hardly — почти не.
+V|a|careful worker|Прилагательное описывает человека, наречие — действие.
+V|He|speaks well.|Well — наречие; good — прилагательное.
+V|They|work hard.|Hard — усердно; hardly — почти не.
+F|She answered ___. (politely/polite)|politely|Наречие характеризует ответ.
+F|He drives ___. (careful/carefully)|carefully|Образ действия.
+F|The machine runs ___. (well/good)|well|Well после глагола действия.
+F|The train moves ___. (fastly/fast)|fast|Fast не требует -ly.
+F|They completed the task ___. (easily/easyly)|easily|Y → i + ly.
+B|The trainer spoke clearly.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The students listened carefully.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|One student answered politely.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The group completed the exercise easily.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|She is a careful driver. (drives)|She drives carefully.|Adjective → adverb.
+T|He is a good singer. (sings)|He sings well.|Good → well.
+T|They are polite speakers. (speak)|They speak politely.|Образ действия.
+T|The team made a quick response. (responded)|The team responded quickly.|Quick → quickly.
+E|She answered [polite]. — замените форму в скобках согласно условию.|politely|Наречие характеризует ответ.
+E|He drives [careful]. — замените форму в скобках согласно условию.|carefully|Образ действия.
+E|The machine runs [good]. — замените форму в скобках согласно условию.|well|Well после глагола действия.
+READ|A useful demonstration|The trainer spoke clearly. The students listened carefully. One student answered politely. The group completed the exercise easily.
+RQ|How did the trainer speak?|clearly|Ответ в первом предложении текста.
+RQ|How did they listen?|carefully|Ответ в предложении 2 текста.
+RQ|How did the student answer?|politely|Ответ в предложении 3 текста.
+L|The driver stopped safely. The passengers waited quietly. The guide explained the route clearly.
+LQ|How did the driver stop?|safely|Ответ в предложении 1 аудио.
+LQ|How did they wait?|quietly|Ответ в предложении 2 аудио.
+LQ|How did the guide explain?|clearly|Ответ в предложении 3 аудио.
+S|Опишите, как выполняете три рабочих действия.|I check figures carefully. I reply politely. I explain tasks clearly.
+W|Напишите инструкцию с четырьмя наречиями образа действия.|Read the form carefully. Enter the details accurately. Speak clearly. Close the file safely.
+X|Please speak ___. (clearly/clearful)|clearly|Clearly.
+X|The staff worked ___ to finish on time. (усердно) (hardly/hard)|hard|Hard.
+X|The door closed ___. (quietly/quiet)|quietly|Quietly описывает действие.
+# Frequency|Частотность
+R|Always, usually, often, sometimes, rarely, never показывают частоту. В нейтральном порядке они стоят перед смысловым глаголом, после be и обычно после первого вспомогательного. Sometimes может стоять в начале. Never уже выражает отрицание; не добавляйте обычное not. Точные выражения every day, twice a week часто стоят в конце.
+C|She usually arrives early.|She is usually early.|Перед смысловым, после be.
+C|I never miss a meeting.|I don't never miss a meeting. (нестандартное двойное отрицание)|Never уже отрицательное.
+C|We often check the list.|We check the list twice a week.|Нечёткая и точная частота.
+V|She usually|arrives early.|Перед смысловым, после be.
+V|I never|miss a meeting.|Never уже отрицательное.
+V|We often|check the list.|Нечёткая и точная частота.
+F|He ___ the figures. (нейтрально) (usually checks/checks usually)|usually checks|Перед глаголом.
+F|She ___ ready. (нейтрально) (always is/is always)|is always|После be.
+F|We have ___ this error. (never seen/seen never)|never seen|После первого вспомогательного.
+F|They meet ___. (every Fridays/every Friday)|every Friday|Every + singular.
+F|I ___ my badge. (never forget/don't never forget)|never forget|Never без not.
+B|I usually arrive at nine.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|My colleague often checks the mail first.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We meet twice a week.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The office is rarely quiet in the afternoon.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|She checks the calendar. (insert usually)|She usually checks the calendar.|Позиция.
+T|He is late. (insert rarely)|He is rarely late.|После be.
+T|They have visited the site. (insert never)|They have never visited the site.|После have.
+T|I do not miss calls. (use never)|I never miss calls.|Отрицание через never.
+E|He [checks usually] the figures. (нейтрально) — замените форму в скобках согласно условию.|usually checks|Перед глаголом.
+E|She [always is] ready. (нейтрально) — замените форму в скобках согласно условию.|is always|После be.
+E|We have [seen never] this error. — замените форму в скобках согласно условию.|never seen|После первого вспомогательного.
+READ|An office routine|I usually arrive at nine. My colleague often checks the mail first. We meet twice a week. The office is rarely quiet in the afternoon.
+RQ|When does the speaker usually arrive?|at nine|Ответ в первом предложении текста.
+RQ|What does the colleague often check?|the mail|Ответ в предложении 2 текста.
+RQ|How often do we meet?|twice a week|Ответ в предложении 3 текста.
+L|I always check the calendar before work. We rarely meet on Fridays. Our team reports every Monday.
+LQ|What is always checked?|the calendar|Ответ в предложении 1 аудио.
+LQ|When do we rarely meet?|on Fridays|Ответ в предложении 2 аудио.
+LQ|When does the team report?|every Monday|Ответ в предложении 3 аудио.
+S|Опишите рабочую неделю с usually, rarely, always и точной частотой.|I usually arrive early. I rarely work on Sunday. I always check my tasks. We meet twice a week.
+W|Напишите распорядок отдела с четырьмя показателями частоты.|We usually review tasks on Monday. The manager is always available at ten. We rarely change the agenda. We publish updates every Friday.
+X|He ___ from home. (нейтрально) (often works/works often)|often works|Перед смысловым.
+X|The office ___ empty. (нейтрально) (rarely is/is rarely)|is rarely|После be.
+X|We check the register ___. (twice a week/twice week)|twice a week|Частота.
+# Time and sequence|Время и последовательность
+R|Наречия времени отвечают на вопрос when: now, soon, yesterday, recently. Already показывает, что действие произошло к моменту отсчёта; yet в вопросах и отрицаниях часто ставится в конце. Still обозначает продолжение. First, next, then, finally организуют последовательность. Позиция может зависеть от фокуса и контекста.
+C|She has already arrived.|She hasn't arrived yet.|Уже и ещё не.
+C|He still works here.|He no longer works here.|Продолжение или прекращение.
+C|First, open the file.|Finally, save the file.|Начало и конец последовательности.
+V|She has|already arrived.|Уже и ещё не.
+V|He still|works here.|Продолжение или прекращение.
+V|First, open|the file.|Начало и конец последовательности.
+F|We haven't finished ___. (ещё не) (yet/already)|yet|Yet в конце.
+F|She has ___ sent it. (уже) (yet/already)|already|Already.
+F|He ___ lives here. (по-прежнему) (still/yet)|still|Still.
+F|___, switch on the computer. (первый шаг) (Finally/First)|First|First.
+F|The meeting ended ___. (вчера) (yesterday/soon)|yesterday|Yesterday.
+B|First, I checked the figures.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Then I updated the table.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Finally, I sent the report.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager has already replied.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|She sent it before now. (has already)|She has already sent it.|Связь с настоящим.
+T|The work is not complete. (hasn't finished yet, subject we)|We haven't finished yet.|Ещё не.
+T|He continues to work here. (still)|He still works here.|Продолжение.
+T|The last step is to save the file. (finally)|Finally, save the file.|Последовательность.
+E|We haven't finished [already]. (ещё не) — замените форму в скобках согласно условию.|yet|Yet в конце.
+E|She has [yet] sent it. (уже) — замените форму в скобках согласно условию.|already|Already.
+E|He [yet] lives here. (по-прежнему) — замените форму в скобках согласно условию.|still|Still.
+READ|Preparing a document|First, I checked the figures. Then I updated the table. Finally, I sent the report. The manager has already replied.
+RQ|What was the first step?|checked the figures|Ответ в первом предложении текста.
+RQ|What did the speaker update?|the table|Ответ в предложении 2 текста.
+RQ|What was sent?|the report|Ответ в предложении 3 текста.
+L|The form is still incomplete. We have already printed the guide. The director has not signed it yet.
+LQ|What is incomplete?|the form|Ответ в предложении 1 аудио.
+LQ|What has been printed?|the guide|Ответ в предложении 2 аудио.
+LQ|Who has not signed it?|the director|Ответ в предложении 3 аудио.
+S|Объясните последовательность подготовки отчёта.|First, I collect the data. Then I check the figures. Finally, I send the report.
+W|Составьте статус задач с already, yet, still и finally.|We have already collected the data. We have not checked the figures yet. The table is still incomplete. Finally, we will send the report.
+X|Have you paid ___? (уже?) (yet/still)|yet|Yet.
+X|The file is ___ open. (всё ещё) (yet/still)|still|Still.
+X|___, close the program. (последний шаг) (Finally/First)|Finally|Finally.
+# Place and direction|Место и направление
+R|Here, there, upstairs, downstairs, inside, outside, nearby, away часто выступают наречиями места. После go home и come here не требуется to. Слово there может указывать на место, а в there is выполняет другую грамматическую функцию. Nearby как наречие не требует объекта; near может быть предлогом. Место обычно следует за глаголом или дополнением.
+C|Go home.|Go to the office.|Home как наречие без to; office требует предлога.
+C|Wait here.|Wait there.|Разные ориентиры.
+C|She lives nearby.|She lives near the station.|Nearby без объекта; near + объект.
+V|Go|home.|Home как наречие без to; office требует предлога.
+V|Wait|here.|Разные ориентиры.
+V|She|lives nearby.|Nearby без объекта; near + объект.
+F|Come ___. (here/to here)|here|Без to.
+F|They went ___. (to home/home)|home|Home как направление.
+F|The printer is ___. (upstairs/to upstairs)|upstairs|Положение.
+F|We waited ___. (outside ofly/outside)|outside|Наречие места.
+F|A café is ___. (nearby/nearby to)|nearby|Nearby без объекта.
+B|The reception desk is downstairs.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The meeting room is upstairs.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|A café is nearby.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Visitors can wait inside.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Return to your home. (go home)|Go home.|Home без to.
+T|Come to this place. (here)|Come here.|Дейктическое место.
+T|Wait in the area outside. (outside)|Wait outside.|Наречие.
+T|She lives a short distance away. (nearby)|She lives nearby.|Близость.
+E|Come [to here]. — замените форму в скобках согласно условию.|here|Без to.
+E|They went [to home]. — замените форму в скобках согласно условию.|home|Home как направление.
+E|The printer is [to upstairs]. — замените форму в скобках согласно условию.|upstairs|Положение.
+READ|Finding the office|The reception desk is downstairs. The meeting room is upstairs. A café is nearby. Visitors can wait inside.
+RQ|Where is the reception desk?|downstairs|Ответ в первом предложении текста.
+RQ|Where is the meeting room?|upstairs|Ответ в предложении 2 текста.
+RQ|What is nearby?|a café|Ответ в предложении 3 текста.
+L|Please wait here. The lift is upstairs. The taxi is outside.
+LQ|Where should you wait?|here|Ответ в предложении 1 аудио.
+LQ|Where is the lift?|upstairs|Ответ в предложении 2 аудио.
+LQ|Where is the taxi?|outside|Ответ в предложении 3 аудио.
+S|Объясните посетителю, где ждать и куда идти, без лишних to.|Please wait here. The office is upstairs. Your taxi is outside.
+W|Напишите короткие указания для гостей здания.|Come inside and wait here. The meeting room is upstairs. There is a café nearby.
+X|Please sit ___. (there/to there)|there|There.
+X|The children ran ___. (to inside/inside)|inside|Inside как наречие.
+X|I left my bag ___. (downstairs/to downstairs)|downstairs|Место.
+# Degree|Степень и интенсивность
+R|Very, quite, rather, fairly, extremely, slightly усиливают или ослабляют признак. Too указывает на избыточность, enough — достаточность. Very обычно не усиливает сравнительную степень; используйте much, far, a little: much faster. Enough после прилагательного или наречия. Almost обозначает близость к пределу, а не завершение.
+C|very fast|much faster|Very с базовой формой, much с comparative.
+C|almost finished|completely finished|Почти и полностью.
+C|too slowly|slowly enough (достаточно медленно)|Разная оценка относительно цели.
+V|very|fast|Very с базовой формой, much с comparative.
+V|almost|finished|Почти и полностью.
+V|too|slowly|Разная оценка относительно цели.
+F|The new method works ___ better. (much/very)|much|Much + comparative.
+F|Speak slowly ___ for everyone to follow. (very enough/enough)|enough|Enough после adverb.
+F|The file is ___ ready, but one page is missing. (almost/entirely)|almost|Почти.
+F|The room is ___ warmer than before. (немного) (completely/slightly)|slightly|Slightly.
+F|The machine runs ___ quietly. (обычный усилитель) (very/very much)|very|Very + adverb.
+B|The new system works much faster.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The interface is slightly clearer.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The update is almost complete.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will check the last screen tomorrow.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|The new method is considerably faster. (much)|The new method is much faster.|Усиление сравнения.
+T|The report is nearly complete. (almost)|The report is almost complete.|Близость к пределу.
+T|She spoke sufficiently loudly. (enough)|She spoke loudly enough.|Позиция enough.
+T|The room is a little warmer. (slightly)|The room is slightly warmer.|Небольшое различие.
+E|The new method works [very] better. — замените форму в скобках согласно условию.|much|Much + comparative.
+E|Speak slowly [very enough] for everyone to follow. — замените форму в скобках согласно условию.|enough|Enough после adverb.
+E|The file is [entirely] ready, but one page is missing. — замените форму в скобках согласно условию.|almost|Почти.
+READ|Testing a new system|The new system works much faster. The interface is slightly clearer. The update is almost complete. We will check the last screen tomorrow.
+RQ|How does the new system work?|much faster|Ответ в первом предложении текста.
+RQ|What is slightly clearer?|the interface|Ответ в предложении 2 текста.
+RQ|Is the update completely finished?|no|Ответ в предложении 3 текста.
+L|The room is extremely quiet. The new chair is much more comfortable. The task is almost finished.
+LQ|How quiet is the room?|extremely quiet|Ответ в предложении 1 аудио.
+LQ|What is more comfortable?|the new chair|Ответ в предложении 2 аудио.
+LQ|Is the task completely finished?|no|Ответ в предложении 3 аудио.
+S|Сравните две версии программы, указав степень изменений.|The new version is much faster. The menu is slightly clearer. The update is almost complete.
+W|Напишите краткий отчёт о тестировании, избегая неточных преувеличений.|The new process runs much faster in our test. The screen is slightly brighter. The setup is almost complete; one check remains.
+X|This route is ___ shorter. (far/very)|far|Far + comparative.
+X|The task is ___ done; one step remains. (completely/almost)|almost|Almost.
+X|He speaks ___ slowly. (extremely/extremeness)|extremely|Наречие степени.
+# Focus and scope|Фокус и область действия
+R|Only, even, also, just особенно чувствительны к позиции: Only Anna called — никто другой; Anna called only Ben — никому другому. Only часто стоит перед элементом фокуса, но разговорная позиция перед глаголом может быть неоднозначной. Also обычно перед смысловым глаголом или после be; too и as well часто в конце. Even подчёркивает неожиданность. В инструкциях делайте область действия явной.
+C|Only Sam called.|Sam called only Mia.|Ограничивается подлежащее или объект.
+C|She also checks invoices.|She checks invoices too.|Дополнение к уже названному действию.
+C|Even the manager agreed.|The manager only agreed. (не сделал другого)|Неожиданность и ограничение.
+V|Only|Sam called.|Ограничивается подлежащее или объект.
+V|She also|checks invoices.|Дополнение к уже названному действию.
+V|Even the|manager agreed.|Неожиданность и ограничение.
+F|___ Anna can approve it. (никто другой) (Only/Also)|Only|Фокус на Anna.
+F|Anna invited ___ Ben. (никого больше) (even/only)|only|Ограничение объекта.
+F|She ___ the list. (нейтрально) (also checks/checks also)|also checks|Also перед смысловым.
+F|He is ___ a trainer. (too also/also)|also|Also после be.
+F|I need a copy ___. (too/even also)|too|Too в конце.
+B|Only the manager can edit the file.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The assistant can also view it.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We share it only with staff.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Even the director uses the same rules.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Nobody except Sam called. (only)|Only Sam called.|Ограничение субъекта.
+T|Sam called nobody except Mia. (only)|Sam called only Mia.|Ограничение объекта.
+T|She checks the list and the invoice. (also checks the invoice)|She also checks the invoice.|Дополнительное действие.
+T|The manager agreed, surprisingly. (even the manager)|Even the manager agreed.|Неожиданность.
+E|[Also] Anna can approve it. (никто другой) — замените форму в скобках согласно условию.|Only|Фокус на Anna.
+E|Anna invited [even] Ben. (никого больше) — замените форму в скобках согласно условию.|only|Ограничение объекта.
+E|She [checks also] the list. (нейтрально) — замените форму в скобках согласно условию.|also checks|Also перед смысловым.
+READ|Access to a file|Only the manager can edit the file. The assistant can also view it. We share it only with staff. Even the director uses the same rules.
+RQ|Who can edit the file?|the manager|Ответ в первом предложении текста.
+RQ|Who can also view the file?|the assistant|Ответ в предложении 2 текста.
+RQ|Who can receive the file?|staff|Ответ в предложении 3 текста.
+L|Only Nora has the key. Sam can also open the folder. We need the password too.
+LQ|Who has the key?|Nora|Ответ в предложении 1 аудио.
+LQ|Who can also open the folder?|Sam|Ответ в предложении 2 аудио.
+LQ|What else is needed?|the password|Ответ в предложении 3 аудио.
+S|Объясните, кто может просматривать и редактировать учебный файл.|Only the manager can edit it. The assistant can also view it. We need the password too.
+W|Напишите инструкцию доступа так, чтобы only не создавало двусмысленность.|Only authorised staff can open the file. They may share it only with the project team. The manager can also edit it.
+X|___ the director was surprised. (даже) (Even/Only)|Even|Even.
+X|Only the team leader ___ changes. (can approving/can approve)|can approve|Ограничение лица; modal + verb.
+X|We have ___ a note. (нейтрально) (also added/added also)|also added|После вспомогательного.
+# Flat adverbs and lookalikes|Похожие формы с разным смыслом
+R|Hard/hardly, late/lately, near/nearly имеют разные значения. Hard — усердно или сильно, hardly — почти не; late — поздно, lately — в последнее время; near — близко, nearly — почти. Fast, straight, early могут функционировать как наречия без -ly. Не добавляйте -ly автоматически: это может изменить значение.
+C|They worked hard.|They hardly worked.|Усердно и почти не.
+C|He arrived late.|I haven't seen him lately.|Поздно и в последнее время.
+C|The car nearly stopped.|The car stopped near the gate.|Почти и близко.
+V|They|worked hard.|Усердно и почти не.
+V|He|arrived late.|Поздно и в последнее время.
+V|The car|nearly stopped.|Почти и близко.
+F|We worked ___ all day. (усердно) (hard/hardly)|hard|Hard.
+F|I can ___ hear you. (почти не) (hard/hardly)|hardly|Hardly.
+F|She arrived ___ at the meeting. (поздно) (late/lately)|late|Late.
+F|I haven't heard from him ___. (в последнее время) (late/lately)|lately|Lately.
+F|The job is ___ finished. (почти) (nearly/near)|nearly|Nearly.
+B|We arrived early.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team worked hard.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We nearly finished the report.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The director arrived late.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|We almost finished. (nearly)|We nearly finished.|Почти.
+T|I can barely see it. (hardly)|I can hardly see it.|Почти не.
+T|He arrived after the expected time. (late)|He arrived late.|Поздно.
+T|She has been busy recently. (lately)|She has been busy lately.|Недавний период.
+E|We worked [hardly] all day. (усердно) — замените форму в скобках согласно условию.|hard|Hard.
+E|I can [hard] hear you. (почти не) — замените форму в скобках согласно условию.|hardly|Hardly.
+E|She arrived [lately] at the meeting. (поздно) — замените форму в скобках согласно условию.|late|Late.
+READ|A busy morning|We arrived early. The team worked hard. We nearly finished the report. The director arrived late.
+RQ|When did we arrive?|early|Ответ в первом предложении текста.
+RQ|How did the team work?|hard|Ответ в предложении 2 текста.
+RQ|Did we completely finish?|no|Ответ в предложении 3 текста.
+L|I can hardly hear the speaker. The meeting started late. We have been very busy lately.
+LQ|Can the listener hear clearly?|no|Ответ в предложении 1 аудио.
+LQ|When did it start?|late|Ответ в предложении 2 аудио.
+LQ|When has the team been busy?|lately|Ответ в предложении 3 аудио.
+S|Расскажите о дне, употребив hard, hardly, late и nearly.|We worked hard. I could hardly hear the call. I arrived late. We nearly finished the task.
+W|Составьте сообщение о задержке, отличая late от lately и nearly от near.|The train arrived late. We have had several delays lately. The work is nearly complete.
+X|The train travels ___. (fast/fastly)|fast|Fast.
+X|Go ___ ahead. (straightly/straight)|straight|Straight.
+X|We left ___. (early/earlyly)|early|Early.
+# Sentence adverbs|Наречия комментария
+R|Sentence adverbs выражают отношение автора ко всему высказыванию: fortunately, unfortunately, probably, apparently, personally. В начале предложения комментарий часто отделяется запятой. Probably обычно перед смысловым глаголом или после первого вспомогательного. Apparently указывает на сведения или видимость, а не установленный факт. В отчётах различайте наблюдение, предположение и оценку.
+C|Fortunately, nobody was hurt.|Nobody was hurt fortunately. (иной акцент)|Комментарий ко всему событию.
+C|She will probably come.|She will certainly come.|Разная уверенность.
+C|Apparently, the file is missing.|The file is missing.|Сообщение с оговоркой и без неё.
+V|Fortunately, nobody|was hurt.|Комментарий ко всему событию.
+V|She will|probably come.|Разная уверенность.
+V|Apparently, the|file is missing.|Сообщение с оговоркой и без неё.
+F|___, the meeting was cancelled. (Unfortunately/Fortunate)|Unfortunately|Комментарий.
+F|She will ___ soon. (нейтрально) (arrive probably/probably arrive)|probably arrive|После will.
+F|___, I prefer the first option. (Personally/Personal)|Personally|Личное мнение.
+F|___, the file was deleted. (по имеющимся сведениям) (Absolute/Apparently)|Apparently|Оговорка.
+F|___, everyone arrived safely. (Fortunately/Fortunate)|Fortunately|Наречие.
+B|Unfortunately, the printer stopped working.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Apparently, the cable is damaged.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The technician will probably arrive at noon.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Fortunately, another printer is available.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|It is likely that she will come. (probably)|She will probably come.|Вероятность.
+T|It is unfortunate that we missed the bus. (unfortunately)|Unfortunately, we missed the bus.|Комментарий.
+T|In my personal opinion, this is useful. (personally)|Personally, I think this is useful.|Мнение.
+T|It seems that the file is missing. (apparently)|Apparently, the file is missing.|Оговорка.
+E|[Fortunate], the meeting was cancelled. — замените форму в скобках согласно условию.|Unfortunately|Комментарий.
+E|She will [arrive probably] soon. (нейтрально) — замените форму в скобках согласно условию.|probably arrive|После will.
+E|[Personal], I prefer the first option. — замените форму в скобках согласно условию.|Personally|Личное мнение.
+READ|Reporting an issue|Unfortunately, the printer stopped working. Apparently, the cable is damaged. The technician will probably arrive at noon. Fortunately, another printer is available.
+RQ|What stopped working?|the printer|Ответ в первом предложении текста.
+RQ|What appears to be damaged?|the cable|Ответ в предложении 2 текста.
+RQ|When will the technician probably arrive?|at noon|Ответ в предложении 3 текста.
+L|Unfortunately, the train is cancelled. The next bus will probably arrive soon. Fortunately, we have a spare ticket.
+LQ|What is cancelled?|the train|Ответ в предложении 1 аудио.
+LQ|When will the bus probably arrive?|soon|Ответ в предложении 2 аудио.
+LQ|What do we have?|a spare ticket|Ответ в предложении 3 аудио.
+S|Сообщите о проблеме, различая факт, предположение и оценку.|Unfortunately, the file is missing. Apparently, the folder was moved. We will probably find it soon.
+W|Напишите статус инцидента с оговорками о неопределённости.|Unfortunately, the printer is unavailable. Apparently, the cable is damaged, but we have not confirmed this. The technician will probably arrive at noon.
+X|He is ___ at home. (probably/probable)|probably|Probably после be.
+X|___, I do not know. (Honest/Honestly)|Honestly|Комментарий.
+X|The result is ___ inaccurate. (possibly/possibility)|possibly|Possibly.
+# Comparative adverbs|Сравнение способов действия
+R|Fast, hard, early обычно образуют сравнительную степень с -er: faster, harder, earlier. Наречия на -ly чаще требуют more: more carefully. Well → better, badly → worse. As + adverb + as выражает равенство. Не смешивайте формы сравнения с прилагательными, если описывается действие.
+C|She works faster.|She is faster.|Сравнение действия и признака человека.
+C|He drives more carefully.|He drives carefullier.|More + -ly.
+C|She sings better.|She sings more well.|Well → better.
+V|She|works faster.|Сравнение действия и признака человека.
+V|He drives|more carefully.|More + -ly.
+V|She|sings better.|Well → better.
+F|The new printer runs ___. (faster/more faster)|faster|Fast → faster.
+F|She checks figures ___. (carefullier/more carefully)|more carefully|More + -ly.
+F|He speaks ___ than before. (better/more well)|better|Well → better.
+F|We arrived ___. (more earlier/earlier)|earlier|Early → earlier.
+F|She works as ___ as he does. (quickly/quicker)|quickly|Базовое наречие.
+B|The new process runs faster.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The staff check details more carefully.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team communicates better than before.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will measure the results again.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|She works quickly, more than before. (more quickly)|She works more quickly than before.|Сравнение.
+T|He sings well, more than his brother. (better)|He sings better than his brother.|Irregular.
+T|We arrived before them. (earlier)|We arrived earlier than they did.|Время.
+T|Both teams work equally efficiently. (as ... as)|One team works as efficiently as the other.|Равенство.
+E|The new printer runs [more faster]. — замените форму в скобках согласно условию.|faster|Fast → faster.
+E|She checks figures [carefullier]. — замените форму в скобках согласно условию.|more carefully|More + -ly.
+E|He speaks [more well] than before. — замените форму в скобках согласно условию.|better|Well → better.
+READ|Comparing two processes|The new process runs faster. The staff check details more carefully. The team communicates better than before. We will measure the results again.
+RQ|Which process runs faster?|the new process|Ответ в первом предложении текста.
+RQ|How do the staff check details now?|more carefully|Ответ в предложении 2 текста.
+RQ|How does the team communicate now?|better|Ответ в предложении 3 текста.
+L|Nora types faster than Sam. Sam checks figures more carefully. Both work equally well in meetings.
+LQ|Who types faster?|Nora|Ответ в предложении 1 аудио.
+LQ|Who checks figures more carefully?|Sam|Ответ в предложении 2 аудио.
+LQ|Do they work equally well in meetings?|yes|Ответ в предложении 3 аудио.
+S|Сравните выполнение двух задач, употребив faster, better и more carefully.|I type faster now. I check figures more carefully. I communicate better than before.
+W|Напишите оценку процесса по трём наблюдаемым критериям.|The team responds faster than before. Staff check documents more carefully. The new system performs better in our trial.
+X|The machine performs ___ than expected. (irregular form) (worse/more badly)|worse|Badly → worse.
+X|Please read ___. (slowlier/more slowly)|more slowly|More + -ly.
+X|They worked ___. (harder/more harder)|harder|Hard → harder.
+# Adverbs in reports|Наречия в аналитике
+R|В аналитике значительно, постепенно, резко и стабильно выражаются словами significantly, gradually, sharply, steadily. Они характеризуют изменение, а не его причину. Approximately обозначает приближение; exactly — точность. Clearly и obviously не заменяют доказательства. Significantly в научном тексте может означать статистическую значимость, поэтому не используйте его в этом смысле без анализа. Указывайте числа и период.
+C|Sales rose gradually.|Sales rose sharply.|Медленная динамика или резкое изменение.
+C|approximately ten cases|exactly ten cases|Приближение и точное число.
+C|The number remained stable.|The number grew steadily.|Стабильный уровень и устойчивый рост.
+V|Sales|rose gradually.|Медленная динамика или резкое изменение.
+V|approximately|ten cases|Приближение и точное число.
+V|The number|remained stable.|Стабильный уровень и устойчивый рост.
+F|The total was ___ 100. (около) (approximately/exactly)|approximately|Приближение.
+F|The number increased ___ over six months. (gradual/gradually)|gradually|Наречие изменения.
+F|Costs fell ___ in May. (sharply/sharpness)|sharply|Наречие.
+F|The team responded ___. (promptness/promptly)|promptly|Образ действия.
+F|There were ___ twelve cases. (exactly/exactness)|exactly|Точное число.
+B|The number of requests rose gradually in April.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Processing time fell sharply in May.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Approximately fifty cases were closed.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will verify the figures next week.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|The increase was gradual. (increased)|The number increased gradually.|Adjective → adverb.
+T|The fall was sharp. (fell)|The number fell sharply.|Динамика.
+T|The total was about fifty. (approximately)|The total was approximately fifty.|Приближение.
+T|The checks were independent. (checked independently, subject we)|We checked the figures independently.|Метод проверки.
+E|The total was [exactly] 100. (около) — замените форму в скобках согласно условию.|approximately|Приближение.
+E|The number increased [gradual] over six months. — замените форму в скобках согласно условию.|gradually|Наречие изменения.
+E|Costs fell [sharpness] in May. — замените форму в скобках согласно условию.|sharply|Наречие.
+READ|A sample monthly report|The number of requests rose gradually in April. Processing time fell sharply in May. Approximately fifty cases were closed. We will verify the figures next week.
+RQ|When did requests rise gradually?|in April|Ответ в первом предложении текста.
+RQ|What fell sharply?|processing time|Ответ в предложении 2 текста.
+RQ|How many cases were closed?|approximately fifty|Ответ в предложении 3 текста.
+L|Costs fell gradually in June. Exactly twenty requests were received. The figures were checked independently.
+LQ|When did costs fall?|in June|Ответ в предложении 1 аудио.
+LQ|How many requests were received?|twenty|Ответ в предложении 2 аудио.
+LQ|How were the figures checked?|independently|Ответ в предложении 3 аудио.
+S|Опишите учебный график с постепенным ростом и резким снижением.|Requests rose gradually in April and fell sharply in May. Approximately fifty cases were closed.
+W|Составьте абзац об учебных данных, назовите период, число и степень изменения.|Output rose gradually from 40 to 45 units in April. It fell sharply to 30 units in May. These figures are based on the sample register.
+X|Output grew ___ over the year. (steadily/steady)|steadily|Наречие динамики.
+X|The figures were checked ___. (independent/independently)|independently|Образ действия.
+X|The estimate is ___ fifty units. (approximately/approximation)|approximately|Приближение.

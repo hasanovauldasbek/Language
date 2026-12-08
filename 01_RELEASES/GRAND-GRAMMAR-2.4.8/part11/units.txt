@@ -1,0 +1,370 @@
+# Will: decisions and offers|Решения, обещания и предложения
+R|Will + базовая форма выражает решение в момент речи, обещание, готовность помочь или прогноз. После will нет -s и to. Вопрос: Will you help? Отрицание: will not / won't. Для заранее принятого намерения часто используют going to; граница зависит от контекста.
+C|The phone is ringing. I will answer it.|The phone is ringing. I will answers it.|Will + V1.
+C|I promise I will send the file today.|I promise I will to send the file today.|Обещание.
+C|Will you help me? (с will)|Do you help me? (с will)|Вопрос с will.
+V|The phone is ringing.|I will answer it.|Will + V1.
+V|I promise I will|send the file today.|Обещание.
+V|Will you|help me?|Вопрос с will.
+F|The phone is ringing. I ___ it. (will answer/will answers)|will answer|Will + V1.
+F|I promise I ___ the file today. (will to send/will send)|will send|Обещание.
+F|___ you help me? (с will) (Will/Do)|Will|Вопрос с will.
+F|I ___ your request. (won't forgot/won't forget)|won't forget|Won't + V1.
+F|She ___ you later. (will call/will calls)|will call|После will нет -s.
+B|The printer is broken.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Lina says she will call the technician.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Omar will print the copies elsewhere.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The meeting will start on time.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The printer is broken.|The printer is not broken.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Lina says she will call the technician.|Does Lina say she will call the technician?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: Omar will print the copies elsewhere.|Omar will not print the copies elsewhere.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The meeting will start on time.|Will the meeting start on time?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|The phone is ringing. I [will answers] it. — замените только форму в скобках.|will answer|Will + V1.
+E|I promise I [will to send] the file today. — замените только форму в скобках.|will send|Обещание.
+E|[Do] you help me? (с will) — замените только форму в скобках.|Will|Вопрос с will.
+READ|An offer of help|The printer is broken. Lina says she will call the technician. Omar will print the copies elsewhere. The meeting will start on time.
+RQ|What is broken?|the printer|Ответ по первому предложению текста.
+RQ|Who will Lina call?|the technician|Ответ по предложению 2 текста.
+RQ|Where will Omar print the copies?|elsewhere|Ответ по предложению 3 текста.
+L|I will send you the agenda today. I will call you at six. I won't forget the attachment.
+LQ|What will the speaker send?|the agenda|Ответ по предложению 1 аудио.
+LQ|When will the speaker call?|at six|Ответ по предложению 2 аудио.
+LQ|What won't the speaker forget?|the attachment|Ответ по предложению 3 аудио.
+S|Предложите помощь в трёх ситуациях и дайте обещание.|I'll call the technician. I'll check the file. I won't forget.
+W|Напишите краткий ответ коллеге с обещанием и предложением помощи.|I will review the file today. I will send you a copy. I won't miss the deadline.
+X|Don't worry. We ___ you. (will help/will helped)|will help|Предложение помощи.
+X|Will they ___ soon? (arrives/arrive)|arrive|Will + V1.
+X|He ___ late. (won't be/won't is)|won't be|Will + be.
+# Going to: intentions|Намерения
+R|Am/is/are going to + V1 выражает намерение или прогноз по текущим признакам. Be согласуется с подлежащим. Не путайте с движением: I am going to the office — движение; I am going to call — намерение. Will также может выражать намерение в подходящем контексте.
+C|We are going to start a course.|We is going to start a course.|We + are.
+C|She is going to study tonight.|She is going to studies tonight.|Going to + V1.
+C|I am going to send the letter.|I going to send the letter.|Нужен be.
+V|We are going|to start a course.|We + are.
+V|She is going|to study tonight.|Going to + V1.
+V|I am going|to send the letter.|Нужен be.
+F|We ___ start a course. (are going to/is going to)|are going to|We + are.
+F|She is going to ___ tonight. (studies/study)|study|Going to + V1.
+F|I ___ send the letter. (am going to/going to)|am going to|Нужен be.
+F|___ you going to attend? (Do/Are)|Are|Вопрос с be.
+F|They are ___ cancel the visit. (намерение) (not going to/not go to)|not going to|Be not going to.
+B|Maya is going to study English.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She is going to practise every morning.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Her colleague is going to join her.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They are going to share their notes.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Maya is going to study English.|Maya is not going to study English.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: She is going to practise every morning.|Is she going to practise every morning?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: Her colleague is going to join her.|Her colleague is not going to join her.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: They are going to share their notes.|Are they going to share their notes?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|We [is going to] start a course. — замените только форму в скобках.|are going to|We + are.
+E|She is going to [studies] tonight. — замените только форму в скобках.|study|Going to + V1.
+E|I [going to] send the letter. — замените только форму в скобках.|am going to|Нужен be.
+READ|A new course|Maya is going to study English. She is going to practise every morning. Her colleague is going to join her. They are going to share their notes.
+RQ|What is Maya going to study?|English|Ответ по первому предложению текста.
+RQ|When is she going to practise?|every morning|Ответ по предложению 2 текста.
+RQ|Who is going to join her?|her colleague|Ответ по предложению 3 текста.
+L|We are going to visit the museum. We are going to buy tickets online. We are going to leave at nine.
+LQ|Where are they going to go?|the museum|Ответ по предложению 1 аудио.
+LQ|Where will they buy tickets?|online|Ответ по предложению 2 аудио.
+LQ|When are they going to leave?|at nine|Ответ по предложению 3 аудио.
+S|Расскажите о четырёх заранее выбранных намерениях.|I am going to study tonight. I am going to read a book. We are going to practise together.
+W|Составьте учебный план на неделю с going to.|I am going to study every morning. I am going to review grammar on Friday. We are going to practise speaking on Sunday.
+X|He ___ buy a ticket. (is going to/is go to)|is going to|Be going to.
+X|We are going to ___ the figures. (checked/check)|check|V1.
+X|What ___ they going to do? (are/do)|are|Вопрос с be.
+# Predictions and evidence|Прогнозы и признаки
+R|Will часто выражает прогноз как мнение; going to часто подчёркивает наблюдаемые признаки. Возможны обе формы в некоторых ситуациях. Слова probably, I think, look at помогают передать степень уверенности. Прогноз не равен гарантии.
+C|Look at those clouds! It is going to rain.|Look at those clouds! It is going rain.|Наблюдаемые признаки + be going to.
+C|I think the project will succeed.|I think the project will succeeds.|Прогноз + V1.
+C|The glass is on the edge. It is going to fall.|The glass is on the edge. It is going to falls.|Признак возможного падения.
+V|Look at those clouds!|It is going to rain.|Наблюдаемые признаки + be going to.
+V|I think the|project will succeed.|Прогноз + V1.
+V|The glass is on the|edge. It is going to fall.|Признак возможного падения.
+F|Look at those clouds! It ___. (is going to rain/is going rain)|is going to rain|Наблюдаемые признаки + be going to.
+F|I think the project ___. (will succeeds/will succeed)|will succeed|Прогноз + V1.
+F|The glass is on the edge. It ___. (is going to fall/is going to falls)|is going to fall|Признак возможного падения.
+F|It ___ an hour. (probably will takes/will probably take)|will probably take|Will + наречие + V1.
+F|She ___ late. (возможность) (may arrive/may arrives)|may arrive|May + V1.
+B|The sky is very dark.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The guide says it is going to rain.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The group will probably wait inside.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They may change the route.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The sky is very dark.|The sky is not very dark.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The guide says it is going to rain.|Does the guide say it is going to rain?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The group will probably wait inside.|The group will probably not wait inside.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: They may change the route.|May they change the route?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|Look at those clouds! It [is going rain]. — замените только форму в скобках.|is going to rain|Наблюдаемые признаки + be going to.
+E|I think the project [will succeeds]. — замените только форму в скобках.|will succeed|Прогноз + V1.
+E|The glass is on the edge. It [is going to falls]. — замените только форму в скобках.|is going to fall|Признак возможного падения.
+READ|A weather forecast|The sky is very dark. The guide says it is going to rain. The group will probably wait inside. They may change the route.
+RQ|What is dark?|the sky|Ответ по первому предложению текста.
+RQ|What does the guide expect?|rain|Ответ по предложению 2 текста.
+RQ|Where will the group probably wait?|inside|Ответ по предложению 3 текста.
+L|I think the delivery will arrive late. The roads are crowded. We may need more time.
+LQ|When is the delivery expected?|late|Ответ по предложению 1 аудио.
+LQ|Why might the delivery be late?|the roads are crowded|Ответ по предложению 2 аудио.
+LQ|What may they need?|more time|Ответ по предложению 3 аудио.
+S|Сделайте два осторожных прогноза и один прогноз по наблюдаемым признакам.|I think demand will rise. Costs may fall. Look at the clouds; it is going to rain.
+W|Напишите прогноз для учебного проекта, обозначая неопределённость.|We expect demand will rise. The system may need more capacity. Based on the current test, it is going to require an update.
+X|I expect demand ___. (will rise/will rises)|will rise|Прогноз.
+X|Look! The box ___. (going to fall/is going to fall)|is going to fall|Be going to.
+X|The system ___ under heavy load. (might fail/might fails)|might fail|Might + V1.
+# Arrangements with Present Continuous|Согласованные планы
+R|Present Continuous с будущим обстоятельством времени обозначает организованную договорённость. Часто есть участники, место или бронь. Без будущего контекста та же форма описывает текущий процесс. Going to может обозначать менее определённое намерение.
+C|We are meeting the client tomorrow at ten.|We are meet the client tomorrow at ten.|Договорённость.
+C|She is flying on Friday. (билет куплен)|She is fly on Friday. (билет куплен)|Be + V-ing.
+C|Are you meeting Ali tonight?|Do you meeting Ali tonight?|Вопрос с be.
+V|We are meeting the|client tomorrow at ten.|Договорённость.
+V|She is|flying on Friday.|Be + V-ing.
+V|Are you|meeting Ali tonight?|Вопрос с be.
+F|We ___ the client tomorrow at ten. (are meeting/are meet)|are meeting|Договорённость.
+F|She ___ on Friday. (билет куплен) (is fly/is flying)|is flying|Be + V-ing.
+F|___ you meeting Ali tonight? (Are/Do)|Are|Вопрос с be.
+F|I ___ dinner with Nora tomorrow. (am have/am having)|am having|Договорённость.
+F|They ___ on Monday. (aren't coming/aren't come)|aren't coming|Be not + V-ing.
+B|I am meeting the supplier at nine.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Lina is visiting the bank at eleven.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are having lunch with the director at noon.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The guests are leaving in the evening.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: I am meeting the supplier at nine.|I am not meeting the supplier at nine.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Lina is visiting the bank at eleven.|Is Lina visiting the bank at eleven?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We are having lunch with the director at noon.|We are not having lunch with the director at noon.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The guests are leaving in the evening.|Are the guests leaving in the evening?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|We [are meet] the client tomorrow at ten. — замените только форму в скобках.|are meeting|Договорённость.
+E|She [is fly] on Friday. (билет куплен) — замените только форму в скобках.|is flying|Be + V-ing.
+E|[Do] you meeting Ali tonight? — замените только форму в скобках.|Are|Вопрос с be.
+READ|Tomorrow's appointments|I am meeting the supplier at nine. Lina is visiting the bank at eleven. We are having lunch with the director at noon. The guests are leaving in the evening.
+RQ|When is the speaker meeting the supplier?|at nine|Ответ по первому предложению текста.
+RQ|Where is Lina going?|the bank|Ответ по предложению 2 текста.
+RQ|Who are they having lunch with?|the director|Ответ по предложению 3 текста.
+L|I am seeing the doctor tomorrow morning. We are meeting at the clinic. My sister is driving me there.
+LQ|Who is the speaker seeing?|the doctor|Ответ по предложению 1 аудио.
+LQ|Where are they meeting?|at the clinic|Ответ по предложению 2 аудио.
+LQ|Who is driving the speaker?|my sister|Ответ по предложению 3 аудио.
+S|Назовите три согласованные договорённости с точным временем.|I am meeting a client at ten. We are having lunch at noon. I am seeing a doctor on Friday.
+W|Напишите расписание личных встреч на завтра.|I am meeting the team at nine. We are visiting the site at eleven. I am having lunch with Ali at one.
+X|We ___ the office at noon tomorrow. (are visiting/are visit)|are visiting|Организованный визит.
+X|What time ___ she arriving tomorrow? (does/is)|is|Be + arriving.
+X|I ___ the dentist on Tuesday. (am seeing/am see)|am seeing|Запись на приём.
+# Timetables and time clauses|Расписание и придаточные времени
+R|Present Simple описывает официальное расписание. В придаточном времени после when, before, after, until, as soon as обычно используется present form для будущего: I'll call when I arrive. Will допустим в косвенном вопросе о будущем: I don't know when he will arrive.
+C|The train leaves at eight according to the timetable.|The train leave at eight according to the timetable.|Расписание.
+C|I'll call you when I arrive.|I'll call you when I will arrive.|Придаточное времени.
+C|Wait here until the bus comes.|Wait here until the bus will come.|Until + present.
+V|The train leaves at|eight according to the timetable.|Расписание.
+V|I'll call you|when I arrive.|Придаточное времени.
+V|Wait here until|the bus comes.|Until + present.
+F|The train ___ at eight according to the timetable. (leaves/leave)|leaves|Расписание.
+F|I'll call you when I ___. (will arrive/arrive)|arrive|Придаточное времени.
+F|Wait here until the bus ___. (comes/will come)|comes|Until + present.
+F|We will leave as soon as she ___ ready. (will be/is)|is|Будущее в придаточном времени.
+F|I don't know when he ___. (will arrive/will arrives)|will arrive|Косвенный вопрос.
+B|The bus leaves at seven.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will call you when we arrive.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will wait until the guide comes.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The tour starts at ten.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The bus leaves at seven.|The bus does not leave at seven.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We will call you when we arrive.|Will we call you when we arrive?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We will wait until the guide comes.|We will not wait until the guide comes.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The tour starts at ten.|Does the tour start at ten?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|The train [leave] at eight according to the timetable. — замените только форму в скобках.|leaves|Расписание.
+E|I'll call you when I [will arrive]. — замените только форму в скобках.|arrive|Придаточное времени.
+E|Wait here until the bus [will come]. — замените только форму в скобках.|comes|Until + present.
+READ|A travel plan|The bus leaves at seven. We will call you when we arrive. We will wait until the guide comes. The tour starts at ten.
+RQ|When does the bus leave?|at seven|Ответ по первому предложению текста.
+RQ|When will they call?|when they arrive|Ответ по предложению 2 текста.
+RQ|Who will they wait for?|the guide|Ответ по предложению 3 текста.
+L|The workshop begins at nine. I will message you when it ends. We will meet after you finish work.
+LQ|When does the workshop begin?|at nine|Ответ по предложению 1 аудио.
+LQ|When will the speaker message the listener?|when it ends|Ответ по предложению 2 аудио.
+LQ|When will they meet?|after you finish work|Ответ по предложению 3 аудио.
+S|Объясните план поездки с when, until, after.|The train leaves at eight. I'll call when I arrive. We will wait until the guide comes.
+W|Напишите инструкцию о следующих шагах после согласования.|We will send the report when the director approves it. We will call after the client replies.
+X|The course ___ next Monday according to the calendar. (starts/start)|starts|Расписание.
+X|I'll send the file after I ___ it. (will check/check)|check|Придаточное времени.
+X|Call me before you ___. (leave/will leave)|leave|Before + present.
+# Future Continuous|Будущий процесс
+R|Will be + V-ing обозначает процесс вокруг определённого момента в будущем: at ten tomorrow I will be travelling. Может употребляться в нейтральных вопросах о планируемом процессе. Не означает автоматически завершение действия.
+C|At nine tomorrow I will be travelling.|At nine tomorrow I will travelling.|Will be + V-ing.
+C|They will be working at noon.|They will be work at noon.|Процесс.
+C|Will you be using the room at ten?|Will you be use the room at ten?|Вопрос о процессе.
+V|At nine tomorrow|I will be travelling.|Will be + V-ing.
+V|They will be|working at noon.|Процесс.
+V|Will you be using|the room at ten?|Вопрос о процессе.
+F|At nine tomorrow I ___. (will be travelling/will travelling)|will be travelling|Will be + V-ing.
+F|They ___ at noon. (will be work/will be working)|will be working|Процесс.
+F|Will you ___ the room at ten? (be using/be use)|be using|Вопрос о процессе.
+F|She ___ the meeting. (won't attending/won't be attending)|won't be attending|Will not be + V-ing.
+F|This time tomorrow we ___. (will be flying/will be flew)|will be flying|Будущий процесс.
+B|At noon I will be travelling to the site.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Lina will be meeting visitors.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The technician will be testing the system.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will be working until five.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Lina will be meeting visitors.|Lina will not be meeting visitors.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The technician will be testing the system.|Will the technician be testing the system?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We will be working until five.|We will not be working until five.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: My colleague will be answering calls.|Will my colleague be answering calls?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|At nine tomorrow I [will travelling]. — замените только форму в скобках.|will be travelling|Will be + V-ing.
+E|They [will be work] at noon. — замените только форму в скобках.|will be working|Процесс.
+E|Will you [be use] the room at ten? — замените только форму в скобках.|be using|Вопрос о процессе.
+READ|Tomorrow at noon|At noon I will be travelling to the site. Lina will be meeting visitors. The technician will be testing the system. We will be working until five.
+RQ|Where will the speaker be travelling?|to the site|Ответ по первому предложению текста.
+RQ|Who will Lina be meeting?|visitors|Ответ по предложению 2 текста.
+RQ|What will the technician be testing?|the system|Ответ по предложению 3 текста.
+L|At ten I will be attending a workshop. My colleague will be answering calls. We will be returning at four.
+LQ|What will the speaker be attending?|a workshop|Ответ по предложению 1 аудио.
+LQ|What will the colleague be doing?|answering calls|Ответ по предложению 2 аудио.
+LQ|When will they be returning?|at four|Ответ по предложению 3 аудио.
+S|Опишите, что будет происходить завтра в три разных момента.|At eight I will be travelling. At ten I will be working. At six I will be studying.
+W|Напишите сообщение о доступности команды завтра.|At ten we will be attending a meeting. At noon Lina will be travelling. We will be working in the office after two.
+X|At six he ___ home. (will be driving/will driving)|will be driving|Will be + V-ing.
+X|We ___ the plan at noon. (will be discuss/will be discussing)|will be discussing|V-ing.
+X|Will they ___ at the hotel? (be staying/be stayed)|be staying|Future Continuous.
+# Future Perfect|Завершение к будущему сроку
+R|Will have + V3 описывает действие, завершённое к будущему ориентиру. By Friday задаёт срок, а не продолжительность. By the time + present clause обозначает будущий ориентир. Не путайте will finish (будущее действие) и will have finished (результат к моменту).
+C|By Friday we will have finished the report.|By Friday we will have finish the report.|Will have + V3.
+C|By noon she will have sent the file.|By noon she will have send the file.|Send → sent.
+C|Will they have completed the review by June?|Will they has completed the review by June?|Will + have.
+V|By Friday we will|have finished the report.|Will have + V3.
+V|By noon she will|have sent the file.|Send → sent.
+V|Will they have completed|the review by June?|Will + have.
+F|By Friday we ___ the report. (will have finished/will have finish)|will have finished|Will have + V3.
+F|By noon she ___ the file. (will have send/will have sent)|will have sent|Send → sent.
+F|Will they ___ the review by June? (have completed/has completed)|have completed|Will + have.
+F|By the time you arrive, I ___. (will have leave/will have left)|will have left|V3 left.
+F|We ___ the results by Monday. (won't have received/won't has received)|won't have received|Won't have + V3.
+B|By Wednesday we will have collected the forms.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|By Thursday the team will have checked them.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|By Friday the manager will have approved the report.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will send the final version on Friday afternoon.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We will send the final version on Friday afternoon.|We will not send the final version on Friday afternoon.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Перепишите целиком, исправив выделенную форму: By noon she [will have send] the file.|By noon she will have sent the file.|Send → sent.
+T|Перепишите целиком, исправив выделенную форму: Will they [has completed] the review by June?|Will they have completed the review by June?|Will + have.
+T|Перепишите целиком, исправив выделенную форму: By the time you arrive, I [will have leave].|By the time you arrive, I will have left.|V3 left.
+E|By Friday we [will have finish] the report. — замените только форму в скобках.|will have finished|Will have + V3.
+E|By noon she [will have send] the file. — замените только форму в скобках.|will have sent|Send → sent.
+E|Will they [has completed] the review by June? — замените только форму в скобках.|have completed|Will + have.
+READ|A deadline plan|By Wednesday we will have collected the forms. By Thursday the team will have checked them. By Friday the manager will have approved the report. We will send the final version on Friday afternoon.
+RQ|What will they have collected?|the forms|Ответ по первому предложению текста.
+RQ|When will the checking be complete?|by Thursday|Ответ по предложению 2 текста.
+RQ|Who will have approved the report?|the manager|Ответ по предложению 3 текста.
+L|By noon I will have printed the agenda. By two I will have prepared the room. By four I will have sent the summary.
+LQ|What will the speaker have printed?|the agenda|Ответ по предложению 1 аудио.
+LQ|When will the room be ready?|by two|Ответ по предложению 2 аудио.
+LQ|What will the speaker have sent?|the summary|Ответ по предложению 3 аудио.
+S|Назовите три результата, которые будут достигнуты к заданному сроку.|By noon I will have sent the file. By Friday we will have completed the review.
+W|Напишите план контрольных точек с by и Future Perfect.|By Tuesday we will have collected the data. By Thursday we will have checked it. By Friday we will have sent the report.
+X|By tomorrow he ___ the letter. (will have written/will have wrote)|will have written|Write → written.
+X|By six the team ___ the figures. (will have check/will have checked)|will have checked|V3 checked.
+X|Will you ___ the report by then? (have read/has read)|have read|Will have + V3.
+# Future Perfect Continuous|Продолжительность к будущему моменту
+R|Will have been + V-ing подчёркивает длительность процесса к будущему ориентиру. Часто употребляется for + период. Не предполагает, что действие обязательно прекратится. С глаголами состояния обычно выбирают Future Perfect: will have known.
+C|By June I will have been working here for two years.|By June I will have been work here for two years.|Форма will have been + ing.
+C|By noon she will have been studying for three hours.|By noon she will been studying for three hours.|Нужен have.
+C|By next year we will have known him for ten years.|By next year we will have been knowing him for ten years.|Know — состояние.
+V|By June I will have|been working here for two years.|Форма will have been + ing.
+V|By noon she will have|been studying for three hours.|Нужен have.
+V|By next year we will|have known him for ten years.|Know — состояние.
+F|By June I ___ here for two years. (will have been working/will have been work)|will have been working|Форма will have been + ing.
+F|By noon she ___ for three hours. (will been studying/will have been studying)|will have been studying|Нужен have.
+F|By next year we ___ him for ten years. (will have known/will have been knowing)|will have known|Know — состояние.
+F|Will you ___ long by then? (has been waiting/have been waiting)|have been waiting|Will + have been.
+F|By six they ___ for eight hours. (will have been travelling/will have be travelling)|will have been travelling|Been + V-ing.
+B|By June I will have been studying for six months.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|My teacher will have been teaching here for five years.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will have been practising together for three months.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We plan to continue in July.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: My teacher will have been teaching here for five years.|My teacher will not have been teaching here for five years.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We will have been practising together for three months.|Will we have been practising together for three months?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We plan to continue in July.|We do not plan to continue in July.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The driver will have been driving for four hours.|Will the driver have been driving for four hours?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|By June I [will have been work] here for two years. — замените только форму в скобках.|will have been working|Форма will have been + ing.
+E|By noon she [will been studying] for three hours. — замените только форму в скобках.|will have been studying|Нужен have.
+E|By next year we [will have been knowing] him for ten years. — замените только форму в скобках.|will have known|Know — состояние.
+READ|A training milestone|By June I will have been studying for six months. My teacher will have been teaching here for five years. We will have been practising together for three months. We plan to continue in July.
+RQ|How long will the speaker have been studying?|six months|Ответ по первому предложению текста.
+RQ|How long will the teacher have been teaching?|five years|Ответ по предложению 2 текста.
+RQ|How long will they have been practising together?|three months|Ответ по предложению 3 текста.
+L|By noon we will have been waiting for two hours. The driver will have been driving for four hours. We will take a break at noon.
+LQ|How long will they have been waiting?|two hours|Ответ по предложению 1 аудио.
+LQ|How long will the driver have been driving?|four hours|Ответ по предложению 2 аудио.
+LQ|When will they take a break?|at noon|Ответ по предложению 3 аудио.
+S|Опишите длительность двух процессов к будущей дате.|By July I will have been studying for six months. By noon we will have been working for three hours.
+W|Составьте записку о длительности проекта к контрольной дате.|By June we will have been developing the system for a year. We will have been testing it for two months.
+X|By July he ___ for a year. (will have been teaching/will has been teaching)|will have been teaching|Will + have.
+X|By Friday I ___ for six weeks. (will have training/will have been training)|will have been training|Been + V-ing.
+X|By May she ___ the flat for ten years. (will have owned/will have been owning)|will have owned|Own — состояние.
+# Future conditions and probability|Условия и вероятность
+R|В реальном будущем условии if + Present Simple, главное предложение часто will/may/can + V1. If может означать whether в косвенном вопросе, где will возможен. Might и may показывают возможность; be likely to — вероятность, be due to — ожидаемое событие по плану.
+C|If the client agrees, we will start.|If the client will agree, we will start.|Условие в present.
+C|We may need more time.|We may needs more time.|May + V1.
+C|The train is due to arrive at six.|The train is due to arrives at six.|Due to + V1.
+V|If the client|agrees, we will start.|Условие в present.
+V|We may|need more time.|May + V1.
+V|The train is due|to arrive at six.|Due to + V1.
+F|If the client ___, we will start. (agrees/will agree)|agrees|Условие в present.
+F|We ___ more time. (may needs/may need)|may need|May + V1.
+F|The train is due to ___ at six. (arrive/arrives)|arrive|Due to + V1.
+F|It is likely to ___ tomorrow. (rains/rain)|rain|Likely to + V1.
+F|If it rains, we ___ inside. (will wait/will waits)|will wait|Главная часть.
+B|If the client approves the proposal, we will start on Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team may need extra equipment.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The delivery is due to arrive on Tuesday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|If it is late, we will revise the schedule.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The team may need extra equipment.|The team may not need extra equipment.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The delivery is due to arrive on Tuesday.|Is the delivery due to arrive on Tuesday?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We might need a taxi.|We might not need a taxi.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The bus is due to arrive at eight.|Is the bus due to arrive at eight?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|If the client [will agree], we will start. — замените только форму в скобках.|agrees|Условие в present.
+E|We [may needs] more time. — замените только форму в скобках.|may need|May + V1.
+E|The train is due to [arrives] at six. — замените только форму в скобках.|arrive|Due to + V1.
+READ|A conditional plan|If the client approves the proposal, we will start on Monday. The team may need extra equipment. The delivery is due to arrive on Tuesday. If it is late, we will revise the schedule.
+RQ|When will they start if approved?|on Monday|Ответ по первому предложению текста.
+RQ|What may the team need?|extra equipment|Ответ по предложению 2 текста.
+RQ|When is the delivery due?|on Tuesday|Ответ по предложению 3 текста.
+L|If the weather improves, we will travel tomorrow. We might need a taxi. The bus is due to arrive at eight.
+LQ|When will they travel if the weather improves?|tomorrow|Ответ по предложению 1 аудио.
+LQ|What might they need?|a taxi|Ответ по предложению 2 аудио.
+LQ|When is the bus due?|at eight|Ответ по предложению 3 аудио.
+S|Объясните план с условием и возможным риском.|If we receive approval, we will start. We may need more staff.
+W|Напишите краткий план действий при двух условиях.|If the supplier confirms, we will order the materials. If the delivery is late, we will revise the schedule.
+X|If the manager ___ the draft, we will send it. (approves/will approve)|approves|Условная часть.
+X|We might ___ the date. (changed/change)|change|Might + V1.
+X|I don't know if she ___. (will come/will comes)|will come|If = whether.
+# Future integration and planning|Планирование и прогнозирование
+R|Выбирайте форму по смыслу: will — решение/обещание/прогноз; going to — намерение или признаки; Present Continuous — договорённость; Present Simple — расписание; Future Continuous — процесс; Future Perfect — результат к сроку. В отчётах отделяйте обещание от вероятности.
+C|According to the timetable, the session starts at ten.|According to the timetable, the session start at ten.|Расписание.
+C|We are meeting the client tomorrow at ten.|We are meet the client tomorrow at ten.|Договорённость.
+C|By Friday we will have completed the review.|By Friday we will have complete the review.|Результат к сроку.
+V|According to the timetable,|the session starts at ten.|Расписание.
+V|We are meeting the|client tomorrow at ten.|Договорённость.
+V|By Friday we will|have completed the review.|Результат к сроку.
+F|According to the timetable, the session ___ at ten. (starts/start)|starts|Расписание.
+F|We ___ the client tomorrow at ten. (are meet/are meeting)|are meeting|Договорённость.
+F|By Friday we ___ the review. (will have completed/will have complete)|will have completed|Результат к сроку.
+F|At noon we ___ the system. (will be test/will be testing)|will be testing|Процесс.
+F|If the data arrives, we ___ it. (will check/will checks)|will check|Условие.
+B|The review starts at nine on Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are meeting the client on Tuesday.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|By Friday we will have prepared a draft.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We may revise the final deadline.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The review starts at nine on Monday.|The review does not start at nine on Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are meeting the client on Tuesday.|Are we meeting the client on Tuesday?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We may revise the final deadline.|We may not revise the final deadline.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I am meeting the supplier tomorrow.|Am I meeting the supplier tomorrow?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|According to the timetable, the session [start] at ten. — замените только форму в скобках.|starts|Расписание.
+E|We [are meet] the client tomorrow at ten. — замените только форму в скобках.|are meeting|Договорённость.
+E|By Friday we [will have complete] the review. — замените только форму в скобках.|will have completed|Результат к сроку.
+READ|A project schedule|The review starts at nine on Monday. We are meeting the client on Tuesday. By Friday we will have prepared a draft. We may revise the final deadline.
+RQ|When does the review start?|at nine on Monday|Ответ по первому предложению текста.
+RQ|When are they meeting the client?|on Tuesday|Ответ по предложению 2 текста.
+RQ|What will they have prepared?|a draft|Ответ по предложению 3 текста.
+L|I am meeting the supplier tomorrow. At noon I will be reviewing the samples. By five I will have sent the result.
+LQ|Who is the speaker meeting?|the supplier|Ответ по предложению 1 аудио.
+LQ|What will the speaker be reviewing?|the samples|Ответ по предложению 2 аудио.
+LQ|When will the result have been sent?|by five|Ответ по предложению 3 аудио.
+S|Сформулируйте план недели с четырьмя разными будущими конструкциями.|The meeting starts at nine. We are visiting the site tomorrow. At noon we will be testing. By Friday we will have sent a report.
+W|Подготовьте проектный план с расписанием, договорённостью, прогнозом и контрольной точкой.|The review starts on Monday. We are meeting the client on Tuesday. We may need more data. By Friday we will have prepared the draft.
+X|She ___ tonight. (is going to study/is going to studies)|is going to study|Намерение.
+X|I promise I ___ today. (will replies/will reply)|will reply|Обещание.
+X|I'll call when the meeting ___. (ends/will end)|ends|Придаточное времени.

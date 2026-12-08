@@ -1,0 +1,370 @@
+# Infinitives of purpose|Инфинитив цели
+R|To + V1 объясняет цель действия: I called to confirm the time. Субъект цели обычно совпадает с субъектом главного действия. In order to формальнее; отрицание — in order not to. For + существительное обозначает назначение, но for + V1 не выражает цель.
+C|I called to confirm the date.|I called for confirm the date.|To + V1 выражает цель.
+C|We left early in order to avoid traffic.|We left early in order avoid traffic.|In order to + V1.
+C|She took notes to remember the instructions.|She took notes remembering to the instructions.|Инфинитив цели.
+V|I called to|confirm the date.|To + V1 выражает цель.
+V|We left early in|order to avoid traffic.|In order to + V1.
+V|She took notes|to remember the instructions.|Инфинитив цели.
+F|I called ___ the date. (to confirm/for confirm)|to confirm|To + V1 выражает цель.
+F|We left early in order ___ traffic. (avoid/to avoid)|to avoid|In order to + V1.
+F|She took notes ___ the instructions. (to remember/remembering to)|to remember|Инфинитив цели.
+F|I spoke quietly in order ___ disturb them. (to not to/not to)|not to|In order not to + V1.
+F|This folder is ___ invoices. (for/to)|for|For + существительное.
+B|Lena arrived early to set up the meeting room.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She called the technician to test the projector.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|She printed a list to check the guests' names.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|She kept an extra pen for visitors.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Объедините с to: I opened the window. I wanted to cool the room.|I opened the window to cool the room.|Инфинитив цели.
+T|Замените to на in order to: We called to confirm the address.|We called in order to confirm the address.|Более явная цель.
+T|Выразите отрицательную цель: I muted the phone. I did not want to interrupt the speaker. Используйте in order not to.|I muted the phone in order not to interrupt the speaker.|Отрицательный инфинитив.
+T|Исправьте: She went there for collect the keys.|She went there to collect the keys.|For + V1 неверно.
+E|I called [for confirm] the date. — замените только форму в скобках.|to confirm|To + V1 выражает цель.
+E|We left early in order [avoid] traffic. — замените только форму в скобках.|to avoid|In order to + V1.
+E|She took notes [remembering to] the instructions. — замените только форму в скобках.|to remember|Инфинитив цели.
+READ|A visit to the office|Lena arrived early to set up the meeting room. She called the technician to test the projector. She printed a list to check the guests' names. She kept an extra pen for visitors.
+RQ|Why did Lena arrive early?|to set up the meeting room|Ответ по первому предложению текста.
+RQ|Why did she call the technician?|to test the projector|Ответ по предложению 2 текста.
+RQ|Why did she print a list?|to check the guests' names|Ответ по предложению 3 текста.
+L|Omar went to the station to meet a visitor. He checked the timetable to find the right train. He brought a map for the visitor.
+LQ|Why did Omar go to the station?|to meet a visitor|Ответ по предложению 1 аудио.
+LQ|Why did he check the timetable?|to find the right train|Ответ по предложению 2 аудио.
+LQ|What did he bring?|a map|Ответ по предложению 3 аудио.
+S|Объясните три цели ваших сегодняшних действий.|I called to confirm a meeting. I checked the file to find the address. I left early to avoid traffic.
+W|Напишите план подготовки встречи с тремя целями и одним for + существительное.|I will book a room to receive guests. I will print the agenda to guide the discussion. I will arrive early to test the equipment. The folder is for handouts.
+X|He opened the file ___ the figures. (to check/for check)|to check|To + V1.
+X|We saved a copy in order ___ the data. (not losing/not to lose)|not to lose|Отрицательная цель.
+X|This room is ___ interviews. (for/to)|for|For + noun.
+# Verb + to-infinitive|Глаголы с инфинитивом
+R|После decide, hope, plan, agree, refuse, promise, manage обычно ставится to + V1. Manage to означает, что удалось сделать действие; hope to — лишь надежда. Не все глаголы допускают этот шаблон: enjoy требует -ing.
+C|We decided to wait outside.|We decided waiting outside.|Decide + to-infinitive.
+C|She hopes to join the team.|She hopes join the team.|Hope + to.
+C|He refused to sign the form.|He refused signing the form.|Refuse + to.
+V|We decided|to wait outside.|Decide + to-infinitive.
+V|She hopes to|join the team.|Hope + to.
+V|He refused to|sign the form.|Refuse + to.
+F|We decided ___ outside. (to wait/waiting)|to wait|Decide + to-infinitive.
+F|She hopes ___ the team. (join/to join)|to join|Hope + to.
+F|He refused ___ the form. (to sign/signing)|to sign|Refuse + to.
+F|They managed ___ before noon. (finish/to finish)|to finish|Manage + to: удалось.
+F|I promised ___ later. (to call/calling)|to call|Promise + to.
+B|Dana agreed to prepare the slides.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She hoped to finish before lunch.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Her colleague promised to send the figures.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They managed to complete the presentation on time.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Передайте решение: We will wait here. Начните We decided.|We decided to wait here.|Decide + to.
+T|Передайте обещание: I will send the file. Начните I promised.|I promised to send the file.|Promise + to.
+T|Исправьте: He refused signing the contract.|He refused to sign the contract.|Refuse + to.
+T|Выразите успешное действие: She succeeded in finding the key. Используйте managed.|She managed to find the key.|Manage + to.
+E|We decided [waiting] outside. — замените только форму в скобках.|to wait|Decide + to-infinitive.
+E|She hopes [join] the team. — замените только форму в скобках.|to join|Hope + to.
+E|He refused [signing] the form. — замените только форму в скобках.|to sign|Refuse + to.
+READ|A new assignment|Dana agreed to prepare the slides. She hoped to finish before lunch. Her colleague promised to send the figures. They managed to complete the presentation on time.
+RQ|What did Dana agree to do?|to prepare the slides|Ответ по первому предложению текста.
+RQ|When did she hope to finish?|before lunch|Ответ по предложению 2 текста.
+RQ|What did her colleague promise to send?|the figures|Ответ по предложению 3 текста.
+L|Ben decided to apply for the course. He planned to study in the evenings. He managed to submit the application today.
+LQ|What did Ben decide to do?|to apply for the course|Ответ по предложению 1 аудио.
+LQ|When did he plan to study?|in the evenings|Ответ по предложению 2 аудио.
+LQ|What did he manage to submit?|the application|Ответ по предложению 3 аудио.
+S|Расскажите о планах и обещаниях, используя четыре изученных глагола.|I plan to finish the course. I hope to improve my English. I agreed to help my colleague. I promised to call her.
+W|Опишите итог переговоров: что решили, обещали, отказались делать.|We agreed to review the offer. The supplier promised to send a new price list. We refused to sign before the review. We hope to reach an agreement soon.
+X|Mia agreed ___ us. (to help/helping)|to help|Agree + to.
+X|We plan ___ next month. (moving/to move)|to move|Plan + to.
+X|He failed ___ the change. (to notice/notice)|to notice|Fail + to.
+# Verb + -ing|Глаголы с формой -ing
+R|Enjoy, avoid, finish, consider, suggest, mind, keep и postpone обычно требуют -ing. Форма может обозначать занятие как объект оценки или решения. Suggest to do неверно в этой модели; допустимо suggest that someone do something.
+C|She enjoys reading reports.|She enjoys to read reports.|Enjoy + -ing.
+C|We avoided discussing private matters.|We avoided to discuss private matters.|Avoid + -ing.
+C|He finished writing the letter.|He finished to write the letter.|Finish + -ing.
+V|She enjoys|reading reports.|Enjoy + -ing.
+V|We avoided|discussing private matters.|Avoid + -ing.
+V|He finished|writing the letter.|Finish + -ing.
+F|She enjoys ___ reports. (reading/to read)|reading|Enjoy + -ing.
+F|We avoided ___ private matters. (to discuss/discussing)|discussing|Avoid + -ing.
+F|He finished ___ the letter. (writing/to write)|writing|Finish + -ing.
+F|They suggested ___ on Monday. (to meet/meeting)|meeting|Suggest + -ing.
+F|Would you mind ___ here? (waiting/to wait)|waiting|Mind + -ing.
+B|Lola enjoys reading technical articles.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She avoids checking messages during lessons.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|She suggested meeting the tutor on Friday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|She keeps practising difficult structures.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Исправьте: I enjoy to learn new words.|I enjoy learning new words.|Enjoy + -ing.
+T|Переформулируйте: We should not repeat the error. Начните We should avoid.|We should avoid repeating the error.|Avoid + -ing.
+T|Предложите действие: Let's meet tomorrow. Начните I suggest.|I suggest meeting tomorrow.|Suggest + -ing.
+T|Исправьте: She finished to read the memo.|She finished reading the memo.|Finish + -ing.
+E|She enjoys [to read] reports. — замените только форму в скобках.|reading|Enjoy + -ing.
+E|We avoided [to discuss] private matters. — замените только форму в скобках.|discussing|Avoid + -ing.
+E|He finished [to write] the letter. — замените только форму в скобках.|writing|Finish + -ing.
+READ|A better routine|Lola enjoys reading technical articles. She avoids checking messages during lessons. She suggested meeting the tutor on Friday. She keeps practising difficult structures.
+RQ|What does Lola enjoy?|reading technical articles|Ответ по первому предложению текста.
+RQ|What does she avoid?|checking messages|Ответ по предложению 2 текста.
+RQ|When did she suggest meeting?|on Friday|Ответ по предложению 3 текста.
+L|Sam finished checking the invoices. He considered taking a break. He suggested ordering lunch.
+LQ|What did Sam finish checking?|the invoices|Ответ по предложению 1 аудио.
+LQ|What did he consider taking?|a break|Ответ по предложению 2 аудио.
+LQ|What did he suggest ordering?|lunch|Ответ по предложению 3 аудио.
+S|Опишите, что вы любите, избегаете и предлагаете делать на работе.|I enjoy solving problems. I avoid interrupting colleagues. I suggest reviewing tasks every morning.
+W|Предложите три изменения рабочего процесса через suggest, consider, avoid.|I suggest reviewing the checklist. We should consider changing the schedule. We should avoid sending incomplete reports.
+X|Consider ___ the plan. (changing/to change)|changing|Consider + -ing.
+X|Keep ___ every day. (to practise/practising)|practising|Keep + -ing.
+X|We postponed ___ the service. (launching/to launch)|launching|Postpone + -ing.
+# Preposition + -ing|Предлог перед -ing
+R|После предлога глагол обычно принимает -ing: after checking, without asking, by practising. В look forward to и be used to слово to является предлогом, а не маркером инфинитива. Субъект действия должен быть понятен из контекста.
+C|Check the file before sending it.|Check the file before to send it.|Before + -ing.
+C|She left without saying goodbye.|She left without to say goodbye.|Without + -ing.
+C|We improved by practising daily.|We improved by to practise daily.|By + -ing обозначает способ.
+V|Check the file|before sending it.|Before + -ing.
+V|She left|without saying goodbye.|Without + -ing.
+V|We improved|by practising daily.|By + -ing обозначает способ.
+F|Check the file before ___ it. (sending/to send)|sending|Before + -ing.
+F|She left without ___ goodbye. (to say/saying)|saying|Without + -ing.
+F|We improved by ___ daily. (practising/to practise)|practising|By + -ing обозначает способ.
+F|I look forward to ___ you. (meet/meeting)|meeting|To — предлог.
+F|He is used to ___ late. (working/work)|working|Be used to + -ing.
+B|Before sending the report, Adam checked the figures.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|He protected the file by adding a password.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|He left without printing a copy.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|He looked forward to receiving feedback.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сократите: After she checked the figures, she sent the report. Начните After checking.|After checking the figures, she sent the report.|Общий субъект she.
+T|Исправьте: I look forward to meet you.|I look forward to meeting you.|Предложное to.
+T|Выразите способ: She improved because she practised. Используйте by.|She improved by practising.|By + -ing.
+T|Исправьте: He left without to ask.|He left without asking.|Without + -ing.
+E|Check the file before [to send] it. — замените только форму в скобках.|sending|Before + -ing.
+E|She left without [to say] goodbye. — замените только форму в скобках.|saying|Without + -ing.
+E|We improved by [to practise] daily. — замените только форму в скобках.|practising|By + -ing обозначает способ.
+READ|A secure process|Before sending the report, Adam checked the figures. He protected the file by adding a password. He left without printing a copy. He looked forward to receiving feedback.
+RQ|What did Adam check?|the figures|Ответ по первому предложению текста.
+RQ|How did he protect the file?|by adding a password|Ответ по предложению 2 текста.
+RQ|What did he not print?|a copy|Ответ по предложению 3 текста.
+L|Nina improved her writing by reading short articles. After finishing a lesson, she recorded a summary. She thanked her tutor for correcting her mistakes.
+LQ|How did Nina improve her writing?|by reading short articles|Ответ по предложению 1 аудио.
+LQ|What did she record?|a summary|Ответ по предложению 2 аудио.
+LQ|What did the tutor correct?|her mistakes|Ответ по предложению 3 аудио.
+S|Объясните, как вы проверяете документ до отправки.|Before sending it, I check the names. I reduce errors by reading slowly. I never send a file without checking the version.
+W|Составьте инструкцию из четырёх действий с before, after, by, without.|Before opening the file, check its name. After reading it, add comments. Save time by using a checklist. Do not send it without obtaining approval.
+X|After ___ the letter, call me. (reading/to read)|reading|After + -ing.
+X|Thank you for ___ us. (help/helping)|helping|For + -ing.
+X|She is interested in ___ French. (learning/to learn)|learning|In + -ing.
+# Stop, remember, forget|Смысловые контрасты I
+R|Stop doing — прекратить действие; stop to do — остановиться ради другого действия. Remember doing — помнить прошлое событие; remember to do — не забыть выполнить задачу. Forget to do означает, что действие не выполнено по забывчивости.
+C|He stopped smoking permanently.|He stopped to smoke permanently.|Прекратил привычку.
+C|We stopped to rest because we were tired.|We stopped resting because we were tired.|Остановились ради отдыха.
+C|Remember to lock the door before you leave.|Remember locking the door before you leave.|Будущее поручение.
+V|He stopped|smoking permanently.|Прекратил привычку.
+V|We stopped to rest|because we were tired.|Остановились ради отдыха.
+V|Remember to lock the|door before you leave.|Будущее поручение.
+F|He stopped ___ permanently. (smoking/to smoke)|smoking|Прекратил привычку.
+F|We stopped ___ because we were tired. (resting/to rest)|to rest|Остановились ради отдыха.
+F|Remember ___ the door before you leave. (to lock/locking)|to lock|Будущее поручение.
+F|I remember ___ her last year. (to meet/meeting)|meeting|Воспоминание о событии.
+F|He forgot ___ the file, so nobody received it. (to send/sending)|to send|Не выполнил действие.
+B|Ali stopped to buy water during his walk.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|He remembered to call his colleague.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|He forgot to bring his notebook.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|He remembered visiting the same shop as a child.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Выразите прекращение: He no longer drinks coffee. Начните He stopped.|He stopped drinking coffee.|Stop + -ing.
+T|Выразите цель остановки: We stopped because we wanted to rest.|We stopped to rest.|Stop + to.
+T|Поручение: Do not forget to check the address. Начните Remember.|Remember to check the address.|Remember + to.
+T|Воспоминание: I recall seeing the film. Используйте remember.|I remember seeing the film.|Remember + -ing.
+E|He stopped [to smoke] permanently. — замените только форму в скобках.|smoking|Прекратил привычку.
+E|We stopped [resting] because we were tired. — замените только форму в скобках.|to rest|Остановились ради отдыха.
+E|Remember [locking] the door before you leave. — замените только форму в скобках.|to lock|Будущее поручение.
+READ|An interrupted journey|Ali stopped to buy water during his walk. He remembered to call his colleague. He forgot to bring his notebook. He remembered visiting the same shop as a child.
+RQ|Why did Ali stop?|to buy water|Ответ по первому предложению текста.
+RQ|What did he remember to do?|to call his colleague|Ответ по предложению 2 текста.
+RQ|What did he forget to bring?|his notebook|Ответ по предложению 3 текста.
+L|Mia stopped working at six. She stopped to talk to a neighbour on the way home. She remembered to buy bread.
+LQ|When did Mia stop working?|at six|Ответ по предложению 1 аудио.
+LQ|Who did she stop to talk to?|a neighbour|Ответ по предложению 2 аудио.
+LQ|What did she remember to buy?|bread|Ответ по предложению 3 аудио.
+S|Расскажите о привычке, которую прекратили, и о задаче, которую нужно помнить.|I stopped checking my phone at night. I must remember to charge it before work.
+W|Напишите заметку о трёх действиях, различая память и поручение.|I remembered to send the report. I remember meeting the client last year. On my way home, I stopped to buy groceries.
+X|She stopped ___ the phone while walking. (to answer/answering)|to answer|Остановилась, чтобы ответить.
+X|I remember ___ Rome in 2019. (to visit/visiting)|visiting|Воспоминание.
+X|Don't forget ___ your ID tomorrow. (to bring/bringing)|to bring|Не забудьте выполнить.
+# Try, regret, mean, go on|Смысловые контрасты II
+R|Try to do — пытаться выполнить; try doing — попробовать способ. Regret doing — сожалеть о прошлом; regret to inform — формально сообщать неприятное. Mean to do — намереваться; mean doing — предполагать последствие. Go on doing — продолжать; go on to do — перейти к следующему действию.
+C|I tried to open the door, but I could not move it.|I tried opening the door, but I could not move it.|Попытка с неудачным результатом.
+C|Try restarting the device as a possible solution.|Try to restarting the device as a possible solution.|Эксперимент со способом.
+C|I regret sending that rude message yesterday.|I regret to sending that rude message yesterday.|Сожаление о прошлом.
+V|I tried to open the door,|but I could not move it.|Попытка с неудачным результатом.
+V|Try restarting the device|as a possible solution.|Эксперимент со способом.
+V|I regret sending|that rude message yesterday.|Сожаление о прошлом.
+F|I tried ___ the door, but I could not move it. (to open/opening)|to open|Попытка с неудачным результатом.
+F|Try ___ the device as a possible solution. (to restarting/restarting)|restarting|Эксперимент со способом.
+F|I regret ___ that rude message yesterday. (sending/to sending)|sending|Сожаление о прошлом.
+F|We regret ___ you that the event is cancelled. (inform/to inform)|to inform|Формальное сообщение.
+F|The change means ___ longer hours. (working/to working)|working|Предполагает последствие.
+B|Nora tried to open a document, but it was locked.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She tried using another account.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|She regretted deleting the backup.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The repair meant waiting for an hour.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Переформулируйте: I attempted to lift the box. Используйте tried.|I tried to lift the box.|Попытка.
+T|Предложите способ: Use a different browser as a test. Начните Try.|Try using a different browser.|Эксперимент.
+T|Переформулируйте: I am sorry I missed the call. Используйте regret.|I regret missing the call.|Сожаление.
+T|Переформулируйте: The new plan involves working on Saturday. Используйте means.|The new plan means working on Saturday.|Следствие.
+E|I tried [opening] the door, but I could not move it. — замените только форму в скобках.|to open|Попытка с неудачным результатом.
+E|Try [to restarting] the device as a possible solution. — замените только форму в скобках.|restarting|Эксперимент со способом.
+E|I regret [to sending] that rude message yesterday. — замените только форму в скобках.|sending|Сожаление о прошлом.
+READ|A technical issue|Nora tried to open a document, but it was locked. She tried using another account. She regretted deleting the backup. The repair meant waiting for an hour.
+RQ|What did Nora try to open?|a document|Ответ по первому предложению текста.
+RQ|What method did she try?|using another account|Ответ по предложению 2 текста.
+RQ|What did she regret deleting?|the backup|Ответ по предложению 3 текста.
+L|Leo meant to call his client before lunch. He tried sending an email instead. He went on to prepare the minutes.
+LQ|Who did Leo mean to call?|his client|Ответ по предложению 1 аудио.
+LQ|What alternative did he try?|sending an email|Ответ по предложению 2 аудио.
+LQ|What did he prepare next?|the minutes|Ответ по предложению 3 аудио.
+S|Объясните проблему и два способа решения с try.|I tried to open the file but failed. I tried restarting the computer and using another application.
+W|Напишите формальное уведомление с regret to inform и объясните последствия через mean.|We regret to inform you that the meeting has been postponed. This means changing the travel arrangements. We will confirm a new date shortly.
+X|I meant ___ you, but I forgot. (to call/calling)|to call|Намерение.
+X|After the introduction, she went on ___ the next topic. (next action) (explaining/to explain)|to explain|Переход к новому действию.
+X|Try ___ a different password as an experiment. (using/to using)|using|Try + -ing.
+# Object + infinitive|Дополнение и инфинитив
+R|Ask, tell, want, expect, allow, encourage и remind могут требовать object + to + V1. Make и let в активном залоге требуют object + V1 без to. Help допускает обе формы. В пассиве make требует to: was made to wait.
+C|She asked me to wait here.|She asked me waiting here.|Ask + object + to.
+C|They allowed us to enter the room.|They allowed us enter the room.|Allow + object + to.
+C|Let him speak first.|Let him to speak first.|Let + object + V1.
+V|She asked me|to wait here.|Ask + object + to.
+V|They allowed us|to enter the room.|Allow + object + to.
+V|Let him|speak first.|Let + object + V1.
+F|She asked me ___ here. (to wait/waiting)|to wait|Ask + object + to.
+F|They allowed us ___ the room. (enter/to enter)|to enter|Allow + object + to.
+F|Let him ___ first. (speak/to speak)|speak|Let + object + V1.
+F|The delay made us ___ the train. (to miss/miss)|miss|Make + object + V1.
+F|He was made ___ outside. (to wait/wait)|to wait|Passive make + to.
+B|The manager asked Dina to prepare the room.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|He reminded her to print the agenda.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|He let the visitors speak first.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|He encouraged everyone to ask questions.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Передайте просьбу: Please wait here, Ben. Начните I asked Ben.|I asked Ben to wait here.|Ask + object + to.
+T|Исправьте: She let me to enter.|She let me enter.|Let + bare infinitive.
+T|Переведите в пассив: They made us wait.|We were made to wait.|Passive make + to.
+T|Исправьте: He reminded me send the email.|He reminded me to send the email.|Remind + object + to.
+E|She asked me [waiting] here. — замените только форму в скобках.|to wait|Ask + object + to.
+E|They allowed us [enter] the room. — замените только форму в скобках.|to enter|Allow + object + to.
+E|Let him [to speak] first. — замените только форму в скобках.|speak|Let + object + V1.
+READ|A team briefing|The manager asked Dina to prepare the room. He reminded her to print the agenda. He let the visitors speak first. He encouraged everyone to ask questions.
+RQ|What did the manager ask Dina to prepare?|the room|Ответ по первому предложению текста.
+RQ|What did he remind her to print?|the agenda|Ответ по предложению 2 текста.
+RQ|Who spoke first?|the visitors|Ответ по предложению 3 текста.
+L|The coach told us to arrive early. She allowed us to use the equipment. She made us repeat the exercise.
+LQ|When did the coach tell us to arrive?|early|Ответ по предложению 1 аудио.
+LQ|What did she allow us to use?|the equipment|Ответ по предложению 2 аудио.
+LQ|What did she make us repeat?|the exercise|Ответ по предложению 3 аудио.
+S|Дайте три поручения и передайте их с ask, tell, remind.|I asked Ben to call the client. I told Mia to check the file. I reminded her to send the agenda.
+W|Напишите краткий протокол поручений с ответственными.|The director asked Nora to prepare the report. He told Ben to verify the figures. He encouraged the team to suggest improvements.
+X|Remind her ___ the client. (to call/call)|to call|Remind + object + to.
+X|We expect them ___ soon. (arrive/to arrive)|to arrive|Expect + object + to.
+X|Let me ___ the issue. (explain/to explain)|explain|Let + V1.
+# -ing and to-infinitive as subject|Герундий и инфинитив в роли подлежащего
+R|Форма -ing часто обозначает деятельность в целом: Reading helps. Инфинитив может быть подлежащим, особенно в формальном стиле, но распространена модель It is + adjective + to do. После difficulty, worth и no point обычно используется -ing.
+C|Reading regularly improves vocabulary.|Read regularly improves vocabulary.|-ing как подлежащее.
+C|It is useful to take notes.|It is useful take notes.|It is + adjective + to.
+C|This book is worth reading.|This book is worth to read.|Worth + -ing.
+V|Reading regularly|improves vocabulary.|-ing как подлежащее.
+V|It is useful|to take notes.|It is + adjective + to.
+V|This book|is worth reading.|Worth + -ing.
+F|___ regularly improves vocabulary. (Reading/Read)|Reading|-ing как подлежащее.
+F|It is useful ___ notes. (take/to take)|to take|It is + adjective + to.
+F|This book is worth ___. (reading/to read)|reading|Worth + -ing.
+F|There is no point in ___. (to wait/waiting)|waiting|In + -ing.
+F|She has difficulty ___ the accent. (understanding/to understand)|understanding|Difficulty + -ing.
+B|Speaking regularly builds confidence.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|It is helpful to record short answers.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Reviewing mistakes takes time.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|It is worth repeating difficult exercises.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Начните с -ing: It is useful to read daily. Используйте useful.|Reading daily is useful.|-ing subject.
+T|Начните с It: Checking the details is important.|It is important to check the details.|It + adjective + to.
+T|Исправьте: This article is worth to read.|This article is worth reading.|Worth + -ing.
+T|Исправьте: There is no point in to wait.|There is no point in waiting.|In + -ing.
+E|[Read] regularly improves vocabulary. — замените только форму в скобках.|Reading|-ing как подлежащее.
+E|It is useful [take] notes. — замените только форму в скобках.|to take|It is + adjective + to.
+E|This book is worth [to read]. — замените только форму в скобках.|reading|Worth + -ing.
+READ|Learning a new skill|Speaking regularly builds confidence. It is helpful to record short answers. Reviewing mistakes takes time. It is worth repeating difficult exercises.
+RQ|What builds confidence?|speaking regularly|Ответ по первому предложению текста.
+RQ|What is helpful to record?|short answers|Ответ по предложению 2 текста.
+RQ|What takes time?|reviewing mistakes|Ответ по предложению 3 текста.
+L|Planning ahead saves time. It is useful to write a checklist. Checking details prevents mistakes.
+LQ|What saves time?|planning ahead|Ответ по предложению 1 аудио.
+LQ|What is useful to write?|a checklist|Ответ по предложению 2 аудио.
+LQ|What prevents mistakes?|checking details|Ответ по предложению 3 аудио.
+S|Объясните три привычки, которые помогают учиться.|Reading daily builds vocabulary. Speaking aloud improves fluency. It is useful to review mistakes.
+W|Напишите рекомендации для нового сотрудника.|Planning ahead saves time. It is important to confirm deadlines. Checking the details prevents errors. The checklist is worth reading.
+X|___ daily takes patience. (Practising/Practise)|Practising|-ing как подлежащее.
+X|It is important ___ the figures. (check/to check)|to check|It is + adjective + to.
+X|The museum is worth ___. (visiting/to visit)|visiting|Worth + -ing.
+# Participles and reduced clauses|Причастия и сокращённые конструкции
+R|Present participle -ing обычно выражает активную связь, past participle V3 — пассивную или результат. В начальном причастном обороте субъект обычно должен совпадать с подлежащим главной части. Having + V3 обозначает предшествующее действие. Не путайте причастие с герундием.
+C|The woman standing by the door is my tutor.|The woman stood by the door is my tutor.|Активное действие.
+C|The file attached to the email is correct.|The file attaching to the email is correct.|Пассивное значение.
+C|Having checked the figures, she sent the report.|Having check the figures, she sent the report.|Предшествование.
+V|The woman standing by|the door is my tutor.|Активное действие.
+V|The file attached to|the email is correct.|Пассивное значение.
+V|Having checked the figures,|she sent the report.|Предшествование.
+F|The woman ___ by the door is my tutor. (standing/stood)|standing|Активное действие.
+F|The file ___ to the email is correct. (attaching/attached)|attached|Пассивное значение.
+F|___ the figures, she sent the report. (Having checked/Having check)|Having checked|Предшествование.
+F|___ home, he saw an old friend. (Walked/Walking)|Walking|Общий субъект he.
+F|The people ___ to the meeting arrived early. (invited/inviting)|invited|Людей пригласили.
+B|The report attached to the email contains the figures.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The analyst checking the file noticed a mistake.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Having corrected the table, she sent a new copy.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager approved the corrected version.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сократите относительное: The man who is standing by the door is Ben.|The man standing by the door is Ben.|Active participle.
+T|Сократите относительное: The files that were sent yesterday are ready.|The files sent yesterday are ready.|Past participle.
+T|Объедините с Having: She checked the data. Then she sent the file.|Having checked the data, she sent the file.|Предшествование.
+T|Исправьте: Walking to work, the rain started. Начните While I.|While I was walking to work, the rain started.|Субъекты не совпадают.
+E|The woman [stood] by the door is my tutor. — замените только форму в скобках.|standing|Активное действие.
+E|The file [attaching] to the email is correct. — замените только форму в скобках.|attached|Пассивное значение.
+E|[Having check] the figures, she sent the report. — замените только форму в скобках.|Having checked|Предшествование.
+READ|A document review|The report attached to the email contains the figures. The analyst checking the file noticed a mistake. Having corrected the table, she sent a new copy. The manager approved the corrected version.
+RQ|What contains the figures?|the report|Ответ по первому предложению текста.
+RQ|Who noticed a mistake?|the analyst|Ответ по предложению 2 текста.
+RQ|What did she send?|a new copy|Ответ по предложению 3 текста.
+L|The people waiting outside need a pass. The passes printed this morning are on the desk. Having collected their passes, the visitors entered.
+LQ|What do the people need?|a pass|Ответ по предложению 1 аудио.
+LQ|Where are the passes?|on the desk|Ответ по предложению 2 аудио.
+LQ|Who entered?|the visitors|Ответ по предложению 3 аудио.
+S|Опишите людей и предметы вокруг, используя -ing и V3.|The person sitting by the window is my colleague. The documents printed this morning are on the table.
+W|Опишите процесс проверки, используя один having-оборот и одну сокращённую относительную конструкцию.|The figures provided by the supplier were incomplete. Having checked the records, we requested a revised list.
+X|The equipment ___ yesterday is faulty. (delivered/delivering)|delivered|Пассивная характеристика.
+X|___ the task, they left. (Having finish/Having finished)|Having finished|Having + V3.
+X|The man ___ outside is our driver. (waiting/waited)|waiting|Активное значение.
+# Professional verb pattern integration|Интеграция в профессиональной речи
+R|Выбирайте модель по управляющему слову: agree to do, recommend doing, ask someone to do, insist on doing. В официальном тексте полезно различать намерение, требование и выполненное действие. Recommend that + subject + base verb также допустимо в формальном английском.
+C|We recommend reviewing the figures.|We recommend to review the figures.|Recommend + -ing.
+C|The client agreed to extend the deadline.|The client agreed extending the deadline.|Agree + to.
+C|They insisted on checking every invoice.|They insisted on to check every invoice.|On + -ing.
+V|We recommend|reviewing the figures.|Recommend + -ing.
+V|The client agreed|to extend the deadline.|Agree + to.
+V|They insisted on|checking every invoice.|On + -ing.
+F|We recommend ___ the figures. (reviewing/to review)|reviewing|Recommend + -ing.
+F|The client agreed ___ the deadline. (extending/to extend)|to extend|Agree + to.
+F|They insisted on ___ every invoice. (checking/to check)|checking|On + -ing.
+F|We expect the supplier ___ today. (respond/to respond)|to respond|Expect + object + to.
+F|The team succeeded in ___ costs. (reducing/to reduce)|reducing|Succeed in + -ing.
+B|The team agreed to revise the schedule.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The analyst recommended checking the budget first.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The director asked Nora to send a revised plan.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They aimed to finish the review by Friday.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Переформулируйте: We should review the budget. Начните We recommend.|We recommend reviewing the budget.|Recommend + -ing.
+T|Передайте поручение: Revise the schedule, Nora. Начните The director instructed Nora.|The director instructed Nora to revise the schedule.|Instruct + object + to.
+T|Исправьте: We succeeded to reduce costs.|We succeeded in reducing costs.|Succeed in + -ing.
+T|Переформулируйте: We intend to improve service. Начните We aim.|We aim to improve service.|Aim + to.
+E|We recommend [to review] the figures. — замените только форму в скобках.|reviewing|Recommend + -ing.
+E|The client agreed [extending] the deadline. — замените только форму в скобках.|to extend|Agree + to.
+E|They insisted on [to check] every invoice. — замените только форму в скобках.|checking|On + -ing.
+READ|A project review|The team agreed to revise the schedule. The analyst recommended checking the budget first. The director asked Nora to send a revised plan. They aimed to finish the review by Friday.
+RQ|What did the team agree to revise?|the schedule|Ответ по первому предложению текста.
+RQ|What did the analyst recommend checking?|the budget|Ответ по предложению 2 текста.
+RQ|What did Nora have to send?|a revised plan|Ответ по предложению 3 текста.
+L|The supplier promised to deliver the equipment on Tuesday. The manager suggested testing it on Wednesday. She reminded the team to document the results.
+LQ|When did the supplier promise to deliver?|on Tuesday|Ответ по предложению 1 аудио.
+LQ|When did the manager suggest testing?|on Wednesday|Ответ по предложению 2 аудио.
+LQ|What did she remind them to document?|the results|Ответ по предложению 3 аудио.
+S|Доложите о решениях, рекомендациях и поручениях на совещании.|We agreed to revise the plan. I recommend checking the figures. The director asked us to send an update on Friday.
+W|Напишите сводку совещания из пяти предложений с разными глагольными моделями.|We agreed to extend the trial. The analyst recommended collecting more data. We asked the supplier to clarify the costs. The team succeeded in resolving two issues. We aim to finish the review next week.
+X|We aim ___ service quality. (to improve/improving)|to improve|Aim + to.
+X|Please avoid ___ private data. (to include/including)|including|Avoid + -ing.
+X|The director instructed us ___ the draft. (to revise/revise)|to revise|Instruct + object + to.

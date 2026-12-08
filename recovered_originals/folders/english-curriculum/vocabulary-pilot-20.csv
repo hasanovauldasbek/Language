@@ -1,0 +1,21 @@
+﻿id,lemma,target_meaning_ru,example,source,status
+p01,name,имя,My name is Sam.,original pilot,editor review pending
+p02,live,жить,I live in Tashkent.,original pilot,editor review pending
+p03,work,работать,I work in an office.,original pilot,editor review pending
+p04,study,учиться,I study English every day.,original pilot,editor review pending
+p05,meet,встречать,I meet my friend at nine.,original pilot,editor review pending
+p06,ask,спрашивать,I ask a question.,original pilot,editor review pending
+p07,answer,отвечать,Please answer the question.,original pilot,editor review pending
+p08,need,нуждаться,I need a pen.,original pilot,editor review pending
+p09,help,помогать,Can you help me?,original pilot,editor review pending
+p10,speak,говорить,I speak Uzbek.,original pilot,editor review pending
+p11,read,читать,I read a short text.,original pilot,editor review pending
+p12,write,писать,I write my name.,original pilot,editor review pending
+p13,listen,слушать,I listen to the teacher.,original pilot,editor review pending
+p14,learn,изучать,I learn new words.,original pilot,editor review pending
+p15,time,время,What time is it?,original pilot,editor review pending
+p16,day,день,I study every day.,original pilot,editor review pending
+p17,friend,друг,My friend is here.,original pilot,editor review pending
+p18,office,офис,The office is open.,original pilot,editor review pending
+p19,question,вопрос,I have a question.,original pilot,editor review pending
+p20,today,сегодня,We meet today.,original pilot,editor review pending

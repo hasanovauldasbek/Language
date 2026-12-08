@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "level": 21,
+    "lot": {
+      "title": "Tashkilot haqida maʼlumot",
+      "direction": "Tashkilot va boshqaruv",
+      "facts": "Shartli Markaz 2024-yilda tashkil etilgan. 3 ta boʻlinma, 24 nafar xodim. Vazifalari: murojaatlarni qabul qilish, maʼlumotlarni umumlashtirish va uslubiy yordam koʻrsatish.",
+      "good": "Markaz 2024-yilda tashkil etilgan. Unda 24 nafar xodim faoliyat yuritadi. Markaz murojaatlar bilan ishlaydi.",
+      "excellent": "Markaz 2024-yilda tashkil etilgan boʻlib, uning tarkibida 3 ta boʻlinma va 24 nafar xodim mavjud. Asosiy faoliyat yoʻnalishlari murojaatlarni qabul qilish, maʼlumotlarni umumlashtirish hamda uslubiy yordam koʻrsatishdan iborat.",
+      "pro": "MAʼLUMOTNOMA\nMarkaz 2024-yilda tashkil etilgan. Tashkiliy tuzilmasi 3 ta boʻlinmadan iborat, xodimlar soni 24 nafarni tashkil etadi.\nMarkazning asosiy vazifalari: murojaatlarni qabul qilish, tegishli maʼlumotlarni umumlashtirish va uslubiy yordam koʻrsatish.\nMarkaz faoliyatini baholash uchun murojaatlar hajmi, ularni koʻrib chiqish muddati va koʻrsatilgan uslubiy yordam natijalari boʻyicha qoʻshimcha maʼlumot talab etiladi.",
+      "lesson": "Tashkilot tavsifida tuzilma, vazifa va natijani ajrating. Natija haqida dalilsiz baho bermang.",
+      "task": "Rahbar uchun 80–120 soʻzli maʼlumotnoma yozing. Tashkilotning nomi, tuzilmasi va vazifalarini alohida bayon qiling.",
+      "alternate": "Shartli Agentlik 2025-yilda tashkil etilgan, 4 ta boʻlinma, 32 nafar xodim; vazifalari roʻyxatga olish va uslubiy yordam. Natijalar haqida maʼlumot yoʻq.",
+      "vocab": "tarkibiy boʻlinma; faoliyat yoʻnalishi; vakolat; maʼlumotnoma"
+    },
+    "cyr": {
+      "title": "Ташкилот ҳақида маълумот",
+      "direction": "Ташкилот ва бошқарув",
+      "facts": "Шартли Марказ 2024-йилда ташкил этилган. 3 та бўлинма, 24 нафар ходим. Вазифалари: мурожаатларни қабул қилиш, маълумотларни умумлаштириш ва услубий ёрдам кўрсатиш.",
+      "good": "Марказ 2024-йилда ташкил этилган. Унда 24 нафар ходим фаолият юритади. Марказ мурожаатлар билан ишлайди.",
+      "excellent": "Марказ 2024-йилда ташкил этилган бўлиб, унинг таркибида 3 та бўлинма ва 24 нафар ходим мавжуд. Асосий фаолият йўналишлари мурожаатларни қабул қилиш, маълумотларни умумлаштириш ҳамда услубий ёрдам кўрсатишдан иборат.",
+      "pro": "МАЪЛУМОТНОМА\nМарказ 2024-йилда ташкил этилган. Ташкилий тузилмаси 3 та бўлинмадан иборат, ходимлар сони 24 нафарни ташкил этади.\nМарказнинг асосий вазифалари: мурожаатларни қабул қилиш, тегишли маълумотларни умумлаштириш ва услубий ёрдам кўрсатиш.\nМарказ фаолиятини баҳолаш учун мурожаатлар ҳажми, уларни кўриб чиқиш муддати ва кўрсатилган услубий ёрдам натижалари бўйича қўшимча маълумот талаб этилади.",
+      "lesson": "Ташкилот тавсифида тузилма, вазифа ва натижани ажратинг. Натижа ҳақида далилсиз баҳо берманг.",
+      "task": "Раҳбар учун 80–120 сўзли маълумотнома ёзинг. Ташкилотнинг номи, тузилмаси ва вазифаларини алоҳида баён қилинг.",
+      "alternate": "Шартли Агентлик 2025-йилда ташкил этилган, 4 та бўлинма, 32 нафар ходим; вазифалари рўйхатга олиш ва услубий ёрдам. Натижалар ҳақида маълумот йўқ.",
+      "vocab": "таркибий бўлинма; фаолият йўналиши; ваколат; маълумотнома"
+    }
+  },
+  {
+    "id": 2,
+    "level": 25,
+    "lot": {
+      "title": "Boʻlinma vazifalari",
+      "direction": "Tashkilot va boshqaruv",
+      "facts": "Boʻlim har hafta ijro holatini yigʻadi, rahbarga maʼlumot kiritadi va kechikishlar roʻyxatini yuritadi. Yakuniy qaror rahbar tomonidan qabul qilinadi.",
+      "good": "Boʻlim ijro holatini kuzatadi va rahbarga maʼlumot beradi.",
+      "excellent": "Boʻlim har hafta topshiriqlar ijrosiga oid maʼlumotlarni yigʻadi, kechikishlar roʻyxatini yuritadi va natijalarni rahbarga taqdim etadi.",
+      "pro": "BOʻLIM FAOLIYATI\nBoʻlimning vazifasi topshiriqlar ijrosi haqidagi maʼlumotlarni yigʻish va umumlashtirishdan iborat. Har hafta kechikishlar roʻyxati yangilanadi va rahbarga tegishli maʼlumot kiritiladi.\nBoʻlim tahliliy axborot tayyorlaydi, yakuniy boshqaruv qarori esa rahbar tomonidan qabul qilinadi. Shunday qilib, axborot tayyorlash vazifasi qaror qabul qilish vakolatidan ajratiladi.",
+      "lesson": "Vazifa va vakolat bir xil tushuncha emas. Hujjatda kim qaror qabul qilishini aniq koʻrsating.",
+      "task": "Boʻlimning uchta vazifasini va vakolat chegarasini yozing.",
+      "alternate": "Yangi boʻlim oy yakunida xarajatlar maʼlumotini yigʻadi; moliyaviy qarorni direktor qabul qiladi.",
+      "vocab": "vazifa; vakolat; umumlashtirish; yakuniy qaror"
+    },
+    "cyr": {
+      "title": "Бўлинма вазифалари",
+      "direction": "Ташкилот ва бошқарув",
+      "facts": "Бўлим ҳар ҳафта ижро ҳолатини йиғади, раҳбарга маълумот киритади ва кечикишлар рўйхатини юритади. Якуний қарор раҳбар томонидан қабул қилинади.",
+      "good": "Бўлим ижро ҳолатини кузатади ва раҳбарга маълумот беради.",
+      "excellent": "Бўлим ҳар ҳафта топшириқлар ижросига оид маълумотларни йиғади, кечикишлар рўйхатини юритади ва натижаларни раҳбарга тақдим этади.",
+      "pro": "БЎЛИМ ФАОЛИЯТИ\nБўлимнинг вазифаси топшириқлар ижроси ҳақидаги маълумотларни йиғиш ва умумлаштиришдан иборат. Ҳар ҳафта кечикишлар рўйхати янгиланади ва раҳбарга тегишли маълумот киритилади.\nБўлим таҳлилий ахборот тайёрлайди, якуний бошқарув қарори эса раҳбар томонидан қабул қилинади. Шундай қилиб, ахборот тайёрлаш вазифаси қарор қабул қилиш ваколатидан ажратилади.",
+      "lesson": "Вазифа ва ваколат бир хил тушунча эмас. Ҳужжатда ким қарор қабул қилишини аниқ кўрсатинг.",
+      "task": "Бўлимнинг учта вазифасини ва ваколат чегарасини ёзинг.",
+      "alternate": "Янги бўлим ой якунида харажатлар маълумотини йиғади; молиявий қарорни директор қабул қилади.",
+      "vocab": "вазифа; ваколат; умумлаштириш; якуний қарор"
+    }
+  },
+  {
+    "id": 3,
+    "level": 29,
+    "lot": {
+      "title": "Axborot soʻrovi",
+      "direction": "Rasmiy yozishmalar",
+      "facts": "Shartli Markaz uchta hududiy boʻlinmadan iyun oyidagi murojaatlar soni, bajarilgan va muddati oʻtgan murojaatlar sonini 5-iyulgacha soʻramoqchi.",
+      "good": "Iyun oyi boʻyicha murojaatlar haqidagi maʼlumotlarni 5-iyulgacha yuborishingizni soʻraymiz.",
+      "excellent": "Iyun oyida kelib tushgan, bajarilgan va muddati oʻtgan murojaatlar soni toʻgʻrisidagi maʼlumotlarni 5-iyulgacha taqdim etishingizni soʻraymiz.",
+      "pro": "SOʻROV XATI\nIyun oyi yakunlari boʻyicha maʼlumotlarni umumlashtirish maqsadida har bir hududiy boʻlinma kesimida quyidagi koʻrsatkichlarni taqdim etishingizni soʻraymiz: kelib tushgan murojaatlar soni, bajarilgan murojaatlar soni va muddati oʻtgan murojaatlar soni.\nMaʼlumotlar 5-iyulga qadar elektron jadval shaklida yuborilishi soʻraladi. Hisoblashda foydalanilgan mezonlar va aniqlashtirilishi lozim boʻlgan tafovutlar alohida izohda koʻrsatilishi maqsadga muvofiq.",
+      "lesson": "Soʻrovda maqsad, aniq koʻrsatkichlar, muddat va format boʻlishi kerak.",
+      "task": "Soʻrov xatini yozing; adresat va imzo uchun boʻsh joy qoldiring.",
+      "alternate": "Avgust oyidagi 4 ta boʻlinmaning xarajatlari, ajratilgan mablagʻi va qoldigʻi haqida 3-sentabrgacha soʻrov yozing.",
+      "vocab": "soʻrov xati; koʻrsatkich; taqdim etish; izoh"
+    },
+    "cyr": {
+      "title": "Ахборот сўрови",
+      "direction": "Расмий ёзишмалар",
+      "facts": "Шартли Марказ учта ҳудудий бўлинмадан июнь ойидаги мурожаатлар сони, бажарилган ва муддати ўтган мурожаатлар сонини 5-июлгача сўрамоқчи.",
+      "good": "Июнь ойи бўйича мурожаатлар ҳақидаги маълумотларни 5-июлгача юборишингизни сўраймиз.",
+      "excellent": "Июнь ойида келиб тушган, бажарилган ва муддати ўтган мурожаатлар сони тўғрисидаги маълумотларни 5-июлгача тақдим этишингизни сўраймиз.",
+      "pro": "СЎРОВ ХАТИ\nИюнь ойи якунлари бўйича маълумотларни умумлаштириш мақсадида ҳар бир ҳудудий бўлинма кесимида қуйидаги кўрсаткичларни тақдим этишингизни сўраймиз: келиб тушган мурожаатлар сони, бажарилган мурожаатлар сони ва муддати ўтган мурожаатлар сони.\nМаълумотлар 5-июлга қадар электрон жадвал шаклида юборилиши сўралади. Ҳисоблашда фойдаланилган мезонлар ва аниқлаштирилиши лозим бўлган тафовутлар алоҳида изоҳда кўрсатилиши мақсадга мувофиқ.",
+      "lesson": "Сўровда мақсад, аниқ кўрсаткичлар, муддат ва формат бўлиши керак.",
+      "task": "Сўров хатини ёзинг; адресат ва имзо учун бўш жой қолдиринг.",
+      "alternate": "Август ойидаги 4 та бўлинманинг харажатлари, ажратилган маблағи ва қолдиғи ҳақида 3-сентябргача сўров ёзинг.",
+      "vocab": "сўров хати; кўрсаткич; тақдим этиш; изоҳ"
+    }
+  },
+  {
+    "id": 4,
+    "level": 33,
+    "lot": {
+      "title": "Soʻrovga javob",
+      "direction": "Rasmiy yozishmalar",
+      "facts": "Soʻralgan jadvalda 46 ta murojaat qayd etilgan, 39 tasi bajarilgan, 7 tasi jarayonda. Muddati boʻyicha maʼlumot tekshirilmoqda.",
+      "good": "Soʻrovingizga javoban maʼlumotlarni yuboramiz. 46 ta murojaatdan 39 tasi bajarilgan.",
+      "excellent": "Soʻrovingizga muvofiq, 46 ta murojaatning 39 tasi bajarilgani, 7 tasi ijro jarayonida ekani maʼlum qilinadi. Muddatlarga oid maʼlumotlar aniqlashtirilmoqda.",
+      "pro": "JAVOB XATI\nSoʻrovingizga javoban, hisobot davrida qayd etilgan 46 ta murojaat boʻyicha dastlabki maʼlumotni taqdim etamiz: 39 tasi bajarilgan, 7 tasi ijro jarayonida.\nIjro muddatlariga oid maʼlumotlar hozirda tekshirilmoqda. Shu sababli muddati oʻtgan murojaatlar soni mazkur javobda keltirilmagan. Tekshiruv yakunlari boʻyicha aniqlashtirilgan maʼlumot alohida taqdim etiladi.",
+      "lesson": "Yetishmagan maʼlumotni nol deb yozmang. Javobda aniqlashtirilayotgan qismni koʻrsating.",
+      "task": "Javob xatini 2–3 abzasda tuzing. Nomaʼlum muddat maʼlumotini ochiq belgilang.",
+      "alternate": "80 ta arizadan 66 tasi koʻrib chiqilgan, 14 tasi jarayonda. Moliyaviy koʻrsatkich hali tekshirilmagan.",
+      "vocab": "javob xati; dastlabki maʼlumot; aniqlashtirish; tafovut"
+    },
+    "cyr": {
+      "title": "Сўровга жавоб",
+      "direction": "Расмий ёзишмалар",
+      "facts": "Сўралган жадвалда 46 та мурожаат қайд этилган, 39 таси бажарилган, 7 таси жараёнда. Муддати бўйича маълумот текширилмоқда.",
+      "good": "Сўровингизга жавобан маълумотларни юборамиз. 46 та мурожаатдан 39 таси бажарилган.",
+      "excellent": "Сўровингизга мувофиқ, 46 та мурожаатнинг 39 таси бажарилгани, 7 таси ижро жараёнида экани маълум қилинади. Муддатларга оид маълумотлар аниқлаштирилмоқда.",
+      "pro": "ЖАВОБ ХАТИ\nСўровингизга жавобан, ҳисобот даврида қайд этилган 46 та мурожаат бўйича дастлабки маълумотни тақдим этамиз: 39 таси бажарилган, 7 таси ижро жараёнида.\nИжро муддатларига оид маълумотлар ҳозирда текширилмоқда. Шу сабабли муддати ўтган мурожаатлар сони мазкур жавобда келтирилмаган. Текширув якунлари бўйича аниқлаштирилган маълумот алоҳида тақдим этилади.",
+      "lesson": "Етишмаган маълумотни нол деб ёзманг. Жавобда аниқлаштирилаётган қисмни кўрсатинг.",
+      "task": "Жавоб хатини 2–3 абзасда тузинг. Номаълум муддат маълумотини очиқ белгиланг.",
+      "alternate": "80 та аризадан 66 таси кўриб чиқилган, 14 таси жараёнда. Молиявий кўрсаткич ҳали текширилмаган.",
+      "vocab": "жавоб хати; дастлабки маълумот; аниқлаштириш; тафовут"
+    }
+  },
+  {
+    "id": 5,
+    "level": 37,
+    "lot": {
+      "title": "Xizmat yozuvi",
+      "direction": "Ichki hujjatlar",
+      "facts": "Ikkita boʻlinma haftalik maʼlumotni yubormagan. Yigʻma jadval toʻliq emas. Sabablari nomaʼlum. Rahbar qarori talab qilinadi.",
+      "good": "Ikki boʻlinma maʼlumot yubormagani sababli jadval toʻliq shakllantirilmagan.",
+      "excellent": "Haftalik ijro maʼlumotlari ikki boʻlinmadan kelib tushmagan. Shu sababli yigʻma jadval toʻliq shakllantirilmagan. Maʼlumotlarni taqdim etish masalasini koʻrib chiqish soʻraladi.",
+      "pro": "BILDIRISHNOMA\nHaftalik hisobotni shakllantirish jarayonida ikki boʻlinmaning maʼlumotlari kelib tushmagani aniqlandi. Natijada yigʻma jadval toʻliq shakllantirilmagan. Maʼlumotlarni taqdim etmaslik sabablari hozircha aniqlanmagan.\nYigʻma hisobotni yakunlash maqsadida tegishli boʻlinmalardan maʼlumotlarni olish muddatini belgilash va masʼul ijrochilarni xabardor qilish yuzasidan koʻrsatma berishingizni soʻraymiz.",
+      "lesson": "Muammo, oqibat va soʻralayotgan qaror alohida ifodalansin. Aybdorlikni dalilsiz belgilamang.",
+      "task": "Rahbarga xizmat yozuvi tayyorlang; qaror bandini bitta aniq jumlada ifodalang.",
+      "alternate": "Uchta hududdan jadval kelgan, bittasidan kelmagan; yakuniy hisobot ertaga tayyorlanishi kerak.",
+      "vocab": "bildirishnoma; yigʻma jadval; oqibat; koʻrsatma"
+    },
+    "cyr": {
+      "title": "Хизмат ёзуви",
+      "direction": "Ички ҳужжатлар",
+      "facts": "Иккита бўлинма ҳафталик маълумотни юбормаган. Йиғма жадвал тўлиқ эмас. Сабаблари номаълум. Раҳбар қарори талаб қилинади.",
+      "good": "Икки бўлинма маълумот юбормагани сабабли жадвал тўлиқ шакллантирилмаган.",
+      "excellent": "Ҳафталик ижро маълумотлари икки бўлинмадан келиб тушмаган. Шу сабабли йиғма жадвал тўлиқ шакллантирилмаган. Маълумотларни тақдим этиш масаласини кўриб чиқиш сўралади.",
+      "pro": "БИЛДИРИШНОМА\nҲафталик ҳисоботни шакллантириш жараёнида икки бўлинманинг маълумотлари келиб тушмагани аниқланди. Натижада йиғма жадвал тўлиқ шакллантирилмаган. Маълумотларни тақдим этмаслик сабаблари ҳозирча аниқланмаган.\nЙиғма ҳисоботни якунлаш мақсадида тегишли бўлинмалардан маълумотларни олиш муддатини белгилаш ва масъул ижрочиларни хабардор қилиш юзасидан кўрсатма беришингизни сўраймиз.",
+      "lesson": "Муаммо, оқибат ва сўралаётган қарор алоҳида ифодалансин. Айбдорликни далилсиз белгиламанг.",
+      "task": "Раҳбарга хизмат ёзуви тайёрланг; қарор бандини битта аниқ жумлада ифодаланг.",
+      "alternate": "Учта ҳудуддан жадвал келган, биттасидан келмаган; якуний ҳисобот эртага тайёрланиши керак.",
+      "vocab": "билдиришнома; йиғма жадвал; оқибат; кўрсатма"
+    }
+  },
+  {
+    "id": 6,
+    "level": 41,
+    "lot": {
+      "title": "Yigʻilish bayonnomasi",
+      "direction": "Ichki hujjatlar",
+      "facts": "Shartli yigʻilishda ikki masala koʻrib chiqildi: maʼlumotlar sifati va ijro muddati. Qaror: boʻlim 10-iyulgacha jadvalni tekshiradi; rahbar keyingi yigʻilishda natijani koʻradi.",
+      "good": "Yigʻilishda maʼlumotlar sifati va ijro muddatlari muhokama qilindi. Jadvalni tekshirish belgilandi.",
+      "excellent": "Yigʻilishda maʼlumotlar sifati va ijro muddatlari muhokama qilindi. Boʻlimga 10-iyulgacha jadvalni tekshirish vazifasi yuklatildi. Natijalar keyingi yigʻilishda koʻrib chiqiladi.",
+      "pro": "BAYONNOMA LOYIHASI\nKun tartibi: 1. Maʼlumotlar sifati. 2. Ijro muddatlari.\nQaror qilindi: 1. Boʻlim 10-iyulga qadar yigʻma jadvaldagi maʼlumotlarni tekshirsin va aniqlangan tafovutlarni qayd etsin. 2. Tekshiruv natijalari keyingi yigʻilishda rahbar tomonidan koʻrib chiqilsin.\nSana, joy, ishtirokchilar va imzolar haqiqiy yigʻilish maʼlumotlari asosida toʻldiriladi.",
+      "lesson": "Muhokama bilan qabul qilingan qarorni aralashtirmang. Rekvizitlarni oʻylab topmang.",
+      "task": "Kun tartibi va qaror bandlarini yozing. Masʼul va muddatni ajrating.",
+      "alternate": "Yigʻilishda arizalar va elektron arxiv muhokama qilindi; arxiv boʻlimi 15-avgustgacha roʻyxatni tekshiradi.",
+      "vocab": "bayonnoma; kun tartibi; qaror bandi; masʼul ijrochi"
+    },
+    "cyr": {
+      "title": "Йиғилиш баённомаси",
+      "direction": "Ички ҳужжатлар",
+      "facts": "Шартли йиғилишда икки масала кўриб чиқилди: маълумотлар сифати ва ижро муддати. Қарор: бўлим 10-июлгача жадвални текширади; раҳбар кейинги йиғилишда натижани кўради.",
+      "good": "Йиғилишда маълумотлар сифати ва ижро муддатлари муҳокама қилинди. Жадвални текшириш белгиланди.",
+      "excellent": "Йиғилишда маълумотлар сифати ва ижро муддатлари муҳокама қилинди. Бўлимга 10-июлгача жадвални текшириш вазифаси юклатилди. Натижалар кейинги йиғилишда кўриб чиқилади.",
+      "pro": "БАЁННОМА ЛОЙИҲАСИ\nКун тартиби: 1. Маълумотлар сифати. 2. Ижро муддатлари.\nҚарор қилинди: 1. Бўлим 10-июлга қадар йиғма жадвалдаги маълумотларни текширсин ва аниқланган тафовутларни қайд этсин. 2. Текширув натижалари кейинги йиғилишда раҳбар томонидан кўриб чиқилсин.\nСана, жой, иштирокчилар ва имзолар ҳақиқий йиғилиш маълумотлари асосида тўлдирилади.",
+      "lesson": "Муҳокама билан қабул қилинган қарорни аралаштирманг. Реквизитларни ўйлаб топманг.",
+      "task": "Кун тартиби ва қарор бандларини ёзинг. Масъул ва муддатни ажратинг.",
+      "alternate": "Йиғилишда аризалар ва электрон архив муҳокама қилинди; архив бўлими 15-августгача рўйхатни текширади.",
+      "vocab": "баённома; кун тартиби; қарор банди; масъул ижрочи"
+    }
+  },
+  {
+    "id": 7,
+    "level": 45,
+    "lot": {
+      "title": "Ijro holati",
+      "direction": "Ijro nazorati",
+      "facts": "120 ta topshiriq: 100 tasi bajarilgan, 12 tasi ijro jarayonida, 8 tasining muddati oʻtgan. Sabablar oʻrganilmagan.",
+      "good": "Jami 120 ta topshiriqdan 100 tasi bajarilgan, 12 tasi jarayonda, 8 tasining muddati oʻtgan.",
+      "excellent": "Hisobot davrida 120 ta topshiriqning 100 tasi (83,3 foizi) bajarilgan. 12 tasi ijro jarayonida, 8 tasining ijro muddati oʻtgan.",
+      "pro": "IJRO HOLATI TOʻGʻRISIDA AXBOROT\nNazoratga olingan 120 ta topshiriqning 100 tasi (83,3 foizi) bajarilgan, 12 tasi (10 foizi) ijro jarayonida, 8 tasining (6,7 foizi) muddati oʻtgan.\nIjro intizomini mustahkamlash maqsadida muddati oʻtgan topshiriqlar boʻyicha kechikish sabablarini oʻrganish, masʼul ijrochilar kesimida choralarni belgilash va natijalarni navbatdagi yigʻilishda koʻrib chiqish taklif etiladi.\nKechikish sabablari aniqlanmagani uchun hozircha ularning tasnifi keltirilmagan.",
+      "lesson": "Ulushni umumiy sondan hisoblang. Muammo va taxminni ajrating; tavsiyani dalil bilan bogʻlang.",
+      "task": "Uchta ulushni hisoblab, rahbar uchun qisqa tahliliy axborot yozing.",
+      "alternate": "200 ta topshiriq: 160 tasi bajarilgan, 30 tasi jarayonda, 10 tasining muddati oʻtgan. Sabablar nomaʼlum.",
+      "vocab": "ijro intizomi; nazorat; muddat; ulush"
+    },
+    "cyr": {
+      "title": "Ижро ҳолати",
+      "direction": "Ижро назорати",
+      "facts": "120 та топшириқ: 100 таси бажарилган, 12 таси ижро жараёнида, 8 тасининг муддати ўтган. Сабаблар ўрганилмаган.",
+      "good": "Жами 120 та топшириқдан 100 таси бажарилган, 12 таси жараёнда, 8 тасининг муддати ўтган.",
+      "excellent": "Ҳисобот даврида 120 та топшириқнинг 100 таси (83,3 фоизи) бажарилган. 12 таси ижро жараёнида, 8 тасининг ижро муддати ўтган.",
+      "pro": "ИЖРО ҲОЛАТИ ТЎҒРИСИДА АХБОРОТ\nНазоратга олинган 120 та топшириқнинг 100 таси (83,3 фоизи) бажарилган, 12 таси (10 фоизи) ижро жараёнида, 8 тасининг (6,7 фоизи) муддати ўтган.\nИжро интизомини мустаҳкамлаш мақсадида муддати ўтган топшириқлар бўйича кечикиш сабабларини ўрганиш, масъул ижрочилар кесимида чораларни белгилаш ва натижаларни навбатдаги йиғилишда кўриб чиқиш таклиф этилади.\nКечикиш сабаблари аниқланмагани учун ҳозирча уларнинг таснифи келтирилмаган.",
+      "lesson": "Улушни умумий сондан ҳисобланг. Муаммо ва тахминни ажратинг; тавсияни далил билан боғланг.",
+      "task": "Учта улушни ҳисоблаб, раҳбар учун қисқа таҳлилий ахборот ёзинг.",
+      "alternate": "200 та топшириқ: 160 таси бажарилган, 30 таси жараёнда, 10 тасининг муддати ўтган. Сабаблар номаълум.",
+      "vocab": "ижро интизоми; назорат; муддат; улуш"
+    }
+  },
+  {
+    "id": 8,
+    "level": 49,
+    "lot": {
+      "title": "Yoʻl xaritasi",
+      "direction": "Ijro nazorati",
+      "facts": "Taklif: birinchi hafta maʼlumotlar shaklini kelishish, ikkinchi hafta sinov, uchinchi hafta natijalarni baholash. Masʼul boʻlinmalar hali tasdiqlanmagan.",
+      "good": "Ishlar uch hafta davomida bosqichma-bosqich amalga oshiriladi.",
+      "excellent": "Birinchi haftada maʼlumotlar shakli kelishiladi, ikkinchi haftada sinov oʻtkaziladi, uchinchi haftada natijalar baholanadi.",
+      "pro": "YOʻL XARITASI LOYIHASI\n1-bosqich, 1-hafta: maʼlumotlar shaklini kelishish. Natija — kelishilgan jadval namunasi.\n2-bosqich, 2-hafta: jadvalni sinovdan oʻtkazish. Natija — sinov natijalari va aniqlangan kamchiliklar roʻyxati.\n3-bosqich, 3-hafta: natijalarni baholash. Natija — tahliliy maʼlumotnoma va keyingi ishlar boʻyicha taklif.\nMasʼul ijrochilar rahbar qarori bilan belgilanadi. Hujjat tasdiqlangunga qadar loyiha hisoblanadi.",
+      "lesson": "Har bir bandda ish, muddat, natija va masʼul boʻlishi kerak. Tasdiqlanmagan masʼulni tayinlamang.",
+      "task": "Uch bosqichli reja tuzing; har bir natijani tekshirish usulini koʻrsating.",
+      "alternate": "Arxiv loyihasi: 1-hafta roʻyxat; 2-hafta tanlangan hujjatlarni raqamlashtirish; 3-hafta tekshiruv.",
+      "vocab": "yoʻl xaritasi; bosqich; natija; masʼul"
+    },
+    "cyr": {
+      "title": "Йўл харитаси",
+      "direction": "Ижро назорати",
+      "facts": "Таклиф: биринчи ҳафта маълумотлар шаклини келишиш, иккинчи ҳафта синов, учинчи ҳафта натижаларни баҳолаш. Масъул бўлинмалар ҳали тасдиқланмаган.",
+      "good": "Ишлар уч ҳафта давомида босқичма-босқич амалга оширилади.",
+      "excellent": "Биринчи ҳафтада маълумотлар шакли келишилади, иккинчи ҳафтада синов ўтказилади, учинчи ҳафтада натижалар баҳоланади.",
+      "pro": "ЙЎЛ ХАРИТАСИ ЛОЙИҲАСИ\n1-босқич, 1-ҳафта: маълумотлар шаклини келишиш. Натижа — келишилган жадвал намунаси.\n2-босқич, 2-ҳафта: жадвални синовдан ўтказиш. Натижа — синов натижалари ва аниқланган камчиликлар рўйхати.\n3-босқич, 3-ҳафта: натижаларни баҳолаш. Натижа — таҳлилий маълумотнома ва кейинги ишлар бўйича таклиф.\nМасъул ижрочилар раҳбар қарори билан белгиланади. Ҳужжат тасдиқлангунга қадар лойиҳа ҳисобланади.",
+      "lesson": "Ҳар бир бандда иш, муддат, натижа ва масъул бўлиши керак. Тасдиқланмаган масъулни тайинламанг.",
+      "task": "Уч босқичли режа тузинг; ҳар бир натижани текшириш усулини кўрсатинг.",
+      "alternate": "Архив лойиҳаси: 1-ҳафта рўйхат; 2-ҳафта танланган ҳужжатларни рақамлаштириш; 3-ҳафта текширув.",
+      "vocab": "йўл харитаси; босқич; натижа; масъул"
+    }
+  },
+  {
+    "id": 9,
+    "level": 53,
+    "lot": {
+      "title": "Davlat xizmatlari tahlili",
+      "direction": "Tahlil va hisobot",
+      "facts": "I davr: 1000 ta murojaatdan 800 tasi oʻz vaqtida. II davr: 1200 tadan 1020 tasi oʻz vaqtida. Hisoblash mezoni bir xil deb berilgan.",
+      "good": "Oʻz vaqtida koʻrib chiqilgan murojaatlar soni 800 tadan 1020 taga oshgan.",
+      "excellent": "Oʻz vaqtida koʻrib chiqilgan murojaatlar ulushi 80 foizdan 85 foizga oshgan, yaʼni 5 foiz punktga koʻtarilgan.",
+      "pro": "TAHLILIY MAʼLUMOTNOMA\nIkkinchi davrda murojaatlar soni 1000 tadan 1200 taga (20 foizga) oshgan. Oʻz vaqtida koʻrib chiqilgan murojaatlar ulushi 80 foizdan 85 foizga koʻtarilgan (5 foiz punkt).\nOʻz vaqtida koʻrib chiqilmagan murojaatlar soni 200 tadan 180 taga kamaygan. Mazkur oʻzgarishlar xizmat koʻrsatish natijalarining yaxshilanganini koʻrsatadi, biroq sabablar haqida xulosa chiqarish uchun qoʻshimcha maʼlumot zarur.\nKeyingi bosqichda natijalarni hudud va xizmat turi kesimida oʻrganish taklif etiladi.",
+      "lesson": "Son va ulushni birga koʻrsating. Foiz bilan foiz punktni farqlang. Sababni natijadan chiqarmang.",
+      "task": "Har ikki davr ulushini, hajm oʻzgarishini va mutlaq kechikishlar sonini hisoblang.",
+      "alternate": "I davr 500 tadan 350 tasi oʻz vaqtida; II davr 600 tadan 480 tasi. Mezon bir xil.",
+      "vocab": "dinamika; foiz punkt; mutlaq son; taqqoslash"
+    },
+    "cyr": {
+      "title": "Давлат хизматлари таҳлили",
+      "direction": "Таҳлил ва ҳисобот",
+      "facts": "И давр: 1000 та мурожаатдан 800 таси ўз вақтида. ИИ давр: 1200 тадан 1020 таси ўз вақтида. Ҳисоблаш мезони бир хил деб берилган.",
+      "good": "Ўз вақтида кўриб чиқилган мурожаатлар сони 800 тадан 1020 тага ошган.",
+      "excellent": "Ўз вақтида кўриб чиқилган мурожаатлар улуши 80 фоиздан 85 фоизга ошган, яъни 5 фоиз пунктга кўтарилган.",
+      "pro": "ТАҲЛИЛИЙ МАЪЛУМОТНОМА\nИккинчи даврда мурожаатлар сони 1000 тадан 1200 тага (20 фоизга) ошган. Ўз вақтида кўриб чиқилган мурожаатлар улуши 80 фоиздан 85 фоизга кўтарилган (5 фоиз пункт).\nЎз вақтида кўриб чиқилмаган мурожаатлар сони 200 тадан 180 тага камайган. Мазкур ўзгаришлар хизмат кўрсатиш натижаларининг яхшиланганини кўрсатади, бироқ сабаблар ҳақида хулоса чиқариш учун қўшимча маълумот зарур.\nКейинги босқичда натижаларни ҳудуд ва хизмат тури кесимида ўрганиш таклиф этилади.",
+      "lesson": "Сон ва улушни бирга кўрсатинг. Фоиз билан фоиз пунктни фарқланг. Сабабни натижадан чиқарманг.",
+      "task": "Ҳар икки давр улушини, ҳажм ўзгаришини ва мутлақ кечикишлар сонини ҳисобланг.",
+      "alternate": "И давр 500 тадан 350 таси ўз вақтида; ИИ давр 600 тадан 480 таси. Мезон бир хил.",
+      "vocab": "динамика; фоиз пункт; мутлақ сон; таққослаш"
+    }
+  },
+  {
+    "id": 10,
+    "level": 57,
+    "lot": {
+      "title": "Hududlar kesimida tahlil",
+      "direction": "Tahlil va hisobot",
+      "facts": "A hudud: 80/100, B: 45/50, C: 70/100 murojaat oʻz vaqtida. Mezon bir xil, boshqa omillar nomaʼlum.",
+      "good": "B hududda oʻz vaqtida koʻrib chiqilgan murojaatlar ulushi eng yuqori.",
+      "excellent": "A hududda ulush 80 foiz, B hududda 90 foiz, C hududda 70 foizni tashkil etgan. Eng yuqori va eng past ulush oʻrtasidagi farq 20 foiz punkt.",
+      "pro": "HUDUDLAR KESIMIDAGI TAHLIL\nUch hududda jami 250 ta murojaatning 195 tasi (78 foizi) oʻz vaqtida koʻrib chiqilgan. Hududlar kesimida ulushlar: A — 80 foiz, B — 90 foiz, C — 70 foiz.\nC hududda oʻz vaqtida koʻrib chiqilmagan murojaatlar soni 30 tani tashkil etgan. Mazkur hududda kechikish sabablarini oʻrganish taklif etiladi.\nHududlarning yuklamasi va murojaatlar murakkabligi haqida maʼlumot mavjud emas. Shu sababli xodimlar faoliyati samaradorligi boʻyicha yakuniy baho berilmaydi.",
+      "lesson": "Umumiy ulushni hududiy ulushlarning oddiy oʻrtachasi bilan almashtirmang.",
+      "task": "Jami koʻrsatkichni hisoblang va hududlar oʻrtasidagi farqni tahlil qiling.",
+      "alternate": "A: 36/40; B: 56/80; C: 18/20. Umumiy ulush va eng past natijani aniqlang.",
+      "vocab": "hududlar kesimida; yuklama; umumiy ulush; mezon"
+    },
+    "cyr": {
+      "title": "Ҳудудлар кесимида таҳлил",
+      "direction": "Таҳлил ва ҳисобот",
+      "facts": "A ҳудуд: 80/100, B: 45/50, C: 70/100 мурожаат ўз вақтида. Мезон бир хил, бошқа омиллар номаълум.",
+      "good": "B ҳудудда ўз вақтида кўриб чиқилган мурожаатлар улуши энг юқори.",
+      "excellent": "A ҳудудда улуш 80 фоиз, B ҳудудда 90 фоиз, C ҳудудда 70 фоизни ташкил этган. Энг юқори ва энг паст улуш ўртасидаги фарқ 20 фоиз пункт.",
+      "pro": "ҲУДУДЛАР КЕСИМИДАГИ ТАҲЛИЛ\nУч ҳудудда жами 250 та мурожаатнинг 195 таси (78 фоизи) ўз вақтида кўриб чиқилган. Ҳудудлар кесимида улушлар: A — 80 фоиз, B — 90 фоиз, C — 70 фоиз.\nC ҳудудда ўз вақтида кўриб чиқилмаган мурожаатлар сони 30 тани ташкил этган. Мазкур ҳудудда кечикиш сабабларини ўрганиш таклиф этилади.\nҲудудларнинг юкламаси ва мурожаатлар мураккаблиги ҳақида маълумот мавжуд эмас. Шу сабабли ходимлар фаолияти самарадорлиги бўйича якуний баҳо берилмайди.",
+      "lesson": "Умумий улушни ҳудудий улушларнинг оддий ўртачаси билан алмаштирманг.",
+      "task": "Жами кўрсаткични ҳисобланг ва ҳудудлар ўртасидаги фарқни таҳлил қилинг.",
+      "alternate": "A: 36/40; B: 56/80; C: 18/20. Умумий улуш ва энг паст натижани аниқланг.",
+      "vocab": "ҳудудлар кесимида; юклама; умумий улуш; мезон"
+    }
+  },
+  {
+    "id": 11,
+    "level": 61,
+    "lot": {
+      "title": "Mablagʻlar sarfi",
+      "direction": "Moliya va resurslar",
+      "facts": "Reja 500 mln soʻm, amaldagi xarajat 420 mln soʻm. Ishlar toʻliq yakunlangani haqida maʼlumot yoʻq.",
+      "good": "Rejalashtirilgan 500 mln soʻmdan 420 mln soʻm sarflangan.",
+      "excellent": "Amaldagi xarajat rejalashtirilgan mablagʻning 84 foizini tashkil etdi. Rejaga nisbatan 80 mln soʻm kam sarflangan.",
+      "pro": "MOLIYAVIY AXBOROT\nHisobot davri uchun rejalashtirilgan mablagʻ 500 mln soʻmni, amaldagi xarajat 420 mln soʻmni tashkil etdi. Rejaning xarajatlar boʻyicha ijrosi 84 foiz, tafovut 80 mln soʻm.\nIshlar hajmi, qabul qilingan majburiyatlar va yakuniy natijalar toʻgʻrisidagi maʼlumotlar mavjud emas. Shu sababli mazkur tafovutni tejab qolingan mablagʻ sifatida baholashga asos yetarli emas.\nQolgan mablagʻ boʻyicha majburiyatlar va bajarilgan ishlar holatini aniqlashtirish taklif etiladi.",
+      "lesson": "Kam xarajat har doim tejash degani emas. Moliyaviy tafovutni natija bilan bogʻlab baholang.",
+      "task": "Reja ijrosi va tafovutni hisoblab, moliyaviy izoh yozing.",
+      "alternate": "Reja 800 mln soʻm, xarajat 600 mln soʻm. Bajarilgan ishlar hajmi nomaʼlum.",
+      "vocab": "mablagʻ; xarajat; tafovut; majburiyat"
+    },
+    "cyr": {
+      "title": "Маблағлар сарфи",
+      "direction": "Молия ва ресурслар",
+      "facts": "Режа 500 млн сўм, амалдаги харажат 420 млн сўм. Ишлар тўлиқ якунлангани ҳақида маълумот йўқ.",
+      "good": "Режалаштирилган 500 млн сўмдан 420 млн сўм сарфланган.",
+      "excellent": "Амалдаги харажат режалаштирилган маблағнинг 84 фоизини ташкил этди. Режага нисбатан 80 млн сўм кам сарфланган.",
+      "pro": "МОЛИЯВИЙ АХБОРОТ\nҲисобот даври учун режалаштирилган маблағ 500 млн сўмни, амалдаги харажат 420 млн сўмни ташкил этди. Режанинг харажатлар бўйича ижроси 84 фоиз, тафовут 80 млн сўм.\nИшлар ҳажми, қабул қилинган мажбуриятлар ва якуний натижалар тўғрисидаги маълумотлар мавжуд эмас. Шу сабабли мазкур тафовутни тежаб қолинган маблағ сифатида баҳолашга асос етарли эмас.\nҚолган маблағ бўйича мажбуриятлар ва бажарилган ишлар ҳолатини аниқлаштириш таклиф этилади.",
+      "lesson": "Кам харажат ҳар доим тежаш дегани эмас. Молиявий тафовутни натижа билан боғлаб баҳоланг.",
+      "task": "Режа ижроси ва тафовутни ҳисоблаб, молиявий изоҳ ёзинг.",
+      "alternate": "Режа 800 млн сўм, харажат 600 млн сўм. Бажарилган ишлар ҳажми номаълум.",
+      "vocab": "маблағ; харажат; тафовут; мажбурият"
+    }
+  },
+  {
+    "id": 12,
+    "level": 65,
+    "lot": {
+      "title": "Resurs taqsimoti",
+      "direction": "Moliya va resurslar",
+      "facts": "Ikki boʻlimga jami 10 ta kompyuter ajratish taklif etilgan. A boʻlimda 8, B boʻlimda 12 nafar xodim. Mavjud qurilmalar soni nomaʼlum.",
+      "good": "Kompyuterlarni ikki boʻlim oʻrtasida taqsimlash taklif etiladi.",
+      "excellent": "Xodimlar soni asosida dastlabki taqsimot A boʻlimga 4 ta, B boʻlimga 6 ta kompyuter boʻlishi mumkin.",
+      "pro": "RESURSLARNI TAQSIMLASH BOʻYICHA TAKLIF\nIkki boʻlimda jami 20 nafar xodim faoliyat yuritadi. Xodimlar soniga mutanosib dastlabki variant A boʻlimga 4 ta, B boʻlimga 6 ta kompyuter ajratishni nazarda tutadi.\nBiroq mavjud qurilmalar soni, ularning texnik holati va ish yuklamasi aniqlanmagan. Taqsimotni tasdiqlashdan oldin mazkur ehtiyojlarni oʻrganish hamda natijaga koʻra taklifni qayta koʻrib chiqish maqsadga muvofiq.",
+      "lesson": "Mezonni yozing va uning cheklovini koʻrsating. Taklifni tasdiqlangan qaror sifatida bermang.",
+      "task": "Mutanosib taqsimotni hisoblang. Qaysi qoʻshimcha maʼlumotlar kerakligini yozing.",
+      "alternate": "15 ta qurilma; A boʻlim 10, B boʻlim 20 nafar xodim. Mavjud qurilmalar holati nomaʼlum.",
+      "vocab": "ehtiyoj; mutanosib; taqsimot; resurs"
+    },
+    "cyr": {
+      "title": "Ресурс тақсимоти",
+      "direction": "Молия ва ресурслар",
+      "facts": "Икки бўлимга жами 10 та компьютер ажратиш таклиф этилган. A бўлимда 8, B бўлимда 12 нафар ходим. Мавжуд қурилмалар сони номаълум.",
+      "good": "Компьютерларни икки бўлим ўртасида тақсимлаш таклиф этилади.",
+      "excellent": "Ходимлар сони асосида дастлабки тақсимот A бўлимга 4 та, B бўлимга 6 та компьютер бўлиши мумкин.",
+      "pro": "РЕСУРСЛАРНИ ТАҚСИМЛАШ БЎЙИЧА ТАКЛИФ\nИкки бўлимда жами 20 нафар ходим фаолият юритади. Ходимлар сонига мутаносиб дастлабки вариант A бўлимга 4 та, B бўлимга 6 та компьютер ажратишни назарда тутади.\nБироқ мавжуд қурилмалар сони, уларнинг техник ҳолати ва иш юкламаси аниқланмаган. Тақсимотни тасдиқлашдан олдин мазкур эҳтиёжларни ўрганиш ҳамда натижага кўра таклифни қайта кўриб чиқиш мақсадга мувофиқ.",
+      "lesson": "Мезонни ёзинг ва унинг чекловини кўрсатинг. Таклифни тасдиқланган қарор сифатида берманг.",
+      "task": "Мутаносиб тақсимотни ҳисобланг. Қайси қўшимча маълумотлар кераклигини ёзинг.",
+      "alternate": "15 та қурилма; A бўлим 10, B бўлим 20 нафар ходим. Мавжуд қурилмалар ҳолати номаълум.",
+      "vocab": "эҳтиёж; мутаносиб; тақсимот; ресурс"
+    }
+  },
+  {
+    "id": 13,
+    "level": 69,
+    "lot": {
+      "title": "Loyiha konsepsiyasi",
+      "direction": "Loyiha va strategiya",
+      "facts": "Taklif: ichki murojaatlarni elektron roʻyxatga olish. Hozirgi jarayon va xarajatlar oʻrganilmagan. 2 ta boʻlinmada sinov rejalashtirilmoqda.",
+      "good": "Ichki murojaatlarni elektron shaklda roʻyxatga olish tizimini yaratish taklif etiladi.",
+      "excellent": "Ichki murojaatlar hisobini yuritish uchun elektron tizim yaratish va uni ikki boʻlinmada sinovdan oʻtkazish taklif etiladi.",
+      "pro": "LOYIHA KONSEPSIYASI\nMaqsad — ichki murojaatlarning roʻyxatga olinishi va holatini kuzatishni yagona tartibda tashkil etish.\nBirinchi bosqichda amaldagi jarayon va ehtiyojlar oʻrganiladi. Keyin roʻyxatga olish, masʼul ijrochini belgilash va holatni kuzatish imkoniyatlarini qamrab oluvchi yechim ikki boʻlinmada sinovdan oʻtkazilishi taklif etiladi.\nSinovda roʻyxatga olish vaqti, toʻliq qayd etilgan murojaatlar ulushi va foydalanuvchilar fikri oʻlchanadi. Xarajatlar va keng joriy etish boʻyicha qaror sinov natijalariga koʻra shakllantiriladi.",
+      "lesson": "Maqsad, ish hajmi, sinov mezoni va keyingi qarorni ajrating. Oʻlchanmagan foydani vaʼda qilmang.",
+      "task": "Konsepsiyani toʻrtta boʻlimga ajrating: muammo, maqsad, sinov, natijani baholash.",
+      "alternate": "Elektron arxiv yaratish taklifi; bitta boʻlimda sinov; boshlangʻich xarajat va hujjat hajmi nomaʼlum.",
+      "vocab": "konsepsiya; joriy etish; sinov; ehtiyoj"
+    },
+    "cyr": {
+      "title": "Лойиҳа концепцияси",
+      "direction": "Лойиҳа ва стратегия",
+      "facts": "Таклиф: ички мурожаатларни электрон рўйхатга олиш. Ҳозирги жараён ва харажатлар ўрганилмаган. 2 та бўлинмада синов режалаштирилмоқда.",
+      "good": "Ички мурожаатларни электрон шаклда рўйхатга олиш тизимини яратиш таклиф этилади.",
+      "excellent": "Ички мурожаатлар ҳисобини юритиш учун электрон тизим яратиш ва уни икки бўлинмада синовдан ўтказиш таклиф этилади.",
+      "pro": "ЛОЙИҲА КОНЦЕПЦИЯСИ\nМақсад — ички мурожаатларнинг рўйхатга олиниши ва ҳолатини кузатишни ягона тартибда ташкил этиш.\nБиринчи босқичда амалдаги жараён ва эҳтиёжлар ўрганилади. Кейин рўйхатга олиш, масъул ижрочини белгилаш ва ҳолатни кузатиш имкониятларини қамраб олувчи ечим икки бўлинмада синовдан ўтказилиши таклиф этилади.\nСиновда рўйхатга олиш вақти, тўлиқ қайд этилган мурожаатлар улуши ва фойдаланувчилар фикри ўлчанади. Харажатлар ва кенг жорий этиш бўйича қарор синов натижаларига кўра шакллантирилади.",
+      "lesson": "Мақсад, иш ҳажми, синов мезони ва кейинги қарорни ажратинг. Ўлчанмаган фойдани ваъда қилманг.",
+      "task": "Концепцияни тўртта бўлимга ажратинг: муаммо, мақсад, синов, натижани баҳолаш.",
+      "alternate": "Электрон архив яратиш таклифи; битта бўлимда синов; бошланғич харажат ва ҳужжат ҳажми номаълум.",
+      "vocab": "концепция; жорий этиш; синов; эҳтиёж"
+    }
+  },
+  {
+    "id": 14,
+    "level": 73,
+    "lot": {
+      "title": "Xatarlarni baholash",
+      "direction": "Loyiha va strategiya",
+      "facts": "Yangi tizimda uch xavf taxmin qilingan: maʼlumot sifati, xodimlar tayyorgarligi, xizmat uzilishi. Ehtimollik va zarar oʻlchanmagan.",
+      "good": "Loyihada maʼlumot sifati, xodimlar tayyorgarligi va xizmat uzilishi bilan bogʻliq xatarlar mavjud.",
+      "excellent": "Loyiha doirasida uchta ehtimoliy xatar ajratilgan. Ularning oldini olish uchun tekshiruv, oʻqitish va zaxira tartibini ishlab chiqish taklif etiladi.",
+      "pro": "XATARLAR BOʻYICHA AXBOROT\n1. Maʼlumot sifati: majburiy maydonlar va tanlab tekshirish tartibini sinash.\n2. Xodimlar tayyorgarligi: amaliy oʻqitish va sinov topshiriqlarini oʻtkazish.\n3. Xizmat uzilishi: zaxira ish tartibi hamda tiklash jarayonini sinovdan oʻtkazish.\nXatarlarning ehtimolligi va taʼsir darajasi hali baholanmagan. Yakuniy ustuvorliklarni belgilash uchun masʼul mutaxassislar ishtirokida baholash oʻtkazilishi taklif etiladi.",
+      "lesson": "Xatarni sodir boʻlgan hodisa sifatida yozmang. Har bir xatar uchun mos nazorat chorasi koʻrsating.",
+      "task": "Uch xatarni sabab, ehtimoliy oqibat va nazorat chorasi boʻyicha jadvalga joylashtiring.",
+      "alternate": "Elektron arxiv xavflari: notoʻgʻri nomlash, ruxsatsiz kirish, zaxira nusxasi yoʻqligi. Darajalar nomaʼlum.",
+      "vocab": "xatar; ehtimollik; taʼsir; zaxira"
+    },
+    "cyr": {
+      "title": "Хатарларни баҳолаш",
+      "direction": "Лойиҳа ва стратегия",
+      "facts": "Янги тизимда уч хавф тахмин қилинган: маълумот сифати, ходимлар тайёргарлиги, хизмат узилиши. Эҳтимоллик ва зарар ўлчанмаган.",
+      "good": "Лойиҳада маълумот сифати, ходимлар тайёргарлиги ва хизмат узилиши билан боғлиқ хатарлар мавжуд.",
+      "excellent": "Лойиҳа доирасида учта эҳтимолий хатар ажратилган. Уларнинг олдини олиш учун текширув, ўқитиш ва захира тартибини ишлаб чиқиш таклиф этилади.",
+      "pro": "ХАТАРЛАР БЎЙИЧА АХБОРОТ\n1. Маълумот сифати: мажбурий майдонлар ва танлаб текшириш тартибини синаш.\n2. Ходимлар тайёргарлиги: амалий ўқитиш ва синов топшириқларини ўтказиш.\n3. Хизмат узилиши: захира иш тартиби ҳамда тиклаш жараёнини синовдан ўтказиш.\nХатарларнинг эҳтимоллиги ва таъсир даражаси ҳали баҳоланмаган. Якуний устуворликларни белгилаш учун масъул мутахассислар иштирокида баҳолаш ўтказилиши таклиф этилади.",
+      "lesson": "Хатарни содир бўлган ҳодиса сифатида ёзманг. Ҳар бир хатар учун мос назорат чораси кўрсатинг.",
+      "task": "Уч хатарни сабаб, эҳтимолий оқибат ва назорат чораси бўйича жадвалга жойлаштиринг.",
+      "alternate": "Электрон архив хавфлари: нотўғри номлаш, рухсатсиз кириш, захира нусхаси йўқлиги. Даражалар номаълум.",
+      "vocab": "хатар; эҳтимоллик; таъсир; захира"
+    }
+  },
+  {
+    "id": 15,
+    "level": 77,
+    "lot": {
+      "title": "Funksional talablar",
+      "direction": "Texnik yozuv",
+      "facts": "Tizim arizani qabul qiladi, raqam beradi, qabul vaqtini saqlaydi. Raqam takrorlanmasligi kerak. Xatolikda muvaffaqiyat xabari chiqmasligi kerak.",
+      "good": "Tizim arizalarni roʻyxatga olishi va raqam berishi kerak.",
+      "excellent": "Tizim ariza muvaffaqiyatli saqlanganda unga takrorlanmaydigan raqam berishi, qabul vaqtini saqlashi va foydalanuvchiga tasdiq xabarini koʻrsatishi kerak.",
+      "pro": "TEXNIK TOPSHIRIQ: ROʻYXATGA OLISH\nFT-01. Ariza muvaffaqiyatli saqlanganda tizim unga yagona raqam biriktirishi va qabul vaqtini qayd etishi kerak.\nFT-02. Tizim foydalanuvchiga ariza raqami va qabul qilinganini tasdiqlovchi xabarni koʻrsatishi kerak.\nFT-03. Saqlash amalga oshmasa, tizim muvaffaqiyat xabarini koʻrsatmasligi kerak.\nQabul mezoni: ketma-ket ikki ariza turli raqam oladi; har ikkisining qabul vaqti saqlanadi. Xatolik sinovida muvaffaqiyat xabari chiqmaydi.",
+      "lesson": "Talabni tekshiriladigan xatti-harakatga aylantiring. Shart, harakat, natija va xatolik holatini koʻrsating.",
+      "task": "Uchta funksional talab va har biri uchun alohida qabul mezonini yozing.",
+      "alternate": "Tizim topshiriq yaratadi; masʼul va muddat majburiy; muddat boʻlmasa saqlanmaydi.",
+      "vocab": "talab; qabul mezoni; yagona raqam; xatolik"
+    },
+    "cyr": {
+      "title": "Функционал талаблар",
+      "direction": "Техник ёзув",
+      "facts": "Тизим аризани қабул қилади, рақам беради, қабул вақтини сақлайди. Рақам такрорланмаслиги керак. Хатоликда муваффақият хабари чиқмаслиги керак.",
+      "good": "Тизим аризаларни рўйхатга олиши ва рақам бериши керак.",
+      "excellent": "Тизим ариза муваффақиятли сақланганда унга такрорланмайдиган рақам бериши, қабул вақтини сақлаши ва фойдаланувчига тасдиқ хабарини кўрсатиши керак.",
+      "pro": "ТЕХНИК ТОПШИРИҚ: РЎЙХАТГА ОЛИШ\nFT-01. Ариза муваффақиятли сақланганда тизим унга ягона рақам бириктириши ва қабул вақтини қайд этиши керак.\nFT-02. Тизим фойдаланувчига ариза рақами ва қабул қилинганини тасдиқловчи хабарни кўрсатиши керак.\nFT-03. Сақлаш амалга ошмаса, тизим муваффақият хабарини кўрсатмаслиги керак.\nҚабул мезони: кетма-кет икки ариза турли рақам олади; ҳар иккисининг қабул вақти сақланади. Хатолик синовида муваффақият хабари чиқмайди.",
+      "lesson": "Талабни текшириладиган хатти-ҳаракатга айлантиринг. Шарт, ҳаракат, натижа ва хатолик ҳолатини кўрсатинг.",
+      "task": "Учта функционал талаб ва ҳар бири учун алоҳида қабул мезонини ёзинг.",
+      "alternate": "Тизим топшириқ яратади; масъул ва муддат мажбурий; муддат бўлмаса сақланмайди.",
+      "vocab": "талаб; қабул мезони; ягона рақам; хатолик"
+    }
+  },
+  {
+    "id": 16,
+    "level": 81,
+    "lot": {
+      "title": "Ruxsat va axborot xavfsizligi",
+      "direction": "Texnik yozuv",
+      "facts": "Ikki rol: ijrochi va rahbar. Ijrochi faqat oʻz topshirigʻini koʻradi; rahbar oʻz boʻlinmasidagi barcha topshiriqlarni koʻradi. Boshqa boʻlinmalar taqiqlangan.",
+      "good": "Tizim foydalanuvchilarning huquqlariga qarab topshiriqlarni koʻrsatishi kerak.",
+      "excellent": "Ijrochi faqat oʻziga biriktirilgan topshiriqlarni, rahbar esa oʻz boʻlinmasidagi barcha topshiriqlarni koʻrishi kerak. Boshqa boʻlinma maʼlumotlariga kirish cheklanadi.",
+      "pro": "TEXNIK TOPSHIRIQ: KIRISH HUQUQLARI\nFT-04. Ijrochi rolidagi foydalanuvchi faqat oʻziga biriktirilgan topshiriqlarni koʻra olishi kerak.\nFT-05. Rahbar rolidagi foydalanuvchi oʻz boʻlinmasidagi topshiriqlarni koʻra olishi kerak. Har ikki rol uchun boshqa boʻlinma maʼlumotlariga kirish taqiqlanadi.\nQabul mezoni: sinovda ikki boʻlinma va ikki rol yaratiladi. Ruxsat etilgan yozuvlar ochiladi, ruxsat etilmagan yozuvlar bevosita soʻrov orqali ham ochilmaydi. Tizim ruxsatsiz kirishni rad etadi.",
+      "lesson": "Interfeysda yashirishning oʻzi yetarli emas. Ruxsatni tizim darajasida tekshirish talabini yozing.",
+      "task": "Rollar jadvalini tuzing va ijobiy hamda salbiy sinov holatlarini yozing.",
+      "alternate": "Arxivda muallif oʻz hujjatini tahrirlaydi, nazoratchi faqat oʻqiydi; boshqa boʻlimga kirish taqiqlangan.",
+      "vocab": "kirish huquqi; rol; ruxsat; sinov holati"
+    },
+    "cyr": {
+      "title": "Рухсат ва ахборот хавфсизлиги",
+      "direction": "Техник ёзув",
+      "facts": "Икки роль: ижрочи ва раҳбар. Ижрочи фақат ўз топшириғини кўради; раҳбар ўз бўлинмасидаги барча топшириқларни кўради. Бошқа бўлинмалар тақиқланган.",
+      "good": "Тизим фойдаланувчиларнинг ҳуқуқларига қараб топшириқларни кўрсатиши керак.",
+      "excellent": "Ижрочи фақат ўзига бириктирилган топшириқларни, раҳбар эса ўз бўлинмасидаги барча топшириқларни кўриши керак. Бошқа бўлинма маълумотларига кириш чекланади.",
+      "pro": "ТЕХНИК ТОПШИРИҚ: КИРИШ ҲУҚУҚЛАРИ\nFT-04. Ижрочи ролидаги фойдаланувчи фақат ўзига бириктирилган топшириқларни кўра олиши керак.\nFT-05. Раҳбар ролидаги фойдаланувчи ўз бўлинмасидаги топшириқларни кўра олиши керак. Ҳар икки роль учун бошқа бўлинма маълумотларига кириш тақиқланади.\nҚабул мезони: синовда икки бўлинма ва икки роль яратилади. Рухсат этилган ёзувлар очилади, рухсат этилмаган ёзувлар бевосита сўров орқали ҳам очилмайди. Тизим рухсатсиз киришни рад этади.",
+      "lesson": "Интерфейсда яширишнинг ўзи етарли эмас. Рухсатни тизим даражасида текшириш талабини ёзинг.",
+      "task": "Роллар жадвалини тузинг ва ижобий ҳамда салбий синов ҳолатларини ёзинг.",
+      "alternate": "Архивда муаллиф ўз ҳужжатини таҳрирлайди, назоратчи фақат ўқийди; бошқа бўлимга кириш тақиқланган.",
+      "vocab": "кириш ҳуқуқи; роль; рухсат; синов ҳолати"
+    }
+  },
+  {
+    "id": 17,
+    "level": 85,
+    "lot": {
+      "title": "Qaror uchun variantlar",
+      "direction": "Rahbar uchun material",
+      "facts": "A variant: bir boʻlimda sinov, 4 hafta; B variant: uch boʻlimda sinov, 6 hafta. Xarajat va sifat natijalari nomaʼlum. Maqsad — boshlangʻich sinov.",
+      "good": "Ikki variantni koʻrib chiqish taklif etiladi. Birinchi variant qisqaroq muddatni nazarda tutadi.",
+      "excellent": "A variant bir boʻlimda 4 haftalik, B variant uch boʻlimda 6 haftalik sinovni nazarda tutadi. A variant tezroq boshlangʻich natija beradi, B variant qamrovi kengroq.",
+      "pro": "QAROR UCHUN AXBOROT\nMaqsad — yangi yechimni dastlabki sinovdan oʻtkazish. A variant: bir boʻlim, 4 hafta; B variant: uch boʻlim, 6 hafta.\nA variant boʻyicha sinov muddati qisqaroq, B variant boʻyicha qamrov kengroq. Xarajat va sifat natijalari hali baholanmagan.\nBoshlangʻich sinov maqsadidan kelib chiqib, A variantni koʻrib chiqish, sinov mezonlarini oldindan belgilash hamda keyinchalik qamrovni kengaytirish masalasini natijalar asosida hal etish taklif etiladi.\nSoʻralayotgan qaror: dastlabki sinov variantini tanlash va masʼul ijrochini belgilash.",
+      "lesson": "Variantlarni bir xil mezonda solishtiring. Tavsiya shartlarini va soʻralayotgan qarorni koʻrsating.",
+      "task": "Bir sahifalik qaror uchun axborot yozing. Nomaʼlum xarajatlarni alohida belgilang.",
+      "alternate": "A: 2 hafta, 1 hudud; B: 5 hafta, 4 hudud. Maqsad keng qamrovli sinov, xarajat nomaʼlum.",
+      "vocab": "variant; qamrov; ustuvorlik; qaror"
+    },
+    "cyr": {
+      "title": "Қарор учун вариантлар",
+      "direction": "Раҳбар учун материал",
+      "facts": "A вариант: бир бўлимда синов, 4 ҳафта; B вариант: уч бўлимда синов, 6 ҳафта. Харажат ва сифат натижалари номаълум. Мақсад — бошланғич синов.",
+      "good": "Икки вариантни кўриб чиқиш таклиф этилади. Биринчи вариант қисқароқ муддатни назарда тутади.",
+      "excellent": "A вариант бир бўлимда 4 ҳафталик, B вариант уч бўлимда 6 ҳафталик синовни назарда тутади. A вариант тезроқ бошланғич натижа беради, B вариант қамрови кенгроқ.",
+      "pro": "ҚАРОР УЧУН АХБОРОТ\nМақсад — янги ечимни дастлабки синовдан ўтказиш. A вариант: бир бўлим, 4 ҳафта; B вариант: уч бўлим, 6 ҳафта.\nA вариант бўйича синов муддати қисқароқ, B вариант бўйича қамров кенгроқ. Харажат ва сифат натижалари ҳали баҳоланмаган.\nБошланғич синов мақсадидан келиб чиқиб, A вариантни кўриб чиқиш, синов мезонларини олдиндан белгилаш ҳамда кейинчалик қамровни кенгайтириш масаласини натижалар асосида ҳал этиш таклиф этилади.\nСўралаётган қарор: дастлабки синов вариантини танлаш ва масъул ижрочини белгилаш.",
+      "lesson": "Вариантларни бир хил мезонда солиштиринг. Тавсия шартларини ва сўралаётган қарорни кўрсатинг.",
+      "task": "Бир саҳифалик қарор учун ахборот ёзинг. Номаълум харажатларни алоҳида белгиланг.",
+      "alternate": "A: 2 ҳафта, 1 ҳудуд; B: 5 ҳафта, 4 ҳудуд. Мақсад кенг қамровли синов, харажат номаълум.",
+      "vocab": "вариант; қамров; устуворлик; қарор"
+    }
+  },
+  {
+    "id": 18,
+    "level": 89,
+    "lot": {
+      "title": "Rahbar uchun qisqa doklad",
+      "direction": "Rahbar uchun material",
+      "facts": "60 ta arizadan 48 tasi oʻz vaqtida koʻrib chiqilgan. Qolgan 12 tasi oʻz vaqtida koʻrib chiqilmagan. Sabablar tahlil qilinmagan.",
+      "good": "Arizalarning 80 foizi oʻz vaqtida koʻrib chiqilgan.",
+      "excellent": "Hisobot davrida 60 ta arizaning 48 tasi (80 foizi) oʻz vaqtida koʻrib chiqilgan. Qolgan 12 ta ariza boʻyicha sabablarni oʻrganish zarur.",
+      "pro": "RAHBAR UCHUN QISQA AXBOROT\nJoriy natija: 60 ta arizaning 48 tasi (80 foizi) oʻz vaqtida koʻrib chiqilgan.\nEʼtibor talab qiladigan holat: 12 ta ariza oʻz vaqtida koʻrib chiqilmagan. Sabablar hali tahlil qilinmagan.\nTaklif: kechikish holatlarini masʼul ijrochilar kesimida oʻrganish va keyingi yigʻilish uchun asoslangan choralar roʻyxatini tayyorlash.\nQaror uchun: tahlilni tashkil etish boʻyicha masʼul va muddatni belgilash.",
+      "lesson": "Qisqa dokladda avval asosiy natijani, keyin muammo, taklif va qarorni bering.",
+      "task": "60–90 soniyalik ogʻzaki doklad uchun matn yozing; uchta asosiy raqamdan ortiq raqam kiritmang.",
+      "alternate": "90 ta murojaat, 72 tasi oʻz vaqtida, 18 tasi kechikkan. Sabablar nomaʼlum.",
+      "vocab": "qisqa axborot; joriy natija; taklif; qaror"
+    },
+    "cyr": {
+      "title": "Раҳбар учун қисқа доклад",
+      "direction": "Раҳбар учун материал",
+      "facts": "60 та аризадан 48 таси ўз вақтида кўриб чиқилган. Қолган 12 таси ўз вақтида кўриб чиқилмаган. Сабаблар таҳлил қилинмаган.",
+      "good": "Аризаларнинг 80 фоизи ўз вақтида кўриб чиқилган.",
+      "excellent": "Ҳисобот даврида 60 та аризанинг 48 таси (80 фоизи) ўз вақтида кўриб чиқилган. Қолган 12 та ариза бўйича сабабларни ўрганиш зарур.",
+      "pro": "РАҲБАР УЧУН ҚИСҚА АХБОРОТ\nЖорий натижа: 60 та аризанинг 48 таси (80 фоизи) ўз вақтида кўриб чиқилган.\nЭътибор талаб қиладиган ҳолат: 12 та ариза ўз вақтида кўриб чиқилмаган. Сабаблар ҳали таҳлил қилинмаган.\nТаклиф: кечикиш ҳолатларини масъул ижрочилар кесимида ўрганиш ва кейинги йиғилиш учун асосланган чоралар рўйхатини тайёрлаш.\nҚарор учун: таҳлилни ташкил этиш бўйича масъул ва муддатни белгилаш.",
+      "lesson": "Қисқа докладда аввал асосий натижани, кейин муаммо, таклиф ва қарорни беринг.",
+      "task": "60–90 сониялик оғзаки доклад учун матн ёзинг; учта асосий рақамдан ортиқ рақам киритманг.",
+      "alternate": "90 та мурожаат, 72 таси ўз вақтида, 18 таси кечиккан. Сабаблар номаълум.",
+      "vocab": "қисқа ахборот; жорий натижа; таклиф; қарор"
+    }
+  },
+  {
+    "id": 19,
+    "level": 93,
+    "lot": {
+      "title": "Huquqiy asosni tekshirish",
+      "direction": "Huquqiy va daliliy savodxonlik",
+      "facts": "Shartli loyiha uchun huquqiy asos kerak. Hujjat raqami, sanasi va amaldagi tahriri hali aniqlanmagan. Tashkilot vakolati ham tekshirilmagan.",
+      "good": "Loyihani amalga oshirish uchun huquqiy asosni aniqlash lozim.",
+      "excellent": "Loyihaga doir normativ hujjatlarning amaldagi tahriri va tashkilot vakolatlari tekshirilishi lozim.",
+      "pro": "HUQUQIY ASOS BOʻYICHA DASTLABKI AXBOROT\nLoyihani amalga oshirish imkoniyatiga huquqiy baho berish uchun tegishli normativ hujjatlar, ularning amaldagi tahriri va tashkilotning vakolatlari aniqlanishi kerak.\nHozircha tegishli hujjatning raqami, sanasi va aniq bandi tasdiqlanmagan. Shu sababli mazkur axborot huquqiy xulosa hisoblanmaydi.\nTekshiruv natijasida hujjat nomi, sanasi, raqami, tegishli bandi, tekshiruv sanasi hamda rasmiy manbasi qayd etilishi taklif etiladi.",
+      "lesson": "Huquqiy manbani oʻylab topmang. Tasdiqlanmagan huquqiy xulosadan saqlaning.",
+      "task": "Huquqiy manbalarni tekshirish uchun boʻsh reyestr va qisqa axborot tuzing.",
+      "alternate": "Tashkilot yangi xizmatni yoʻlga qoʻymoqchi; vakolat va amaldagi tartib tasdiqlanmagan.",
+      "vocab": "normativ hujjat; amaldagi tahrir; huquqiy asos; band"
+    },
+    "cyr": {
+      "title": "Ҳуқуқий асосни текшириш",
+      "direction": "Ҳуқуқий ва далилий саводхонлик",
+      "facts": "Шартли лойиҳа учун ҳуқуқий асос керак. Ҳужжат рақами, санаси ва амалдаги таҳрири ҳали аниқланмаган. Ташкилот ваколати ҳам текширилмаган.",
+      "good": "Лойиҳани амалга ошириш учун ҳуқуқий асосни аниқлаш лозим.",
+      "excellent": "Лойиҳага доир норматив ҳужжатларнинг амалдаги таҳрири ва ташкилот ваколатлари текширилиши лозим.",
+      "pro": "ҲУҚУҚИЙ АСОС БЎЙИЧА ДАСТЛАБКИ АХБОРОТ\nЛойиҳани амалга ошириш имкониятига ҳуқуқий баҳо бериш учун тегишли норматив ҳужжатлар, уларнинг амалдаги таҳрири ва ташкилотнинг ваколатлари аниқланиши керак.\nҲозирча тегишли ҳужжатнинг рақами, санаси ва аниқ банди тасдиқланмаган. Шу сабабли мазкур ахборот ҳуқуқий хулоса ҳисобланмайди.\nТекширув натижасида ҳужжат номи, санаси, рақами, тегишли банди, текширув санаси ҳамда расмий манбаси қайд этилиши таклиф этилади.",
+      "lesson": "Ҳуқуқий манбани ўйлаб топманг. Тасдиқланмаган ҳуқуқий хулосадан сақланинг.",
+      "task": "Ҳуқуқий манбаларни текшириш учун бўш реестр ва қисқа ахборот тузинг.",
+      "alternate": "Ташкилот янги хизматни йўлга қўймоқчи; ваколат ва амалдаги тартиб тасдиқланмаган.",
+      "vocab": "норматив ҳужжат; амалдаги таҳрир; ҳуқуқий асос; банд"
+    }
+  },
+  {
+    "id": 20,
+    "level": 97,
+    "lot": {
+      "title": "Dalillar va manbalar",
+      "direction": "Huquqiy va daliliy savodxonlik",
+      "facts": "A jadvalda 120 ta, B jadvalda 125 ta murojaat qayd etilgan. Davr bir xil deb yozilgan, ammo hisoblash mezoni va yangilanish sanasi nomaʼlum.",
+      "good": "Ikki jadvaldagi maʼlumotlar oʻrtasida 5 ta murojaat farqi bor.",
+      "excellent": "Bir xil davrga oid ikki jadvalda 120 va 125 ta murojaat qayd etilgan. Tafovut 5 tani tashkil etadi. Hisoblash mezonlarini aniqlashtirish zarur.",
+      "pro": "MAʼLUMOTLAR TAFOVUTI BOʻYICHA AXBOROT\nA va B jadvallarida mos ravishda 120 va 125 ta murojaat qayd etilgan. Koʻrsatkichlar oʻrtasida 5 ta tafovut mavjud.\nJadvallarning yangilanish sanasi, hisoblash mezoni va murojaatlarni takroran hisobga olish tartibi tekshirilmagan. Shu sababli hozircha yakuniy koʻrsatkich sifatida birortasi tanlanmaydi.\nManbalar reyestrida har ikki jadval alohida qayd etilishi, tafovut sabablari tekshirilishi va kelishilgan maʼlumot asosida yakuniy hisobot shakllantirilishi taklif etiladi.",
+      "lesson": "Qarama-qarshi manbalarni yashirmang yoki oʻrtachalashtirmang. Tafovutni aniqlash rejasini yozing.",
+      "task": "Dalillar reyestrini tuzing: daʼvo, manba, davr, mezon, tekshiruv holati.",
+      "alternate": "Bir jadvalda 340 ta, ikkinchisida 350 ta yozuv; davr va mezon toʻliq tasdiqlanmagan.",
+      "vocab": "manba; tafovut; reyestr; tekshiruv"
+    },
+    "cyr": {
+      "title": "Далиллар ва манбалар",
+      "direction": "Ҳуқуқий ва далилий саводхонлик",
+      "facts": "A жадвалда 120 та, B жадвалда 125 та мурожаат қайд этилган. Давр бир хил деб ёзилган, аммо ҳисоблаш мезони ва янгиланиш санаси номаълум.",
+      "good": "Икки жадвалдаги маълумотлар ўртасида 5 та мурожаат фарқи бор.",
+      "excellent": "Бир хил даврга оид икки жадвалда 120 ва 125 та мурожаат қайд этилган. Тафовут 5 тани ташкил этади. Ҳисоблаш мезонларини аниқлаштириш зарур.",
+      "pro": "МАЪЛУМОТЛАР ТАФОВУТИ БЎЙИЧА АХБОРОТ\nA ва B жадвалларида мос равишда 120 ва 125 та мурожаат қайд этилган. Кўрсаткичлар ўртасида 5 та тафовут мавжуд.\nЖадвалларнинг янгиланиш санаси, ҳисоблаш мезони ва мурожаатларни такроран ҳисобга олиш тартиби текширилмаган. Шу сабабли ҳозирча якуний кўрсаткич сифатида бирортаси танланмайди.\nМанбалар реестрида ҳар икки жадвал алоҳида қайд этилиши, тафовут сабаблари текширилиши ва келишилган маълумот асосида якуний ҳисобот шакллантирилиши таклиф этилади.",
+      "lesson": "Қарама-қарши манбаларни яширманг ёки ўртачалаштирманг. Тафовутни аниқлаш режасини ёзинг.",
+      "task": "Далиллар реестрини тузинг: даъво, манба, давр, мезон, текширув ҳолати.",
+      "alternate": "Бир жадвалда 340 та, иккинчисида 350 та ёзув; давр ва мезон тўлиқ тасдиқланмаган.",
+      "vocab": "манба; тафовут; реестр; текширув"
+    }
+  }
+]

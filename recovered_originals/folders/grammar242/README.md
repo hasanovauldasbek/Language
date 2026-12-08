@@ -1,0 +1,9 @@
+# ENGLISH 2.4.2 — Noun & Article Intelligence
+
+Распакуйте комплект целиком, откройте START-GRAMMAR.html. Три курса имеют самостоятельные профили. Экспортируйте резервные копии из каждого курса отдельно. У части 01 сохранена прежняя схема данных и ключ хранилища; при смене расположения файла браузер может не перенести данные автоматически — импортируйте прежнюю копию. Части 02 и 03 содержат идентификатор части в JSON. Импорт между этими частями отвергается. Прежние архивы не изменены.
+
+Новые материалы: 20 тем, 200 основных страниц, 40 страниц ключей, 520 проверяемых заданий (460 тренировочных, 60 контрольных), 20 синтезированных MP3, 20 оригинальных учебных текстов, 20 устных и 20 письменных работ. Конструктор использует предложения из текстов для закрепления, часть редакторских заданий повторяет материал формы/контрастов. Это количество заданий, а не число уникальных грамматических правил. Проверка целевого ответа не охватывает все естественные варианты. Примеры авторские. Смешанные тренировки выбирают из готового банка, не генерируют ИИ. Свободная речь и письмо — самооценка. Реальные внешние аудио, микрофон, печать и Windows не проверены. Тесты: Chromium set_content с имитацией хранилища и выгрузки. Не официальный курс Cambridge / British Council.
+
+Источники: https://dictionary.cambridge.org/grammar/british-grammar/nouns-uncountable-and-countable ; https://dictionary.cambridge.org/grammar/british-grammar/articles ; https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/nouns-countable-uncountable ; https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the .
+
+Исходники: content.txt, prepare.py (использует базовые исходники 2.4.1), part02/build.py, part03/build.py, units.txt, app-template.html, curriculum.json, test.py. Python ReportLab, eSpeak, ffmpeg, Chromium/Playwright. Файлы PDF и HTML готовы; не требуется устанавливать зависимости для обучения.

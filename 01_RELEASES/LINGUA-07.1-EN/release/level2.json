@@ -1,0 +1,2098 @@
+{
+  "lessons": [
+    {
+      "id": "EN02-01",
+      "title": "Letters and sounds",
+      "rule": "Буква — знак на бумаге, звук — то, что слышим. В слове ship четыре буквы, но три звука: /ʃ/ /ɪ/ /p/. Две буквы sh передают один звук.",
+      "words": [
+        {
+          "en": "cat",
+          "ipa": "kæt",
+          "ru": "кот"
+        },
+        {
+          "en": "ship",
+          "ipa": "ʃɪp",
+          "ru": "корабль"
+        },
+        {
+          "en": "fish",
+          "ipa": "fɪʃ",
+          "ru": "рыба"
+        },
+        {
+          "en": "shop",
+          "ipa": "ʃɒp",
+          "ru": "магазин"
+        },
+        {
+          "en": "book",
+          "ipa": "bʊk",
+          "ru": "книга"
+        },
+        {
+          "en": "desk",
+          "ipa": "desk",
+          "ru": "стол"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P01-1",
+          "q": "How many sounds in ship?",
+          "a": "3",
+          "options": [
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "id": "P01-2",
+          "q": "Which letters represent /ʃ/ in fish?",
+          "a": "sh",
+          "options": [
+            "sh",
+            "fi",
+            "s"
+          ]
+        },
+        {
+          "id": "P01-3",
+          "q": "How many letters in desk?",
+          "a": "4",
+          "options": [
+            "3",
+            "5",
+            "4"
+          ]
+        }
+      ],
+      "model": "The book is on the desk.",
+      "transfer": "Напишите три названия предметов вокруг вас. Отметьте буквы и звуки в cat и fish."
+    },
+    {
+      "id": "EN02-02",
+      "title": "Short /ɪ/ and long /iː/",
+      "rule": "Для /ɪ/ язык немного ниже и расслабленнее, чем для /iː/. Различие не только в длине. Сравните пары, не добавляя русский звук й.",
+      "words": [
+        {
+          "en": "ship",
+          "ipa": "ʃɪp",
+          "ru": "корабль"
+        },
+        {
+          "en": "sheep",
+          "ipa": "ʃiːp",
+          "ru": "овца"
+        },
+        {
+          "en": "sit",
+          "ipa": "sɪt",
+          "ru": "сидеть"
+        },
+        {
+          "en": "seat",
+          "ipa": "siːt",
+          "ru": "место"
+        },
+        {
+          "en": "live",
+          "ipa": "lɪv",
+          "ru": "жить"
+        },
+        {
+          "en": "leave",
+          "ipa": "liːv",
+          "ru": "уходить"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P02-1",
+          "q": "Which word has /iː/?",
+          "a": "seat",
+          "options": [
+            "seat",
+            "sit",
+            "ship"
+          ]
+        },
+        {
+          "id": "P02-2",
+          "q": "Complete: Please take a ___.",
+          "a": "seat",
+          "options": [
+            "sit",
+            "sheep",
+            "seat"
+          ]
+        },
+        {
+          "id": "P02-3",
+          "q": "Which word means уходить?",
+          "a": "leave",
+          "options": [
+            "life",
+            "leave",
+            "live"
+          ]
+        }
+      ],
+      "model": "Please take a seat.",
+      "transfer": "Составьте две фразы: одна с sit, другая с seat."
+    },
+    {
+      "id": "EN02-03",
+      "title": "Vowels /e/ and /æ/",
+      "rule": "Для /æ/ откройте рот шире, чем для /e/. Не заменяйте оба звука одним русским э.",
+      "words": [
+        {
+          "en": "pen",
+          "ipa": "pen",
+          "ru": "ручка"
+        },
+        {
+          "en": "pan",
+          "ipa": "pæn",
+          "ru": "сковорода"
+        },
+        {
+          "en": "bed",
+          "ipa": "bed",
+          "ru": "кровать"
+        },
+        {
+          "en": "bad",
+          "ipa": "bæd",
+          "ru": "плохой"
+        },
+        {
+          "en": "men",
+          "ipa": "men",
+          "ru": "мужчины"
+        },
+        {
+          "en": "man",
+          "ipa": "mæn",
+          "ru": "мужчина"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P03-1",
+          "q": "Which word has /æ/?",
+          "a": "pan",
+          "options": [
+            "pen",
+            "men",
+            "pan"
+          ]
+        },
+        {
+          "id": "P03-2",
+          "q": "Complete: Write with a ___.",
+          "a": "pen",
+          "options": [
+            "bed",
+            "pen",
+            "pan"
+          ]
+        },
+        {
+          "id": "P03-3",
+          "q": "Plural of man?",
+          "a": "men",
+          "options": [
+            "men",
+            "mans",
+            "man"
+          ]
+        }
+      ],
+      "model": "The man has a pen.",
+      "transfer": "Напишите два предложения с man и men."
+    },
+    {
+      "id": "EN02-04",
+      "title": "Vowels /ʌ/ and /ɒ/",
+      "rule": "В британском ориентире /ɒ/ произносится с округлением губ. Для /ʌ/ губы не округляются.",
+      "words": [
+        {
+          "en": "cut",
+          "ipa": "kʌt",
+          "ru": "резать"
+        },
+        {
+          "en": "cot",
+          "ipa": "kɒt",
+          "ru": "детская кроватка"
+        },
+        {
+          "en": "cup",
+          "ipa": "kʌp",
+          "ru": "чашка"
+        },
+        {
+          "en": "cop",
+          "ipa": "kɒp",
+          "ru": "полицейский"
+        },
+        {
+          "en": "luck",
+          "ipa": "lʌk",
+          "ru": "удача"
+        },
+        {
+          "en": "lock",
+          "ipa": "lɒk",
+          "ru": "замок"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P04-1",
+          "q": "Which word has /ɒ/?",
+          "a": "lock",
+          "options": [
+            "cup",
+            "lock",
+            "luck"
+          ]
+        },
+        {
+          "id": "P04-2",
+          "q": "Complete: A ___ of tea.",
+          "a": "cup",
+          "options": [
+            "cup",
+            "cop",
+            "cot"
+          ]
+        },
+        {
+          "id": "P04-3",
+          "q": "Which word means резать?",
+          "a": "cut",
+          "options": [
+            "cot",
+            "cat",
+            "cut"
+          ]
+        }
+      ],
+      "model": "Good luck with your work.",
+      "transfer": "Напишите просьбу с cup и пожелание с luck."
+    },
+    {
+      "id": "EN02-05",
+      "title": "Vowels /ʊ/ and /uː/",
+      "rule": "/ʊ/ обычно короче и расслабленнее, /uː/ — более напряжённый и часто длиннее. Написание oo не всегда означает один и тот же звук.",
+      "words": [
+        {
+          "en": "full",
+          "ipa": "fʊl",
+          "ru": "полный"
+        },
+        {
+          "en": "fool",
+          "ipa": "fuːl",
+          "ru": "глупец"
+        },
+        {
+          "en": "pull",
+          "ipa": "pʊl",
+          "ru": "тянуть"
+        },
+        {
+          "en": "pool",
+          "ipa": "puːl",
+          "ru": "бассейн"
+        },
+        {
+          "en": "good",
+          "ipa": "ɡʊd",
+          "ru": "хороший"
+        },
+        {
+          "en": "food",
+          "ipa": "fuːd",
+          "ru": "еда"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P05-1",
+          "q": "Which word has /ʊ/?",
+          "a": "good",
+          "options": [
+            "good",
+            "food",
+            "pool"
+          ]
+        },
+        {
+          "id": "P05-2",
+          "q": "Complete: The glass is ___.",
+          "a": "full",
+          "options": [
+            "fool",
+            "pull",
+            "full"
+          ]
+        },
+        {
+          "id": "P05-3",
+          "q": "Which word means бассейн?",
+          "a": "pool",
+          "options": [
+            "full",
+            "pool",
+            "pull"
+          ]
+        }
+      ],
+      "model": "The bag is full of food.",
+      "transfer": "Напишите две фразы со словами good и food."
+    },
+    {
+      "id": "EN02-06",
+      "title": "Long vowels /ɑː/ /ɔː/ /ɜː/",
+      "rule": "В британском неротическом произношении r в car, short, work не звучит перед паузой или согласным. /ɑː/ — открытый, /ɔː/ — округлённый, /ɜː/ — центральный звук.",
+      "words": [
+        {
+          "en": "car",
+          "ipa": "kɑː",
+          "ru": "машина"
+        },
+        {
+          "en": "park",
+          "ipa": "pɑːk",
+          "ru": "парк"
+        },
+        {
+          "en": "short",
+          "ipa": "ʃɔːt",
+          "ru": "короткий"
+        },
+        {
+          "en": "port",
+          "ipa": "pɔːt",
+          "ru": "порт"
+        },
+        {
+          "en": "work",
+          "ipa": "wɜːk",
+          "ru": "работа"
+        },
+        {
+          "en": "word",
+          "ipa": "wɜːd",
+          "ru": "слово"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P06-1",
+          "q": "Which word has /ɜː/?",
+          "a": "word",
+          "options": [
+            "port",
+            "park",
+            "word"
+          ]
+        },
+        {
+          "id": "P06-2",
+          "q": "Which word has /ɑː/?",
+          "a": "car",
+          "options": [
+            "work",
+            "car",
+            "short"
+          ]
+        },
+        {
+          "id": "P06-3",
+          "q": "Complete: I go to ___ every day.",
+          "a": "work",
+          "options": [
+            "work",
+            "word",
+            "short"
+          ]
+        }
+      ],
+      "model": "I park my car near work.",
+      "transfer": "Опишите дорогу на работу одним предложением."
+    },
+    {
+      "id": "EN02-07",
+      "title": "Schwa /ə/",
+      "rule": "/ə/ — слабый центральный гласный, частый в безударных слогах. Не растягивайте его и не делайте каждую гласную одинаково сильной.",
+      "words": [
+        {
+          "en": "about",
+          "ipa": "əˈbaʊt",
+          "ru": "о"
+        },
+        {
+          "en": "again",
+          "ipa": "əˈɡen",
+          "ru": "снова"
+        },
+        {
+          "en": "ago",
+          "ipa": "əˈɡəʊ",
+          "ru": "назад"
+        },
+        {
+          "en": "teacher",
+          "ipa": "ˈtiːtʃə",
+          "ru": "учитель"
+        },
+        {
+          "en": "doctor",
+          "ipa": "ˈdɒktə",
+          "ru": "врач"
+        },
+        {
+          "en": "support",
+          "ipa": "səˈpɔːt",
+          "ru": "поддерживать"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P07-1",
+          "q": "Where is the schwa in about?",
+          "a": "first syllable",
+          "options": [
+            "neither",
+            "first syllable",
+            "second syllable"
+          ]
+        },
+        {
+          "id": "P07-2",
+          "q": "Which word ends in /ə/ in this model?",
+          "a": "teacher",
+          "options": [
+            "teacher",
+            "ago",
+            "support"
+          ]
+        },
+        {
+          "id": "P07-3",
+          "q": "Complete: Try ___.",
+          "a": "again",
+          "options": [
+            "ago",
+            "about",
+            "again"
+          ]
+        }
+      ],
+      "model": "Please read the word again.",
+      "transfer": "Напишите предложение о своей работе со словом about."
+    },
+    {
+      "id": "EN02-08",
+      "title": "Diphthongs /eɪ/ and /aɪ/",
+      "rule": "Дифтонг — переход от одной позиции языка к другой в пределах одного слога. В day звук /eɪ/, в time — /aɪ/.",
+      "words": [
+        {
+          "en": "day",
+          "ipa": "deɪ",
+          "ru": "день"
+        },
+        {
+          "en": "name",
+          "ipa": "neɪm",
+          "ru": "имя"
+        },
+        {
+          "en": "late",
+          "ipa": "leɪt",
+          "ru": "поздний"
+        },
+        {
+          "en": "time",
+          "ipa": "taɪm",
+          "ru": "время"
+        },
+        {
+          "en": "five",
+          "ipa": "faɪv",
+          "ru": "пять"
+        },
+        {
+          "en": "light",
+          "ipa": "laɪt",
+          "ru": "свет"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P08-1",
+          "q": "Which word has /aɪ/?",
+          "a": "time",
+          "options": [
+            "time",
+            "name",
+            "day"
+          ]
+        },
+        {
+          "id": "P08-2",
+          "q": "Which word has /eɪ/?",
+          "a": "late",
+          "options": [
+            "light",
+            "five",
+            "late"
+          ]
+        },
+        {
+          "id": "P08-3",
+          "q": "Complete: What is your ___?",
+          "a": "name",
+          "options": [
+            "late",
+            "name",
+            "time"
+          ]
+        }
+      ],
+      "model": "My name is on the list.",
+      "transfer": "Напишите время встречи и имя участника."
+    },
+    {
+      "id": "EN02-09",
+      "title": "Diphthongs /əʊ/ /aʊ/ /ɔɪ/",
+      "rule": "Сравните go /ɡəʊ/, now /naʊ/ и boy /bɔɪ/. Каждый дифтонг занимает один слог.",
+      "words": [
+        {
+          "en": "go",
+          "ipa": "ɡəʊ",
+          "ru": "идти"
+        },
+        {
+          "en": "home",
+          "ipa": "həʊm",
+          "ru": "дом"
+        },
+        {
+          "en": "now",
+          "ipa": "naʊ",
+          "ru": "сейчас"
+        },
+        {
+          "en": "town",
+          "ipa": "taʊn",
+          "ru": "город"
+        },
+        {
+          "en": "boy",
+          "ipa": "bɔɪ",
+          "ru": "мальчик"
+        },
+        {
+          "en": "choice",
+          "ipa": "tʃɔɪs",
+          "ru": "выбор"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P09-1",
+          "q": "Which word has /aʊ/?",
+          "a": "town",
+          "options": [
+            "home",
+            "boy",
+            "town"
+          ]
+        },
+        {
+          "id": "P09-2",
+          "q": "Which word has /ɔɪ/?",
+          "a": "choice",
+          "options": [
+            "now",
+            "choice",
+            "go"
+          ]
+        },
+        {
+          "id": "P09-3",
+          "q": "Complete: I must go ___.",
+          "a": "home",
+          "options": [
+            "home",
+            "boy",
+            "choice"
+          ]
+        }
+      ],
+      "model": "We need to make a choice now.",
+      "transfer": "Напишите предложение о выборе или плане на сегодня."
+    },
+    {
+      "id": "EN02-10",
+      "title": "Voiced and voiceless sounds",
+      "rule": "При /b d ɡ/ голосовые складки обычно вибрируют, при /p t k/ — нет. В конце слова различие также слышно по длительности предыдущего гласного.",
+      "words": [
+        {
+          "en": "pat",
+          "ipa": "pæt",
+          "ru": "похлопать"
+        },
+        {
+          "en": "bat",
+          "ipa": "bæt",
+          "ru": "летучая мышь"
+        },
+        {
+          "en": "ten",
+          "ipa": "ten",
+          "ru": "десять"
+        },
+        {
+          "en": "den",
+          "ipa": "den",
+          "ru": "логово"
+        },
+        {
+          "en": "coat",
+          "ipa": "kəʊt",
+          "ru": "пальто"
+        },
+        {
+          "en": "goat",
+          "ipa": "ɡəʊt",
+          "ru": "коза"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P10-1",
+          "q": "Which begins with /b/?",
+          "a": "bat",
+          "options": [
+            "coat",
+            "bat",
+            "pat"
+          ]
+        },
+        {
+          "id": "P10-2",
+          "q": "Which begins with /t/?",
+          "a": "ten",
+          "options": [
+            "ten",
+            "den",
+            "goat"
+          ]
+        },
+        {
+          "id": "P10-3",
+          "q": "Which word begins with /ɡ/?",
+          "a": "goat",
+          "options": [
+            "coat",
+            "pat",
+            "goat"
+          ]
+        }
+      ],
+      "model": "There are ten coats.",
+      "transfer": "Напишите две фразы с ten и coat."
+    },
+    {
+      "id": "EN02-11",
+      "title": "TH /θ/ and /ð/",
+      "rule": "Слегка поместите кончик языка между зубами и пропустите воздух. /θ/ без голоса, /ð/ с голосом. Не заменяйте автоматически на с или з.",
+      "words": [
+        {
+          "en": "think",
+          "ipa": "θɪŋk",
+          "ru": "думать"
+        },
+        {
+          "en": "three",
+          "ipa": "θriː",
+          "ru": "три"
+        },
+        {
+          "en": "thin",
+          "ipa": "θɪn",
+          "ru": "тонкий"
+        },
+        {
+          "en": "this",
+          "ipa": "ðɪs",
+          "ru": "это"
+        },
+        {
+          "en": "that",
+          "ipa": "ðæt",
+          "ru": "то"
+        },
+        {
+          "en": "they",
+          "ipa": "ðeɪ",
+          "ru": "они"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P11-1",
+          "q": "Which begins with /ð/?",
+          "a": "this",
+          "options": [
+            "this",
+            "thin",
+            "three"
+          ]
+        },
+        {
+          "id": "P11-2",
+          "q": "Which begins with /θ/?",
+          "a": "think",
+          "options": [
+            "that",
+            "they",
+            "think"
+          ]
+        },
+        {
+          "id": "P11-3",
+          "q": "Complete: ___ are my colleagues.",
+          "a": "They",
+          "options": [
+            "This",
+            "They",
+            "That"
+          ]
+        }
+      ],
+      "model": "I think this is correct.",
+      "transfer": "Напишите своё мнение с I think и this."
+    },
+    {
+      "id": "EN02-12",
+      "title": "Sibilants /s z ʃ ʒ/",
+      "rule": "/s/ и /z/ — передние свистящие; /ʃ/ и /ʒ/ образуются чуть дальше назад. /z/ и /ʒ/ звонкие.",
+      "words": [
+        {
+          "en": "sip",
+          "ipa": "sɪp",
+          "ru": "глоток"
+        },
+        {
+          "en": "zip",
+          "ipa": "zɪp",
+          "ru": "молния"
+        },
+        {
+          "en": "ship",
+          "ipa": "ʃɪp",
+          "ru": "корабль"
+        },
+        {
+          "en": "shop",
+          "ipa": "ʃɒp",
+          "ru": "магазин"
+        },
+        {
+          "en": "vision",
+          "ipa": "ˈvɪʒən",
+          "ru": "видение"
+        },
+        {
+          "en": "measure",
+          "ipa": "ˈmeʒə",
+          "ru": "измерять"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P12-1",
+          "q": "Which begins with /ʃ/?",
+          "a": "shop",
+          "options": [
+            "sip",
+            "zip",
+            "shop"
+          ]
+        },
+        {
+          "id": "P12-2",
+          "q": "Which word contains /ʒ/?",
+          "a": "vision",
+          "options": [
+            "sip",
+            "vision",
+            "ship"
+          ]
+        },
+        {
+          "id": "P12-3",
+          "q": "Which begins with /z/?",
+          "a": "zip",
+          "options": [
+            "zip",
+            "sip",
+            "shop"
+          ]
+        }
+      ],
+      "model": "We measure the results.",
+      "transfer": "Напишите, что можно измерять на работе."
+    },
+    {
+      "id": "EN02-13",
+      "title": "Affricates /tʃ/ and /dʒ/",
+      "rule": "Эти звуки начинаются смычкой и заканчиваются шумом. /tʃ/ без голоса, /dʒ/ с голосом.",
+      "words": [
+        {
+          "en": "cheap",
+          "ipa": "tʃiːp",
+          "ru": "дешёвый"
+        },
+        {
+          "en": "jeep",
+          "ipa": "dʒiːp",
+          "ru": "джип"
+        },
+        {
+          "en": "chair",
+          "ipa": "tʃeə",
+          "ru": "стул"
+        },
+        {
+          "en": "check",
+          "ipa": "tʃek",
+          "ru": "проверять"
+        },
+        {
+          "en": "job",
+          "ipa": "dʒɒb",
+          "ru": "работа"
+        },
+        {
+          "en": "change",
+          "ipa": "tʃeɪndʒ",
+          "ru": "изменение"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P13-1",
+          "q": "Which begins with /dʒ/?",
+          "a": "job",
+          "options": [
+            "chair",
+            "job",
+            "check"
+          ]
+        },
+        {
+          "id": "P13-2",
+          "q": "Which ends with /dʒ/?",
+          "a": "change",
+          "options": [
+            "change",
+            "cheap",
+            "check"
+          ]
+        },
+        {
+          "id": "P13-3",
+          "q": "Complete: Please ___ the document.",
+          "a": "check",
+          "options": [
+            "chair",
+            "cheap",
+            "check"
+          ]
+        }
+      ],
+      "model": "Please check the change.",
+      "transfer": "Напишите рабочую просьбу с check."
+    },
+    {
+      "id": "EN02-14",
+      "title": "Consonants /v/ and /w/",
+      "rule": "Для /v/ верхние зубы касаются нижней губы. Для /w/ губы округлены, зубы губ не касаются.",
+      "words": [
+        {
+          "en": "vest",
+          "ipa": "vest",
+          "ru": "жилет"
+        },
+        {
+          "en": "west",
+          "ipa": "west",
+          "ru": "запад"
+        },
+        {
+          "en": "vine",
+          "ipa": "vaɪn",
+          "ru": "виноградная лоза"
+        },
+        {
+          "en": "wine",
+          "ipa": "waɪn",
+          "ru": "вино"
+        },
+        {
+          "en": "very",
+          "ipa": "ˈveri",
+          "ru": "очень"
+        },
+        {
+          "en": "well",
+          "ipa": "wel",
+          "ru": "хорошо"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P14-1",
+          "q": "Which begins with /w/?",
+          "a": "west",
+          "options": [
+            "west",
+            "vest",
+            "very"
+          ]
+        },
+        {
+          "id": "P14-2",
+          "q": "Which begins with /v/?",
+          "a": "vine",
+          "options": [
+            "wine",
+            "well",
+            "vine"
+          ]
+        },
+        {
+          "id": "P14-3",
+          "q": "Complete: The report is ___ clear.",
+          "a": "very",
+          "options": [
+            "west",
+            "very",
+            "well"
+          ]
+        }
+      ],
+      "model": "The work is going very well.",
+      "transfer": "Напишите короткую оценку результата со словами very well."
+    },
+    {
+      "id": "EN02-15",
+      "title": "R, L and NG",
+      "rule": "Английское /r/ обычно без раскатистого дрожания. При /l/ кончик языка касается области за верхними зубами. /ŋ/ образуется задней частью языка, без отдельного /ɡ/ в sing.",
+      "words": [
+        {
+          "en": "right",
+          "ipa": "raɪt",
+          "ru": "правый"
+        },
+        {
+          "en": "light",
+          "ipa": "laɪt",
+          "ru": "свет"
+        },
+        {
+          "en": "road",
+          "ipa": "rəʊd",
+          "ru": "дорога"
+        },
+        {
+          "en": "load",
+          "ipa": "ləʊd",
+          "ru": "груз"
+        },
+        {
+          "en": "sing",
+          "ipa": "sɪŋ",
+          "ru": "петь"
+        },
+        {
+          "en": "long",
+          "ipa": "lɒŋ",
+          "ru": "длинный"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P15-1",
+          "q": "Which ends with /ŋ/?",
+          "a": "long",
+          "options": [
+            "load",
+            "light",
+            "long"
+          ]
+        },
+        {
+          "id": "P15-2",
+          "q": "Which begins with /l/?",
+          "a": "load",
+          "options": [
+            "right",
+            "load",
+            "road"
+          ]
+        },
+        {
+          "id": "P15-3",
+          "q": "Which begins with /r/?",
+          "a": "road",
+          "options": [
+            "road",
+            "load",
+            "light"
+          ]
+        }
+      ],
+      "model": "The road is long.",
+      "transfer": "Напишите предложение с right и light."
+    },
+    {
+      "id": "EN02-16",
+      "title": "Silent letters",
+      "rule": "В английском некоторые буквы сохраняются в написании, но не произносятся. Запоминайте слово целиком: know начинается со звука /n/.",
+      "words": [
+        {
+          "en": "know",
+          "ipa": "nəʊ",
+          "ru": "знать"
+        },
+        {
+          "en": "write",
+          "ipa": "raɪt",
+          "ru": "писать"
+        },
+        {
+          "en": "wrong",
+          "ipa": "rɒŋ",
+          "ru": "неправильный"
+        },
+        {
+          "en": "hour",
+          "ipa": "aʊə",
+          "ru": "час"
+        },
+        {
+          "en": "listen",
+          "ipa": "ˈlɪsən",
+          "ru": "слушать"
+        },
+        {
+          "en": "knife",
+          "ipa": "naɪf",
+          "ru": "нож"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P16-1",
+          "q": "Which letter is silent in know?",
+          "a": "k",
+          "options": [
+            "w",
+            "k",
+            "n"
+          ]
+        },
+        {
+          "id": "P16-2",
+          "q": "Which letter is silent in write?",
+          "a": "w",
+          "options": [
+            "w",
+            "r",
+            "t"
+          ]
+        },
+        {
+          "id": "P16-3",
+          "q": "Which letter is silent in listen?",
+          "a": "t",
+          "options": [
+            "s",
+            "n",
+            "t"
+          ]
+        }
+      ],
+      "model": "Please listen and write.",
+      "transfer": "Составьте инструкцию с listen и write."
+    },
+    {
+      "id": "EN02-17",
+      "title": "Plural and third-person -s",
+      "rule": "После глухих звуков, кроме шипящих, -s звучит /s/; после звонких, кроме шипящих, /z/; после /s z ʃ ʒ tʃ dʒ/ — /ɪz/.",
+      "words": [
+        {
+          "en": "cats",
+          "ipa": "kæts",
+          "ru": "коты"
+        },
+        {
+          "en": "books",
+          "ipa": "bʊks",
+          "ru": "книги"
+        },
+        {
+          "en": "dogs",
+          "ipa": "dɒɡz",
+          "ru": "собаки"
+        },
+        {
+          "en": "pens",
+          "ipa": "penz",
+          "ru": "ручки"
+        },
+        {
+          "en": "boxes",
+          "ipa": "ˈbɒksɪz",
+          "ru": "коробки"
+        },
+        {
+          "en": "watches",
+          "ipa": "ˈwɒtʃɪz",
+          "ru": "часы"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P17-1",
+          "q": "Ending in books?",
+          "a": "/s/",
+          "options": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ]
+        },
+        {
+          "id": "P17-2",
+          "q": "Ending in dogs?",
+          "a": "/z/",
+          "options": [
+            "/s/",
+            "/ɪz/",
+            "/z/"
+          ]
+        },
+        {
+          "id": "P17-3",
+          "q": "Ending in boxes?",
+          "a": "/ɪz/",
+          "options": [
+            "/s/",
+            "/ɪz/",
+            "/z/"
+          ]
+        }
+      ],
+      "model": "The boxes contain books and pens.",
+      "transfer": "Напишите список из трёх предметов во множественном числе."
+    },
+    {
+      "id": "EN02-18",
+      "title": "Regular past ending -ed",
+      "rule": "После глухих звуков, кроме /t/, окончание -ed звучит /t/; после звонких, кроме /d/, /d/; после /t d/ — /ɪd/.",
+      "words": [
+        {
+          "en": "worked",
+          "ipa": "wɜːkt",
+          "ru": "работал"
+        },
+        {
+          "en": "helped",
+          "ipa": "helpt",
+          "ru": "помог"
+        },
+        {
+          "en": "played",
+          "ipa": "pleɪd",
+          "ru": "играл"
+        },
+        {
+          "en": "called",
+          "ipa": "kɔːld",
+          "ru": "позвонил"
+        },
+        {
+          "en": "wanted",
+          "ipa": "ˈwɒntɪd",
+          "ru": "хотел"
+        },
+        {
+          "en": "needed",
+          "ipa": "ˈniːdɪd",
+          "ru": "нуждался"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P18-1",
+          "q": "Ending in worked?",
+          "a": "/t/",
+          "options": [
+            "/d/",
+            "/ɪd/",
+            "/t/"
+          ]
+        },
+        {
+          "id": "P18-2",
+          "q": "Ending in called?",
+          "a": "/d/",
+          "options": [
+            "/ɪd/",
+            "/d/",
+            "/t/"
+          ]
+        },
+        {
+          "id": "P18-3",
+          "q": "Ending in needed?",
+          "a": "/ɪd/",
+          "options": [
+            "/ɪd/",
+            "/d/",
+            "/t/"
+          ]
+        }
+      ],
+      "model": "I called the office and checked the file.",
+      "transfer": "Напишите три действия, которые вы выполнили вчера."
+    },
+    {
+      "id": "EN02-19",
+      "title": "Syllables and word stress",
+      "rule": "Слог обычно содержит гласный звук. Знак ˈ ставится перед ударным слогом. Ударение помогает распознавать слово.",
+      "words": [
+        {
+          "en": "student",
+          "ipa": "ˈstjuːdənt",
+          "ru": "студент"
+        },
+        {
+          "en": "report",
+          "ipa": "rɪˈpɔːt",
+          "ru": "отчёт"
+        },
+        {
+          "en": "office",
+          "ipa": "ˈɒfɪs",
+          "ru": "офис"
+        },
+        {
+          "en": "project",
+          "ipa": "ˈprɒdʒekt",
+          "ru": "проект (сущ.)"
+        },
+        {
+          "en": "request",
+          "ipa": "rɪˈkwest",
+          "ru": "запрос"
+        },
+        {
+          "en": "decision",
+          "ipa": "dɪˈsɪʒən",
+          "ru": "решение"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P19-1",
+          "q": "Stress in report?",
+          "a": "second",
+          "options": [
+            "third",
+            "second",
+            "first"
+          ]
+        },
+        {
+          "id": "P19-2",
+          "q": "Syllables in office?",
+          "a": "2",
+          "options": [
+            "2",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "id": "P19-3",
+          "q": "Stress in decision?",
+          "a": "second",
+          "options": [
+            "first",
+            "third",
+            "second"
+          ]
+        }
+      ],
+      "model": "The student wrote a report.",
+      "transfer": "Напишите три рабочих слова и выделите ударный слог."
+    },
+    {
+      "id": "EN02-20",
+      "title": "Rhythm, focus and intonation",
+      "rule": "Смысловое ударение выделяет новую или важную информацию. В вопросах интонация зависит от смысла и контекста; подъём в yes/no вопросе — частый, но не обязательный вариант.",
+      "words": [
+        {
+          "en": "today",
+          "ipa": "təˈdeɪ",
+          "ru": "сегодня"
+        },
+        {
+          "en": "tomorrow",
+          "ipa": "təˈmɒrəʊ",
+          "ru": "завтра"
+        },
+        {
+          "en": "ready",
+          "ipa": "ˈredi",
+          "ru": "готов"
+        },
+        {
+          "en": "meeting",
+          "ipa": "ˈmiːtɪŋ",
+          "ru": "встреча"
+        },
+        {
+          "en": "finish",
+          "ipa": "ˈfɪnɪʃ",
+          "ru": "заканчивать"
+        },
+        {
+          "en": "confirm",
+          "ipa": "kənˈfɜːm",
+          "ru": "подтверждать"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "P20-1",
+          "q": "To correct the day, stress: We meet TODAY.",
+          "a": "today",
+          "options": [
+            "today",
+            "we",
+            "meet"
+          ]
+        },
+        {
+          "id": "P20-2",
+          "q": "Which sentence asks for confirmation?",
+          "a": "Is the report ready?",
+          "options": [
+            "The report is ready.",
+            "Finish the report.",
+            "Is the report ready?"
+          ]
+        },
+        {
+          "id": "P20-3",
+          "q": "Which word means подтверждать?",
+          "a": "confirm",
+          "options": [
+            "meeting",
+            "confirm",
+            "finish"
+          ]
+        }
+      ],
+      "model": "Can you confirm the meeting today?",
+      "transfer": "Напишите вопрос о сроке и короткий ответ. Прочитайте с разными смысловыми акцентами."
+    }
+  ],
+  "diagnostic": [
+    {
+      "id": "D01",
+      "skill": "Звуки и IPA",
+      "q": "Which word contains /iː/?",
+      "a": "green",
+      "options": [
+        "green",
+        "grin",
+        "grip"
+      ]
+    },
+    {
+      "id": "D02",
+      "skill": "Звуки и IPA",
+      "q": "Which word contains /æ/?",
+      "a": "map",
+      "options": [
+        "mop",
+        "meet",
+        "map"
+      ]
+    },
+    {
+      "id": "D03",
+      "skill": "Звуки и IPA",
+      "q": "Which word begins with /θ/?",
+      "a": "thank",
+      "options": [
+        "tank",
+        "thank",
+        "then"
+      ]
+    },
+    {
+      "id": "D04",
+      "skill": "Звуки и IPA",
+      "q": "Which word ends with /ŋ/?",
+      "a": "king",
+      "options": [
+        "king",
+        "kind",
+        "kit"
+      ]
+    },
+    {
+      "id": "D05",
+      "skill": "Звуки и IPA",
+      "q": "Which word contains /ʊ/?",
+      "a": "look",
+      "options": [
+        "Luke",
+        "lake",
+        "look"
+      ]
+    },
+    {
+      "id": "D06",
+      "skill": "Звуки и IPA",
+      "q": "Which word begins with /w/?",
+      "a": "wet",
+      "options": [
+        "get",
+        "wet",
+        "vet"
+      ]
+    },
+    {
+      "id": "D07",
+      "skill": "Звуки и IPA",
+      "q": "Which word begins with /dʒ/?",
+      "a": "jam",
+      "options": [
+        "jam",
+        "cham",
+        "sham"
+      ]
+    },
+    {
+      "id": "D08",
+      "skill": "Звуки и IPA",
+      "q": "Which word contains /eɪ/?",
+      "a": "rain",
+      "options": [
+        "run",
+        "ring",
+        "rain"
+      ]
+    },
+    {
+      "id": "D09",
+      "skill": "Орфография",
+      "q": "Correct spelling of необходимый?",
+      "a": "necessary",
+      "options": [
+        "necesary",
+        "necessary",
+        "neccessary"
+      ]
+    },
+    {
+      "id": "D10",
+      "skill": "Орфография",
+      "q": "Correct spelling of завтра?",
+      "a": "tomorrow",
+      "options": [
+        "tomorrow",
+        "tommorow",
+        "tomorow"
+      ]
+    },
+    {
+      "id": "D11",
+      "skill": "Орфография",
+      "q": "Correct spelling of язык?",
+      "a": "language",
+      "options": [
+        "langauge",
+        "languge",
+        "language"
+      ]
+    },
+    {
+      "id": "D12",
+      "skill": "Орфография",
+      "q": "Correct spelling of адрес?",
+      "a": "address",
+      "options": [
+        "addres",
+        "address",
+        "adress"
+      ]
+    },
+    {
+      "id": "D13",
+      "skill": "Орфография",
+      "q": "Correct spelling of отдельно?",
+      "a": "separately",
+      "options": [
+        "separately",
+        "seperately",
+        "separetly"
+      ]
+    },
+    {
+      "id": "D14",
+      "skill": "Орфография",
+      "q": "Correct spelling of письмо (сообщение)?",
+      "a": "message",
+      "options": [
+        "mesage",
+        "messege",
+        "message"
+      ]
+    },
+    {
+      "id": "D15",
+      "skill": "Орфография",
+      "q": "Correct spelling of ответ?",
+      "a": "answer",
+      "options": [
+        "answear",
+        "answer",
+        "anser"
+      ]
+    },
+    {
+      "id": "D16",
+      "skill": "Орфография",
+      "q": "Correct spelling of начало?",
+      "a": "beginning",
+      "options": [
+        "beginning",
+        "begining",
+        "beggining"
+      ]
+    },
+    {
+      "id": "D17",
+      "skill": "Лексика",
+      "q": "Which means назначить встречу?",
+      "a": "arrange a meeting",
+      "options": [
+        "cancel a meeting",
+        "attend a meeting",
+        "arrange a meeting"
+      ]
+    },
+    {
+      "id": "D18",
+      "skill": "Лексика",
+      "q": "Which means срок?",
+      "a": "deadline",
+      "options": [
+        "headline",
+        "deadline",
+        "outline"
+      ]
+    },
+    {
+      "id": "D19",
+      "skill": "Лексика",
+      "q": "Which means приложение к письму?",
+      "a": "attachment",
+      "options": [
+        "attachment",
+        "appointment",
+        "agreement"
+      ]
+    },
+    {
+      "id": "D20",
+      "skill": "Лексика",
+      "q": "Which means обновить?",
+      "a": "update",
+      "options": [
+        "upload",
+        "undo",
+        "update"
+      ]
+    },
+    {
+      "id": "D21",
+      "skill": "Лексика",
+      "q": "Which means точный?",
+      "a": "accurate",
+      "options": [
+        "actual",
+        "accurate",
+        "active"
+      ]
+    },
+    {
+      "id": "D22",
+      "skill": "Лексика",
+      "q": "Which means причина?",
+      "a": "reason",
+      "options": [
+        "reason",
+        "result",
+        "report"
+      ]
+    },
+    {
+      "id": "D23",
+      "skill": "Лексика",
+      "q": "Which means подтвердить?",
+      "a": "confirm",
+      "options": [
+        "compare",
+        "complete",
+        "confirm"
+      ]
+    },
+    {
+      "id": "D24",
+      "skill": "Лексика",
+      "q": "Which means улучшение?",
+      "a": "improvement",
+      "options": [
+        "instruction",
+        "improvement",
+        "involvement"
+      ]
+    },
+    {
+      "id": "D25",
+      "skill": "Грамматика",
+      "q": "She ___ a letter every morning.",
+      "a": "writes",
+      "options": [
+        "writes",
+        "write",
+        "writing"
+      ]
+    },
+    {
+      "id": "D26",
+      "skill": "Грамматика",
+      "q": "We ___ the file yesterday.",
+      "a": "sent",
+      "options": [
+        "send",
+        "sends",
+        "sent"
+      ]
+    },
+    {
+      "id": "D27",
+      "skill": "Грамматика",
+      "q": "There ___ two desks.",
+      "a": "are",
+      "options": [
+        "be",
+        "are",
+        "is"
+      ]
+    },
+    {
+      "id": "D28",
+      "skill": "Грамматика",
+      "q": "I need ___ umbrella.",
+      "a": "an",
+      "options": [
+        "an",
+        "a",
+        "the an"
+      ]
+    },
+    {
+      "id": "D29",
+      "skill": "Грамматика",
+      "q": "He does not ___ here.",
+      "a": "work",
+      "options": [
+        "works",
+        "working",
+        "work"
+      ]
+    },
+    {
+      "id": "D30",
+      "skill": "Грамматика",
+      "q": "The meeting starts ___ nine.",
+      "a": "at",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ]
+    },
+    {
+      "id": "D31",
+      "skill": "Грамматика",
+      "q": "They ___ ready now.",
+      "a": "are",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ]
+    },
+    {
+      "id": "D32",
+      "skill": "Грамматика",
+      "q": "Please send the report ___ Monday.",
+      "a": "by",
+      "options": [
+        "at",
+        "into",
+        "by"
+      ]
+    },
+    {
+      "id": "D33",
+      "skill": "Ударение и окончания",
+      "q": "Stress in computer?",
+      "a": "second",
+      "options": [
+        "third",
+        "second",
+        "first"
+      ]
+    },
+    {
+      "id": "D34",
+      "skill": "Ударение и окончания",
+      "q": "Syllables in banana?",
+      "a": "3",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "D35",
+      "skill": "Ударение и окончания",
+      "q": "Ending in maps?",
+      "a": "/s/",
+      "options": [
+        "/z/",
+        "/ɪz/",
+        "/s/"
+      ]
+    },
+    {
+      "id": "D36",
+      "skill": "Ударение и окончания",
+      "q": "Ending in rooms?",
+      "a": "/z/",
+      "options": [
+        "/ɪz/",
+        "/z/",
+        "/s/"
+      ]
+    },
+    {
+      "id": "D37",
+      "skill": "Ударение и окончания",
+      "q": "Ending in buses?",
+      "a": "/ɪz/",
+      "options": [
+        "/ɪz/",
+        "/z/",
+        "/s/"
+      ]
+    },
+    {
+      "id": "D38",
+      "skill": "Ударение и окончания",
+      "q": "Ending in stopped?",
+      "a": "/t/",
+      "options": [
+        "/d/",
+        "/ɪd/",
+        "/t/"
+      ]
+    },
+    {
+      "id": "D39",
+      "skill": "Ударение и окончания",
+      "q": "Ending in opened?",
+      "a": "/d/",
+      "options": [
+        "/ɪd/",
+        "/d/",
+        "/t/"
+      ]
+    },
+    {
+      "id": "D40",
+      "skill": "Ударение и окончания",
+      "q": "Ending in started?",
+      "a": "/ɪd/",
+      "options": [
+        "/ɪd/",
+        "/d/",
+        "/t/"
+      ]
+    },
+    {
+      "id": "D41",
+      "skill": "Чтение и ясность",
+      "q": "The office closes at 5. When does it close?",
+      "a": "At 5.",
+      "options": [
+        "At 4.",
+        "At 6.",
+        "At 5."
+      ]
+    },
+    {
+      "id": "D42",
+      "skill": "Чтение и ясность",
+      "q": "The meeting moved from Tuesday to Friday. New day?",
+      "a": "Friday",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Tuesday"
+      ]
+    },
+    {
+      "id": "D43",
+      "skill": "Чтение и ясность",
+      "q": "Choose a clear request for the file.",
+      "a": "Please send the file by noon.",
+      "options": [
+        "Please send the file by noon.",
+        "File maybe later.",
+        "Send something."
+      ]
+    },
+    {
+      "id": "D44",
+      "skill": "Чтение и ясность",
+      "q": "The report is incomplete. What is needed?",
+      "a": "Finish it.",
+      "options": [
+        "Delete it.",
+        "Ignore it.",
+        "Finish it."
+      ]
+    },
+    {
+      "id": "D45",
+      "skill": "Чтение и ясность",
+      "q": "Choose a sentence with correct punctuation.",
+      "a": "Is the office open?",
+      "options": [
+        "Is the office open,",
+        "Is the office open?",
+        "Is the office open."
+      ]
+    },
+    {
+      "id": "D46",
+      "skill": "Чтение и ясность",
+      "q": "Choose the precise instruction.",
+      "a": "Save the file as report.pdf.",
+      "options": [
+        "Save the file as report.pdf.",
+        "Do it nicely.",
+        "Make things good."
+      ]
+    },
+    {
+      "id": "D47",
+      "skill": "Чтение и ясность",
+      "q": "The train leaves at 8, not 9. Departure?",
+      "a": "8",
+      "options": [
+        "9",
+        "10",
+        "8"
+      ]
+    },
+    {
+      "id": "D48",
+      "skill": "Чтение и ясность",
+      "q": "Choose the appropriate email opening.",
+      "a": "Dear Ms Lee,",
+      "options": [
+        "Bye Lee,",
+        "Dear Ms Lee,",
+        "Yo Lee!"
+      ]
+    },
+    {
+      "id": "A01",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "bit",
+      "options": [
+        "bit",
+        "beat",
+        "bet"
+      ],
+      "audio": "bit"
+    },
+    {
+      "id": "A02",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "cap",
+      "options": [
+        "cup",
+        "cop",
+        "cap"
+      ],
+      "audio": "cap"
+    },
+    {
+      "id": "A03",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "heel",
+      "options": [
+        "hell",
+        "heel",
+        "hill"
+      ],
+      "audio": "heel"
+    },
+    {
+      "id": "A04",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "duck",
+      "options": [
+        "duck",
+        "dock",
+        "deck"
+      ],
+      "audio": "duck"
+    },
+    {
+      "id": "A05",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "fan",
+      "options": [
+        "van",
+        "than",
+        "fan"
+      ],
+      "audio": "fan"
+    },
+    {
+      "id": "A06",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "rice",
+      "options": [
+        "lice",
+        "rice",
+        "rise"
+      ],
+      "audio": "rice"
+    },
+    {
+      "id": "A07",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "cheer",
+      "options": [
+        "cheer",
+        "jeer",
+        "sheer"
+      ],
+      "audio": "cheer"
+    },
+    {
+      "id": "A08",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "thin",
+      "options": [
+        "tin",
+        "fin",
+        "thin"
+      ],
+      "audio": "thin"
+    },
+    {
+      "id": "A09",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "wheel",
+      "options": [
+        "feel",
+        "wheel",
+        "veal"
+      ],
+      "audio": "wheel"
+    },
+    {
+      "id": "A10",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "back",
+      "options": [
+        "back",
+        "bag",
+        "pack"
+      ],
+      "audio": "back"
+    },
+    {
+      "id": "A11",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "soup",
+      "options": [
+        "soap",
+        "sip",
+        "soup"
+      ],
+      "audio": "soup"
+    },
+    {
+      "id": "A12",
+      "skill": "Аудирование",
+      "q": "Прослушайте слово и выберите написание.",
+      "a": "coat",
+      "options": [
+        "goat",
+        "coat",
+        "code"
+      ],
+      "audio": "coat"
+    }
+  ]
+}

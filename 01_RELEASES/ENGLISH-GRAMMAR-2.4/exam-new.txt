@@ -1,0 +1,20 @@
+1|I need ___ envelope. (one unspecified envelope)|a|an|the|1|An before a vowel sound.
+1|We visited a museum. ___ museum was near the station.|The|A|—|0|The museum is now identified.
+2|Please send me some ___.|informations|information|an information|1|Information is normally uncountable.
+2|There ___ a lot of furniture in this room.|are|be|is|2|Furniture takes singular agreement.
+3|How ___ tickets are available?|many|much|little|0|Tickets are countable plural.
+3|We have ___ water, so we can make tea. (some water)|few|a little|a few|1|A little with uncountable water.
+4|This laptop is not mine. Is it ___?|you|your|yours|2|Yours stands alone.
+4|The children cleaned the room ___.|themselves|their|them|0|Reflexive pronoun for emphasis.
+5|The new system works ___.|efficient|efficiently|efficiency|1|An adverb describes works.
+5|The instructions look ___.|clearly|clarity|clear|2|Look as linking verb takes adjective.
+6|This path is ___ than the road.|narrower|more narrower|narrowest|0|Short adjective takes -er.
+6|This is the ___ reliable device in the shop.|more|most|much|1|Superlative with most.
+7|The form is optional. You ___ complete it.|mustn't|must|don't have to|2|No obligation.
+7|You should ___ your answers.|check|checking|to check|0|Modal plus bare infinitive.
+8|___ they need a receipt?|Does|Do|Are|1|Do with they in Present Simple.
+8|Did she ___ the message?|received|receives|receive|2|Base form after did.
+9|The train leaves ___ eight.|at|on|in|0|At for clock time.
+9|Please finish the work ___ Monday. (deadline)|until|by|during|1|By expresses a deadline.
+10|They managed ___ the problem.|solving|solve|to solve|2|Manage + to-infinitive.
+10|We will consider ___ a new room.|renting|to rent|rent|0|Consider + -ing.

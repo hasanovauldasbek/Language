@@ -1,0 +1,2962 @@
+[
+  {
+    "attachment_id": "file_00000000008881f4964b238a7b26fc45",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 228579,
+    "sha256": "7301ae3120a089cff146c5e0026789b5380cd4275d3d7db48c8f00d9577d6f0a",
+    "path": "recovered_originals/folders/english23/English-International-Foundation-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000011082108ae5e718e93427c2",
+    "filename": "COHESION-LAB.html",
+    "bytes": 14878,
+    "sha256": "b8df6013bb9c42e000e39ad94f4c244582a42e958ea6bf1803268cdf466c7ed3",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.8/COHESION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000013c81f4b7ff03c5569947d6",
+    "filename": "Grammar-01-Answer-Key-20p.pdf",
+    "bytes": 112938,
+    "sha256": "5fae1d4b90766df372d54b29c408d885ce643e445e8180d50a6c4d075a72b6c7",
+    "path": "15_RECOVERED_REVISIONS/GRAMMAR/5fae1d4b9076/Grammar-01-Answer-Key-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000006b082108db0197ea847ccf4",
+    "filename": "Lingua-Studio-6-Uzbek-Cyrillic.zip",
+    "bytes": 3112236,
+    "sha256": "aaef81812462453672fed6a4a36334585d079e5bf7a5d0b410e2b7bfac22b3b7",
+    "path": "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-Cyrillic.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000074481f4aa6a15b7cfb20ada",
+    "filename": "Davlat-PRO-LOT-Capstone-20p.pdf",
+    "bytes": 98964,
+    "sha256": "b4d3462a7e4c5edb438083df125a64188641a0309fa5c406195de790784bb423",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-LOT-Capstone-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000008808210b1baa7624113e01f",
+    "filename": "English-Level-02-Answer-Key-10p.pdf",
+    "bytes": 87180,
+    "sha256": "6d2e7a9c1384452b579ea908e0481c5efd1867f06cc79b877418fbe3f287d3ad",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/6d2e7a9c1384/English-Level-02-Answer-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000008a88210b3d1d659a777b833",
+    "filename": "check-CYR-2.png",
+    "bytes": 44208,
+    "sha256": "9039fb0f8d02e37e082f2460434f791f50379e2b746a62c3fc89f7e7e8f19600",
+    "path": "01_RELEASES/DAVLAT-01/release/check-CYR-2.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000091881f494ba311ee892b637",
+    "filename": "Davlat-Xizmati-PRO.html",
+    "bytes": 118667,
+    "sha256": "e9f20ba0b5eb685ee8ded16ee52b3e86ed8b809acef3142b7564c6cc559ecffe",
+    "path": "01_RELEASES/DAVLAT-01/release/Davlat-Xizmati-PRO.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000094481f4a0707488f41eb446",
+    "filename": "test-results-1.2.txt",
+    "bytes": 2676,
+    "sha256": "86c1996ec97111fd2a15cc5a1c140959c1a3517456e3cbce9b810a68b1c6452a",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/test-results-1.2.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000000ab882108c7703063d8acaad",
+    "filename": "RU-Level-08-100p.pdf",
+    "bytes": 248427,
+    "sha256": "0ecacc77d79ce1ec036706938d334acb652c25f94e1f32a219ceae9956da8c27",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-08-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000000ae88210b1e3c6050cc06886",
+    "filename": "RU-Level-02-100p.pdf",
+    "bytes": 264328,
+    "sha256": "9e0fe62c7e85b12dc2f7f0518c39fd77eeab9623c545171cc31185f83f7b28b1",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000000c9881f4aad4f49c9dec4718",
+    "filename": "Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "bytes": 271066,
+    "sha256": "8e1f926ab566d671df68d36e294ed4865aa2ec84d9c364b04ea0283dab4da32b",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/8e1f926ab566/Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000000dac81f4b08c936bf70f6901",
+    "filename": "English-Level-01-100p.pdf",
+    "bytes": 207652,
+    "sha256": "49e4cfd02330b03f3b9798799174906619001ee7b4cfa49c24de2055ab70c592",
+    "path": "01_RELEASES/LINGUA-07-EN/release/English-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000000e5481f4942f0e50e8c9d87d",
+    "filename": "English-Level-05-Grammar-Lab-40p.pdf",
+    "bytes": 134766,
+    "sha256": "9268b342b313f5bc09bec90e581c4b8c66a0db5b255dff7a054cff926f28e25a",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/9268b342b313/English-Level-05-Grammar-Lab-40p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000000e8c81f481c69f81bd59c297",
+    "filename": "Lingua-4-ru-30p.pdf",
+    "bytes": 124749,
+    "sha256": "98c8f258d40c1c75d6385ac8eca5acbf210b1a231fbb9fe18e2d248d3d1265ed",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-ru-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000000f8881f4aec4ece600867fc2",
+    "filename": "sample-cyr.png",
+    "bytes": 52302,
+    "sha256": "19945f26ebbd2650b06520cd3e3212f00339f41c15ce79de595d38223247e63c",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/sample-cyr.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000000fdc81f48f09888bcb8a0297",
+    "filename": "English-Levels-01-03-Cumulative-Exam-8p.pdf",
+    "bytes": 54802,
+    "sha256": "6d90a6eeef12f66a405cd42715c8e6c2515adbc969a0e6e4c0e2df66d52f0809",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Levels-01-03-Cumulative-Exam-8p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000011b881f4a2b573511cf0a3f0",
+    "filename": "check-CYR-2.png",
+    "bytes": 44208,
+    "sha256": "9039fb0f8d02e37e082f2460434f791f50379e2b746a62c3fc89f7e7e8f19600",
+    "path": "01_RELEASES/DAVLAT-01/release/check-CYR-2.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000011d881f48e1671d3e1506b55",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 61558,
+    "sha256": "872a2740153094f5dfa97fd62e04cd3e5cdafd3345f51869f9e7ff9fe24116d8",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000145c81f499910bf503c8da9a",
+    "filename": "English-Level-03-100p.pdf",
+    "bytes": 238804,
+    "sha256": "b12a24ec9e90e8c250700dc65b0e2fb05962b39913fbe058c2904aa7b794a4ed",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/English-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000145c81f499910bf503c8da9a",
+    "filename": "English-Level-03-100p_2.pdf",
+    "bytes": 238804,
+    "sha256": "b12a24ec9e90e8c250700dc65b0e2fb05962b39913fbe058c2904aa7b794a4ed",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/English-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000015608210acecf6bbdc343713",
+    "filename": "Lingua-Studio-4-complete.zip",
+    "bytes": 545961,
+    "sha256": "33b3760db0508da1f1623be57fd44b5a22fda39a6eb075e7e1f3d6eca6019de9",
+    "path": "01_RELEASES/LINGUA-04/original_archives/Lingua-Studio-4-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000162c81f49280345d11503f8e",
+    "filename": "English-AV-Practice-30p.pdf",
+    "bytes": 121489,
+    "sha256": "c7915f0a700c5bcfc5e10954fa07491e90c0758693f311e9fb6c67e9f5accc9b",
+    "path": "recovered_originals/folders/english23/English-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001798821089abd7b3ae1aa266",
+    "filename": "UZ-CYR-Professional-Models-and-Keys.pdf",
+    "bytes": 46064,
+    "sha256": "c4ad10a592e997c0c56b889a10989c511daf4776d83845ddbdd40f65a9cda33f",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/UZ-CYR-Professional-Models-and-Keys.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000194481f4bdbe9f93392df7fb",
+    "filename": "English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "bytes": 59694,
+    "sha256": "203cbeb3128a2ba29245032d3f562e1ec0c510b373665e2080d8daa805f039a2",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001c208210af97f933cee6bb61",
+    "filename": "English-Level-02-Checkpoint-4p.pdf",
+    "bytes": 74925,
+    "sha256": "1fba75c15b5c98f8cb0d4ef041877412d5689342927f24155a419ba98d31a61f",
+    "path": "recovered_originals/folders/english21/English-Level-02-Checkpoint-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001cc081f4ac49f80355d7577d",
+    "filename": "Davlat-PRO-3-LOT-160p.pdf",
+    "bytes": 327235,
+    "sha256": "c7083a92289efae1b592a43a1654a9e3f314605fbc9161ede016c144c6ba8761",
+    "path": "01_RELEASES/DAVLAT-03/supplemental/davlat3/Davlat-PRO-3-LOT-160p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001d4081f4b3c0469654b2e6c8",
+    "filename": "English-Level-04-Error-Clinic-20p.pdf",
+    "bytes": 108868,
+    "sha256": "19481ff14ba812f2825acab734d557319f57bc05d407e85e4ad93f9b5a319116",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/19481ff14ba8/English-Level-04-Error-Clinic-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000001d4081f4b3c0469654b2e6c8",
+    "filename": "English-Level-04-Error-Clinic-20p_2.pdf",
+    "bytes": 108868,
+    "sha256": "19481ff14ba812f2825acab734d557319f57bc05d407e85e4ad93f9b5a319116",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/19481ff14ba8/English-Level-04-Error-Clinic-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000001d5882468917247316bc4f2b",
+    "filename": "Lingua-4-Error-Log.pdf",
+    "bytes": 76927,
+    "sha256": "d43e6f15d77a7c15a81e125a09a8caa9042d7c1d76a5d57b16fd440a8b430627",
+    "path": "00_FIRST_STEPS/04_WRITING_LAB_4/EARLIER_REVISIONS/d43e6f15d77a/Lingua-4-Error-Log.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000001dac81f48b729119378d1001",
+    "filename": "Lingua-Studio-5-Russian-complete.zip",
+    "bytes": 2610514,
+    "sha256": "5f6ba6dfc0ebc652fd6d2fcaae43f9e86fbe1445760540f33be76d7b62244d0f",
+    "path": "01_RELEASES/LINGUA-05-RU/original_archives/Lingua-Studio-5-Russian-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001dd481f4966b0864b8dd0c43",
+    "filename": "Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "bytes": 236655,
+    "sha256": "9683efecd0aff062e037cf6d6d10775d373a4d65a75e94cfc83b5fbcff4f18ba",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001e1881f48983982360e17d7a",
+    "filename": "RU-Level-09-100p.pdf",
+    "bytes": 257890,
+    "sha256": "27cf4e637030705e65a5e69022e4e3cffd10f87d40134c560dff26c692f40bab",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-09-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001e7881f4997278d461926e30",
+    "filename": "ENGLISH-INTERNATIONAL-ROADMAP.md",
+    "bytes": 14066,
+    "sha256": "cc85d892a951a16db68a4891edf4f5714f31c3fcf1e10b2702d55a4f0a574fba",
+    "path": "01_RELEASES/ENGLISH-DAILY-2.1/ENGLISH-INTERNATIONAL-ROADMAP.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000001f9481f497a3036785e72999",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 228579,
+    "sha256": "1c91b512702937eaaf4352526849a5d24b0df8912e1da7277409287f50aa7976",
+    "path": "recovered_originals/folders/english21/English-International-Foundation-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000215481f4abef3b2ead26c2c5",
+    "filename": "Lingua-Studio-4.html",
+    "bytes": 220537,
+    "sha256": "0eb279113996a9b6407fce1b8a8a9d845b2b4843bc4098e93c07e7a95fc80c91",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-Studio-4.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000022248210a248a774ef5a805d",
+    "filename": "START-GRAMMAR.html",
+    "bytes": 14042,
+    "sha256": "dc0c53a2796f5a13dc1caeee642005435ec70b40f8b3f3cbd38f0308c12fa0af",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/START-GRAMMAR.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000022b081f48c2202c7e5986286",
+    "filename": "RU-Level-01-100p.pdf",
+    "bytes": 304134,
+    "sha256": "c262c4a707759e340543a656ae93953ab6290135b3ae0bfdf19d1f1cb1ba6b6e",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000022bc8246ac34689467740a53",
+    "filename": "Lingua-Studio-1-source.zip",
+    "bytes": 48410,
+    "sha256": "729adcc92bc981a3c3b60f7655cbb6045aebb6c70b11e1b01b8ca1e2ec3b8d52",
+    "path": "01_RELEASES/LINGUA-01/original_archives/Lingua-Studio-1-source.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000237c81f4aa7fd8ecc32e066d",
+    "filename": "RU-Level-06-100p.pdf",
+    "bytes": 250579,
+    "sha256": "513cec13aeadb0ad536ad2b1c6f12657ab57e27b4582161a47002b018195d72a",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-06-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000243081f4912cde5e09bc26f8",
+    "filename": "English-Level-02-100p.pdf",
+    "bytes": 248141,
+    "sha256": "b068f4f923fd0c3db23d6e4a4c812d3263ecbafd96e1d9808d6023c423162d6c",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/b068f4f923fd/English-Level-02-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000244081f4be4dbb6f095970e5",
+    "filename": "English-Level-04-AV-Key-10p.pdf",
+    "bytes": 65947,
+    "sha256": "80c98d2b0f96dcb8cb50979c9ca8ebf2f9b7fb57f339a285971b8ea8a32fb050",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000024cc8210874a450244d57743",
+    "filename": "test-results.txt",
+    "bytes": 1427,
+    "sha256": "fc11930cb8bd59c59dfb0679dec8823c79e0c9c773f2bb07bedcf95aa65650c9",
+    "path": "01_RELEASES/DAVLAT-03/release/test-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000254481f4b3d37a4da2442e2b",
+    "filename": "Lingua-Studio-7.1-English.html",
+    "bytes": 1008677,
+    "sha256": "b8cb8298597590228047c8d2538b5d34d2c17303f802eb69e9e446e901fb427d",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/Lingua-Studio-7.1-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000255c81f4867b69fab511cdb6",
+    "filename": "Lingua-Studio-3-Workbook-30p.pdf",
+    "bytes": 148395,
+    "sha256": "84c30e19b3839fb226c1b077b05fd7b08f4c12414f34f13015c929605bffee6c",
+    "path": "00_FIRST_STEPS/03_HANDWRITING_3/EARLIER_REVISIONS/84c30e19b383/Lingua-Studio-3-Workbook-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000264081f4ad26fefc232b96a2",
+    "filename": "TENSE-LAB.html",
+    "bytes": 14720,
+    "sha256": "c35fbe16ae3f144530509ba46a4edb6ad8c9465b243c0c8a50bc1bfaa297a0fc",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.5/TENSE-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000269c8210acad8dc78b24c13d",
+    "filename": "English-AV-Answer-Key-10p.pdf",
+    "bytes": 63607,
+    "sha256": "4c6e1581822d073d469023e6fc9fb0dc071fc5da711aa4fc1d47e3cb471cff92",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-AV-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002760821082f3843437589cf7",
+    "filename": "Lingua-Studio-3-Workbook-30p.pdf",
+    "bytes": 123418,
+    "sha256": "5fb1ac23d5c686019e52afe745fe9658841d0eab20ffb8fb85b4023ae58a6ac7",
+    "path": "01_RELEASES/LINGUA-03/release/Lingua-Studio-3-Workbook-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000277481f4a22352ee0cc3e270",
+    "filename": "Grammar-01-Sentence-Foundation-100p.pdf",
+    "bytes": 253679,
+    "sha256": "f81c37218d37c1ae3b37857921ecec7b500920dc21d3246c5366d36b272bab6d",
+    "path": "15_RECOVERED_REVISIONS/GRAMMAR/f81c37218d37/Grammar-01-Sentence-Foundation-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000027bc81f4a50beea20cb6d112",
+    "filename": "English-Level-04-AV-Practice-30p.pdf",
+    "bytes": 97356,
+    "sha256": "22501754a52391138f0c8e049be9ff3d7263e4d66a95d381d226f50bcfb31a96",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000027c881f4af62ca7b3fcad71c",
+    "filename": "LOT-p57.png",
+    "bytes": 67557,
+    "sha256": "377806181547fe1f83cd7f0382758138e7e007350d781f768c755e41af25feee",
+    "path": "01_RELEASES/DAVLAT-02/release/LOT-p57.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000288881f4bf9090784dceca85",
+    "filename": "English-Level-03-Answer-Key-10p.pdf",
+    "bytes": 63570,
+    "sha256": "44c93abfcf60fe5c0b2686c439ae723d70f1868d83f05e518e2e1486e371208f",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002a3c81f4a1fd45531a2def5f",
+    "filename": "Grammar-05-Answer-Key-20p.pdf",
+    "bytes": 84004,
+    "sha256": "d66850dea75cb12f86498afe7940b0bfd0820638eca1e86d5f7ebca0b8035d3a",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.3/part05/Grammar-05-Answer-Key-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002a4081f485dbaf72dc86e169",
+    "filename": "UZ-LOT-Level-01-100p.pdf",
+    "bytes": 197608,
+    "sha256": "a102fa4c87edfafe317d40396bbf71aae3faf1ac6d37f6bb2750723249f7f7d7",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002a7881f4b0daa9af8e00b27d",
+    "filename": "English-Levels-01-03-Cumulative-Key-4p.pdf",
+    "bytes": 50554,
+    "sha256": "34f83a6a99b136cf62c385d7f64120fdf872af6f5645b490d3a211ea2ca1b2f7",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Levels-01-03-Cumulative-Key-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002b14824694183512c7d1a00b",
+    "filename": "English-International-Level-02-100p.pdf",
+    "bytes": 206761,
+    "sha256": "e29fb37d42480ad1648d0dad759775037bbdb6297f49732840e13ddacb37fca5",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-International-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002c3881f49acfd559adb7db80",
+    "filename": "Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "bytes": 236655,
+    "sha256": "9683efecd0aff062e037cf6d6d10775d373a4d65a75e94cfc83b5fbcff4f18ba",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002d6c81f48f449466c5ec9582",
+    "filename": "English-International-Level-05-100p.pdf",
+    "bytes": 213839,
+    "sha256": "2f59868c1a9b842f76645c6880fa686bc732fdae14be0185108037cc693e0601",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-International-Level-05-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002db881f4bf9331100981c81d",
+    "filename": "final-example.png",
+    "bytes": 39334,
+    "sha256": "bb23bbb5cfb2fb4a622d7641b86206795ab7758f2020edff9451c69c23310ed6",
+    "path": "01_RELEASES/LINGUA-04/release/final-example.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002db881f4bf9331100981c81d",
+    "filename": "final-example_2.png",
+    "bytes": 39334,
+    "sha256": "bb23bbb5cfb2fb4a622d7641b86206795ab7758f2020edff9451c69c23310ed6",
+    "path": "01_RELEASES/LINGUA-04/release/final-example.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000002ed481f4b7e9fbfdec518e7b",
+    "filename": "Lingua-Studio-6-Uzbek-Latin.zip",
+    "bytes": 2827858,
+    "sha256": "ea53041005865d48de2cf31ecc3a8849cfac9d3452cb40eb51c6360b783f4544",
+    "path": "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-Latin.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000030ec81f48305732531fba26f",
+    "filename": "Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "bytes": 271066,
+    "sha256": "daf555b34fc889b015be8e5cee5e3c2b83d1a5c3d8045c48d82bb4a2bb186ca6",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/daf555b34fc8/Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000313081f48c82bd4bcc0d4d87",
+    "filename": "English-Level-03-AV-Key-10p.pdf",
+    "bytes": 66470,
+    "sha256": "532940651e2205f1ce75bcc9f50a370df8c9ca661ae77904fb5e779bad77b82c",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000338881f4af17b0a233947ddd",
+    "filename": "English-International-Level-02-100p.pdf",
+    "bytes": 231749,
+    "sha256": "29dcaff684b38bf1e32e19ea801a6c49ba58cd15ee4e548575bfc2a27a75dde9",
+    "path": "recovered_originals/folders/english24/English-International-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000033e881f4a9f6519ba0b1c3e3",
+    "filename": "Lingua-4-Guidelines.pdf",
+    "bytes": 51613,
+    "sha256": "66685d840d6c171f97f6b9fc685cc6152a4bf3a9ea6b45e1f1eda8d62ac15be7",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-Guidelines.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000344c81f4a02fe805ff7852f4",
+    "filename": "English-Level-03-100p.pdf",
+    "bytes": 238804,
+    "sha256": "b12a24ec9e90e8c250700dc65b0e2fb05962b39913fbe058c2904aa7b794a4ed",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/English-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000344c81f4a02fe805ff7852f4",
+    "filename": "English-Level-03-100p_2.pdf",
+    "bytes": 238804,
+    "sha256": "b12a24ec9e90e8c250700dc65b0e2fb05962b39913fbe058c2904aa7b794a4ed",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/English-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000035c481f4be569d276300a83b",
+    "filename": "Lingua-4-ru-30p.pdf",
+    "bytes": 150913,
+    "sha256": "e6f491a3055a53116caa0656a9c390648a71942daedc12e6cb6f580c007b8252",
+    "path": "00_FIRST_STEPS/04_WRITING_LAB_4/EARLIER_REVISIONS/e6f491a3055a/Lingua-4-ru-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000035d081f490aa60a8257d6493",
+    "filename": "English-Level-05-AV-Practice-30p.pdf",
+    "bytes": 97450,
+    "sha256": "a593063576f899fb67be4ef43b341eb4fb1b4f6d0b2862160a31e90ad70884f7",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Level-05-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000369c81f483fac90e2912d571",
+    "filename": "English-AV-Answer-Key-10p.pdf",
+    "bytes": 88580,
+    "sha256": "76d2ded6def73553ec93bd136c44db2c2812bf8f755cdcec4e2afb54c3331e9d",
+    "path": "recovered_originals/folders/english23/English-AV-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000036e48243a25899e2409497c1",
+    "filename": "Lingua-Studio-7.3-English.html",
+    "bytes": 1595554,
+    "sha256": "9688fbfc9b835a47417758724edb3947642f9fc594732b41840dace9720e026a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/Lingua-Studio-7.3-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000036e48243a25899e2409497c1",
+    "filename": "Lingua-Studio-7.3-English_2.html",
+    "bytes": 1595554,
+    "sha256": "9688fbfc9b835a47417758724edb3947642f9fc594732b41840dace9720e026a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/Lingua-Studio-7.3-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000037288210b520e2f46d5d1ab0",
+    "filename": "Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "bytes": 261643,
+    "sha256": "a2b2e2e283bff120fa52a9a97d98a601d7cc48ef3373d45709d47983d951edb1",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/a2b2e2e283bf/Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000375882109e194fa6e787c5d2",
+    "filename": "RU-Level-06-100p.pdf",
+    "bytes": 250579,
+    "sha256": "513cec13aeadb0ad536ad2b1c6f12657ab57e27b4582161a47002b018195d72a",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-06-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000385081f4812dca6b91a7d0f1",
+    "filename": "English-Level-03-AV-Key-10p.pdf",
+    "bytes": 91445,
+    "sha256": "2122e4f56048ab90a0413d9255a58b1c4cde52bba1db78380de7ef54f91322ab",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/2122e4f56048/English-Level-03-AV-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000038d081f4b8a9c04837f9bc0a",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 86531,
+    "sha256": "a5dac67967d2ec0d35c1a7a879f2960edd3bc6394f8be7e4ec27466e68fb3859",
+    "path": "recovered_originals/folders/english23/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003ac881f4a4414c4377905879",
+    "filename": "UZ-CYR-Level-01-100p.pdf",
+    "bytes": 216966,
+    "sha256": "1433f149cad09f031f4e29e923db7ee0ec7ee0ee0b1b5f12a9466a938abd9aa8",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003b6c82108d3fd06aca6ece41",
+    "filename": "START-GRAMMAR.html",
+    "bytes": 14042,
+    "sha256": "dc0c53a2796f5a13dc1caeee642005435ec70b40f8b3f3cbd38f0308c12fa0af",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/START-GRAMMAR.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003c1081f48bf4e7e8ae90e350",
+    "filename": "English-Level-02-AV-Key-10p.pdf",
+    "bytes": 89278,
+    "sha256": "fa20ed7d50c58786358de708d9f9f9e0a3caa93430f43f08c50c2cb42e1d988c",
+    "path": "recovered_originals/folders/english23/English-Level-02-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003cc482108044c3ba02b5f662",
+    "filename": "Lingua-4-ru-30p.pdf",
+    "bytes": 124749,
+    "sha256": "98c8f258d40c1c75d6385ac8eca5acbf210b1a231fbb9fe18e2d248d3d1265ed",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-ru-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003d5881f4ab2ffeb721f6990a",
+    "filename": "English-Level-05-Grammar-Lab-Key-10p.pdf",
+    "bytes": 88407,
+    "sha256": "be7fd1fa0f0521f9c68ec05fa67b1eadf9722459387cce07defea37835f4d505",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/be7fd1fa0f05/English-Level-05-Grammar-Lab-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000003d7081f4993be85c983d503a",
+    "filename": "README-2.0.md",
+    "bytes": 6615,
+    "sha256": "f76d800769a3dad085d82e36c5155d399ef9be35529a24362c9c8547a362df1a",
+    "path": "01_RELEASES/DAVLAT-02/release/README-2.0.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003e7881f4b5688fe2ff727b73",
+    "filename": "UZ-LOT-Professional-Models-and-Keys.pdf",
+    "bytes": 39651,
+    "sha256": "8457de8eae89a25aaa5e3bbbee579b3520487f7a48406f38e78ff36a81f1c07e",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/UZ-LOT-Professional-Models-and-Keys.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000003e788210b3b8fec236c383b0",
+    "filename": "English-International-Level-03-100p.pdf",
+    "bytes": 237247,
+    "sha256": "45731037629b49229e67bcdc990a5bf48ac7615f325c66a37ec5937adc0f448e",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/45731037629b/English-International-Level-03-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000003f0481f4a5219780b67a90ed",
+    "filename": "RU-Level-02-100p.pdf",
+    "bytes": 264328,
+    "sha256": "9e0fe62c7e85b12dc2f7f0518c39fd77eeab9623c545171cc31185f83f7b28b1",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000427c81f4b59407e406d0b855",
+    "filename": "Lingua-Studio-3-Workbook-30p.pdf",
+    "bytes": 123418,
+    "sha256": "5fb1ac23d5c686019e52afe745fe9658841d0eab20ffb8fb85b4023ae58a6ac7",
+    "path": "01_RELEASES/LINGUA-03/release/Lingua-Studio-3-Workbook-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000434881f4950ddece789bb47d",
+    "filename": "Grammar-04-Answer-Key-20p.pdf",
+    "bytes": 85060,
+    "sha256": "09a5e262516e0f23b7f28cdef397cc2761d1b545adc21f0b178384d7c539265a",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.3/part04/Grammar-04-Answer-Key-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000438481f48eeb7264cd76f416",
+    "filename": "Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+    "bytes": 79181,
+    "sha256": "2d89e4c8b269b91db7b88a4786b810a898eac1f03d3de744e7ac6b60dcf05da1",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/2d89e4c8b269/Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000438c821089e1c564a8c09fee",
+    "filename": "English-International-Level-04-100p.pdf",
+    "bytes": 236896,
+    "sha256": "fa4e35b50621083779cb96676e7d0581207b6c596042a43b58881539a01779e5",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/fa4e35b50621/English-International-Level-04-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000044488210a9588a7f4a8dc6aa",
+    "filename": "Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+    "bytes": 47704,
+    "sha256": "7e1b9040e41184be74a28773a05b290a3c584ce3f2a5fcb7c6bc92dea55728ad",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000044e881f4b96d521f6bf1b67e",
+    "filename": "final-example.png",
+    "bytes": 39334,
+    "sha256": "bb23bbb5cfb2fb4a622d7641b86206795ab7758f2020edff9451c69c23310ed6",
+    "path": "01_RELEASES/LINGUA-04/release/final-example.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000044e881f4b96d521f6bf1b67e",
+    "filename": "final-example_2.png",
+    "bytes": 39334,
+    "sha256": "bb23bbb5cfb2fb4a622d7641b86206795ab7758f2020edff9451c69c23310ed6",
+    "path": "01_RELEASES/LINGUA-04/release/final-example.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000455881f4a89298f36268b015",
+    "filename": "Grammar-24-Professional-Grammar-100p.pdf",
+    "bytes": 223421,
+    "sha256": "b49cbcd8423a49893a7819b5821876d80793e3db4868c389ec12e7e8ace0849c",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/part24/Grammar-24-Professional-Grammar-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000045a481f484a0239ee52eab75",
+    "filename": "RU-Level-07-100p.pdf",
+    "bytes": 248214,
+    "sha256": "2539dd5515c5816e24f6430ff1b26944bff22a9515b9a288b0bda31c4c1cc650",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-07-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000045e881f4802962ba9c17e25c",
+    "filename": "LINGUA-STUDIO-ROADMAP.md",
+    "bytes": 19200,
+    "sha256": "607baa3a5991369df14f354670605b392d177140ec1f87d7453f122a649bc921",
+    "path": "03_MANAGEMENT/ROADMAP.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000464481f49366859679b44f58",
+    "filename": "English-Level-05-Answer-Key-10p.pdf",
+    "bytes": 63320,
+    "sha256": "b585cf60d37a05b43cc774b6f315b906790b14f2a1e14be8b3b633b3b0c102a2",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Level-05-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000046ec81f4bffd8dd29e97e40e",
+    "filename": "English-International-Level-04-100p.pdf",
+    "bytes": 236896,
+    "sha256": "05022ff51ab8379a05240281756cd2e4d22c8a64fe04c42617affbd959015a78",
+    "path": "recovered_originals/folders/english24/English-International-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000477481f4bc08d17112f322f6",
+    "filename": "English-Level-05-AV-Key-10p.pdf",
+    "bytes": 65699,
+    "sha256": "8af8265800c1672cf3fb4ac5185d6537dff1452e2e2c82c354434040aeea1b81",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Level-05-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000480c81f4a9969835c75f6a0f",
+    "filename": "English-International-2.3-People.html",
+    "bytes": 17129071,
+    "sha256": "1d0cc9198c99bc87830f2e395787d36478d868b6c53308020f9eae1a4025892a",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-International-2.3-People.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000493481f4b7c13286d3e4f932",
+    "filename": "RU-Level-10-100p.pdf",
+    "bytes": 256634,
+    "sha256": "d5a6d1856184430c0e49549084e0c614f0ee0d9f5db3e3cdb9e9dc4c3ff6a1e3",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-10-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004aa882108d3c017b32ac7ee6",
+    "filename": "English-International-2.4-Grammar.html",
+    "bytes": 21921650,
+    "sha256": "83f38e8a00b36adc538b084aa3d682381acedab4df42b0e0226011e344a31707",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-International-2.4-Grammar.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004b4c821082798ae7ba75c35c",
+    "filename": "English-Level-02-Checkpoint-4p.pdf",
+    "bytes": 74925,
+    "sha256": "7768b3c709a6c27491431cce92b2861bc6f03734d3058f89d4a81d9f4e6a9f3c",
+    "path": "recovered_originals/folders/english24/English-Level-02-Checkpoint-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004b7881f4943b0fca1b3e0ca8",
+    "filename": "Davlat-PRO-CYR-Workbook-131p.pdf",
+    "bytes": 287034,
+    "sha256": "11b8be52de4e8db7bbdec47b323a1fb21fd0c44beb476b001a42be07e559aaaa",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/11b8be52de4e/Davlat-PRO-CYR-Workbook-131p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000004be481f49c0fa73a45f7dcb5",
+    "filename": "app-preview.png",
+    "bytes": 145409,
+    "sha256": "e9706ddcbaec4b89302fd33fe4abae0418278898ae17033d44f8559c29d4a4d6",
+    "path": "01_RELEASES/DAVLAT-01/release/app-preview.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004bf081f48973eff8886f9f37",
+    "filename": "TENSE-LAB.html",
+    "bytes": 14720,
+    "sha256": "c35fbe16ae3f144530509ba46a4edb6ad8c9465b243c0c8a50bc1bfaa297a0fc",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.5/TENSE-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004c1881f492d2c7bd6929fde3",
+    "filename": "English-Level-04-100p.pdf",
+    "bytes": 233710,
+    "sha256": "04560bc80db9126b312db7f815f2938ac7f1b3e6975efd446b0141da8795491a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004c1881f492d2c7bd6929fde3",
+    "filename": "English-Level-04-100p_2.pdf",
+    "bytes": 233710,
+    "sha256": "04560bc80db9126b312db7f815f2938ac7f1b3e6975efd446b0141da8795491a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004c40821094c63d1243eb8ec0",
+    "filename": "English-Levels-01-03-Cumulative-Key-4p.pdf",
+    "bytes": 50554,
+    "sha256": "34f83a6a99b136cf62c385d7f64120fdf872af6f5645b490d3a211ea2ca1b2f7",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Levels-01-03-Cumulative-Key-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004c548210833b8cbd4c45717d",
+    "filename": "Grammar-01-Sentence-Foundation-100p.pdf",
+    "bytes": 253679,
+    "sha256": "0f50574b05fc275395b9422ad2f56e037f669b49ee2855cc0d9c2cbfae75183a",
+    "path": "15_RECOVERED_REVISIONS/GRAMMAR/0f50574b05fc/Grammar-01-Sentence-Foundation-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000004c9881f49ac21f3771ae990d",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 228579,
+    "sha256": "7f3e394848d5336b3c70f90685c4b323bd045b4116c3a5e4895168b367b53d1f",
+    "path": "recovered_originals/folders/english22/English-International-Foundation-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004d0481f4ae427900452b8ec9",
+    "filename": "MASTERY-LAB.html",
+    "bytes": 13448,
+    "sha256": "98e7b2a659709443c329ec28a4ed3b20b56e1742efdeffacdc309b84973ad717",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/MASTERY-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004d488210aa41e1a3ea6501db",
+    "filename": "Davlat-PRO-CYR-Capstone-20p.pdf",
+    "bytes": 108773,
+    "sha256": "24d6e4977bb1e92d6f2baa6f5974befbfd038c93a4a05a8c103d664d01ca6fb2",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-CYR-Capstone-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004eb881f4a699accca66db971",
+    "filename": "English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "bytes": 59694,
+    "sha256": "203cbeb3128a2ba29245032d3f562e1ec0c510b373665e2080d8daa805f039a2",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004f9881f493a8f473b0461eb1",
+    "filename": "ROADMAP-RU.md",
+    "bytes": 8046,
+    "sha256": "28449671bdb9c5a1e44739d5e6bfe26cbd1a7329eb699c8fc9e43a27155ea65e",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/ROADMAP-RU.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000004fe481f4bc1a87e1d5695269",
+    "filename": "English-International-Level-02-100p.pdf",
+    "bytes": 231749,
+    "sha256": "cc39f0762153490cb060ba86d58e6fd324e371f272143e4e99178275477a33c5",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/cc39f0762153/English-International-Level-02-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000506481f48cef1352b95487d6",
+    "filename": "Davlat-PRO-CYR-Workbook-131p.pdf",
+    "bytes": 262046,
+    "sha256": "20183e032fc5f32a9cf61dadc454263ef30975ccf633dcc25e98e2259c79ff74",
+    "path": "01_RELEASES/DAVLAT-01/release/Davlat-PRO-CYR-Workbook-131p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000518481f48be25c0ca3dbae68",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 86531,
+    "sha256": "0ebadbaf36dc4eada2fb1758995e7321e28d20a5085e3bb6a9a6758dddee5ecc",
+    "path": "recovered_originals/folders/english22/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000051a482108c4a40bcd052d9b0",
+    "filename": "test-results-1.3.txt",
+    "bytes": 2746,
+    "sha256": "25aa79a411fa12a8840c5f92ec86394efde70ed327e8f72ecea07d236a53c2e3",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/test-results-1.3.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000051b481f489fb3ecc2b7714e1",
+    "filename": "README.md",
+    "bytes": 8058,
+    "sha256": "50a70ad3d11c6ebab385052a0e6c89b2eac63ecdceb2730ce98ac7f24378fc04",
+    "path": "01_RELEASES/LINGUA-05-RU/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000051cc81f4b69a390f88e03d3a",
+    "filename": "English-Level-02-AV-Key-10p.pdf",
+    "bytes": 64305,
+    "sha256": "164a03521062570831b18bf3cde649a88fc2997744d211dfc0e214f70a441cd6",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-02-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000052d881f4bd14e21a78cf4962",
+    "filename": "Lingua-4-uzc-30p.pdf",
+    "bytes": 124986,
+    "sha256": "339e0888ade12ebc6cb8a2c9c0c57b15b5b87987da740fee6ba28a283306ac13",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-uzc-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000532881f49120cb0af7f7b4fb",
+    "filename": "CAPSTONE-WRITING.html",
+    "bytes": 14630,
+    "sha256": "6193ec203cce9f7143059bd201067f55cbf4970a3a3216f91d5b46a8d2ff7d10",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/CAPSTONE-WRITING.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000547481f48f08ead40318314d",
+    "filename": "README-1.1.md",
+    "bytes": 4928,
+    "sha256": "5c5715a665ab75f870d38c514297a39dd31f52eab71370dcaa9f9bf2d76ad9c5",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/README-1.1.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005718821097dbf9422451c05f",
+    "filename": "English-Level-04-AV-Practice-30p.pdf",
+    "bytes": 97356,
+    "sha256": "22501754a52391138f0c8e049be9ff3d7263e4d66a95d381d226f50bcfb31a96",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000581081f49dec1a0fdb7c0af8",
+    "filename": "Davlat-PRO-3-CYR-Research-20p.pdf",
+    "bytes": 108157,
+    "sha256": "b2b87b2fdef9c5eebc09da502d0d3b66d9b6c8ce11e5b29f92aab210ae15abce",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/b2b87b2fdef9/Davlat-PRO-3-CYR-Research-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000584481f48f580ac5ec18e3f0",
+    "filename": "README-3.0.md",
+    "bytes": 5486,
+    "sha256": "931b7c4238126a1a2cf6fdad943fcaf3a1599363658c26442d0a1da08028d595",
+    "path": "01_RELEASES/DAVLAT-03/release/README-3.0.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000594481f4a1cce954fa7a917d",
+    "filename": "English-Level-03-AV-Practice-30p.pdf",
+    "bytes": 96706,
+    "sha256": "8814b4d9eaf89ec0b274b733637db36ca55d9a66d24d61dd9beca9f772fb13f8",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000059fc8210b642fb9f907f233c",
+    "filename": "English-AV-Practice-30p.pdf",
+    "bytes": 96513,
+    "sha256": "b2bdbb5c4265b30e369f9d884b24507f74013f5de6eb774f9522c157d71485fe",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005b8881f480a931631b2f8adc",
+    "filename": "Grammar-23-Advanced-Grammar-100p.pdf",
+    "bytes": 222606,
+    "sha256": "9dde9bffa64a2098fa2f8177fb05d2a8626cb1ac95422e5d5812d2cf74a080d9",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/part23/Grammar-23-Advanced-Grammar-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005bc481f484cf6f45ece03222",
+    "filename": "English-Level-01-100p.pdf",
+    "bytes": 232640,
+    "sha256": "922dc1a302d073f3affa8c049c14cdc2d23ac428e1ff52378fc4a01d5dc345ad",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/922dc1a302d0/English-Level-01-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000005c8481f4828ba819025060e1",
+    "filename": "English-Level-03-Answer-Key-10p.pdf",
+    "bytes": 63570,
+    "sha256": "44c93abfcf60fe5c0b2686c439ae723d70f1868d83f05e518e2e1486e371208f",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005e0081f4b01b511a30a028b0",
+    "filename": "Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "bytes": 246078,
+    "sha256": "d80f3bf69857c2a9be5788637d180e4797a51a958bc27268e67277c8137c2015",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005e3c821090ba74a71617717c",
+    "filename": "Lingua-Studio-6-Uzbek.html",
+    "bytes": 322359,
+    "sha256": "9f189b28c995553028e098a5f304f2daf1a54e5571430f6ed4cd20f8d3a3d96f",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/Lingua-Studio-6-Uzbek.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005ec881f4b61a517f8339676a",
+    "filename": "English-Level-04-Error-Clinic-20p.pdf",
+    "bytes": 83892,
+    "sha256": "3e5d264bce1195507099db873e531e8ab7eca5d80d0b764787734011c1acfce4",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-Error-Clinic-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000005ec881f4b61a517f8339676a",
+    "filename": "English-Level-04-Error-Clinic-20p_2.pdf",
+    "bytes": 83892,
+    "sha256": "3e5d264bce1195507099db873e531e8ab7eca5d80d0b764787734011c1acfce4",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-Error-Clinic-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000061b881f483668360ba0cce83",
+    "filename": "English-Level-03-AV-Key-10p.pdf",
+    "bytes": 66470,
+    "sha256": "532940651e2205f1ce75bcc9f50a370df8c9ca661ae77904fb5e779bad77b82c",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000062d881f4866d553eeea1e026",
+    "filename": "regression-results.txt",
+    "bytes": 942,
+    "sha256": "de28c9d0ec4079b637a13e4e635b81e408f2f152bcac6951f08ca46042367dcd",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/regression-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000631c81f4a9806beb27580dd1",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 203591,
+    "sha256": "c06b9c68e53a2d765a256245027af8015dde99341b49f6bde60a865e0116caea",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-International-Foundation-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000635481f49334119acf9b88e1",
+    "filename": "Lingua-Studio-1.html",
+    "bytes": 71121,
+    "sha256": "7f24e169f1971a64bb07192756e278c9407964ec905fb124835b90dcbf476c38",
+    "path": "01_RELEASES/LINGUA-02/release/base.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000636081f4b5fee5e30c2ca30f",
+    "filename": "English-Level-02-Answer-Key-10p.pdf",
+    "bytes": 87180,
+    "sha256": "95aba54c84f0efca42f33919f9ee0648887eca7ea6444506d45128a7fb24c0eb",
+    "path": "recovered_originals/folders/english22/English-Level-02-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000064b881f489c47edf1fb80c4e",
+    "filename": "English-Level-05-Answer-Key-10p.pdf",
+    "bytes": 88293,
+    "sha256": "ab5d64d58f7e48bb16a31ce8b4c5b1234ca301fa17ea8609ed0ddeb6b1972cf3",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/ab5d64d58f7e/English-Level-05-Answer-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000064c881f4b45416f118053689",
+    "filename": "CONSTRUCTION-LAB.html",
+    "bytes": 15140,
+    "sha256": "9d61881f4bf326cfd9a65d3ad3e0030b7f2c21c1937ca9e767291776aa2e832e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.6/CONSTRUCTION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000064f881f492fc005cd03cf434",
+    "filename": "RU-Level-07-100p.pdf",
+    "bytes": 248214,
+    "sha256": "2539dd5515c5816e24f6430ff1b26944bff22a9515b9a288b0bda31c4c1cc650",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-07-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000066cc81f48ededc25afbfa41f",
+    "filename": "Davlat-PRO-3-LOT-160p.pdf",
+    "bytes": 327221,
+    "sha256": "bc47ee7932a7bb07808648434dafa378fb6ac0e1f03a683ccca894fbbfc361bf",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/bc47ee7932a7/Davlat-PRO-3-LOT-160p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000066dc81f4a859414998d244ce",
+    "filename": "English-International-Level-04-100p.pdf",
+    "bytes": 211908,
+    "sha256": "f2c00722101b78cae40ade13dc5aa47fe1c81c918c415b5d83ee83baf419f315",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-International-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000676081f4bdebfb0d5b7d531c",
+    "filename": "MASTERY-LAB.html",
+    "bytes": 13448,
+    "sha256": "98e7b2a659709443c329ec28a4ed3b20b56e1742efdeffacdc309b84973ad717",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/MASTERY-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000068b08210981580c8765c45ae",
+    "filename": "RU-Level-01-100p.pdf",
+    "bytes": 304134,
+    "sha256": "c262c4a707759e340543a656ae93953ab6290135b3ae0bfdf19d1f1cb1ba6b6e",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000068ec81f48c714754126ad0c8",
+    "filename": "Lingua-Studio-5-Russian-complete.zip",
+    "bytes": 2610514,
+    "sha256": "5f6ba6dfc0ebc652fd6d2fcaae43f9e86fbe1445760540f33be76d7b62244d0f",
+    "path": "01_RELEASES/LINGUA-05-RU/original_archives/Lingua-Studio-5-Russian-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000006a048243a02b50762c17b77a",
+    "filename": "English-Levels-01-05-Cumulative-Key-8p.pdf",
+    "bytes": 78123,
+    "sha256": "6b66f3dcc219da38eb1b8945b98f3a1c095abea73d480cc887096a326e48b636",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/6b66f3dcc219/English-Levels-01-05-Cumulative-Key-8p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000006a9081f48aa5d4397585d74f",
+    "filename": "test-results-1.3.txt",
+    "bytes": 2746,
+    "sha256": "25aa79a411fa12a8840c5f92ec86394efde70ed327e8f72ecea07d236a53c2e3",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/test-results-1.3.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000006b4c81f4a65592718caf4101",
+    "filename": "RU-Level-10-100p.pdf",
+    "bytes": 256634,
+    "sha256": "d5a6d1856184430c0e49549084e0c614f0ee0d9f5db3e3cdb9e9dc4c3ff6a1e3",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-10-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000006cac81f49f61c2fc7f6c8c52",
+    "filename": "Lingua-Studio-7.3-English.html",
+    "bytes": 1595554,
+    "sha256": "9688fbfc9b835a47417758724edb3947642f9fc594732b41840dace9720e026a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/Lingua-Studio-7.3-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000006cac81f49f61c2fc7f6c8c52",
+    "filename": "Lingua-Studio-7.3-English_2.html",
+    "bytes": 1595554,
+    "sha256": "9688fbfc9b835a47417758724edb3947642f9fc594732b41840dace9720e026a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/Lingua-Studio-7.3-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000006e6c81f4ad628f188dccf3d4",
+    "filename": "RU-Level-04-100p.pdf",
+    "bytes": 249780,
+    "sha256": "1063a52ff65658e119cd3e35a751e431a1752a58248ddd3087843fbd88332b8f",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000006ed481f4b273f88c512f7019",
+    "filename": "ENGLISH-INTERNATIONAL-ROADMAP.md",
+    "bytes": 14066,
+    "sha256": "cc85d892a951a16db68a4891edf4f5714f31c3fcf1e10b2702d55a4f0a574fba",
+    "path": "01_RELEASES/ENGLISH-DAILY-2.1/ENGLISH-INTERNATIONAL-ROADMAP.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000726081f4867b0a9483cb3cde",
+    "filename": "Lingua-Studio-4.html",
+    "bytes": 220537,
+    "sha256": "0eb279113996a9b6407fce1b8a8a9d845b2b4843bc4098e93c07e7a95fc80c91",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-Studio-4.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000072d481f4b6c832858d9fad77",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 86531,
+    "sha256": "fe1a8406346d84ac8807484afaa6e448e53e6f318815a944ded4b2af1badf85d",
+    "path": "recovered_originals/folders/english21/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000732c81f48244af7b07e16e17",
+    "filename": "RU-Level-11-100p.pdf",
+    "bytes": 260206,
+    "sha256": "1a8a40b667712e34358cd98c5d7e8d577b3bacb050e9b386617a377c8f80718a",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-11-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000737881f49afa926dbb2f0601",
+    "filename": "Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+    "bytes": 47704,
+    "sha256": "7e1b9040e41184be74a28773a05b290a3c584ce3f2a5fcb7c6bc92dea55728ad",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000745081f4a9cc49fa3e369d24",
+    "filename": "English-Level-01-100p.pdf",
+    "bytes": 233362,
+    "sha256": "a599b667d932f225b3045a07b1292ea6de20ca4cf2b6a0e89c5af23a5e179697",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/a599b667d932/English-Level-01-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000746c81f4936bbdeeb9d867ea",
+    "filename": "RU-Level-01-100p-example-1.png",
+    "bytes": 70803,
+    "sha256": "e6600cba80433f280d53b608fdfd29b04b607127282ba796e07a61b99363c337",
+    "path": "01_RELEASES/LINGUA-05-RU/release/RU-Level-01-100p-example-1.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000755081f4ac681a94d4d532d0",
+    "filename": "RU-Level-09-100p.pdf",
+    "bytes": 257890,
+    "sha256": "27cf4e637030705e65a5e69022e4e3cffd10f87d40134c560dff26c692f40bab",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-09-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000075d481f49de42bb0ee9f016b",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 86531,
+    "sha256": "87f1f4c496993a9d785fa4d4dc5d358b7cbe99799d07385416ffcc7a5c291e95",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/87f1f4c49699/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000763081f4b85fb70ef241e28c",
+    "filename": "English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "bytes": 53827,
+    "sha256": "9396a17438c988f715f9ba97ad9e7aac4b5dd59c1bce3c4f37fec99e090f8be5",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000077288210a11cdd2930609e66",
+    "filename": "Lingua-4-Guidelines.pdf",
+    "bytes": 76586,
+    "sha256": "a2f53faeadfc6ac7ef65537ffcc43b4bf57694a2363cb79b00ec9c963d1a1d8c",
+    "path": "00_FIRST_STEPS/04_WRITING_LAB_4/EARLIER_REVISIONS/a2f53faeadfc/Lingua-4-Guidelines.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000077a8821095f72a467880ae86",
+    "filename": "English-International-Level-02-100p.pdf",
+    "bytes": 231749,
+    "sha256": "ea2af7e8ddc1fd78f07c5efd044e8e591c48cf196132362f71ed511ef45653fd",
+    "path": "recovered_originals/folders/english22/English-International-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000077d481f4be8ea318a86f0041",
+    "filename": "app-desktop.png",
+    "bytes": 123121,
+    "sha256": "73439f8f6cfc4757f8655df4572f27604614d193a187ad901ba58b818bb6680c",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/app-desktop.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000792081f48e57ad54f942b7c5",
+    "filename": "Davlat-PRO-LOT-Workbook-131p.pdf",
+    "bytes": 261502,
+    "sha256": "c66272ecd1c16adb2327d85da67a31d198de3fb0613a0e972de9b8029aad6bec",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/c66272ecd1c1/Davlat-PRO-LOT-Workbook-131p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000797c81f49462769bc6118a16",
+    "filename": "English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "bytes": 78800,
+    "sha256": "19f4dd3191d45f4883e6f06bf70265e96eabd2652e3349f42558db6e212d0351",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/19f4dd3191d4/English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000007d3081f48f8c2d199591a44b",
+    "filename": "English-Level-05-AV-Key-10p.pdf",
+    "bytes": 90674,
+    "sha256": "b8a2d82e2e4047bf0d420934035feddbf849ff7cbd52943feb82fe1ec5cc9582",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/b8a2d82e2e40/English-Level-05-AV-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000007e4881f4b3adeccbf7125697",
+    "filename": "Davlat-PRO-CYR-Workbook-131p.pdf",
+    "bytes": 287034,
+    "sha256": "c5b8f17556b355f23569a6b628381692b2d451727fee28cc2b7fed06947dc940",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/c5b8f17556b3/Davlat-PRO-CYR-Workbook-131p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000007ec481f490284a3c3681ae95",
+    "filename": "app-desktop.png",
+    "bytes": 172392,
+    "sha256": "43a94c36170dc234eb3aef535e20a7afc0ce5990f45917c47e8d9e7b5c53cadc",
+    "path": "01_RELEASES/LINGUA-05-RU/release/app-desktop.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000007ec8821098affa97ef2ffd96",
+    "filename": "English-Level-02-Checkpoint-Key-2p.pdf",
+    "bytes": 70659,
+    "sha256": "e0e60de065e8167e3106edd2bc0f1e71d9ece4da842f72e6b4729928838cefeb",
+    "path": "recovered_originals/folders/english21/English-Level-02-Checkpoint-Key-2p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000007ecc81f4aa1c1826a564b15a",
+    "filename": "Lingua-Studio-2-source.zip",
+    "bytes": 124633,
+    "sha256": "24124666ddd18c8afaed6419a13abeceae00c73a66a11541708d85626c3681a8",
+    "path": "01_RELEASES/LINGUA-02/original_archives/Lingua-Studio-2-source.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000007f0481f4a9c33b533b3e7134",
+    "filename": "test-results-1.1.txt",
+    "bytes": 1089,
+    "sha256": "edfcaa825241906d537ae42a65bf3f9717140ad6ceb38f5f8a7b90064563ef58",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/test-results-1.1.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000007f8082108856820d7f94ae3b",
+    "filename": "test-results.txt",
+    "bytes": 1070,
+    "sha256": "9ac4d94da26ea996e6f903f92f8cde6ef0c545972e6f701c89d520f8cb57152f",
+    "path": "01_RELEASES/LINGUA-07-EN/release/test-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000007f9c81f48975339d57a161b4",
+    "filename": "Lingua-Studio-5-Russian.html",
+    "bytes": 1567882,
+    "sha256": "0b9f2b816d0ce25409322398f737f5720d029f0c827014ac4bb0635468571448",
+    "path": "01_RELEASES/LINGUA-05-RU/release/Lingua-Studio-5-Russian.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000810081f4acc49fcde87db73f",
+    "filename": "UZ-LOT-Level-20-100p.pdf",
+    "bytes": 200796,
+    "sha256": "35ce105bbbc9015f44fae03f11647b4e0cd462d2441957e676a0e6c062d4ddd7",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-20-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000837c821090574a78319bc1a2",
+    "filename": "README.md",
+    "bytes": 7524,
+    "sha256": "26d6e137e58147ea766b3bef92c232324020d9d4c8a717a00cbfe363871c4c43",
+    "path": "01_RELEASES/DAVLAT-01/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000838c81f4a9c53a77d9d8ed14",
+    "filename": "Lingua-Studio-5-Russian.html",
+    "bytes": 1567882,
+    "sha256": "0b9f2b816d0ce25409322398f737f5720d029f0c827014ac4bb0635468571448",
+    "path": "01_RELEASES/LINGUA-05-RU/release/Lingua-Studio-5-Russian.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000840881f4979ccc08871dde92",
+    "filename": "Davlat-Xizmati-PRO-2.html",
+    "bytes": 238708,
+    "sha256": "738a40c8610debde633a686a4b2f4d8537064eb7ae1bbc330afc530936c21a14",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-Xizmati-PRO-2.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000872881f4ad4067e8c62da513",
+    "filename": "UZ-LOT-Professional-Models-and-Keys.pdf",
+    "bytes": 39651,
+    "sha256": "8457de8eae89a25aaa5e3bbbee579b3520487f7a48406f38e78ff36a81f1c07e",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/UZ-LOT-Professional-Models-and-Keys.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000875481f4b85eb35f79072683",
+    "filename": "Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+    "bytes": 72677,
+    "sha256": "3b8568b837b457ac7dfb17511f40c973a8c098fb0f9f2ecb192e358a2555a955",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/3b8568b837b4/Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000889881f498715b07e8caf147",
+    "filename": "English-Level-03-AV-Key-10p.pdf",
+    "bytes": 91445,
+    "sha256": "d66b590d9e90b598c31aeaab679e03c40dda92dc102fa529ea7d6be08b2a169b",
+    "path": "recovered_originals/folders/english24/English-Level-03-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000088d481f492ad77940714c30e",
+    "filename": "TENSE-LAB.html",
+    "bytes": 14720,
+    "sha256": "c35fbe16ae3f144530509ba46a4edb6ad8c9465b243c0c8a50bc1bfaa297a0fc",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.5/TENSE-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000892c81f49e75b4343655c294",
+    "filename": "COHESION-LAB.html",
+    "bytes": 14878,
+    "sha256": "b8df6013bb9c42e000e39ad94f4c244582a42e958ea6bf1803268cdf466c7ed3",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.8/COHESION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000089f881f4b9e174221f8df9c8",
+    "filename": "UZ-CYR-Level-01-100p.pdf",
+    "bytes": 216966,
+    "sha256": "1433f149cad09f031f4e29e923db7ee0ec7ee0ee0b1b5f12a9466a938abd9aa8",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000008a7081f4bff190f801ec09ec",
+    "filename": "TENSE-LAB.html",
+    "bytes": 14720,
+    "sha256": "c35fbe16ae3f144530509ba46a4edb6ad8c9465b243c0c8a50bc1bfaa297a0fc",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.5/TENSE-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000008af882108cdba31999790624",
+    "filename": "English-Levels-01-05-Cumulative-Key-8p.pdf",
+    "bytes": 53150,
+    "sha256": "25f65b4597a9de302c4396653c3cd95a229e548e1b9c22a128cbac4ed828b83b",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Levels-01-05-Cumulative-Key-8p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000008ccc81f49d00b346e14b5ad8",
+    "filename": "Lingua-4-uz-30p.pdf",
+    "bytes": 120064,
+    "sha256": "f9d8a613a639d53bf2b28e1bacfe4ec925f5070efef5079498e443327c608593",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-uz-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000008d4881f48638e661c8475587",
+    "filename": "Davlat-Xizmati-PRO-2-complete.zip",
+    "bytes": 1152593,
+    "sha256": "5c7934e40ce919cf034f671ee0ff36d8d4ef32f656caf5df9017dac3b5fb386c",
+    "path": "01_RELEASES/DAVLAT-02/original_archives/Davlat-Xizmati-PRO-2-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000008fbc81f49543339b090a0e12",
+    "filename": "English-Level-03-AV-Practice-30p.pdf",
+    "bytes": 121682,
+    "sha256": "8d6f4f400b762465046bccce6ce952172f58dff3a3a2808d0242c2dd6ed12fb0",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/8d6f4f400b76/English-Level-03-AV-Practice-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000901c821087f4945f58c6273c",
+    "filename": "English-Levels-01-03-Cumulative-Key-4p.pdf",
+    "bytes": 50554,
+    "sha256": "34f83a6a99b136cf62c385d7f64120fdf872af6f5645b490d3a211ea2ca1b2f7",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Levels-01-03-Cumulative-Key-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000090308243ac3619feed9e64c4",
+    "filename": "Lingua-4-Error-Log.pdf",
+    "bytes": 51954,
+    "sha256": "6f5ad7b3c177711f9db583ed118a8a464261319f3b9b19266d9938e1b38d9f84",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-Error-Log.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000908481f4bea51ba330ef9141",
+    "filename": "TENSE-LAB.html",
+    "bytes": 14720,
+    "sha256": "c35fbe16ae3f144530509ba46a4edb6ad8c9465b243c0c8a50bc1bfaa297a0fc",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.5/TENSE-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000933481f4b45bc15f8a817a1b",
+    "filename": "TRANSFORMATION-LAB.html",
+    "bytes": 14344,
+    "sha256": "df6d5db609ae0e6cddce91cfa16dbb59a20ebd0644f04a584473366384a1a42e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.7/TRANSFORMATION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000935c81f49709c73bcf9c093d",
+    "filename": "Lingua-Studio-6-Uzbek-complete.zip",
+    "bytes": 6562920,
+    "sha256": "c48608d050a090a2fd9a02bf0da39379634e958804bbaa1accb9fb6667d28117",
+    "path": "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000960081f4bf7187c46883b748",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 61558,
+    "sha256": "872a2740153094f5dfa97fd62e04cd3e5cdafd3345f51869f9e7ff9fe24116d8",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000964481f4b8116e2fab63d020",
+    "filename": "English-Level-02-Checkpoint-Key-2p.pdf",
+    "bytes": 70659,
+    "sha256": "9e9445be09b97cb5da9e37f939bce935eb6a03b359672424ac65fce9a7d1635f",
+    "path": "recovered_originals/folders/english24/English-Level-02-Checkpoint-Key-2p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000096d881f48ae9d72c1adc1a51",
+    "filename": "Lingua-4-uzc-30p.pdf",
+    "bytes": 124986,
+    "sha256": "339e0888ade12ebc6cb8a2c9c0c57b15b5b87987da740fee6ba28a283306ac13",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-uzc-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000096e481f488d83f86a204c887",
+    "filename": "English-International-2.4-Grammar.html",
+    "bytes": 21921650,
+    "sha256": "83f38e8a00b36adc538b084aa3d682381acedab4df42b0e0226011e344a31707",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-International-2.4-Grammar.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000096fc82109219583c67d40e05",
+    "filename": "English-Foundation-Answer-Key-10p.pdf",
+    "bytes": 86531,
+    "sha256": "aef3cc2f1569338c3e855ffce254bd8feea4a6bf2e45268e6db1f905d768333f",
+    "path": "recovered_originals/folders/english24/English-Foundation-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000972481f4a69d1fbe5c98e22c",
+    "filename": "English-Level-04-AV-Key-10p.pdf",
+    "bytes": 90922,
+    "sha256": "151ee0d9023542fae140642268ae114b49ba879da09ce7494ed9ff6d1827775b",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/151ee0d90235/English-Level-04-AV-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_0000000097608210a3fbd787686cc112",
+    "filename": "RU-Level-05-100p.pdf",
+    "bytes": 236361,
+    "sha256": "5f08582cb81b721293b46153fafaa0f09b528f5b0d9f51381bb032cb2219bfb3",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-05-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000976481f4a669bb8664b02af4",
+    "filename": "English-Level-04-AV-Key-10p.pdf",
+    "bytes": 65947,
+    "sha256": "80c98d2b0f96dcb8cb50979c9ca8ebf2f9b7fb57f339a285971b8ea8a32fb050",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000097dc81f4b59ffe4735c3ba68",
+    "filename": "Diagnostic-Keys-04.txt",
+    "bytes": 5244,
+    "sha256": "544fcc245173fe9d6529e916c1987fb72b441092d628d695fc036b0e7e235917",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/Diagnostic-Keys-04.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000986081f4969e9999578daa71",
+    "filename": "English-International-2.2-City.html",
+    "bytes": 12154521,
+    "sha256": "b664e028322e91a6af072f91f2c994d2fd8b8ac0450a3acb00eebe1f20592323",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-International-2.2-City.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_0000000098b881f48b7a194bb0b3c8b2",
+    "filename": "CONSTRUCTION-LAB.html",
+    "bytes": 15140,
+    "sha256": "9d61881f4bf326cfd9a65d3ad3e0030b7f2c21c1937ca9e767291776aa2e832e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.6/CONSTRUCTION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009900821090ed96bb5888be75",
+    "filename": "English-Level-02-Answer-Key-10p.pdf",
+    "bytes": 87180,
+    "sha256": "301676cc8e1dcfb33c35581a405c804aa82fb9d508b3c864f002dd131f3f0ca5",
+    "path": "recovered_originals/folders/english24/English-Level-02-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000993c81f4a108c94a083eceed",
+    "filename": "English-Level-03-Answer-Key-10p.pdf",
+    "bytes": 88543,
+    "sha256": "f28cd465d12e36a6f7c8f9036ae5704f6765a1c1f06bc832531e55a041d410ec",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/f28cd465d12e/English-Level-03-Answer-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_000000009ad08210acbdca4e1897a08d",
+    "filename": "Grammar-05-Quantifier-Intelligence-100p.pdf",
+    "bytes": 219524,
+    "sha256": "3172a227da494d1d5c8efcd74073924d36dbafcfea028590e96fa5b0932f6b6d",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.3/part05/Grammar-05-Quantifier-Intelligence-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009d3481f49a90db32d0149826",
+    "filename": "English-Levels-01-05-Cumulative-Exam-16p.pdf",
+    "bytes": 67824,
+    "sha256": "bea7212ef4f0f950bbe18dfda696fdd58e96f530ef3cea791b303f9bb11b7250",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Levels-01-05-Cumulative-Exam-16p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009e208210aa92f810f35fa2e9",
+    "filename": "test-results.txt",
+    "bytes": 749,
+    "sha256": "c85db514412e8d6b832b52ee71513170e348757c7ae9ba0982c312d6a5d8603d",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/test-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009e6c82109aab42dc533820cd",
+    "filename": "UZ-LOT-Level-01-100p.pdf",
+    "bytes": 197608,
+    "sha256": "a102fa4c87edfafe317d40396bbf71aae3faf1ac6d37f6bb2750723249f7f7d7",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-01-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009ea481f48afccd4b84857089",
+    "filename": "Davlat-PRO-LOT-Workbook-131p.pdf",
+    "bytes": 236514,
+    "sha256": "24d92fdc422b39d5065675507e0300bd294febe1c66bbc20c1fd209e6f94ba1e",
+    "path": "01_RELEASES/DAVLAT-01/release/Davlat-PRO-LOT-Workbook-131p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009eb4821088229697b59ddafc",
+    "filename": "English-Level-04-100p.pdf",
+    "bytes": 233710,
+    "sha256": "04560bc80db9126b312db7f815f2938ac7f1b3e6975efd446b0141da8795491a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009eb4821088229697b59ddafc",
+    "filename": "English-Level-04-100p_2.pdf",
+    "bytes": 233710,
+    "sha256": "04560bc80db9126b312db7f815f2938ac7f1b3e6975efd446b0141da8795491a",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_000000009fa0824397caf8151c0af2e3",
+    "filename": "README.md",
+    "bytes": 10555,
+    "sha256": "5ba32cb4576fc868cac12ff0f91d0aff907f640858d895936ff9bc2c8afadcc1",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a02481f4b645578bfc07ea51",
+    "filename": "English-Level-02-Answer-Key-10p.pdf",
+    "bytes": 62207,
+    "sha256": "b4191ab2ac2c672bf0ba5f0d83b96da35f612fe044af5cba647a5d55933b6a59",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-02-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a16081f4ba770b138bad6cbd",
+    "filename": "Davlat-PRO-LOT-Workbook-131p.pdf",
+    "bytes": 236514,
+    "sha256": "24d92fdc422b39d5065675507e0300bd294febe1c66bbc20c1fd209e6f94ba1e",
+    "path": "01_RELEASES/DAVLAT-01/release/Davlat-PRO-LOT-Workbook-131p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a2b481f4b8a5c94eac8b96d2",
+    "filename": "English-Level-02-100p.pdf",
+    "bytes": 248141,
+    "sha256": "81028e5b177ea46306d86453f28cddd55c23ca619ec829e351231d568d353cd2",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/English-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a2b481f4b8a5c94eac8b96d2",
+    "filename": "English-Level-02-100p_2.pdf",
+    "bytes": 248141,
+    "sha256": "81028e5b177ea46306d86453f28cddd55c23ca619ec829e351231d568d353cd2",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/English-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a32481f4a99cd3a503d328ab",
+    "filename": "English-Level-05-Grammar-Lab-Key-10p.pdf",
+    "bytes": 63434,
+    "sha256": "d3de0f6297043034a15171e278b1ff0350bb23735f7b9988bb9451f09a66f8e8",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Level-05-Grammar-Lab-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a4f081f4ab320ee79c767dcc",
+    "filename": "Davlat-PRO-3-CYR-160p.pdf",
+    "bytes": 330808,
+    "sha256": "0fab96968a0aec3037fb887650866b8f874464d3fe3b87d211af23ffcf6cfbfc",
+    "path": "01_RELEASES/DAVLAT-03/supplemental/davlat3/Davlat-PRO-3-CYR-160p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a668821097df5cba07ea0f21",
+    "filename": "English-Levels-01-05-Cumulative-Exam-16p.pdf",
+    "bytes": 92799,
+    "sha256": "74ac7a92a93612cbf12120eb98044ae642072a152b4e5d6b037959186ac67aef",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/74ac7a92a936/English-Levels-01-05-Cumulative-Exam-16p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000a6c881f4ac9a2d324e1aab85",
+    "filename": "English-Level-04-Error-Clinic-20p.pdf",
+    "bytes": 83892,
+    "sha256": "3e5d264bce1195507099db873e531e8ab7eca5d80d0b764787734011c1acfce4",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-Error-Clinic-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a6c881f4ac9a2d324e1aab85",
+    "filename": "English-Level-04-Error-Clinic-20p_2.pdf",
+    "bytes": 83892,
+    "sha256": "3e5d264bce1195507099db873e531e8ab7eca5d80d0b764787734011c1acfce4",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/English-Level-04-Error-Clinic-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a6dc8210bfd555dc9961d647",
+    "filename": "CYR-p57.png",
+    "bytes": 73226,
+    "sha256": "3c2995be10c7763637d7cac9c1e32ae29fc176e32d5bda41fbb0dc0aef21d203",
+    "path": "01_RELEASES/DAVLAT-02/release/CYR-p57.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a7a881f4b836d08ed1f64d96",
+    "filename": "Davlat-PRO-CYR-Workbook-131p.pdf",
+    "bytes": 287034,
+    "sha256": "61e9595fa24473330d3acb88de7c30161897bb05584583b370051dc1ad212441",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/61e9595fa244/Davlat-PRO-CYR-Workbook-131p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000a81c81f4be739d1fdb22df02",
+    "filename": "UZ-CYR-Level-20-100p.pdf",
+    "bytes": 217319,
+    "sha256": "c62148b6563333e7dfd4c769a2e72197b6bca312ad1998d897f3100a0d26db1e",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-20-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a88082439f41f78b7d7fe638",
+    "filename": "README.md",
+    "bytes": 10555,
+    "sha256": "5ba32cb4576fc868cac12ff0f91d0aff907f640858d895936ff9bc2c8afadcc1",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a8dc81f4b4175e329d4299bd",
+    "filename": "Lingua-Studio-7.2-English.html",
+    "bytes": 1501663,
+    "sha256": "f78794b85a47bfb802fa4810f9e350c4f8e4e2848a0addb85f7fbadff00ed92b",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/Lingua-Studio-7.2-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a8dc81f4b4175e329d4299bd",
+    "filename": "Lingua-Studio-7.2-English_2.html",
+    "bytes": 1501663,
+    "sha256": "f78794b85a47bfb802fa4810f9e350c4f8e4e2848a0addb85f7fbadff00ed92b",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/Lingua-Studio-7.2-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a94c81f49eb3a9a6e93937c7",
+    "filename": "English-Level-02-Checkpoint-4p.pdf",
+    "bytes": 74925,
+    "sha256": "6f2783268b7e357e101a19cecf098ea449413b616ff574a0e80fa65fe000bf17",
+    "path": "recovered_originals/folders/english22/English-Level-02-Checkpoint-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a96081f49a888f86ee1d4f08",
+    "filename": "English-Level-04-Answer-Key-10p.pdf",
+    "bytes": 64061,
+    "sha256": "a81b68d4039d1cb9b8dc5f578988e489705feee7e03a5f01b28155ac2e1724f3",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000a9a481f4900888619d0f9d88",
+    "filename": "RU-Level-12-100p.pdf",
+    "bytes": 261843,
+    "sha256": "f8c28720a958849c54f8b549e7361a4a1ba3dc970fcf83d4b61b834fbf0ada84",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-12-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000aa1882109301d5409b63c2de",
+    "filename": "English-International-Level-03-100p.pdf",
+    "bytes": 237247,
+    "sha256": "cc295a84f79eaa7568dbd80cc8e30069d3904ccd750d8dbdbfa155765299d0dd",
+    "path": "recovered_originals/folders/english24/English-International-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000aa5c8210834e74ef07eb6640",
+    "filename": "Diagnostic-Keys-04.txt",
+    "bytes": 5244,
+    "sha256": "544fcc245173fe9d6529e916c1987fb72b441092d628d695fc036b0e7e235917",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/Diagnostic-Keys-04.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000aa9481f497e57efec0b293d0",
+    "filename": "Lingua-Studio-7.2-English.html",
+    "bytes": 1501663,
+    "sha256": "f78794b85a47bfb802fa4810f9e350c4f8e4e2848a0addb85f7fbadff00ed92b",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/Lingua-Studio-7.2-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000aa9481f497e57efec0b293d0",
+    "filename": "Lingua-Studio-7.2-English_2.html",
+    "bytes": 1501663,
+    "sha256": "f78794b85a47bfb802fa4810f9e350c4f8e4e2848a0addb85f7fbadff00ed92b",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/Lingua-Studio-7.2-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ab2c81f49d5c7f6f0865e9d5",
+    "filename": "Lingua-Studio-3.html",
+    "bytes": 189575,
+    "sha256": "98a05483713dbf56ceb0c755ef7bf5d80455947aa6f81a8d4032cfd0dce54144",
+    "path": "01_RELEASES/LINGUA-04/release/source/base.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ab5881f4b1e46c14798cc687",
+    "filename": "English-Level-02-Answer-Key-10p.pdf",
+    "bytes": 87180,
+    "sha256": "5dffa8fd2d2d1f4f100fb76b3308b68060188106c28aa2b9238cd47147630c5c",
+    "path": "recovered_originals/folders/english23/English-Level-02-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ab8481f4be193d1cfb769ad8",
+    "filename": "app-preview.png",
+    "bytes": 145409,
+    "sha256": "e9706ddcbaec4b89302fd33fe4abae0418278898ae17033d44f8559c29d4a4d6",
+    "path": "01_RELEASES/DAVLAT-01/release/app-preview.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ac3c81f4b6d967d6b4e1ecc0",
+    "filename": "RU-Level-12-100p.pdf",
+    "bytes": 261843,
+    "sha256": "f8c28720a958849c54f8b549e7361a4a1ba3dc970fcf83d4b61b834fbf0ada84",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-12-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000acb081f4aa2d128c9e84de4d",
+    "filename": "test-results-1.2.txt",
+    "bytes": 2676,
+    "sha256": "86c1996ec97111fd2a15cc5a1c140959c1a3517456e3cbce9b810a68b1c6452a",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/test-results-1.2.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ae7881f49e5afbae53a0b320",
+    "filename": "English-Level-03-Answer-Key-10p.pdf",
+    "bytes": 63570,
+    "sha256": "44c93abfcf60fe5c0b2686c439ae723d70f1868d83f05e518e2e1486e371208f",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000aeb481f4b4a786984a924140",
+    "filename": "English-AV-Answer-Key-10p.pdf",
+    "bytes": 88580,
+    "sha256": "8d8f0e47ff9f0fdd1fd357429be0d5e15582e95bb7cfe9a57d16ef223eb1ead9",
+    "path": "recovered_originals/folders/english24/English-AV-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b0288210bec68bbc5afabe7d",
+    "filename": "English-Level-02-AV-Key-10p.pdf",
+    "bytes": 89278,
+    "sha256": "b0123327b8f803ecd3fce9581f29697faecb5cd447c77ef6a3bdd4c0c322be1b",
+    "path": "recovered_originals/folders/english24/English-Level-02-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b0b48210bf525037b48badcf",
+    "filename": "English-Level-03-AV-Practice-30p.pdf",
+    "bytes": 96706,
+    "sha256": "8814b4d9eaf89ec0b274b733637db36ca55d9a66d24d61dd9beca9f772fb13f8",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b0bc81f4b72daafe9e38ca3d",
+    "filename": "RU-Level-05-100p.pdf",
+    "bytes": 236361,
+    "sha256": "5f08582cb81b721293b46153fafaa0f09b528f5b0d9f51381bb032cb2219bfb3",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-05-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b1e0821086e8b53412677b40",
+    "filename": "RU-Level-04-100p.pdf",
+    "bytes": 249780,
+    "sha256": "1063a52ff65658e119cd3e35a751e431a1752a58248ddd3087843fbd88332b8f",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b1f081f49862a5413db5139a",
+    "filename": "English-International-Level-04-100p.pdf",
+    "bytes": 211908,
+    "sha256": "f2c00722101b78cae40ade13dc5aa47fe1c81c918c415b5d83ee83baf419f315",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-International-Level-04-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b26882108b0f7f0b7c462d55",
+    "filename": "Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "bytes": 246078,
+    "sha256": "d80f3bf69857c2a9be5788637d180e4797a51a958bc27268e67277c8137c2015",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-CYR-Practice-120p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b34c82108eea1936f3124246",
+    "filename": "Grammar-05-Quantifier-Intelligence.html",
+    "bytes": 754705,
+    "sha256": "772991ec9b03e08e2ba5bf8dd3696e3e92c3614fc2708cb9a4d4e61aeb278b2c",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.3/part05/Grammar-05-Quantifier-Intelligence.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b38481f48d1422ead74f0c29",
+    "filename": "MASTERY-LAB.html",
+    "bytes": 13448,
+    "sha256": "98e7b2a659709443c329ec28a4ed3b20b56e1742efdeffacdc309b84973ad717",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/MASTERY-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b3c882108974685ed6b7b02b",
+    "filename": "RU-Level-01-100p-example-1.png",
+    "bytes": 70803,
+    "sha256": "e6600cba80433f280d53b608fdfd29b04b607127282ba796e07a61b99363c337",
+    "path": "01_RELEASES/LINGUA-05-RU/release/RU-Level-01-100p-example-1.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b3d481f4abac6beb804d5624",
+    "filename": "Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+    "bytes": 54205,
+    "sha256": "192887c732f0912265c9df9944de53d15b015df97e4347174bb952b86a97eff6",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b48481f4bbd3a7bb23fe680e",
+    "filename": "English-Level-02-100p.pdf",
+    "bytes": 248141,
+    "sha256": "81028e5b177ea46306d86453f28cddd55c23ca619ec829e351231d568d353cd2",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/English-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b49c81f4b90887d97c7fd2b5",
+    "filename": "Davlat-PRO-LOT-Workbook-131p.pdf",
+    "bytes": 261502,
+    "sha256": "d4041933f511d24858d1db434473e18001479b3e93e5100cf6f53af5c4671940",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/d4041933f511/Davlat-PRO-LOT-Workbook-131p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000b4dc81f486874ff7089e12ab",
+    "filename": "English-Level-04-Answer-Key-10p.pdf",
+    "bytes": 89034,
+    "sha256": "b5bd29cbcb13115cbeec6532f16db860996da70c684fb7a24947a40f974b21eb",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/b5bd29cbcb13/English-Level-04-Answer-Key-10p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000b74882438d57f564e4ea81a5",
+    "filename": "English-Foundation-2.0.1-AV.html",
+    "bytes": 3850276,
+    "sha256": "3619760a1ce4aadc8385fbd9e20e49c772a9807ab214349bba2f915d491f6d47",
+    "path": "01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/English-Foundation-2.0.1-AV.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000b9348246a0ea8a82dfe426e5",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 228579,
+    "sha256": "68a8cf7b412151ddd7fa6727b82a57682189bb46d8de5b92c4c8812bcedb0000",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/68a8cf7b4121/English-International-Foundation-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000ba1c8210959b6e3061bf2715",
+    "filename": "English-International-Level-03-100p.pdf",
+    "bytes": 212259,
+    "sha256": "e8ab15daf3844d45b9d2dc4f6a44281113f182ca8730ee97d0bd66d3eb38d6f1",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-International-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000bae481f48bb7d4050f117022",
+    "filename": "English-AV-Answer-Key-10p.pdf",
+    "bytes": 63607,
+    "sha256": "4c6e1581822d073d469023e6fc9fb0dc071fc5da711aa4fc1d47e3cb471cff92",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-AV-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000bb3c81f4bf78bc1ada7c4fa4",
+    "filename": "English-Level-04-100p.pdf",
+    "bytes": 258698,
+    "sha256": "bfc0d81f4cc5b4b747bb1b78f5e89d1179e7334561e1f99c18b43840df8eee2a",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/bfc0d81f4cc5/English-Level-04-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000bb3c81f4bf78bc1ada7c4fa4",
+    "filename": "English-Level-04-100p_2.pdf",
+    "bytes": 258698,
+    "sha256": "bfc0d81f4cc5b4b747bb1b78f5e89d1179e7334561e1f99c18b43840df8eee2a",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/bfc0d81f4cc5/English-Level-04-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000bbb08243a9862940ddf811a0",
+    "filename": "English-International-Foundation-2.0.html",
+    "bytes": 630312,
+    "sha256": "90ef09d71626038341aac9f720a58b64f6951fe4586cd61250c6a40884101501",
+    "path": "01_RELEASES/ENGLISH-FOUNDATION-2.0/English-International-Foundation-2.0.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000bef081f4a0440b36f5662425",
+    "filename": "Lingua-4-Guidelines.pdf",
+    "bytes": 51613,
+    "sha256": "66685d840d6c171f97f6b9fc685cc6152a4bf3a9ea6b45e1f1eda8d62ac15be7",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-Guidelines.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000bfe481f4a687dc301b9933bd",
+    "filename": "Grammar-01-Answer-Key-20p.pdf",
+    "bytes": 112938,
+    "sha256": "7b51ea361a58a5c8a035c9d27c15691667a50cd56dd1b648c9b024dcae57fe10",
+    "path": "15_RECOVERED_REVISIONS/GRAMMAR/7b51ea361a58/Grammar-01-Answer-Key-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000c14882109b9af42e98db992a",
+    "filename": "English-Level-02-AV-Practice-30p.pdf",
+    "bytes": 96349,
+    "sha256": "4d15ea944cf086d0134e2a06451f0550f1a8740fb0e7ab761c63f5ad8b1d51bf",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-02-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c1fc81f4a553938dbae03b1a",
+    "filename": "English-AV-Practice-30p.pdf",
+    "bytes": 121489,
+    "sha256": "4c4f9efce265d03cc01b7cb17dd55a68bd498abe1c8a1711ab7ad849fa338116",
+    "path": "recovered_originals/folders/english24/English-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c2f481f4925848b25d268c10",
+    "filename": "CONSTRUCTION-LAB.html",
+    "bytes": 15140,
+    "sha256": "9d61881f4bf326cfd9a65d3ad3e0030b7f2c21c1937ca9e767291776aa2e832e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.6/CONSTRUCTION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c35481f4b0a464fff0ad61da",
+    "filename": "app-desktop.png",
+    "bytes": 172392,
+    "sha256": "43a94c36170dc234eb3aef535e20a7afc0ce5990f45917c47e8d9e7b5c53cadc",
+    "path": "01_RELEASES/LINGUA-05-RU/release/app-desktop.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c3b881f4be65d0dff109f46d",
+    "filename": "English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "bytes": 53827,
+    "sha256": "9396a17438c988f715f9ba97ad9e7aac4b5dd59c1bce3c4f37fec99e090f8be5",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c5c481f49cfe059d885e4eef",
+    "filename": "English-Level-03-AV-Practice-30p.pdf",
+    "bytes": 96706,
+    "sha256": "8814b4d9eaf89ec0b274b733637db36ca55d9a66d24d61dd9beca9f772fb13f8",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Level-03-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c5e081f4831d854f65f2de91",
+    "filename": "Grammar-01-Answer-Key-20p.pdf",
+    "bytes": 111768,
+    "sha256": "2b462a954eaf5ab00db9ce9a8f319664f96ee36b2d2cd8bf437fe93462011ca1",
+    "path": "15_RECOVERED_REVISIONS/GRAMMAR/2b462a954eaf/Grammar-01-Answer-Key-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000c63081f49df69e0d5bcb935d",
+    "filename": "English-International-Level-05-100p.pdf",
+    "bytes": 238827,
+    "sha256": "65488d8c0a80b09152e924c2f3c7c73df3401fc2b1187ffd2db04b2a99b2f8d0",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/65488d8c0a80/English-International-Level-05-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000c91481f4bf40d0556a08ac57",
+    "filename": "English-Levels-01-03-Cumulative-Exam-8p.pdf",
+    "bytes": 54802,
+    "sha256": "6d90a6eeef12f66a405cd42715c8e6c2515adbc969a0e6e4c0e2df66d52f0809",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Levels-01-03-Cumulative-Exam-8p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000c93081f49b1d92f6459078be",
+    "filename": "Davlat-PRO-3-CYR-160p.pdf",
+    "bytes": 330796,
+    "sha256": "03b19f1bc2a9690ad9f55961e4b7a57d956a3f97c52a5a16fb53898b10402feb",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/03b19f1bc2a9/Davlat-PRO-3-CYR-160p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000c9e881f488aa1a51240f7e77",
+    "filename": "English-Level-04-100p.pdf",
+    "bytes": 258421,
+    "sha256": "04e1708806bd0129bddea1ccf4082ebfaf3e5fb88bc4e8478ca4080b64f32438",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/04e1708806bd/English-Level-04-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000c9e881f488aa1a51240f7e77",
+    "filename": "English-Level-04-100p_2.pdf",
+    "bytes": 258421,
+    "sha256": "04e1708806bd0129bddea1ccf4082ebfaf3e5fb88bc4e8478ca4080b64f32438",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/04e1708806bd/English-Level-04-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000ca6081f4b3bea7e53d4b001c",
+    "filename": "Davlat-PRO-CYR-Workbook-131p.pdf",
+    "bytes": 262046,
+    "sha256": "20183e032fc5f32a9cf61dadc454263ef30975ccf633dcc25e98e2259c79ff74",
+    "path": "01_RELEASES/DAVLAT-01/release/Davlat-PRO-CYR-Workbook-131p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000cae481f4a584852f6eaba3ae",
+    "filename": "START-GRAMMAR.html",
+    "bytes": 12937,
+    "sha256": "3b56de081e1a846dfa8fa3beec106df041774338e90869bc3812c85ed5950472",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.8/START-GRAMMAR.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000cb6081f4928fb14c047a35fa",
+    "filename": "English-Level-02-Checkpoint-4p.pdf",
+    "bytes": 74925,
+    "sha256": "e4261f83423a1f31268928d3629b0101c492d544f4ddbf38f56a80c8eb41bf8b",
+    "path": "recovered_originals/folders/english23/English-Level-02-Checkpoint-4p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000cbcc8210aebb82bdd5287749",
+    "filename": "sample-lot.png",
+    "bytes": 46871,
+    "sha256": "ebbb382bd45b80bda739c69e96db08b04fa2b58e6b57570678b396941fcf7e35",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/sample-lot.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000cbe081f49e39ba72a21bd787",
+    "filename": "RU-Level-03-100p.pdf",
+    "bytes": 237915,
+    "sha256": "6e9296273fce29858636caa1a4974e557c03cfa9d99e1a5c06935b0dc19fb41a",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ce3482108d3550c8c56488ed",
+    "filename": "README.md",
+    "bytes": 7524,
+    "sha256": "26d6e137e58147ea766b3bef92c232324020d9d4c8a717a00cbfe363871c4c43",
+    "path": "01_RELEASES/DAVLAT-01/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ce548243b05e87bd90726740",
+    "filename": "English-AV-Practice-30p.pdf",
+    "bytes": 96513,
+    "sha256": "b2bdbb5c4265b30e369f9d884b24507f74013f5de6eb774f9522c157d71485fe",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000cf5482108756bdeba923e6de",
+    "filename": "README.md",
+    "bytes": 7524,
+    "sha256": "26d6e137e58147ea766b3bef92c232324020d9d4c8a717a00cbfe363871c4c43",
+    "path": "01_RELEASES/DAVLAT-01/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d1ac81f49920bb73666938d2",
+    "filename": "Grammar-23-Advanced-Grammar.html",
+    "bytes": 1107586,
+    "sha256": "6e572fd9d71ac3586bac5d4c863afce1301701f0e8046be24735178c1546a2f3",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/part23/Grammar-23-Advanced-Grammar.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d30481f4899f632065723e4d",
+    "filename": "English-Level-02-AV-Key-10p.pdf",
+    "bytes": 89278,
+    "sha256": "b17b189991c8b00d2aba2fbfc228a6081213f7671defdfe5bc34c6527dc674ff",
+    "path": "recovered_originals/folders/english22/English-Level-02-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d3e081f4b9b4977a5def3765",
+    "filename": "English-Level-03-100p.pdf",
+    "bytes": 260308,
+    "sha256": "d5a2450a498be90db18b778f8c9580b368ab65fb9a348da761d037c49ddd087e",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/d5a2450a498b/English-Level-03-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000d3e081f4b9b4977a5def3765",
+    "filename": "English-Level-03-100p_2.pdf",
+    "bytes": 260308,
+    "sha256": "d5a2450a498be90db18b778f8c9580b368ab65fb9a348da761d037c49ddd087e",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/d5a2450a498b/English-Level-03-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000d40481f4970e96045aa3fe1f",
+    "filename": "Davlat-PRO-LOT-Workbook-131p.pdf",
+    "bytes": 261502,
+    "sha256": "04ace3c3cd3304cf7c5e7b361c035cd5c7bb258df52b3b82c16b8c0f1e23eb9f",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/04ace3c3cd33/Davlat-PRO-LOT-Workbook-131p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000d49481f4bc23abd3f2cd6d45",
+    "filename": "Lingua-Studio-6-Uzbek.html",
+    "bytes": 322359,
+    "sha256": "9f189b28c995553028e098a5f304f2daf1a54e5571430f6ed4cd20f8d3a3d96f",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/Lingua-Studio-6-Uzbek.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d4a881f4bdbdec72aa2d297a",
+    "filename": "Davlat-Xizmati-PRO-complete.zip",
+    "bytes": 577291,
+    "sha256": "68fd97f06c5a5534f7d91d707063a111c88885d852c1738295d19c40ec18c2e1",
+    "path": "01_RELEASES/DAVLAT-01/original_archives/Davlat-Xizmati-PRO-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d5788210baf9d94921da3150",
+    "filename": "Lingua-Studio-4-complete.zip",
+    "bytes": 545961,
+    "sha256": "33b3760db0508da1f1623be57fd44b5a22fda39a6eb075e7e1f3d6eca6019de9",
+    "path": "01_RELEASES/LINGUA-04/original_archives/Lingua-Studio-4-complete.zip",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d64881f4b80053568327c77f",
+    "filename": "TRANSFORMATION-LAB.html",
+    "bytes": 14344,
+    "sha256": "df6d5db609ae0e6cddce91cfa16dbb59a20ebd0644f04a584473366384a1a42e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.7/TRANSFORMATION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d6cc81f4876dc88624392ce7",
+    "filename": "Grammar-04-Pronoun-Intelligence-100p.pdf",
+    "bytes": 222316,
+    "sha256": "15ef937108f7cc01955fccf1ca9aae400a512194e9d08aefced346b058dcad2b",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.3/part04/Grammar-04-Pronoun-Intelligence-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d80881f4afe46eed3ca28ae8",
+    "filename": "RU-Level-08-100p.pdf",
+    "bytes": 248427,
+    "sha256": "0ecacc77d79ce1ec036706938d334acb652c25f94e1f32a219ceae9956da8c27",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-08-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d85081f480d9f1d781e9b9e5",
+    "filename": "Lingua-4-Error-Log.pdf",
+    "bytes": 51954,
+    "sha256": "6f5ad7b3c177711f9db583ed118a8a464261319f3b9b19266d9938e1b38d9f84",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-Error-Log.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d87081f4a7082dba0e5c71f5",
+    "filename": "RU-Level-11-100p.pdf",
+    "bytes": 260206,
+    "sha256": "1a8a40b667712e34358cd98c5d7e8d577b3bacb050e9b386617a377c8f80718a",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-11-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000d8e881f48af41aeed2f48b0c",
+    "filename": "English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "bytes": 84667,
+    "sha256": "ec4d7ad13042cda23183f30d4d03174de8c02a1bfaecd0673c3dfd2069689fc9",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/ec4d7ad13042/English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000dbc081f4b3e6843bd286da14",
+    "filename": "Davlat-PRO-3-CYR-Research-20p.pdf",
+    "bytes": 108178,
+    "sha256": "0dd268e12e3c33caa9a2d93f1ad783e58bb2f111cc1af713873c05e665c3436e",
+    "path": "01_RELEASES/DAVLAT-03/supplemental/davlat3/Davlat-PRO-3-CYR-Research-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000dbe082109ee4a0f894c42dd2",
+    "filename": "CAPSTONE-WRITING.html",
+    "bytes": 14630,
+    "sha256": "6193ec203cce9f7143059bd201067f55cbf4970a3a3216f91d5b46a8d2ff7d10",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/CAPSTONE-WRITING.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000dc8c8210baee8032d90776e0",
+    "filename": "COHESION-LAB.html",
+    "bytes": 14878,
+    "sha256": "b8df6013bb9c42e000e39ad94f4c244582a42e958ea6bf1803268cdf466c7ed3",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.8/COHESION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000dcd882108b50947d25ed4f61",
+    "filename": "English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "bytes": 59694,
+    "sha256": "203cbeb3128a2ba29245032d3f562e1ec0c510b373665e2080d8daa805f039a2",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Levels-01-04-Cumulative-Exam-12p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000dd4881f4a0ff18f7eddd4349",
+    "filename": "Lingua-4-uz-30p.pdf",
+    "bytes": 146179,
+    "sha256": "cebc9d7cb34a8c0d199b61bb4a025fa43ef4144cc9804e8f8c79ec95fff7ad8b",
+    "path": "00_FIRST_STEPS/04_WRITING_LAB_4/EARLIER_REVISIONS/cebc9d7cb34a/Lingua-4-uz-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000dd708210be3ea37239d901c8",
+    "filename": "Davlat-PRO-3-LOT-Research-20p.pdf",
+    "bytes": 104484,
+    "sha256": "b1f988242393b6032b3137523099935156585b973af4f4328ce170f27f3c36bc",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/b1f988242393/Davlat-PRO-3-LOT-Research-20p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000dd9481f4863bd3d0a1301121",
+    "filename": "Davlat-Xizmati-PRO-3.html",
+    "bytes": 337967,
+    "sha256": "47fcf3c4713ad42a157bdfbc1ea5bee1e92be8c7df14a937782899563726ad9e",
+    "path": "01_RELEASES/DAVLAT-03/release/Davlat-Xizmati-PRO-3.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e05881f493074e69b452b81b",
+    "filename": "test-results-1.1.txt",
+    "bytes": 1089,
+    "sha256": "edfcaa825241906d537ae42a65bf3f9717140ad6ceb38f5f8a7b90064563ef58",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/test-results-1.1.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e11081f4b765ddb82421a9cc",
+    "filename": "English-Level-02-AV-Practice-30p.pdf",
+    "bytes": 121325,
+    "sha256": "88d573e6b4a1d4b0439f83067df76ab83a134a04b23ad8337581339d65c30c4e",
+    "path": "recovered_originals/folders/english24/English-Level-02-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e2408243910693aed8cd9f96",
+    "filename": "English-Level-04-Answer-Key-10p.pdf",
+    "bytes": 64061,
+    "sha256": "a81b68d4039d1cb9b8dc5f578988e489705feee7e03a5f01b28155ac2e1724f3",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e28081f4b402c7262ec03ce4",
+    "filename": "sample-lot.png",
+    "bytes": 46871,
+    "sha256": "ebbb382bd45b80bda739c69e96db08b04fa2b58e6b57570678b396941fcf7e35",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/sample-lot.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e47c81f4919674f57f27999b",
+    "filename": "README.md",
+    "bytes": 5981,
+    "sha256": "25a196289b7e3e107830944054ef7477611e3118116eab4d6a25f8a8b0667b0e",
+    "path": "01_RELEASES/LINGUA-07-EN/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e49c8210b9c77ebf697a3189",
+    "filename": "English-International-Level-02-100p.pdf",
+    "bytes": 231749,
+    "sha256": "e6cef3be99862f4264d42799a48669419421e5d4207ad6723ee1568b87d98ade",
+    "path": "recovered_originals/folders/english23/English-International-Level-02-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e4b88246ae564361d9c2836d",
+    "filename": "CONSTRUCTION-LAB.html",
+    "bytes": 15140,
+    "sha256": "9d61881f4bf326cfd9a65d3ad3e0030b7f2c21c1937ca9e767291776aa2e832e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.6/CONSTRUCTION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e58c81f4bf4d5b936dbfec8e",
+    "filename": "RU-Level-03-100p.pdf",
+    "bytes": 237915,
+    "sha256": "6e9296273fce29858636caa1a4974e557c03cfa9d99e1a5c06935b0dc19fb41a",
+    "path": "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e59081f4b63e54cdff39dc49",
+    "filename": "English-Levels-01-03-Cumulative-Exam-8p.pdf",
+    "bytes": 54802,
+    "sha256": "6d90a6eeef12f66a405cd42715c8e6c2515adbc969a0e6e4c0e2df66d52f0809",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-Levels-01-03-Cumulative-Exam-8p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e5f481f4bcb0321aaa939666",
+    "filename": "English-Level-04-AV-Key-10p.pdf",
+    "bytes": 65947,
+    "sha256": "80c98d2b0f96dcb8cb50979c9ca8ebf2f9b7fb57f339a285971b8ea8a32fb050",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-AV-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e69c81f490ea403e05e4cc39",
+    "filename": "English-International-Foundation-2.0.html",
+    "bytes": 630312,
+    "sha256": "90ef09d71626038341aac9f720a58b64f6951fe4586cd61250c6a40884101501",
+    "path": "01_RELEASES/ENGLISH-FOUNDATION-2.0/English-International-Foundation-2.0.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e79881f4b4834abcb24abf3f",
+    "filename": "English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "bytes": 53827,
+    "sha256": "9396a17438c988f715f9ba97ad9e7aac4b5dd59c1bce3c4f37fec99e090f8be5",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Levels-01-04-Cumulative-Key-6p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e7d081f4b0db258059bfabfa",
+    "filename": "test-results.txt",
+    "bytes": 1427,
+    "sha256": "fc11930cb8bd59c59dfb0679dec8823c79e0c9c773f2bb07bedcf95aa65650c9",
+    "path": "01_RELEASES/DAVLAT-03/release/test-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e8ac81f4ba4706bc0d9eb31d",
+    "filename": "sample-cyr.png",
+    "bytes": 52302,
+    "sha256": "19945f26ebbd2650b06520cd3e3212f00339f41c15ce79de595d38223247e63c",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/sample-cyr.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e93882438c1705ef0a4f24c1",
+    "filename": "English-Level-02-AV-Practice-30p.pdf",
+    "bytes": 121325,
+    "sha256": "18d160f4d44cf3fef183fdc1fcfaa71c888e2725a36c544633347cf3a2c12910",
+    "path": "recovered_originals/folders/english22/English-Level-02-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e9908243b1134326cdf2ffa5",
+    "filename": "English-Level-05-Grammar-Lab-40p.pdf",
+    "bytes": 109789,
+    "sha256": "6381d15de0d8f18c365034bb7194c481850864008a82eadd90e594d99a6c9575",
+    "path": "01_RELEASES/ENGLISH-GRAMMAR-2.4/English-Level-05-Grammar-Lab-40p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000e9e481f48436983bd6d9a6d7",
+    "filename": "README.md",
+    "bytes": 8058,
+    "sha256": "50a70ad3d11c6ebab385052a0e6c89b2eac63ecdceb2730ce98ac7f24378fc04",
+    "path": "01_RELEASES/LINGUA-05-RU/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ea8081f49610592f9de78288",
+    "filename": "CAPSTONE-WRITING.html",
+    "bytes": 14630,
+    "sha256": "6193ec203cce9f7143059bd201067f55cbf4970a3a3216f91d5b46a8d2ff7d10",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/CAPSTONE-WRITING.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000eac88210ac26e702e4c64d1b",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 228579,
+    "sha256": "ccaac8207a0c65684e75eb750d28de22458c0850f1ac507b18768312f5b4d518",
+    "path": "recovered_originals/folders/english24/English-International-Foundation-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000eae48246b526d756b6e15dfc",
+    "filename": "English-Level-04-AV-Practice-30p.pdf",
+    "bytes": 122332,
+    "sha256": "18924c42713c18e30834c557aa1ce539872ac8c71958498691439f596766c608",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/18924c42713c/English-Level-04-AV-Practice-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000ebe881f4a2ba063b33a4070e",
+    "filename": "English-International-Foundation-100p.pdf",
+    "bytes": 203591,
+    "sha256": "c06b9c68e53a2d765a256245027af8015dde99341b49f6bde60a865e0116caea",
+    "path": "01_RELEASES/ENGLISH-CITY-2.2/English-International-Foundation-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ebec8246b2b63c758c07e11c",
+    "filename": "English-International-Curriculum.html",
+    "bytes": 28890,
+    "sha256": "8e198d25bf45837b1a5dbc118c390e56932b1d76cc43fd5e14f1747e367c19eb",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/English-International-Curriculum.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ebec8246b2b63c758c07e11c",
+    "filename": "English-International-Curriculum_2.html",
+    "bytes": 28890,
+    "sha256": "8e198d25bf45837b1a5dbc118c390e56932b1d76cc43fd5e14f1747e367c19eb",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/English-International-Curriculum.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ec9881f4b7e1793e62291f02",
+    "filename": "English-Level-02-AV-Practice-30p.pdf",
+    "bytes": 121325,
+    "sha256": "2ae0ad49386fb3b92128f9dd611d984a1073cf0ac5ed593e490dbc1389b01ec4",
+    "path": "recovered_originals/folders/english23/English-Level-02-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ecb481f48e974b7336034231",
+    "filename": "UZ-LOT-Level-20-100p.pdf",
+    "bytes": 200796,
+    "sha256": "35ce105bbbc9015f44fae03f11647b4e0cd462d2441957e676a0e6c062d4ddd7",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-20-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ecb881f4b2d3303e36926359",
+    "filename": "UZ-CYR-Professional-Models-and-Keys.pdf",
+    "bytes": 46064,
+    "sha256": "c4ad10a592e997c0c56b889a10989c511daf4776d83845ddbdd40f65a9cda33f",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/UZ-CYR-Professional-Models-and-Keys.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ecbc82468cb970735bd0d0a4",
+    "filename": "English-Level-04-Answer-Key-10p.pdf",
+    "bytes": 64061,
+    "sha256": "a81b68d4039d1cb9b8dc5f578988e489705feee7e03a5f01b28155ac2e1724f3",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-Answer-Key-10p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ee2c821097046f9956083f98",
+    "filename": "regression-results.txt",
+    "bytes": 942,
+    "sha256": "de28c9d0ec4079b637a13e4e635b81e408f2f152bcac6951f08ca46042367dcd",
+    "path": "01_RELEASES/LINGUA-07.1-EN/release/regression-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ef7881f4b3851ba16d3e84d5",
+    "filename": "English-International-Curriculum.html",
+    "bytes": 28890,
+    "sha256": "8e198d25bf45837b1a5dbc118c390e56932b1d76cc43fd5e14f1747e367c19eb",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/English-International-Curriculum.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ef7881f4b3851ba16d3e84d5",
+    "filename": "English-International-Curriculum_2.html",
+    "bytes": 28890,
+    "sha256": "8e198d25bf45837b1a5dbc118c390e56932b1d76cc43fd5e14f1747e367c19eb",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/English-International-Curriculum.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000efa881f4be99c5877301b83a",
+    "filename": "Lingua-4-uzc-30p.pdf",
+    "bytes": 151122,
+    "sha256": "ba8994a89f6dbb76a2ff768c38b27b29715e32b51096bbc8fc964c261d111f78",
+    "path": "00_FIRST_STEPS/04_WRITING_LAB_4/EARLIER_REVISIONS/ba8994a89f6d/Lingua-4-uzc-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000eff081f4be30e95b4c00ae2d",
+    "filename": "English-International-Level-03-100p.pdf",
+    "bytes": 237247,
+    "sha256": "241394fa2c2071e6a5dbc01e38cf0169d540054f1f09a9d414b49ca880c9b988",
+    "path": "recovered_originals/folders/english23/English-International-Level-03-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f06881f48d64744788cbd40f",
+    "filename": "English-International-2.1-Daily-Life.html",
+    "bytes": 7176935,
+    "sha256": "4391ab7755c8427b7ecf7b1304200b26a713607c7470dec2916966e4c36adbc8",
+    "path": "01_RELEASES/ENGLISH-DAILY-2.1/English-International-2.1-Daily-Life.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f09c81f480a44624edc157bb",
+    "filename": "Lingua-4-uz-30p.pdf",
+    "bytes": 120064,
+    "sha256": "f9d8a613a639d53bf2b28e1bacfe4ec925f5070efef5079498e443327c608593",
+    "path": "01_RELEASES/LINGUA-04/release/Lingua-4-uz-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f2f881f49d519ed9a7d8c460",
+    "filename": "English-Level-05-AV-Practice-30p.pdf",
+    "bytes": 122426,
+    "sha256": "e7870c6bf9bb1b4811e825d5c893d5d17fc891bbffe342f291e1c3b8c7077dbf",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/e7870c6bf9bb/English-Level-05-AV-Practice-30p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000f3a88243b445a2f7be106961",
+    "filename": "README.md",
+    "bytes": 10555,
+    "sha256": "5ba32cb4576fc868cac12ff0f91d0aff907f640858d895936ff9bc2c8afadcc1",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f3cc8210b04a130f7bfcc246",
+    "filename": "Grammar-04-Pronoun-Intelligence.html",
+    "bytes": 734688,
+    "sha256": "33d57afd51cab0e073e124cfaf41bf1925cbad2be55ba8fc0816b418b2752cf8",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.3/part04/Grammar-04-Pronoun-Intelligence.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f41881f49309a98ef2de900a",
+    "filename": "README.md",
+    "bytes": 5981,
+    "sha256": "25a196289b7e3e107830944054ef7477611e3118116eab4d6a25f8a8b0667b0e",
+    "path": "01_RELEASES/LINGUA-07-EN/release/README.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f4c881f4acee8110a22cd1f2",
+    "filename": "START-GRAMMAR.html",
+    "bytes": 12937,
+    "sha256": "3b56de081e1a846dfa8fa3beec106df041774338e90869bc3812c85ed5950472",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.8/START-GRAMMAR.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f5e081f49b4bc97d30097288",
+    "filename": "English-Level-02-Checkpoint-Key-2p.pdf",
+    "bytes": 70659,
+    "sha256": "ee3bf86a579155d2866c44ee889ee69110aeac6d1dd693034e6fc75773e31147",
+    "path": "recovered_originals/folders/english23/English-Level-02-Checkpoint-Key-2p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f69481f4962df899da94478c",
+    "filename": "Lingua-Studio-7-English.html",
+    "bytes": 59033,
+    "sha256": "9d022f16d503e408ecc7ab6cf6346837d7918b7acc31c0a0969072f57e669d7d",
+    "path": "01_RELEASES/LINGUA-07-EN/release/Lingua-Studio-7-English.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f71881f49c6bc6a20b2b6827",
+    "filename": "English-Level-03-100p.pdf",
+    "bytes": 263792,
+    "sha256": "a8f658e9e45148ecea33732c04dae6401eae1bd588c6fbd286235166b514557f",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/a8f658e9e451/English-Level-03-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000f71881f49c6bc6a20b2b6827",
+    "filename": "English-Level-03-100p_2.pdf",
+    "bytes": 263792,
+    "sha256": "a8f658e9e45148ecea33732c04dae6401eae1bd588c6fbd286235166b514557f",
+    "path": "15_RECOVERED_REVISIONS/ENGLISH/a8f658e9e451/English-Level-03-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000f73881f4b3825acf9675febf",
+    "filename": "README-1.3.md",
+    "bytes": 6167,
+    "sha256": "47144fe98f7e6a3cadb47543545b00c5c99372e39a830c1462cb07051023e95f",
+    "path": "01_RELEASES/LINGUA-07.3-EN/release/README-1.3.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000f9a881f48d8f76089b5d3ce4",
+    "filename": "UZ-CYR-Level-20-100p.pdf",
+    "bytes": 217319,
+    "sha256": "c62148b6563333e7dfd4c769a2e72197b6bca312ad1998d897f3100a0d26db1e",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-20-100p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fa4881f4a3de86ef4fde98fb",
+    "filename": "Davlat-PRO-3-LOT-Research-20p.pdf",
+    "bytes": 104508,
+    "sha256": "2577d6a1ca28c6212c53c0f2fbed261f82ee6510977e998ad366835333585f58",
+    "path": "01_RELEASES/DAVLAT-03/supplemental/davlat3/Davlat-PRO-3-LOT-Research-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fa7c82109adc38233973d628",
+    "filename": "app-desktop.png",
+    "bytes": 123121,
+    "sha256": "73439f8f6cfc4757f8655df4572f27604614d193a187ad901ba58b818bb6680c",
+    "path": "01_RELEASES/LINGUA-06-UZ/release/app-desktop.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fb8081f4b8eb7e0a696a4c62",
+    "filename": "TRANSFORMATION-LAB.html",
+    "bytes": 14344,
+    "sha256": "df6d5db609ae0e6cddce91cfa16dbb59a20ebd0644f04a584473366384a1a42e",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.7/TRANSFORMATION-LAB.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fc0481f490cb0141ce9cc5b3",
+    "filename": "Grammar-23-Answer-Key-20p.pdf",
+    "bytes": 87236,
+    "sha256": "abab1e44462e8b2044d0452a8b449cbb94e40241c41aa9360e87c2721cf18445",
+    "path": "01_RELEASES/GRAND-GRAMMAR-2.4.9/part23/Grammar-23-Answer-Key-20p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fc3481f4b3ba2e630a4043f3",
+    "filename": "Lingua-Studio-2.html",
+    "bytes": 148981,
+    "sha256": "92f6087079173908625efa6ce11af0ca2a3a77ca7a025c0af2a57f144fb03416",
+    "path": "01_RELEASES/LINGUA-02/release/index.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fc9081f4a687bbadd104a713",
+    "filename": "README-1.2.md",
+    "bytes": 5939,
+    "sha256": "80979fb34e2414d609067d7aab76987cfc1e9770062d426399ce496293daeafc",
+    "path": "01_RELEASES/LINGUA-07.2-EN/release/README-1.2.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fcd0821098555e2c7c30558c",
+    "filename": "Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "bytes": 261643,
+    "sha256": "04284e8bf286b09eb4fe59e2543589c1fa3dbb4a5ca1a7696959adeac9af6167",
+    "path": "15_RECOVERED_REVISIONS/DAVLAT/04284e8bf286/Davlat-PRO-2-LOT-Practice-120p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000fd7881f4bd5ac29cd9e39a1d",
+    "filename": "Grammar-01-Sentence-Foundation-100p.pdf",
+    "bytes": 252632,
+    "sha256": "ba9cfe26b8d1d9e4a9ceae49249f9c94516ecd5c51bf80664d6917fa7d71088a",
+    "path": "15_RECOVERED_REVISIONS/GRAMMAR/ba9cfe26b8d1/Grammar-01-Sentence-Foundation-100p.pdf",
+    "new_variant": true
+  },
+  {
+    "attachment_id": "file_00000000fd9481f48acdd23bd997dcb4",
+    "filename": "app-preview.png",
+    "bytes": 149240,
+    "sha256": "27ca00d4bcae52c544513522d4c013736cf906ce6f20bc5f891a9c2b94048f28",
+    "path": "01_RELEASES/DAVLAT-02/release/app-preview.png",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fdfc8243ba849327365f3b03",
+    "filename": "English-Level-04-AV-Practice-30p.pdf",
+    "bytes": 97356,
+    "sha256": "22501754a52391138f0c8e049be9ff3d7263e4d66a95d381d226f50bcfb31a96",
+    "path": "01_RELEASES/ENGLISH-PEOPLE-2.3/English-Level-04-AV-Practice-30p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fe388210a1948658aaff0ba8",
+    "filename": "Davlat-Xizmati-PRO.html",
+    "bytes": 118667,
+    "sha256": "e9f20ba0b5eb685ee8ded16ee52b3e86ed8b809acef3142b7564c6cc559ecffe",
+    "path": "01_RELEASES/DAVLAT-01/release/Davlat-Xizmati-PRO.html",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fe7081f48c03a47acdcd0e86",
+    "filename": "test-results.txt",
+    "bytes": 749,
+    "sha256": "c85db514412e8d6b832b52ee71513170e348757c7ae9ba0982c312d6a5d8603d",
+    "path": "01_RELEASES/ENGLISH-CURRICULUM-2.0/test-results.txt",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ff1081f4ab6b4335f8d203d9",
+    "filename": "AUDIT-MASTER-1.1.md",
+    "bytes": 6222,
+    "sha256": "1a82a219264d0d1b0c985e3f8e935b7de4e832bc1551035d458fc13dc6aaffc8",
+    "path": "03_MANAGEMENT/AUDIT-1.1/AUDIT-MASTER-1.1.md",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000ff1c8246b3f7fbdcc750ac47",
+    "filename": "English-Level-02-Checkpoint-Key-2p.pdf",
+    "bytes": 70659,
+    "sha256": "7a351f2e14b5534e72dd81fc5aea577428d4c715132a59d3d7afd020dab81bd6",
+    "path": "recovered_originals/folders/english22/English-Level-02-Checkpoint-Key-2p.pdf",
+    "new_variant": false
+  },
+  {
+    "attachment_id": "file_00000000fffc81f49d999ee4fed1d6aa",
+    "filename": "Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+    "bytes": 54205,
+    "sha256": "192887c732f0912265c9df9944de53d15b015df97e4347174bb952b86a97eff6",
+    "path": "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+    "new_variant": false
+  }
+]

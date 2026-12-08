@@ -1,0 +1,62 @@
+[
+  {
+    "source": "Lingua-Studio-1-source.zip",
+    "archive": "01_RELEASES/LINGUA-01/original_archives/Lingua-Studio-1-source.zip",
+    "sha256": "729adcc92bc981a3c3b60f7655cbb6045aebb6c70b11e1b01b8ca1e2ec3b8d52",
+    "bytes": 48410
+  },
+  {
+    "source": "Lingua-Studio-2-source.zip",
+    "archive": "01_RELEASES/LINGUA-02/original_archives/Lingua-Studio-2-source.zip",
+    "sha256": "24124666ddd18c8afaed6419a13abeceae00c73a66a11541708d85626c3681a8",
+    "bytes": 124633
+  },
+  {
+    "source": "Lingua-Studio-4-complete.zip",
+    "archive": "01_RELEASES/LINGUA-04/original_archives/Lingua-Studio-4-complete.zip",
+    "sha256": "33b3760db0508da1f1623be57fd44b5a22fda39a6eb075e7e1f3d6eca6019de9",
+    "bytes": 545961
+  },
+  {
+    "source": "Lingua-Studio-5-Russian-complete.zip",
+    "archive": "01_RELEASES/LINGUA-05-RU/original_archives/Lingua-Studio-5-Russian-complete.zip",
+    "sha256": "5f6ba6dfc0ebc652fd6d2fcaae43f9e86fbe1445760540f33be76d7b62244d0f",
+    "bytes": 2610514
+  },
+  {
+    "source": "Lingua-Studio-6-Uzbek-complete.zip",
+    "archive": "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-complete.zip",
+    "sha256": "c48608d050a090a2fd9a02bf0da39379634e958804bbaa1accb9fb6667d28117",
+    "bytes": 6562920
+  },
+  {
+    "source": "Lingua-Studio-6-Uzbek-Cyrillic.zip",
+    "archive": "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-Cyrillic.zip",
+    "sha256": "aaef81812462453672fed6a4a36334585d079e5bf7a5d0b410e2b7bfac22b3b7",
+    "bytes": 3112236
+  },
+  {
+    "source": "Lingua-Studio-6-Uzbek-Latin.zip",
+    "archive": "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-Latin.zip",
+    "sha256": "ea53041005865d48de2cf31ecc3a8849cfac9d3452cb40eb51c6360b783f4544",
+    "bytes": 2827858
+  },
+  {
+    "source": "Davlat-Xizmati-PRO-complete.zip",
+    "archive": "01_RELEASES/DAVLAT-01/original_archives/Davlat-Xizmati-PRO-complete.zip",
+    "sha256": "68fd97f06c5a5534f7d91d707063a111c88885d852c1738295d19c40ec18c2e1",
+    "bytes": 577291
+  },
+  {
+    "source": "Davlat-Xizmati-PRO-2-complete.zip",
+    "archive": "01_RELEASES/DAVLAT-02/original_archives/Davlat-Xizmati-PRO-2-complete.zip",
+    "sha256": "5c7934e40ce919cf034f671ee0ff36d8d4ef32f656caf5df9017dac3b5fb386c",
+    "bytes": 1152593
+  },
+  {
+    "source": "Davlat-Xizmati-PRO-3-complete.zip",
+    "archive": "01_RELEASES/DAVLAT-03/original_archives/Davlat-Xizmati-PRO-3-complete.zip",
+    "sha256": "e2915721d6384840c44c0000032d3cff05f48108a25f4a641db404d597b278ef",
+    "bytes": 2991669
+  }
+]

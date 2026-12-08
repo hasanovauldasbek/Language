@@ -1,0 +1,12 @@
+# LINGUA STUDIO 2.0 — Personal Writing Academy
+
+Open index.html in a browser. Offline; localStorage, no API. Existing v1 key and backup format retained; export before replacing a file because file URLs may use different storage buckets. Rebuild: `python diagnostic.py && python build.py`. Browser smoke test: `python test.py` (Chromium and Python Playwright required; simulated localStorage).
+
+## Scope
+- Four language/script variants (Russian, English, Uzbek Latin, Uzbek Cyrillic), distinct data.
+- 14 separate placement items per variant (56), a copying test, a writing sample. Two items per skill are insufficient for a reliable proficiency estimate. Scores 0–7/8–11/12–14 recommend start 1/11/21. No CEFR certification or IRT calibration. User may start at 1; earlier skipped levels are not counted as completed. Typing and writing are reported separately and do not set placement.
+- 100 lesson positions in each variant: 10 stages × 10 tracks; 100 specifically worded objectives, 10 translated case scenarios per variant, 20 grammar control items, original examples and drills retained. Some questions, vocabulary and examples recur. Not 400 independent authored courses. Stage difficulty is based on task constraints, not a validated adaptive test bank.
+- Lesson cycle: rule/model → independent attempt → quiz where available, revision and rubric; typing must reach 95% final text similarity (Levenshtein distance). Writing rubrics are self-assessed. No automatic evaluation of arbitrary grammar, argument quality or professional competence. Review prompt export supports external review.
+- Weak skills from initial assessment are prioritized in additional quiz links. Progress and sessions separate by script. Lesson drafts in current practice are not autosaved until completion; original v1 editor retains autosave.
+- V1 vocabulary, history, editor, typing, settings and backups remain. Backups contain academy2 data.
+- Research basis: https://ies.ed.gov/ncee/WWC/PracticeGuide/22 ; https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/mastery-learning ; https://developers.google.com/tech-writing/overview ; https://www.lex.uz/uz/docs/-1625271 ; https://www.coe.int/en/web/education/-/common-european-framework-of-reference-for-languages-learning-teaching-assessment-14 . Methods adapted to adult learning; application not independently validated. Uzbek material needs independent linguistic review.

@@ -1,0 +1,43 @@
+PASS release opens
+PASS view home
+PASS view diagnostic
+PASS view lesson
+PASS view typing
+PASS view hand
+PASS view dictation
+PASS view review
+PASS view writing
+PASS view roadmap
+PASS view settings
+PASS view phon
+PASS view diag2
+PASS view recall2
+PASS view backup2
+PASS all 20 level 2 lessons
+PASS empty lesson cannot pass
+PASS missing quiz answers blocked
+PASS wrong answers recorded
+PASS correct quiz
+PASS embedded audio decodes
+PASS dictation incorrect
+PASS six dictation answers
+PASS lesson completion
+PASS diagnostic blocks blank
+PASS seven diagnostic scores
+PASS skipped audio excluded
+PASS combined backup includes both
+PASS bundle import works
+PASS new storage restore
+PASS separate storage
+PASS reject invalid new profile
+PASS review schedule saved
+PASS mobile overflow
+PASS no JS errors
+PASS 20 unique lesson IDs
+PASS 60 unique diagnostic IDs
+PASS keys valid
+PASS all 146 audio assets available
+PASS 100 PDF pages
+PASS PDF text bounds
+PASS no replacement characters
+42 checks passed. Chromium set_content, localStorage/download simulated; microphone and actual printer not tested.

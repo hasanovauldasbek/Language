@@ -1,0 +1,2909 @@
+[
+  {
+    "en": "Position of adjectives",
+    "ru": "Позиция прилагательного",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "a ___ kitchen (clean/cleans)",
+        "a": "clean",
+        "why": "Прилагательное неизменно.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "The room looks ___. (brightly/bright)",
+        "a": "bright",
+        "why": "Look здесь связка.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "The baby is ___. (asleep/sleepingly)",
+        "a": "asleep",
+        "why": "Asleep обозначает состояние.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "two ___ windows (larges/large)",
+        "a": "large",
+        "why": "Число выражает существительное.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "The soup smells ___. (good/wellness)",
+        "a": "good",
+        "why": "Smell здесь связка.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The new office is bright.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "new",
+          "The",
+          "is",
+          "office",
+          "bright."
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "There are two comfortable chairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "chairs.",
+          "are",
+          "two",
+          "There",
+          "comfortable"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The desk looks clean.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "clean.",
+          "looks",
+          "desk"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team seems happy with the room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "with",
+          "room.",
+          "seems",
+          "happy",
+          "The",
+          "the",
+          "team"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "The desk is tidy.",
+        "a": "It is a tidy desk.",
+        "why": "Перенос признака перед существительным.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "It is a spacious office.",
+        "a": "The office is spacious.",
+        "why": "Перенос признака после be.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "This is a useful tool.",
+        "a": "These are useful tools.",
+        "why": "Перевод во множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "The hall is dark.",
+        "a": "It is a dark hall.",
+        "why": "Атрибутивная позиция.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "a [cleans] kitchen — замените форму в скобках согласно условию.",
+        "a": "clean",
+        "why": "Прилагательное неизменно.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "The room looks [brightly]. — замените форму в скобках согласно условию.",
+        "a": "bright",
+        "why": "Look здесь связка.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "The baby is [sleepingly]. — замените форму в скобках согласно условию.",
+        "a": "asleep",
+        "why": "Asleep обозначает состояние.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What is bright?",
+        "a": "the new office",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "How many chairs?",
+        "a": "two",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "How does the desk look?",
+        "a": "clean",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "Which room is quiet?",
+        "a": "the waiting room",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "How are the seats?",
+        "a": "comfortable",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "Who looks busy?",
+        "a": "the receptionist",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The folders are ___. (empty/empties)",
+        "a": "empty",
+        "why": "Нет согласования по числу.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "The plan seems ___. (reasonably/reasonable)",
+        "a": "reasonable",
+        "why": "Seem + adjective.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The workers became ___. (tired/tiredly)",
+        "a": "tired",
+        "why": "Become описывает изменение состояния.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The waiting room is quiet.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "a",
+        "quiet room",
+        "Перед существительным и после связки описывается один и тот же признак."
+      ],
+      [
+        "The children",
+        "are asleep.",
+        "Asleep обычно стоит после связки; перед существительным естественно sleeping children."
+      ],
+      [
+        "The documents",
+        "are ready.",
+        "Прилагательное не получает окончание множественного числа."
+      ]
+    ],
+    "contrast": [
+      [
+        "a quiet room",
+        "The room is quiet.",
+        "Перед существительным и после связки описывается один и тот же признак."
+      ],
+      [
+        "The children are asleep.",
+        "asleep children",
+        "Asleep обычно стоит после связки; перед существительным естественно sleeping children."
+      ],
+      [
+        "The documents are ready.",
+        "The documents are readies.",
+        "Прилагательное не получает окончание множественного числа."
+      ]
+    ],
+    "rule": "Прилагательное описывает существительное или состояние подлежащего. Перед существительным оно обычно предшествует ему; после be, seem, become, feel, look и других связочных глаголов прилагательное характеризует подлежащее. В английском оно не согласуется по числу. Некоторые прилагательные преимущественно употребляются после связки (asleep, afraid, alive). Не путайте описание состояния с наречием образа действия.",
+    "reading": [
+      "A new office",
+      "The new office is bright. There are two comfortable chairs. The desk looks clean. The team seems happy with the room."
+    ],
+    "listening": "The waiting room is quiet. The seats are comfortable. The receptionist looks busy.",
+    "S": [
+      "Опишите комнату, используя три прилагательных до существительного и два после связки.",
+      "It is a small room with large windows. The chairs are comfortable. The desk looks clean."
+    ],
+    "W": [
+      "Составьте описание рабочего места для нового коллеги; употребите be, look и два прилагательных перед существительными.",
+      "Our office is bright. It has a large desk and two quiet rooms. The entrance looks modern."
+    ]
+  },
+  {
+    "en": "Order of adjectives",
+    "ru": "Порядок прилагательных",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "a ___ café (нейтрально) (nice small/small nice)",
+        "a": "nice small",
+        "why": "Мнение перед размером.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "a ___ desk (wooden large/large wooden)",
+        "a": "large wooden",
+        "why": "Размер перед материалом.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "an ___ bicycle (old red/red old)",
+        "a": "old red",
+        "why": "Возраст перед цветом.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "a ___ bowl (glass round/round glass)",
+        "a": "round glass",
+        "why": "Форма перед материалом.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "a ___ restaurant (lovely Italian/Italian lovely)",
+        "a": "lovely Italian",
+        "why": "Мнение перед происхождением.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A large wooden table arrived.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "large",
+          "A",
+          "wooden",
+          "arrived.",
+          "table"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Two small grey chairs came with it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "chairs",
+          "came",
+          "with",
+          "small",
+          "grey",
+          "it.",
+          "Two"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A lovely round mirror was missing.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "mirror",
+          "A",
+          "round",
+          "lovely",
+          "missing.",
+          "was"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We reported the missing item to the shop.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "to",
+          "missing",
+          "the",
+          "We",
+          "reported",
+          "shop.",
+          "item"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "a bag (small, brown)",
+        "a": "a small brown bag",
+        "why": "Размер перед цветом.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "a chair (wooden, old)",
+        "a": "an old wooden chair",
+        "why": "Возраст перед материалом.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "a table (round, large)",
+        "a": "a large round table",
+        "why": "Размер перед формой.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "a jacket (black, nice)",
+        "a": "a nice black jacket",
+        "why": "Оценка перед цветом.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "a [small nice] café (нейтрально) — замените форму в скобках согласно условию.",
+        "a": "nice small",
+        "why": "Мнение перед размером.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "a [wooden large] desk — замените форму в скобках согласно условию.",
+        "a": "large wooden",
+        "why": "Размер перед материалом.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "an [red old] bicycle — замените форму в скобках согласно условию.",
+        "a": "old red",
+        "why": "Возраст перед цветом.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What arrived?",
+        "a": "a large wooden table",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What colour were the chairs?",
+        "a": "grey",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "What was missing?",
+        "a": "a lovely round mirror",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What colour is the bag?",
+        "a": "black",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "What material is the desk made of?",
+        "a": "wood",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "What else is needed?",
+        "a": "a large white board",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "a ___ box (small blue/blue small)",
+        "a": "small blue",
+        "why": "Размер перед цветом.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "a ___ cabinet (metal new/new metal)",
+        "a": "new metal",
+        "why": "Возраст перед материалом.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "a ___ mirror (beautiful round/round beautiful)",
+        "a": "beautiful round",
+        "why": "Оценка перед формой.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I ordered a small black bag.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "a beautiful",
+        "old house",
+        "Оценка обычно предшествует возрасту."
+      ],
+      [
+        "a small",
+        "round table",
+        "Размер обычно раньше формы."
+      ],
+      [
+        "a black",
+        "leather bag",
+        "Цвет обычно раньше материала."
+      ]
+    ],
+    "contrast": [
+      [
+        "a beautiful old house",
+        "an old beautiful house (иной акцент)",
+        "Оценка обычно предшествует возрасту."
+      ],
+      [
+        "a small round table",
+        "a round small table (необычно)",
+        "Размер обычно раньше формы."
+      ],
+      [
+        "a black leather bag",
+        "a leather black bag (необычно)",
+        "Цвет обычно раньше материала."
+      ]
+    ],
+    "rule": "При нескольких прилагательных перед существительным обычный нейтральный порядок: мнение, размер, физическое качество, форма, возраст, цвет, происхождение, материал, назначение. Это тенденция, а не жёсткий закон: смысловой акцент и устойчивые сочетания меняют порядок. Не перечисляйте чрезмерно много признаков. Равноправные признаки могут разделяться запятой.",
+    "reading": [
+      "A furniture delivery",
+      "A large wooden table arrived. Two small grey chairs came with it. A lovely round mirror was missing. We reported the missing item to the shop."
+    ],
+    "listening": "I ordered a small black bag. My colleague chose an old wooden desk. We also need a large white board.",
+    "S": [
+      "Опишите три предмета в магазине, комбинируя два признака.",
+      "I prefer a small black bag, a large wooden desk and a comfortable blue chair."
+    ],
+    "W": [
+      "Напишите перечень трёх предметов для закупки, указав размер, цвет или материал.",
+      "We need a large wooden table, two small grey chairs and a new white board."
+    ]
+  },
+  {
+    "en": "Comparative forms",
+    "ru": "Сравнительная степень",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "This road is ___ than that one. (wider/more wider)",
+        "a": "wider",
+        "why": "Wide + r.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "Today is ___ than yesterday. (hoter/hotter)",
+        "a": "hotter",
+        "why": "Удваивается t.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "The second task is ___. (easier/easyer)",
+        "a": "easier",
+        "why": "Y → i.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "The new system is ___. (efficienter/more efficient)",
+        "a": "more efficient",
+        "why": "Длинное прилагательное.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "This result is ___. (worse/badder)",
+        "a": "worse",
+        "why": "Bad → worse.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The northern route is shorter.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "shorter.",
+          "route",
+          "is",
+          "northern"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The southern road is wider.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "road",
+          "The",
+          "wider.",
+          "southern",
+          "is"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The northern option is cheaper.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "northern",
+          "is",
+          "option",
+          "cheaper."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We chose the shorter route for the delivery.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "the",
+          "for",
+          "route",
+          "delivery.",
+          "shorter",
+          "chose",
+          "the"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "The first room is big. The second is small. (compare the second)",
+        "a": "The second room is smaller than the first.",
+        "why": "Сравнение размера.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "The old process is slow. The new one is fast. (compare the new)",
+        "a": "The new process is faster than the old one.",
+        "why": "Fast → faster.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Plan A is good. Plan B is superior. (use better)",
+        "a": "Plan B is better than plan A.",
+        "why": "Better.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "The old chair is comfortable. The new one is even more so.",
+        "a": "The new chair is more comfortable than the old one.",
+        "why": "More + adjective.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "This road is [more wider] than that one. — замените форму в скобках согласно условию.",
+        "a": "wider",
+        "why": "Wide + r.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "Today is [hoter] than yesterday. — замените форму в скобках согласно условию.",
+        "a": "hotter",
+        "why": "Удваивается t.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "The second task is [easyer]. — замените форму в скобках согласно условию.",
+        "a": "easier",
+        "why": "Y → i.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "Which route is shorter?",
+        "a": "the northern route",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "Which road is wider?",
+        "a": "the southern road",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Which option costs less?",
+        "a": "the northern option",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "Which printer is faster?",
+        "a": "the new printer",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "Which printer is cheaper?",
+        "a": "the old printer",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "Which model does the team prefer?",
+        "a": "the faster model",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "The box is ___ than mine. (heavier/heavyer)",
+        "a": "heavier",
+        "why": "Y → i.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "This route is ___. (more shorter/shorter)",
+        "a": "shorter",
+        "why": "Не дублируйте показатель.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The second proposal is ___. (more practical/practicaler)",
+        "a": "more practical",
+        "why": "More + adjective.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The new printer is faster.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "This room is",
+        "smaller than that one.",
+        "Не используйте два показателя сравнения."
+      ],
+      [
+        "This method",
+        "is more reliable.",
+        "Длинное reliable требует more."
+      ],
+      [
+        "The result",
+        "is better.",
+        "Неправильная форма better."
+      ]
+    ],
+    "contrast": [
+      [
+        "This room is smaller than that one.",
+        "more smaller",
+        "Не используйте два показателя сравнения."
+      ],
+      [
+        "This method is more reliable.",
+        "reliabler",
+        "Длинное reliable требует more."
+      ],
+      [
+        "The result is better.",
+        "The result is gooder.",
+        "Неправильная форма better."
+      ]
+    ],
+    "rule": "Короткие прилагательные обычно образуют сравнительную степень с -er; конечное e даёт -r, конечная согласная после короткой ударной гласной иногда удваивается, y после согласной меняется на i. Длинные прилагательные чаще требуют more. Good → better, bad → worse. Than вводит второй объект сравнения. Не объединяйте more и -er в одной форме.",
+    "reading": [
+      "Choosing a route",
+      "The northern route is shorter. The southern road is wider. The northern option is cheaper. We chose the shorter route for the delivery."
+    ],
+    "listening": "The new printer is faster. The old printer is cheaper. The team prefers the faster model.",
+    "S": [
+      "Сравните два маршрута по цене, времени и удобству.",
+      "Route A is shorter and cheaper. Route B is more comfortable, but I prefer route A."
+    ],
+    "W": [
+      "Сравните два варианта закупки, укажите три критерия и вывод.",
+      "The new model is faster than the old one. It is more expensive but more reliable. We recommend the new model."
+    ]
+  },
+  {
+    "en": "Superlative forms",
+    "ru": "Превосходная степень",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "This is the ___ room. (smallest/most small)",
+        "a": "smallest",
+        "why": "Small + est.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "It is the ___ option. (expensivest/most expensive)",
+        "a": "most expensive",
+        "why": "Длинная форма.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "That was my ___ result. (best/goodest)",
+        "a": "best",
+        "why": "Good → best.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "One of the ___ cities (most largest/largest)",
+        "a": "largest",
+        "why": "Не дублируйте степень.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "the worst ___ the three plans (of/than)",
+        "a": "of",
+        "why": "Of + набор.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Maya achieved the best result.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "result.",
+          "best",
+          "the",
+          "achieved",
+          "Maya"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her report was the most detailed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Her",
+          "report",
+          "was",
+          "most",
+          "detailed.",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team finished its biggest project.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "biggest",
+          "team",
+          "its",
+          "finished",
+          "The",
+          "project."
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The award recognised their effort.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "award",
+          "The",
+          "effort.",
+          "recognised",
+          "their"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "No other room is larger. (the largest)",
+        "a": "This is the largest room.",
+        "why": "Выделение максимума.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "No other route is shorter. (the shortest)",
+        "a": "This is the shortest route.",
+        "why": "Short → shortest.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "No other option is more reliable. (the most)",
+        "a": "This is the most reliable option.",
+        "why": "Most + adjective.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "No other result of mine is better. (my best)",
+        "a": "This is my best result.",
+        "why": "Притяжательное вместо the.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "This is the [most small] room. — замените форму в скобках согласно условию.",
+        "a": "smallest",
+        "why": "Small + est.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "It is the [expensivest] option. — замените форму в скобках согласно условию.",
+        "a": "most expensive",
+        "why": "Длинная форма.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "That was my [goodest] result. — замените форму в скобках согласно условию.",
+        "a": "best",
+        "why": "Good → best.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Who achieved the best result?",
+        "a": "Maya",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What was the most detailed?",
+        "a": "her report",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What did the team finish?",
+        "a": "its biggest project",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "How much is the cheapest ticket?",
+        "a": "ten pounds",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "When does the fastest train leave?",
+        "a": "at noon",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Which option is the slowest?",
+        "a": "the last bus",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "the ___ day of the year (hottest/hotest)",
+        "a": "hottest",
+        "why": "Удвоение t.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "one of the best ___ (route/routes)",
+        "a": "routes",
+        "why": "Множественное число.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "the ___ tool (most useful/usefulest)",
+        "a": "most useful",
+        "why": "Most + adjective.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The cheapest ticket costs ten pounds.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "the tallest building",
+        "in the city",
+        "Superlative выделяет максимум; comparative сравнивает."
+      ],
+      [
+        "my",
+        "best result",
+        "My заменяет артикль."
+      ],
+      [
+        "one of",
+        "the busiest stations",
+        "После one of — множественное число."
+      ]
+    ],
+    "contrast": [
+      [
+        "the tallest building in the city",
+        "the taller building in the city (другой смысл)",
+        "Superlative выделяет максимум; comparative сравнивает."
+      ],
+      [
+        "my best result",
+        "my the best result",
+        "My заменяет артикль."
+      ],
+      [
+        "one of the busiest stations",
+        "one of the busiest station",
+        "После one of — множественное число."
+      ]
+    ],
+    "rule": "Превосходная степень выделяет объект из группы: the smallest, the most useful. Обычно нужен the, но притяжательное слово может заменить артикль (my best result). Good → best, bad → worst. In обычно обозначает место или группу, of — набор объектов. One of the + superlative + plural noun выделяет один элемент из множества.",
+    "reading": [
+      "A team award",
+      "Maya achieved the best result. Her report was the most detailed. The team finished its biggest project. The award recognised their effort."
+    ],
+    "listening": "The cheapest ticket costs ten pounds. The fastest train leaves at noon. The last bus is the slowest option.",
+    "S": [
+      "Назовите три лучших или наиболее удобных места в знакомом городе.",
+      "The central library is the quietest place. The metro is the fastest way to travel. This park is my favourite place."
+    ],
+    "W": [
+      "Напишите короткий выбор поставщика из трёх вариантов с суперлативами и критериями.",
+      "Of the three suppliers, A offers the lowest price. B has the fastest delivery. C is the most reliable according to our records."
+    ]
+  },
+  {
+    "en": "Equality and degree",
+    "ru": "Равенство и степень признака",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "This chair is as ___ as that one. (comfortable/more comfortable)",
+        "a": "comfortable",
+        "why": "Базовая степень.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "The box is ___ heavy to lift alone. (very/too)",
+        "a": "too",
+        "why": "Too ... to обозначает препятствие.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "The water is warm ___ to swim in. (enough/too enough)",
+        "a": "enough",
+        "why": "Enough после признака.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "It is not as ___ as the old one. (cheaper/cheap)",
+        "a": "cheap",
+        "why": "Базовая форма.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "The screen is ___ bright, but usable. (very/enough)",
+        "a": "very",
+        "why": "Very усиливает.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The room is large enough for six people.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "room",
+          "large",
+          "enough",
+          "for",
+          "six",
+          "people.",
+          "is"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The screen is as wide as the old one.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "screen",
+          "as",
+          "The",
+          "is",
+          "the",
+          "one.",
+          "as",
+          "wide",
+          "old"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The door is too narrow for a large table.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "table.",
+          "The",
+          "narrow",
+          "a",
+          "door",
+          "for",
+          "too",
+          "is",
+          "large"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will bring smaller furniture.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "bring",
+          "We",
+          "will",
+          "smaller",
+          "furniture."
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Both rooms are equally large. (as ... as)",
+        "a": "This room is as large as that one.",
+        "why": "Равенство.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "The bag is so heavy that I cannot lift it. (too)",
+        "a": "The bag is too heavy for me to lift.",
+        "why": "Чрезмерность.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "The chair is sufficiently strong. (enough)",
+        "a": "The chair is strong enough.",
+        "why": "Достаточность.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "The old printer is faster than the new one. (not as ... as)",
+        "a": "The new printer is not as fast as the old one.",
+        "why": "Обратное сравнение.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "This chair is as [more comfortable] as that one. — замените форму в скобках согласно условию.",
+        "a": "comfortable",
+        "why": "Базовая степень.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "The box is [very] heavy to lift alone. — замените форму в скобках согласно условию.",
+        "a": "too",
+        "why": "Too ... to обозначает препятствие.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "The water is warm [too enough] to swim in. — замените форму в скобках согласно условию.",
+        "a": "enough",
+        "why": "Enough после признака.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "How many people can use the room?",
+        "a": "six",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What is equally wide?",
+        "a": "the screen",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "What cannot pass easily?",
+        "a": "a large table",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What is too heavy?",
+        "a": "the suitcase",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "Which bag is light enough?",
+        "a": "the smaller bag",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "Are the bags equally strong?",
+        "a": "yes",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "The bag is light ___ to carry. (enough/too enough)",
+        "a": "enough",
+        "why": "Enough после adjective.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "The room is as ___ as mine. (quieter/quiet)",
+        "a": "quiet",
+        "why": "Равенство.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "The door is ___ narrow for the trolley to pass. (too/very)",
+        "a": "too",
+        "why": "Too ... for.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The suitcase is too heavy for the flight limit.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "as wide",
+        "as the door",
+        "В as ... as нужна базовая форма."
+      ],
+      [
+        "The room is too",
+        "small for ten people.",
+        "Too small указывает на проблему для цели."
+      ],
+      [
+        "The hall",
+        "is large enough.",
+        "Enough после прилагательного."
+      ]
+    ],
+    "contrast": [
+      [
+        "as wide as the door",
+        "as wider as the door",
+        "В as ... as нужна базовая форма."
+      ],
+      [
+        "The room is too small for ten people.",
+        "The room is very small.",
+        "Too small указывает на проблему для цели."
+      ],
+      [
+        "The hall is large enough.",
+        "The hall is enough large.",
+        "Enough после прилагательного."
+      ]
+    ],
+    "rule": "As + adjective + as выражает равенство по признаку. Not as ... as — меньшую степень. Too означает чрезмерность относительно цели, а enough — достаточность. Enough после прилагательного, но перед существительным. Very усиливает без обязательного отрицательного последствия. Указывайте критерий сравнения, а не только оценочное слово.",
+    "reading": [
+      "Testing a meeting room",
+      "The room is large enough for six people. The screen is as wide as the old one. The door is too narrow for a large table. We will bring smaller furniture."
+    ],
+    "listening": "The suitcase is too heavy for the flight limit. The smaller bag is light enough. Both bags are equally strong.",
+    "S": [
+      "Оцените пригодность комнаты для встречи: enough, too и as ... as.",
+      "The room is large enough for us. The door is too narrow for our table. It is as quiet as the other room."
+    ],
+    "W": [
+      "Опишите ограничения оборудования без преувеличений.",
+      "The cable is too short for the new desk. The screen is large enough for basic work. The replacement is as bright as the current model."
+    ]
+  },
+  {
+    "en": "-ed and -ing adjectives",
+    "ru": "Прилагательные на -ed и -ing",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "The film was ___. (exciting/excited)",
+        "a": "exciting",
+        "why": "Фильм вызывает эмоцию.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "I was ___ by the instructions. (confusing/confused)",
+        "a": "confused",
+        "why": "Человек испытывает замешательство.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "The children felt ___ during the wait. (bored/boring)",
+        "a": "bored",
+        "why": "Испытываемая эмоция.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "The instructions are ___. (confused/confusing)",
+        "a": "confusing",
+        "why": "Инструкция вызывает замешательство.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "We are interested ___ the course. (in/on)",
+        "a": "in",
+        "why": "Устойчивый предлог.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The first talk was interesting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "interesting.",
+          "talk",
+          "was",
+          "first"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Some staff felt confused by the second task.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "by",
+          "staff",
+          "task.",
+          "second",
+          "confused",
+          "the",
+          "felt",
+          "Some"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The practical session was exciting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "session",
+          "practical",
+          "was",
+          "exciting.",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The trainer revised the instructions.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "the",
+          "revised",
+          "instructions.",
+          "trainer"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "The story bores me. (I feel ...)",
+        "a": "I feel bored.",
+        "why": "Реакция.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "The game excites them. (The game is ...)",
+        "a": "The game is exciting.",
+        "why": "Причина эмоции.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "The news surprised us. (We were ...)",
+        "a": "We were surprised.",
+        "why": "Испытанная эмоция.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "The instructions confuse users. (The instructions are ...)",
+        "a": "The instructions are confusing.",
+        "why": "Причина замешательства.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "The film was [excited]. — замените форму в скобках согласно условию.",
+        "a": "exciting",
+        "why": "Фильм вызывает эмоцию.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "I was [confusing] by the instructions. — замените форму в скобках согласно условию.",
+        "a": "confused",
+        "why": "Человек испытывает замешательство.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "The children felt [boring] during the wait. — замените форму в скобках согласно условию.",
+        "a": "bored",
+        "why": "Испытываемая эмоция.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "How was the first talk?",
+        "a": "interesting",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Who felt confused?",
+        "a": "some staff",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Which session was exciting?",
+        "a": "the practical session",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What interests the speaker?",
+        "a": "the workshop",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What looks confusing?",
+        "a": "the schedule",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "What worries the colleague?",
+        "a": "the deadline",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "The result was ___. (surprising/surprised)",
+        "a": "surprising",
+        "why": "Результат вызывает удивление.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "She felt ___ after the walk. (relaxing/relaxed)",
+        "a": "relaxed",
+        "why": "Состояние человека.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "The long journey was ___. (tiring/tired)",
+        "a": "tiring",
+        "why": "Причина усталости.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am interested in the workshop.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The lecture",
+        "is boring.",
+        "Источник чувства и его носитель."
+      ],
+      [
+        "The news",
+        "is surprising.",
+        "Событие вызывает реакцию."
+      ],
+      [
+        "She is interested",
+        "in the topic.",
+        "Interesting характеризует человека как вызывающего интерес."
+      ]
+    ],
+    "contrast": [
+      [
+        "The lecture is boring.",
+        "The students are bored.",
+        "Источник чувства и его носитель."
+      ],
+      [
+        "The news is surprising.",
+        "We are surprised.",
+        "Событие вызывает реакцию."
+      ],
+      [
+        "She is interested in the topic.",
+        "She is interesting. (иной смысл)",
+        "Interesting характеризует человека как вызывающего интерес."
+      ]
+    ],
+    "rule": "Многие пары прилагательных от глаголов различаются по смыслу: -ing описывает то, что вызывает чувство, -ed — испытываемое чувство или состояние. A boring talk вызывает скуку; a bored listener испытывает её. Не все слова с этими окончаниями образуют такую пару. Предлоги важны: interested in, excited about, worried about.",
+    "reading": [
+      "Training feedback",
+      "The first talk was interesting. Some staff felt confused by the second task. The practical session was exciting. The trainer revised the instructions."
+    ],
+    "listening": "I am interested in the workshop. The schedule looks confusing. My colleague is worried about the deadline.",
+    "S": [
+      "Расскажите о занятии, назовите причину чувства и свою реакцию.",
+      "The lesson was interesting. I was excited about the project. The instructions were confusing, so I asked a question."
+    ],
+    "W": [
+      "Напишите отзыв о тренинге с тремя парами -ed/-ing.",
+      "The training was useful and interesting. Some participants were confused by the form. The final activity was exciting, and everyone felt relaxed afterwards."
+    ]
+  },
+  {
+    "en": "Adjective complements",
+    "ru": "Дополнения прилагательных",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "She is familiar ___ the process. (with/to)",
+        "a": "with",
+        "why": "Familiar with.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "We are aware ___ the problem. (at/of)",
+        "a": "of",
+        "why": "Aware of.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "He is capable ___ solving it. (of/to)",
+        "a": "of",
+        "why": "Capable of + -ing.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "They are ready ___ start. (for/to)",
+        "a": "to",
+        "why": "Ready to + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "This team is responsible ___ testing. (for/of)",
+        "a": "for",
+        "why": "Responsible for.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Lena is responsible for the schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "for",
+          "is",
+          "schedule.",
+          "Lena",
+          "responsible"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Omar is familiar with the new system.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "new",
+          "is",
+          "Omar",
+          "with",
+          "system.",
+          "familiar",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team is ready to begin.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "begin.",
+          "team",
+          "ready",
+          "is",
+          "to",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We are aware of the remaining risks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "of",
+          "are",
+          "risks.",
+          "the",
+          "aware",
+          "remaining",
+          "We"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "She manages the budget. (responsible for)",
+        "a": "She is responsible for the budget.",
+        "why": "Ответственность.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "He knows the procedure well. (familiar with)",
+        "a": "He is familiar with the procedure.",
+        "why": "Знакомство.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "We can start now. (ready to)",
+        "a": "We are ready to start now.",
+        "why": "Готовность.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "She can solve the problem. (capable of)",
+        "a": "She is capable of solving the problem.",
+        "why": "Of + -ing.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "She is familiar [to] the process. — замените форму в скобках согласно условию.",
+        "a": "with",
+        "why": "Familiar with.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "We are aware [at] the problem. — замените форму в скобках согласно условию.",
+        "a": "of",
+        "why": "Aware of.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "He is capable [to] solving it. — замените форму в скобках согласно условию.",
+        "a": "of",
+        "why": "Capable of + -ing.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "Who manages the schedule?",
+        "a": "Lena",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Who knows the new system?",
+        "a": "Omar",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Is the team ready?",
+        "a": "yes",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What is the speaker responsible for?",
+        "a": "the invoices",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Who checks figures well?",
+        "a": "Nora",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What satisfies the manager?",
+        "a": "the result",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "She is good ___ drawing. (at/for)",
+        "a": "at",
+        "why": "Навык.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "The system is able ___ process files. (for/to)",
+        "a": "to",
+        "why": "Able to + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "I am satisfied ___ the result. (with/at)",
+        "a": "with",
+        "why": "Satisfied with.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am responsible for the invoices.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "responsible for",
+        "the report",
+        "Устойчивое сочетание responsible for."
+      ],
+      [
+        "good",
+        "at maths",
+        "At — навык, for — польза."
+      ],
+      [
+        "ready",
+        "to begin",
+        "To + глагол; for + существительное."
+      ]
+    ],
+    "contrast": [
+      [
+        "responsible for the report",
+        "responsible of the report",
+        "Устойчивое сочетание responsible for."
+      ],
+      [
+        "good at maths",
+        "good for health",
+        "At — навык, for — польза."
+      ],
+      [
+        "ready to begin",
+        "ready for the meeting",
+        "To + глагол; for + существительное."
+      ]
+    ],
+    "rule": "Некоторые прилагательные требуют определённого предлога или конструкции: responsible for, familiar with, interested in, aware of, ready to, able to. Предлог может меняться по смыслу (good at a skill, good for health). После предлога употребляется существительное, местоимение или -ing. После ready/able обычно to + базовая форма глагола.",
+    "reading": [
+      "Assigning duties",
+      "Lena is responsible for the schedule. Omar is familiar with the new system. The team is ready to begin. We are aware of the remaining risks."
+    ],
+    "listening": "I am responsible for the invoices. Nora is good at checking figures. The manager is satisfied with the result.",
+    "S": [
+      "Представьте роли команды, используя responsible for, good at и ready to.",
+      "I am responsible for the calendar. My colleague is good at analysing data. We are ready to start."
+    ],
+    "W": [
+      "Напишите распределение ответственности и компетенций в проекте.",
+      "Anna is responsible for testing. Sam is familiar with the platform. Both are capable of solving technical problems."
+    ]
+  },
+  {
+    "en": "Compound adjectives",
+    "ru": "Сложные прилагательные",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "a ___ course (two-week/two-weeks)",
+        "a": "two-week",
+        "why": "Единица в единственном числе.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "a ___ report (ten-pages/ten-page)",
+        "a": "ten-page",
+        "why": "Числовое определение.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "a ___ brand (перед noun) (well-known/well known)",
+        "a": "well-known",
+        "why": "Обычный дефис.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "a ___ note (carefully-written/carefully written)",
+        "a": "carefully written",
+        "why": "Наречие на -ly.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "a ___ job (перед noun) (full-time/full time)",
+        "a": "full-time",
+        "why": "Сложное определение.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We planned a three-day workshop.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "workshop.",
+          "We",
+          "planned",
+          "three-day"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The trainer sent a ten-page guide.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "ten-page",
+          "trainer",
+          "guide.",
+          "sent",
+          "The",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We booked a full-time assistant.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "booked",
+          "assistant.",
+          "full-time",
+          "We",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team needs high-quality materials.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "team",
+          "materials.",
+          "high-quality",
+          "needs"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "a trip lasting four days",
+        "a": "a four-day trip",
+        "why": "Число + единица.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "a report of seven pages",
+        "a": "a seven-page report",
+        "why": "Числовое определение.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "a meeting lasting two hours",
+        "a": "a two-hour meeting",
+        "why": "Hour без s.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "a contract lasting one year",
+        "a": "a one-year contract",
+        "why": "Year без s.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "a [two-weeks] course — замените форму в скобках согласно условию.",
+        "a": "two-week",
+        "why": "Единица в единственном числе.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "a [ten-pages] report — замените форму в скобках согласно условию.",
+        "a": "ten-page",
+        "why": "Числовое определение.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "a [well known] brand (перед noun) — замените форму в скобках согласно условию.",
+        "a": "well-known",
+        "why": "Обычный дефис.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "How long is the workshop?",
+        "a": "three days",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "How long is the guide?",
+        "a": "ten pages",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What kind of assistant?",
+        "a": "full-time",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "How long is the session?",
+        "a": "two hours",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "How many pages?",
+        "a": "five",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "How long is the contract?",
+        "a": "one year",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "a ___ contract (six-month/six-months)",
+        "a": "six-month",
+        "why": "Единственное число.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "a ___ product (перед noun) (high quality/high-quality)",
+        "a": "high-quality",
+        "why": "Дефис связывает определение.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "a ___ visit (three-day/three-days)",
+        "a": "three-day",
+        "why": "Day без s.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The meeting is a two-hour session.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "a",
+        "three-hour meeting",
+        "Hour в сложном определении в единственном числе."
+      ],
+      [
+        "a",
+        "well-written report",
+        "После -ly дефис обычно не нужен."
+      ],
+      [
+        "a",
+        "five-page document",
+        "Различие определения и предикативной меры."
+      ]
+    ],
+    "contrast": [
+      [
+        "a three-hour meeting",
+        "a three-hours meeting",
+        "Hour в сложном определении в единственном числе."
+      ],
+      [
+        "a well-written report",
+        "a carefully written report",
+        "После -ly дефис обычно не нужен."
+      ],
+      [
+        "a five-page document",
+        "The document is five pages long.",
+        "Различие определения и предикативной меры."
+      ]
+    ],
+    "rule": "Сложное прилагательное перед существительным часто пишется через дефис: a two-day trip, a well-known author. В числовых сочетаниях единица измерения остаётся в единственном числе. После связки многие сочетания пишутся раздельно: the trip lasted two days. Наречия на -ly обычно не требуют дефиса перед причастием: a carefully written report. Следуйте стилю словаря и документа.",
+    "reading": [
+      "A short project",
+      "We planned a three-day workshop. The trainer sent a ten-page guide. We booked a full-time assistant. The team needs high-quality materials."
+    ],
+    "listening": "The meeting is a two-hour session. We prepared a five-page handout. The client requested a one-year contract.",
+    "S": [
+      "Опишите план мероприятия, используя три числовых сложных прилагательных.",
+      "We have a two-day event, a one-hour talk and a five-page guide."
+    ],
+    "W": [
+      "Подготовьте краткое описание проекта и объёма документации.",
+      "This is a six-month project. We propose a three-day workshop and a ten-page implementation guide."
+    ]
+  },
+  {
+    "en": "Gradable and extreme adjectives",
+    "ru": "Степень и усиление",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The room is ___ cool, not cold. (slightly/absolutely)",
+        "a": "slightly",
+        "why": "Небольшая степень.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "The tank is ___ empty: nothing is left. (slightly/completely)",
+        "a": "completely",
+        "why": "Полное отсутствие.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "The task is ___ difficult. (обычный усилитель) (very/entirely)",
+        "a": "very",
+        "why": "Very + gradable.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "The answer is ___ impossible under these rules. (slightly/absolutely)",
+        "a": "absolutely",
+        "why": "Предельное значение.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "The water is ___ warm. (умеренная степень) (quite/completely)",
+        "a": "quite",
+        "why": "Quite в данном контексте.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The room was slightly cold.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "room",
+          "slightly",
+          "cold.",
+          "was"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "One shelf was completely empty.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "empty.",
+          "shelf",
+          "completely",
+          "was",
+          "One"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The main cabinet was very heavy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cabinet",
+          "main",
+          "very",
+          "The",
+          "was",
+          "heavy."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We asked for help moving it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "asked",
+          "for",
+          "moving",
+          "help",
+          "We",
+          "it."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "The room is a little cold. (slightly)",
+        "a": "The room is slightly cold.",
+        "why": "Малая степень.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "The tank has no water. (completely empty)",
+        "a": "The tank is completely empty.",
+        "why": "Предельное состояние.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "The task is extremely hard. (very difficult)",
+        "a": "The task is very difficult.",
+        "why": "Сходный смысл.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "The box has no space left. (completely full)",
+        "a": "The box is completely full.",
+        "why": "Полнота.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "The room is [absolutely] cool, not cold. — замените форму в скобках согласно условию.",
+        "a": "slightly",
+        "why": "Небольшая степень.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "The tank is [slightly] empty: nothing is left. — замените форму в скобках согласно условию.",
+        "a": "completely",
+        "why": "Полное отсутствие.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "The task is [entirely] difficult. (обычный усилитель) — замените форму в скобках согласно условию.",
+        "a": "very",
+        "why": "Very + gradable.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "How cold was the room?",
+        "a": "slightly cold",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What was empty?",
+        "a": "one shelf",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What was heavy?",
+        "a": "the main cabinet",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What is full?",
+        "a": "the box",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "How is the new shelf?",
+        "a": "slightly narrow",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "Which cabinet is very large?",
+        "a": "the old cabinet",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "The bottle is ___ full. (до краёв) (completely/very)",
+        "a": "completely",
+        "why": "Completely.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "The room is ___ dark. (немного) (absolutely/slightly)",
+        "a": "slightly",
+        "why": "Slightly.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "The view is ___ magnificent. (сильная оценка) (absolutely/slightly)",
+        "a": "absolutely",
+        "why": "Усилитель крайней степени.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The box is completely full.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "very",
+        "cold",
+        "Freezing уже выражает сильную степень."
+      ],
+      [
+        "slightly",
+        "warm",
+        "Разная интенсивность признака."
+      ],
+      [
+        "completely",
+        "empty",
+        "Empty часто воспринимается как предельное состояние."
+      ]
+    ],
+    "contrast": [
+      [
+        "very cold",
+        "absolutely freezing",
+        "Freezing уже выражает сильную степень."
+      ],
+      [
+        "slightly warm",
+        "very warm",
+        "Разная интенсивность признака."
+      ],
+      [
+        "completely empty",
+        "slightly empty (необычно)",
+        "Empty часто воспринимается как предельное состояние."
+      ]
+    ],
+    "rule": "Градуируемые признаки допускают степени: slightly cold, quite cold, very cold. Сильные или предельные прилагательные часто сочетаются с absolutely, completely, totally: absolutely freezing, completely full. Это типичные сочетания, не абсолютный запрет; very unique встречается, но в формальном тексте лучше precise wording. Rather, quite и fairly могут менять оттенок по диалекту и контексту. Не усиливайте без фактического основания.",
+    "reading": [
+      "Inspecting a storeroom",
+      "The room was slightly cold. One shelf was completely empty. The main cabinet was very heavy. We asked for help moving it."
+    ],
+    "listening": "The box is completely full. The new shelf is slightly narrow. The old cabinet is very large.",
+    "S": [
+      "Опишите температуру, место и качество, различая слабую и сильную степень.",
+      "The room is slightly cold. The shelves are completely full. The desk is very large."
+    ],
+    "W": [
+      "Напишите нейтральный акт осмотра с точными описаниями вместо эмоциональных оценок.",
+      "The storage room is slightly cold. Two cabinets are completely empty. The entrance is very narrow, so large items require another route."
+    ]
+  },
+  {
+    "en": "Precise professional description",
+    "ru": "Точное профессиональное описание",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The figures match the records, so they are ___. (accurate/irrelevant)",
+        "a": "accurate",
+        "why": "Точность.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "The plan can be carried out with our resources. It is ___. (impossible/feasible)",
+        "a": "feasible",
+        "why": "Выполнимость.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The process saves time and money. It is ___. (efficient/irrelevant)",
+        "a": "efficient",
+        "why": "Эффективность ресурсов.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The measure achieves its goal. It is ___. (inaccurate/effective)",
+        "a": "effective",
+        "why": "Результативность.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "This evidence directly addresses the question. It is ___. (relevant/irrelevant)",
+        "a": "relevant",
+        "why": "Относимость.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The initial plan is feasible.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "initial",
+          "plan",
+          "feasible.",
+          "is"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The cost figures are accurate.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "accurate.",
+          "cost",
+          "are",
+          "The",
+          "figures"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The second method is more efficient.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "method",
+          "efficient.",
+          "is",
+          "second",
+          "more",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We need relevant evidence before approval.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "need",
+          "approval.",
+          "We",
+          "relevant",
+          "evidence",
+          "before"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "The plan is possible to carry out. (feasible)",
+        "a": "The plan is feasible.",
+        "why": "Точная оценка.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "The figures are free from known errors. (accurate)",
+        "a": "The figures are accurate.",
+        "why": "Точность.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "The evidence relates to the issue. (relevant)",
+        "a": "The evidence is relevant.",
+        "why": "Относимость.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "The source can be trusted. (reliable)",
+        "a": "The source is reliable.",
+        "why": "Надёжность.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The figures match the records, so they are [irrelevant]. — замените форму в скобках согласно условию.",
+        "a": "accurate",
+        "why": "Точность.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "The plan can be carried out with our resources. It is [impossible]. — замените форму в скобках согласно условию.",
+        "a": "feasible",
+        "why": "Выполнимость.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The process saves time and money. It is [irrelevant]. — замените форму в скобках согласно условию.",
+        "a": "efficient",
+        "why": "Эффективность ресурсов.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "How is the initial plan described?",
+        "a": "feasible",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "Which figures are accurate?",
+        "a": "the cost figures",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "Which method uses resources better?",
+        "a": "the second method",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What was inaccurate?",
+        "a": "the initial figures",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "Which report is more detailed?",
+        "a": "the revised report",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "What is feasible?",
+        "a": "the proposed schedule",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The source can be trusted. It is ___. (reliable/unrelated)",
+        "a": "reliable",
+        "why": "Надёжность.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The data contain errors. They are ___. (accurate/inaccurate)",
+        "a": "inaccurate",
+        "why": "Неточность.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The comparison uses the same criteria. It is ___. (consistent/random)",
+        "a": "consistent",
+        "why": "Согласованность.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The initial figures were inaccurate.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "an",
+        "effective process",
+        "Effective — результативный; efficient — экономный по ресурсам."
+      ],
+      [
+        "relevant",
+        "evidence",
+        "Relevant связано с вопросом, irrelevant не относится к нему."
+      ],
+      [
+        "a",
+        "feasible plan",
+        "Feasible выполним; ambitious масштабен, но не обязательно выполним."
+      ]
+    ],
+    "contrast": [
+      [
+        "an effective process",
+        "an efficient process",
+        "Effective — результативный; efficient — экономный по ресурсам."
+      ],
+      [
+        "relevant evidence",
+        "irrelevant evidence",
+        "Relevant связано с вопросом, irrelevant не относится к нему."
+      ],
+      [
+        "a feasible plan",
+        "an ambitious plan",
+        "Feasible выполним; ambitious масштабен, но не обязательно выполним."
+      ]
+    ],
+    "rule": "В отчётах прилагательные должны указывать на проверяемый критерий: accurate figures, reliable source, feasible plan, relevant evidence. Не подменяйте факт словами excellent или terrible. Сравнение требует общей меры и периода. Различайте objective (беспристрастный), subjective (субъективный), effective (дающий нужный эффект) и efficient (рационально использующий ресурсы). Указывайте основания для оценок.",
+    "reading": [
+      "Evaluating a proposal",
+      "The initial plan is feasible. The cost figures are accurate. The second method is more efficient. We need relevant evidence before approval."
+    ],
+    "listening": "The initial figures were inaccurate. The revised report is more detailed. The proposed schedule is feasible.",
+    "S": [
+      "Сравните два предложения с указанием критерия и основания.",
+      "Plan A is feasible because the staff are available. Plan B is more efficient because it requires fewer hours."
+    ],
+    "W": [
+      "Подготовьте короткий вывод об учебном проекте, используя четыре точных прилагательных и основания.",
+      "The plan is feasible because the budget is available. The figures are accurate according to the register. The source is reliable. The revised process is more efficient because it takes less time."
+    ]
+  }
+]

@@ -1,0 +1,370 @@
+# A or an: sound|A и an: выбор по звуку
+R|A/an употребляется перед исчисляемым существительным в единственном числе, когда речь идёт об одном представителе класса. Выбор зависит от первого произносимого звука следующего слова, а не буквы: an hour, a university. Если есть прилагательное, учитывайте его звук: an old book, a useful book.
+C|an hour|a hour|H в hour не произносится.
+C|a university|an university|Первый звук /j/ — согласный.
+C|an old printer|a old printer|Первый звук old — гласный.
+F|___ apple (a/an)|an|Гласный звук.
+F|___ useful tool (a/an)|a|Useful начинается с /j/.
+F|___ honest person (a/an)|an|H не произносится.
+F|___ European city (a/an)|a|Первый звук /j/.
+F|___ interesting idea (a/an)|an|Гласный звук.
+T|a book → add old|an old book|Артикль зависит от old.
+T|an idea → add useful|a useful idea|Первый звук /j/.
+T|a report → add urgent|an urgent report|Гласный звук.
+T|an office → add small|a small office|Согласный звук.
+READ|A new colleague|I met an engineer yesterday. She works at a university. She gave me an interesting idea. We need a useful tool.
+RQ|Who did I meet? (an engineer/a doctor)|an engineer|Первое предложение.
+RQ|Where does she work?|a university|Второе предложение.
+RQ|What do we need? (a useful tool/an old tool)|a useful tool|Четвёртое предложение.
+L|I have an appointment. It takes an hour. I need a pen.
+LQ|What do I have? (an appointment/a ticket)|an appointment|Первое предложение.
+LQ|How long does it take?|an hour|Второе предложение.
+LQ|What do I need?|a pen|Третье предложение.
+S|Представьте нового коллегу и назовите три предмета с a/an. Объясните выбор по звуку.|He is an engineer. He has a laptop, an umbrella and a useful notebook.
+W|Напишите четыре предложения с a/an, включая hour, university и одно прилагательное.|I study at a university. I have an hour. I read an interesting book. I need a useful tool.
+X|___ umbrella (a/an)|an|Гласный звук.
+X|___ one-way street (a/an)|a|One начинается с /w/.
+X|___ unusual request (a/an)|an|Гласный звук.
+V|an|hour|H в hour не произносится.
+V|a|university|Первый звук /j/ — согласный.
+V|an|old printer|Первый звук old — гласный.
+B|I met an engineer yesterday.|Восстановите предложение 1 из текста урока по памяти.
+B|She works at a university.|Восстановите предложение 2 из текста урока по памяти.
+B|She gave me an interesting idea.|Восстановите предложение 3 из текста урока по памяти.
+B|We need a useful tool.|Восстановите предложение 4 из текста урока по памяти.
+E|a apple  — замените ошибочную форму (только замену; — = нет артикля).|an|Гласный звук.
+E|an useful tool  — замените ошибочную форму (только замену; — = нет артикля).|a|Useful начинается с /j/.
+E|a honest person  — замените ошибочную форму (только замену; — = нет артикля).|an|H не произносится.
+# First mention and reference|Первое упоминание и повторная ссылка
+R|A/an вводит одного пока не идентифицированного участника или предмет; the указывает на идентифицируемый объект. После первого упоминания обычно используется the, если речь о том же объекте. Однако первое упоминание может иметь the, если предмет уже понятен из ситуации. Повторное упоминание другого предмета может снова требовать a/an.
+C|I saw a dog. The dog was black.|I saw a dog. A dog was black.|The указывает на того же пса; a может ввести другого.
+C|We found a key. The key fits.|We found a key. A key fits.|The — найденный ключ.
+C|I read a report. The report was useful.|I read a report. A report was useful.|Повторная ссылка на тот же отчёт.
+F|I bought ___ book yesterday. (a/the) (впервые)|a|Новый предмет.
+F|___ book I bought is on the desk. (A/The)|The|Идентифицирует уточнение.
+F|She saw a car. ___ car was red. (A/The)|The|Тот же автомобиль.
+F|We received ___ letter from a new client. (a/the) (впервые)|a|Новый предмет.
+F|I found a file. ___ file contains notes. (A/The)|The|Тот же файл.
+T|I bought a bag. ___ bag is blue. (тот же предмет)|The bag is blue.|Повторная ссылка.
+T|He opened a box. ___ box was empty. (тот же предмет)|The box was empty.|Известная коробка.
+T|She wrote a message. ___ message was short. (тот же)|The message was short.|The.
+T|I saw a bird. ___ bird flew away. (тот же)|The bird flew away.|The.
+READ|A parcel at reception|A courier arrived at noon. The courier brought a parcel. The parcel was heavy. A colleague opened the parcel.
+RQ|Who arrived? (a courier/a manager)|a courier|Первое предложение.
+RQ|What did the courier bring?|a parcel|Второе предложение.
+RQ|Who opened the parcel?|a colleague|Четвёртое предложение.
+L|A visitor entered the office. The visitor asked a question. The question was about a form.
+LQ|Who entered? (a visitor/a director)|a visitor|Первое предложение.
+LQ|What did the visitor ask?|a question|Второе предложение.
+LQ|What was the question about?|a form|Третье предложение.
+S|Расскажите короткую историю о найденной вещи. Введите её с a/an, затем дважды используйте the.|I found a key. The key was on the floor. I gave the key to a colleague.
+W|Напишите мини-историю о посылке, введите два предмета и повторно обозначьте их.|A courier brought a parcel and a letter. The parcel was heavy. The letter was short. I signed a form.
+X|We met a driver. ___ driver was friendly. (A/The)|The|Та же личность.
+X|I need ___ new pen. (a/the) (любой подходящий)|a|Не идентифицирован.
+X|She bought an umbrella. ___ umbrella is green. (An/The)|The|Та же вещь.
+V|I saw a dog.|The dog was black.|The указывает на того же пса; a может ввести другого.
+V|We found a|key. The key fits.|The — найденный ключ.
+V|I read a report.|The report was useful.|Повторная ссылка на тот же отчёт.
+B|A courier arrived at noon.|Восстановите предложение 1 из текста урока по памяти.
+B|The courier brought a parcel.|Восстановите предложение 2 из текста урока по памяти.
+B|The parcel was heavy.|Восстановите предложение 3 из текста урока по памяти.
+B|A colleague opened the parcel.|Восстановите предложение 4 из текста урока по памяти.
+E|I bought the book yesterday.  (впервые) — замените ошибочную форму (только замену; — = нет артикля).|a|Новый предмет.
+E|A book I bought is on the desk.  — замените ошибочную форму (только замену; — = нет артикля).|The|Идентифицирует уточнение.
+E|She saw a car. A car was red.  — замените ошибочную форму (только замену; — = нет артикля).|The|Тот же автомобиль.
+# Identifiable objects|Определённость из ситуации
+R|The используется, когда адресат может определить, какой предмет имеется в виду: по общей ситуации, уточняющему обороту или уникальности в данном контексте. Не каждый оборот с of автоматически требует the: a member of the team — один из участников. Для уникального предмета уточните рамку: the director of this school.
+C|Close the door.|Close a door.|The — понятная дверь; a — любая из нескольких.
+C|the director of this school|a director of a school|Конкретная должность и неопределённый представитель.
+C|the key on this table|a key on a table|Идентифицируемый ключ или один из возможных.
+F|Please turn off ___ light. (a/the) (единственный свет в комнате)|the|Из ситуации понятно.
+F|___ woman who called me is here. (A/The) (конкретная)|The|Идентифицирующее уточнение.
+F|Where is ___ entrance to this building? (an/the) (единственный вход)|the|Уникальность в контексте.
+F|She is ___ member of the team. (a/the) (одна из многих)|a|Один представитель.
+F|Please pass me ___ file on your desk. (a/the) (единственный файл)|the|Определённое уточнение.
+T|a door → конкретная дверь в этой комнате|the door|Общая ситуация.
+T|a report → отчёт, который мы обсуждали (use we discussed)|the report we discussed|Идентифицирующий оборот.
+T|a person → человек у окна (use by the window)|the person by the window|Из ситуации понятно.
+T|a director → директор этой школы (use of this school)|the director of this school|Уникальная должность в рамках школы.
+READ|Preparing a meeting|The door to our meeting room is locked. The key is in the top drawer. The director of this office will arrive at ten. A visitor is waiting outside.
+RQ|What is locked? (the door/the drawer)|the door|Первое предложение.
+RQ|Where is the key?|in the top drawer|Второе предложение.
+RQ|Who is waiting outside?|a visitor|Четвёртое предложение.
+L|The lift in this building is broken. The stairs are on the left. A technician is coming.
+LQ|What is broken? (the lift/the door)|the lift|Первое предложение.
+LQ|Where are the stairs? (on the left/on the right)|on the left|Второе предложение.
+LQ|Who is coming?|a technician|Третье предложение.
+S|Объясните гостю, где находятся конкретные предметы в комнате. Используйте the и одно a.|The door is on the right. The key is on the desk. A visitor is outside.
+W|Напишите короткую инструкцию для посетителя, используя три определённых объекта.|Use the entrance on the left. Take the lift to the second floor. Ask for the director's office.
+X|Please open ___ window next to you. (a/the) (единственное рядом)|the|Из ситуации понятно.
+X|She is ___ employee of this company. (an/the) (одна из многих)|an|Представитель класса.
+X|___ address you sent is correct. (An/The)|The|Идентифицирующий оборот.
+V|Close|the door.|The — понятная дверь; a — любая из нескольких.
+V|the director|of this school|Конкретная должность и неопределённый представитель.
+V|the key|on this table|Идентифицируемый ключ или один из возможных.
+B|The door to our meeting room is locked.|Восстановите предложение 1 из текста урока по памяти.
+B|The key is in the top drawer.|Восстановите предложение 2 из текста урока по памяти.
+B|The director of this office will arrive at ten.|Восстановите предложение 3 из текста урока по памяти.
+B|A visitor is waiting outside.|Восстановите предложение 4 из текста урока по памяти.
+E|Please turn off a light.  (единственный свет в комнате) — замените ошибочную форму (только замену; — = нет артикля).|the|Из ситуации понятно.
+E|A woman who called me is here.  (конкретная) — замените ошибочную форму (только замену; — = нет артикля).|The|Идентифицирующее уточнение.
+E|Where is an entrance to this building?  (единственный вход) — замените ошибочную форму (только замену; — = нет артикля).|the|Уникальность в контексте.
+# Zero article and general reference|Нулевой артикль и обобщение
+R|Когда говорим о классе во множественном числе или неисчисляемом понятии вообще, обычно артикль отсутствует: Books are useful; Water is essential. The ограничивает группу конкретным контекстом. A/an может обобщать через одного представителя: A bicycle has two wheels. Не путайте общий смысл с определённым набором.
+C|Books are useful.|The books are useful.|Книги вообще и конкретные книги.
+C|Water is essential.|The water is cold.|Вода вообще и конкретная вода.
+C|Teachers need time.|The teachers need time.|Профессия вообще и известная группа.
+F|___ dogs need exercise. (the/—) (вообще; введите —)|—|Общий plural.
+F|___ information is useful. (the/—) (вообще; введите —)|—|Mass noun в общем смысле.
+F|___ documents on this desk are ready. (The/—)|The|Конкретный набор.
+F|___ milk in this cup is cold. (The/—)|The|Конкретная порция.
+F|___ children learn through play. (the/—) (вообще)|—|Общий plural.
+T|The books on my desk are useful. → books generally|Books are useful.|Обобщение без артикля.
+T|Water is important. → water in this bottle is cold|The water in this bottle is cold.|Конкретная вода.
+T|The cars outside are expensive. → cars generally|Cars are expensive.|Общий plural.
+T|The advice you gave was helpful. → advice generally|Advice is helpful.|Общий mass noun.
+READ|Learning habits|Books help learners. The books on this shelf are for beginners. Practice takes time. The practice we did yesterday was useful.
+RQ|Who are the books on this shelf for?|beginners|Второе предложение.
+RQ|What takes time? (practice/reading)|practice|Третье предложение.
+RQ|When did we practise? (yesterday/today)|yesterday|Четвёртое предложение.
+L|Children need sleep. The children in this class are tired. Water is available in the hall.
+LQ|What do children need?|sleep|Первое предложение.
+LQ|How are the children in this class? (tired/happy)|tired|Второе предложение.
+LQ|Where is water available? (in the hall/in the office)|in the hall|Третье предложение.
+S|Сравните общие утверждения о работе с конкретной ситуацией в вашем офисе.|Computers are useful. The computers in our office are new. Information is important. The information in this report is clear.
+W|Напишите две пары предложений: общее понятие и конкретный объект или группа.|Reports help managers. The reports on my desk are ready. Water is essential. The water in this bottle is cold.
+X|___ music helps me relax. (the/—) (музыка вообще)|—|Общее mass noun.
+X|___ chairs near the door are broken. (The/—)|The|Конкретная группа.
+X|___ equipment is expensive. (the/—) (оборудование вообще)|—|Общее mass noun.
+V|Books|are useful.|Книги вообще и конкретные книги.
+V|Water|is essential.|Вода вообще и конкретная вода.
+V|Teachers|need time.|Профессия вообще и известная группа.
+B|Books help learners.|Восстановите предложение 1 из текста урока по памяти.
+B|The books on this shelf are for beginners.|Восстановите предложение 2 из текста урока по памяти.
+B|Practice takes time.|Восстановите предложение 3 из текста урока по памяти.
+B|The practice we did yesterday was useful.|Восстановите предложение 4 из текста урока по памяти.
+E|the dogs need exercise.  (вообще; введите —) — замените ошибочную форму (только замену; — = нет артикля).|—|Общий plural.
+E|the information is useful.  (вообще; введите —) — замените ошибочную форму (только замену; — = нет артикля).|—|Mass noun в общем смысле.
+E|— documents on this desk are ready.  — замените ошибочную форму (только замену; — = нет артикля).|The|Конкретный набор.
+# Jobs and classification|Профессии и классификация
+R|После be при обозначении одной профессии или роли обычно нужен a/an: She is an engineer. Во множественном числе артикль отсутствует: They are engineers. The указывает на определённую роль или должность в конкретной организации: the manager of this branch. После elect/appoint и некоторых конструкций с должностями возможен нулевой артикль: They elected her chair.
+C|She is an engineer.|She is engineer.|Одна профессия — an.
+C|They are doctors.|They are a doctors.|A/an не употребляется с plural.
+C|He is a manager.|He is the manager of this branch.|Одна профессия или конкретная должность.
+F|He is ___ architect. (a/an)|an|Гласный звук.
+F|She is ___ teacher. (a/an)|a|Согласный звук.
+F|They are ___ engineers. (a/—)|—|Plural без a/an.
+F|She is ___ head of this department. (a/the) (единственная руководительница)|the|Конкретная должность.
+F|He works as ___ assistant. (a/an)|an|Профессия.
+T|She is a nurse. → they|They are nurses.|Plural без a/an.
+T|They are designers. → he|He is a designer.|Singular с a.
+T|He is an editor. → they|They are editors.|Plural.
+T|They are architects. → she|She is an architect.|Singular с an.
+READ|A small project team|Maya is an architect. Ben is a designer. They are colleagues. Lina is the manager of their team.
+RQ|What is Maya's job?|an architect|Первое предложение.
+RQ|What is Ben's job?|a designer|Второе предложение.
+RQ|Who is the manager? (Lina/Maya)|Lina|Четвёртое предложение.
+L|My sister is a teacher. My brother is an engineer. They are volunteers at a club.
+LQ|What is my sister's job?|a teacher|Первое предложение.
+LQ|What is my brother's job?|an engineer|Второе предложение.
+LQ|What are they at a club? (volunteers/managers)|volunteers|Третье предложение.
+S|Представьте четырёх коллег с профессиями и обозначьте руководителя команды.|Ali is an engineer. Sara is a designer. They are colleagues. Nina is the manager of our team.
+W|Напишите абзац о составе проектной группы с a, an, the и plural без артикля.|I am an assistant. We have a designer and an engineer. They are specialists. Omar is the director of the project.
+X|She is ___ analyst. (a/an)|an|Гласный звук.
+X|We are ___ students. (a/—)|—|Plural.
+X|He works as ___ driver. (a/an)|a|Согласный звук.
+V|She is|an engineer.|Одна профессия — an.
+V|They|are doctors.|A/an не употребляется с plural.
+V|He is|a manager.|Одна профессия или конкретная должность.
+B|Maya is an architect.|Восстановите предложение 1 из текста урока по памяти.
+B|Ben is a designer.|Восстановите предложение 2 из текста урока по памяти.
+B|They are colleagues.|Восстановите предложение 3 из текста урока по памяти.
+B|Lina is the manager of their team.|Восстановите предложение 4 из текста урока по памяти.
+E|He is a architect.  — замените ошибочную форму (только замену; — = нет артикля).|an|Гласный звук.
+E|She is an teacher.  — замените ошибочную форму (только замену; — = нет артикля).|a|Согласный звук.
+E|They are a engineers.  — замените ошибочную форму (только замену; — = нет артикля).|—|Plural без a/an.
+# Geographical names|Артикли с географическими названиями
+R|Большинство городов, стран и континентов употребляются без the: Tashkent, Uzbekistan, Asia. The часто употребляется с реками, морями, океанами, группами островов и горными цепями: the Nile, the Pacific, the Alps. Некоторые названия стран включают the: the United Kingdom, the Netherlands. Названия отдельных гор обычно без the: Mount Everest. Проверяйте устойчивые имена по словарю.
+C|Uzbekistan|the Uzbekistan|Название страны обычно без the.
+C|the Nile|Nile|Название реки с the.
+C|Mount Everest|the Alps|Отдельная гора и горная цепь.
+F|___ France (the/—)|—|Название страны.
+F|___ Pacific Ocean (the/—)|the|Океан.
+F|___ Netherlands (the/—)|the|Устойчивое название страны.
+F|___ London (the/—)|—|Город.
+F|___ Himalayas (the/—)|the|Горная цепь.
+T|river: Amazon (add article if needed)|the Amazon|Река.
+T|city: Samarkand (add article if needed)|Samarkand|Город без артикля.
+T|country: United States (add article if needed)|the United States|Устойчивое название.
+T|continent: Africa (add article if needed)|Africa|Континент без артикля.
+READ|A geography lesson|Our class studies Asia. Today we discuss the Pacific Ocean. We locate the Nile on a map. Next week we study the Alps.
+RQ|Which continent?|Asia|Первое предложение.
+RQ|Which ocean?|the Pacific Ocean|Второе предложение.
+RQ|Which mountains?|the Alps|Четвёртое предложение.
+L|The train leaves London. We plan to visit France. Later we will see the Alps.
+LQ|Where does the train leave from?|London|Первое предложение.
+LQ|Which country will we visit?|France|Второе предложение.
+LQ|Which mountains will we see?|the Alps|Третье предложение.
+S|Опишите воображаемое путешествие, используя два города, страну и реку или горную цепь.|I want to visit London and Paris. I will travel through France and see the Alps.
+W|Напишите четыре предложения о географических местах и объясните выбор артикля.|Tashkent is in Uzbekistan. The Nile is a river. The Alps are in Europe. The Pacific Ocean is vast.
+X|___ United Kingdom (the/—)|the|Устойчивое название.
+X|___ Europe (the/—)|—|Континент.
+X|___ Atlantic Ocean (the/—)|the|Океан.
+V|Uzbekistan||Название страны обычно без the.
+V|the|Nile|Название реки с the.
+V|Mount|Everest|Отдельная гора и горная цепь.
+B|Our class studies Asia.|Восстановите предложение 1 из текста урока по памяти.
+B|Today we discuss the Pacific Ocean.|Восстановите предложение 2 из текста урока по памяти.
+B|We locate the Nile on a map.|Восстановите предложение 3 из текста урока по памяти.
+B|Next week we study the Alps.|Восстановите предложение 4 из текста урока по памяти.
+E|the France  — замените ошибочную форму (только замену; — = нет артикля).|—|Название страны.
+E|— Pacific Ocean  — замените ошибочную форму (только замену; — = нет артикля).|the|Океан.
+E|— Netherlands  — замените ошибочную форму (только замену; — = нет артикля).|the|Устойчивое название страны.
+# Institutions and everyday expressions|Учреждения и устойчивые выражения
+R|Некоторые выражения обозначают обычную функцию учреждения или состояние без артикля: go to school (учиться), go to bed (ложиться спать), be at work. The school может означать конкретное здание. В британском английском in hospital часто означает лечение, в американском обычно in the hospital. Go home употребляется без to и без артикля. Не расширяйте исключение на любое здание.
+C|go to school|go to the school|Учиться или идти к конкретной школе.
+C|go to bed|go to the bed|Ложиться спать или подходить к конкретной кровати.
+C|go home|go to the home|Обычное возвращение домой и конкретное учреждение/дом в другом контексте.
+F|I go to ___ school every day. (the/—) (учусь)|—|Обычная функция.
+F|She is at ___ work. (the/—)|—|Устойчивое выражение.
+F|He went to ___ bed early. (the/—) (спать)|—|Устойчивое выражение.
+F|The parent went to ___ school to repair the roof. (the/—) (конкретное здание)|the|Конкретное здание.
+F|We went ___ home. (to/—)|—|Go home без to.
+T|I go to the school to meet a teacher. → я учусь, use go to school|I go to school.|Функция учреждения.
+T|She goes to her house after work. → use home|She goes home after work.|Без to.
+T|He is in the office working. → use at work|He is at work.|Устойчивое выражение.
+T|She goes to sleep at ten. → use go to bed|She goes to bed at ten.|Устойчивое выражение.
+READ|A family routine|The children go to school at eight. Their mother is at work. In the afternoon, their father visits the school to meet a teacher. Everyone goes home at six.
+RQ|When do the children go to school? (eight/nine)|eight|Первое предложение.
+RQ|Where is their mother? (at work/at home)|at work|Второе предложение.
+RQ|Why does their father visit the school? (to meet a teacher/to study)|to meet a teacher|Третье предложение.
+L|I go to work at nine. My son goes to school. We go home at five.
+LQ|When do I go to work? (nine/eight)|nine|Первое предложение.
+LQ|Where does my son go?|to school|Второе предложение.
+LQ|When do we go home? (five/six)|five|Третье предложение.
+S|Расскажите о распорядке семьи, используя go to work, go to school, go home и go to bed.|I go to work at eight. My child goes to school. We go home at six. We go to bed at ten.
+W|Напишите четыре предложения о посещении учреждения как учащийся и как посетитель.|I go to school every day. My mother goes to the school to meet my teacher. She is at work now. We go home at six.
+X|She is at ___ home. (the/—)|—|Устойчивое выражение.
+X|I go to ___ bed at eleven. (the/—) (спать)|—|Go to bed.
+X|We visited ___ school near our house to inspect the roof. (the/—)|the|Конкретное здание.
+V|go|to school|Учиться или идти к конкретной школе.
+V|go|to bed|Ложиться спать или подходить к конкретной кровати.
+V|go|home|Обычное возвращение домой и конкретное учреждение/дом в другом контексте.
+B|The children go to school at eight.|Восстановите предложение 1 из текста урока по памяти.
+B|Their mother is at work.|Восстановите предложение 2 из текста урока по памяти.
+B|In the afternoon, their father visits the school to meet a teacher.|Восстановите предложение 3 из текста урока по памяти.
+B|Everyone goes home at six.|Восстановите предложение 4 из текста урока по памяти.
+E|I go to the school every day.  (учусь) — замените ошибочную форму (только замену; — = нет артикля).|—|Обычная функция.
+E|She is at the work.  — замените ошибочную форму (только замену; — = нет артикля).|—|Устойчивое выражение.
+E|He went to the bed early.  (спать) — замените ошибочную форму (только замену; — = нет артикля).|—|Устойчивое выражение.
+# Superlatives and reference|Превосходная степень и порядковые числительные
+R|The обычно употребляется перед превосходной степенью, когда выделяем один объект из известной группы: the best option. С порядковыми числительными the часто обозначает конкретное место в последовательности: the first chapter. Но другие определители могут заменить the: my first day, our best result. В выражении a second chance second означает ещё одну возможность.
+C|the best option|a best option|Выделение лучшего варианта из группы обычно с the.
+C|my first day|the my first day|Два определителя не совмещаются.
+C|the second chance|a second chance|Конкретная вторая возможность или ещё одна возможность.
+F|This is ___ cheapest option. (the/a)|the|Превосходная степень.
+F|It is ___ first day of the course. (the/a)|the|Конкретный первый день.
+F|This is ___ best result so far. (our/the our)|our|Притяжательный определитель заменяет the.
+F|Please give me ___ second chance. (a/the) (ещё один шанс)|a|Дополнительный шанс.
+F|Open ___ third page. (the/a) (страница номер 3)|the|Порядковое число.
+T|a good option → best in the list|the best option|Superlative.
+T|the first day → my|my first day|My заменяет the.
+T|a cheap ticket → cheapest in the list|the cheapest ticket|Superlative.
+T|the second report → our|our second report|Our заменяет the.
+READ|Comparing proposals|The first proposal costs more. The second proposal is cheaper. Our best option is the third proposal. It has the lowest price.
+RQ|Which proposal costs more? (the first/the second)|the first|Первое предложение.
+RQ|Which proposal is our best option?|the third proposal|Третье предложение.
+RQ|What is lowest? (the price/the speed)|the price|Четвёртое предложение.
+L|This is my first visit. The second room is larger. The third room is the cheapest.
+LQ|Which visit is this? (first/second)|first|Первое предложение.
+LQ|Which room is larger? (the second/the third)|the second|Второе предложение.
+LQ|Which room is cheapest? (the second/the third)|the third|Третье предложение.
+S|Сравните три варианта покупки, выделите лучший и объясните почему.|The first option is expensive. The second is slow. The third is the best option for us.
+W|Напишите рекомендацию из четырёх предложений с порядковыми числительными и superlatives.|The first option is costly. The second option is cheaper. The third option has the best features. It is our first choice.
+X|This is ___ most useful tool. (the/a) (самый полезный)|the|Superlative.
+X|It is ___ second attempt. (my/the my)|my|Один определитель.
+X|Read ___ fourth chapter. (the/a)|the|Порядковое число.
+V|the|best option|Выделение лучшего варианта из группы обычно с the.
+V|my|first day|Два определителя не совмещаются.
+V|the|second chance|Конкретная вторая возможность или ещё одна возможность.
+B|The first proposal costs more.|Восстановите предложение 1 из текста урока по памяти.
+B|The second proposal is cheaper.|Восстановите предложение 2 из текста урока по памяти.
+B|Our best option is the third proposal.|Восстановите предложение 3 из текста урока по памяти.
+B|It has the lowest price.|Восстановите предложение 4 из текста урока по памяти.
+E|This is a cheapest option.  — замените ошибочную форму (только замену; — = нет артикля).|the|Превосходная степень.
+E|It is a first day of the course.  — замените ошибочную форму (только замену; — = нет артикля).|the|Конкретный первый день.
+E|This is the our best result so far.  — замените ошибочную форму (только замену; — = нет артикля).|our|Притяжательный определитель заменяет the.
+# Articles and other determiners|Артикли и другие определители
+R|A/an и the обычно занимают позицию центрального определителя. My, this, every, each и some в этой позиции не комбинируются с артиклем: my report, this document, each student. Но all и both могут стоять перед the: all the reports, both the rooms. Of-конструкции позволяют сочетать определители: some of the reports.
+C|my report|the my report|Притяжательное уже определяет noun.
+C|this document|the this document|This заменяет артикль.
+C|all the reports|the all reports|All предшествует the.
+F|___ laptop is new. (my/the my)|my|Один центральный определитель.
+F|___ student has a card. (each/the each)|each|Each не требует the.
+F|We checked ___ reports. (all the/the all)|all the|All перед the.
+F|___ of the files are missing. (Some/The some)|Some|Some of the.
+F|___ room is free. (this/the this)|this|This без the.
+T|the report → my|my report|My заменяет the.
+T|a document → this|this document|This заменяет a.
+T|the two rooms → both|both the rooms|Both перед the.
+T|the files → some of|some of the files|Partitive of.
+READ|Checking documents|My report is ready. This document needs a signature. All the forms are on a desk. Some of the files are missing.
+RQ|What is ready? (my report/my laptop)|my report|Первое предложение.
+RQ|What does this document need?|a signature|Второе предложение.
+RQ|What is missing? (some of the files/all the forms)|some of the files|Четвёртое предложение.
+L|Our meeting is at ten. Both the rooms are free. Each participant has a badge.
+LQ|When is our meeting? (ten/nine)|ten|Первое предложение.
+LQ|How many rooms are free? (both/one)|both|Второе предложение.
+LQ|What does each participant have?|a badge|Третье предложение.
+S|Объясните коллегам, где находятся ваши документы и какие из них готовы.|My report is ready. These files are new. All the forms are here. Some of the documents need a signature.
+W|Составьте инструкцию по документам с my, this, all the, some of the.|My report is ready. This form needs a signature. All the files are in the folder. Some of the pages are missing.
+X|___ documents are ready. (these/the these)|these|These заменяет артикль.
+X|___ of the tickets are sold. (Some/The some)|Some|Some of the.
+X|___ employees have badges. (all the/the all)|all the|All перед the.
+V|my|report|Притяжательное уже определяет noun.
+V|this|document|This заменяет артикль.
+V|all|the reports|All предшествует the.
+B|My report is ready.|Восстановите предложение 1 из текста урока по памяти.
+B|This document needs a signature.|Восстановите предложение 2 из текста урока по памяти.
+B|All the forms are on a desk.|Восстановите предложение 3 из текста урока по памяти.
+B|Some of the files are missing.|Восстановите предложение 4 из текста урока по памяти.
+E|the my laptop is new.  — замените ошибочную форму (только замену; — = нет артикля).|my|Один центральный определитель.
+E|the each student has a card.  — замените ошибочную форму (только замену; — = нет артикля).|each|Each не требует the.
+E|We checked the all reports.  — замените ошибочную форму (только замену; — = нет артикля).|all the|All перед the.
+# Articles in professional writing|Артикли в отчётах и деловой переписке
+R|В полном профессиональном предложении артикль показывает, введён ли новый объект, определён ли он ранее и говорится ли о понятии вообще. A proposal вводит предложение, the proposal refers back, proposals in general не требуют артикля. В заголовках артикли могут опускаться ради краткости, но в основном тексте сохраняются обычные правила. Не добавляйте the механически перед абстрактными существительными.
+C|We received a request. The request is urgent.|We received a request. A request is urgent.|Повторная ссылка на тот же запрос.
+C|Information is useful.|The information in this report is useful.|Общее понятие и конкретные сведения.
+C|She is an analyst.|She is analyst.|Профессия в singular требует a/an.
+F|We received ___ proposal yesterday. (a/the) (новое предложение)|a|Вводим объект.
+F|___ proposal we received needs review. (A/The)|The|Конкретный объект.
+F|___ evidence is essential for sound analysis. (the/—) (вообще)|—|Общее mass noun.
+F|___ results of this test are available. (The/—)|The|Конкретный набор результатов.
+F|She is ___ expert in this area. (a/an)|an|Профессия/роль с гласным звуком.
+T|We received a report. ___ report is ready for review. (same report)|The report is ready for review.|Повторная ссылка.
+T|The information in this file is useful. → information generally|Information is useful.|Общий смысл.
+T|They are analysts. → she|She is an analyst.|Singular с an.
+T|a recommendation → recommendation we discussed|the recommendation we discussed|Идентификация.
+READ|A short executive update|We received a request from a client. The request concerns a new system. The results of the initial review are ready. Further information is needed.
+RQ|Who sent the request? (a client/a technician)|a client|Первое предложение.
+RQ|What does it concern?|a new system|Второе предложение.
+RQ|What is needed? (further information/a new client)|further information|Четвёртое предложение.
+L|We received a report this morning. The report contains an error. The author will correct the error today.
+LQ|What did we receive?|a report|Первое предложение.
+LQ|What does the report contain?|an error|Второе предложение.
+LQ|When will the author correct it? (today/tomorrow)|today|Третье предложение.
+S|Дайте устный статус запроса: введите его, уточните содержание и укажите следующий шаг.|We received a request. The request concerns a new system. We need further information. The team will review the request today.
+W|Напишите короткое служебное письмо о новом запросе. Используйте a/an при введении, the при повторной ссылке, zero article для общего понятия.|Dear colleague, we received a request yesterday. The request concerns a new system. Information is needed to clarify the scope. Please send the relevant documents.
+X|We identified ___ issue during the review. (a/an)|an|Гласный звук.
+X|___ issue we identified needs attention. (An/The)|The|Идентифицированный объект.
+X|___ research helps us evaluate options. (the/—) (исследования вообще)|—|Общее mass noun.
+V|We received a request.|The request is urgent.|Повторная ссылка на тот же запрос.
+V|Information|is useful.|Общее понятие и конкретные сведения.
+V|She is|an analyst.|Профессия в singular требует a/an.
+B|We received a request from a client.|Восстановите предложение 1 из текста урока по памяти.
+B|The request concerns a new system.|Восстановите предложение 2 из текста урока по памяти.
+B|The results of the initial review are ready.|Восстановите предложение 3 из текста урока по памяти.
+B|Further information is needed.|Восстановите предложение 4 из текста урока по памяти.
+E|We received the proposal yesterday.  (новое предложение) — замените ошибочную форму (только замену; — = нет артикля).|a|Вводим объект.
+E|A proposal we received needs review.  — замените ошибочную форму (только замену; — = нет артикля).|The|Конкретный объект.
+E|the evidence is essential for sound analysis.  (вообще) — замените ошибочную форму (только замену; — = нет артикля).|—|Общее mass noun.

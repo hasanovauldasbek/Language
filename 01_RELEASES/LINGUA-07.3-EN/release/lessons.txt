@@ -1,0 +1,180 @@
+#Word families: action and result|Семейства слов: действие и результат|Глагол обозначает действие, существительное — процесс, результат или понятие. Не добавляйте суффикс механически: проверяйте конкретную форму и её место в предложении.|Напишите 4 предложения о решении рабочей проблемы: действие, решение, улучшение и оценка.|We need to decide what to change. Our decision will guide the next steps. We will improve the process and measure the improvement.
+ decide|решать|We must [decide] today.|Choose a verb after must.
+ decision|решение|The [decision] is final.|A noun follows the definite article here.
+ improve|улучшать|We can [improve] the process.|A modal takes the base verb.
+ improvement|улучшение|The team reported an [improvement].|An article introduces a noun.
+ develop|разрабатывать|They will [develop] a plan.|Will takes the base verb.
+ development|разработка, развитие|The [development] of the system takes time.|This noun names the process.
+ evaluate|оценивать|Please [evaluate] the results.|The imperative uses a base verb.
+ evaluation|оценка|The [evaluation] took two days.|The noun names the assessment.
+#Word families: people and roles|Люди и профессиональные роли|Суффиксы -er, -or и -ist часто обозначают человека, но выбор зависит от слова. Различайте профессию, действие и область деятельности.|Опишите состав проектной группы и обязанности четырёх специалистов.|An analyst examines data. A researcher checks sources, a designer plans the interface, and a manager coordinates the team.
+ teach|обучать|They [teach] English at the centre.|Use the verb for the activity.
+ teacher|преподаватель|Our [teacher] explains each rule.|The person teaches.
+ research|исследовать|We need to [research] the topic.|Use the verb after to.
+ researcher|исследователь|A [researcher] collected the evidence.|The person conducts research.
+ design|проектировать|We will [design] a new interface.|The verb names the activity.
+ designer|дизайнер|The [designer] showed us a prototype.|The person creates designs.
+ analyse|анализировать (брит.)|We must [analyse] the data.|British spelling; analyze is American.
+ analyst|аналитик|An [analyst] prepared the chart.|The person analyses information.
+#Word families: adjective and adverb|Прилагательное и наречие|Прилагательное обычно описывает существительное или состояние после be; наречие описывает действие. Окончание -ly типично, но не универсально (fast, well).|Опишите точность и ясность работы команды, используя пары adjective/adverb.|A clear report is easy to read. Explain the results clearly and check the figures carefully.
+ clear|ясный|We need a [clear] explanation.|Adjective describes explanation.
+ clearly|ясно|Explain the problem [clearly].|Adverb describes explain.
+ careful|внимательный, осторожный|A [careful] review is essential.|Adjective describes review.
+ carefully|внимательно|Read the instructions [carefully].|Adverb modifies read.
+ accurate|точный|The figures are [accurate].|Adjective follows are.
+ accurately|точно|Record each result [accurately].|Adverb modifies record.
+ effective|эффективный|This is an [effective] solution.|Adjective describes solution.
+ effectively|эффективно|The team works [effectively].|Adverb modifies works.
+#Prefixes and opposites|Приставки и противоположные значения|un-, in-, im-, dis- могут менять значение на отрицательное, но не заменяют друг друга произвольно. Изучайте пары как отдельные слова.|Опишите, какие условия проекта возможны, невозможны, корректны и неполны.|The first plan is incomplete. Some figures are incorrect, but the deadline is still possible. We should update the plan.
+ possible|возможный|A solution is [possible].|Positive adjective.
+ impossible|невозможный|Finishing in one minute is [impossible].|im- before this root.
+ correct|правильный|The answer is [correct].|Positive adjective.
+ incorrect|неправильный|The total is [incorrect].|in- forms the opposite.
+ complete|полный|The document is [complete].|Positive adjective.
+ incomplete|неполный|Two sections are missing, so it is [incomplete].|in- forms the opposite.
+ agree|соглашаться|I [agree] with the proposal.|Verb used with with.
+ disagree|не соглашаться|I [disagree] with that claim.|dis- changes the meaning.
+#Suffixes and spelling changes|Суффиксы и изменение написания|При словообразовании написание может меняться: happy → happiness, reliable → reliability. Учите готовые пары, а не только правило.|Напишите краткую оценку надёжности и доступности сервиса.|The service is reliable, but availability needs improvement. The team should measure reliability and user satisfaction.
+ happy|счастливый|The users are [happy] with the service.|Adjective after are.
+ happiness|счастье|Money alone does not guarantee [happiness].|y changes to i before -ness.
+ reliable|надёжный|We need a [reliable] system.|Adjective before system.
+ reliability|надёжность|We tested the [reliability] of the system.|-able becomes -ability here.
+ available|доступный|The service is [available] today.|Adjective after is.
+ availability|доступность|Check the [availability] of the service.|Noun names the state.
+ able|способный|She is [able] to help.|able + to-infinitive.
+ ability|способность|He has the [ability] to explain ideas.|Noun after the.
+#Make and do|Make и do|Make часто относится к созданию или результату, do — к выполнению действия. Это ориентир, а не универсальное правило: запоминайте сочетания целиком.|Опишите рабочий день: исследование, решение, усилие и исправление ошибки.|We need to do some research before we make a decision. We should make an effort to do the work well.
+ make a decision|принимать решение|We must [make a decision] today.|Fixed verb-noun pairing.
+ make a mistake|допускать ошибку|Anyone can [make a mistake].|Use make with mistake.
+ make progress|добиваться прогресса|The team can [make progress] this week.|Progress is normally uncountable.
+ make an effort|прилагать усилие|Please [make an effort] to listen.|Keep the article an.
+ do research|проводить исследование|We need to [do research] first.|Research is normally uncountable.
+ do the work|выполнять работу|We will [do the work] tomorrow.|Use do for this activity.
+ do business|вести дела|They [do business] with local firms.|Fixed expression.
+ do your best|делать всё возможное|Please [do your best] on this task.|Keep the possessive your.
+#Take, have and give|Take, have и give|Глаголы take, have и give образуют устойчивые сочетания с существительными. Переводите сочетание целиком, а не каждое слово по отдельности.|Напишите сообщение о совещании и следующих действиях.|Let's have a meeting, take notes and give feedback. We need to take action on the main issue.
+ take notes|делать записи|Please [take notes] during the meeting.|Use plural notes here.
+ take action|принимать меры|We must [take action] now.|Action is uncountable in this expression.
+ take responsibility|брать ответственность|Managers should [take responsibility] for results.|Use for after responsibility.
+ have a meeting|проводить совещание|We will [have a meeting] at ten.|Keep the article a.
+ have a look|взглянуть|Please [have a look] at the draft.|Have a look at + object.
+ give feedback|давать обратную связь|Please [give feedback] on the report.|Feedback is normally uncountable.
+ give advice|давать совет|Experts can [give advice] on the issue.|Advice is normally uncountable.
+ take a break|делать перерыв|Let's [take a break] now.|Keep the article a.
+#Adjective and noun collocations|Прилагательные и существительные|Некоторые прилагательные естественно сочетаются с определёнными существительными. Учите готовые сочетания и учитывайте контекст.|Опишите риски проекта, используя четыре изученных сочетания.|The project has a tight deadline and limited resources. Reliable data and clear instructions will help us reduce the risk.
+ strong evidence|веские доказательства|We need [strong evidence] for this claim.|Strong commonly modifies evidence.
+ heavy traffic|интенсивное движение|There was [heavy traffic] this morning.|Heavy describes traffic density.
+ tight deadline|сжатый срок|We have a [tight deadline] this week.|Tight describes limited time.
+ limited resources|ограниченные ресурсы|The team has [limited resources].|Limited means not much is available.
+ reliable data|надёжные данные|The report needs [reliable data].|Reliable concerns trustworthiness.
+ clear instructions|понятные инструкции|Staff need [clear instructions].|Clear means easy to understand.
+ serious problem|серьёзная проблема|We face a [serious problem].|Serious indicates importance.
+ key finding|ключевой вывод|The report highlights a [key finding].|Key means important here.
+#Adverbs and adjectives|Наречия и прилагательные|Интенсивность выражается разными наречиями. Не заменяйте все на very: учитывайте привычные сочетания и силу значения.|Напишите отзыв о предложении, не преувеличивая достоверность.|The proposal is highly relevant, but the evidence is not entirely clear. A revised plan would be particularly useful.
+ highly relevant|весьма актуальный|The example is [highly relevant] to our work.|Highly modifies relevance.
+ fully aware|полностью осведомлённый|We are [fully aware] of the risk.|Aware takes of.
+ deeply concerned|глубоко обеспокоенный|Staff are [deeply concerned] about delays.|Concerned takes about here.
+ closely related|тесно связанный|The issues are [closely related].|Closely modifies the relationship.
+ widely available|широко доступный|The tool is [widely available].|Widely indicates broad access.
+ entirely clear|совершенно ясный|The reason is not [entirely clear].|Entirely means completely.
+ particularly useful|особенно полезный|The chart is [particularly useful].|Particularly singles out usefulness.
+ reasonably priced|по разумной цене|The equipment is [reasonably priced].|Reasonably qualifies the price.
+#Verb and preposition|Глагол и предлог|Предлог является частью конструкции: depend on, refer to. После предлога обычно стоит существительное, местоимение или -ing форма.|Опишите, от чего зависит решение и на какие данные ссылается команда.|We depend on reliable data and refer to the original report. We need to focus on the main issue and respond to the request.
+ depend on|зависеть от|Results [depend on] the data.|Keep on.
+ focus on|сосредоточиться на|We should [focus on] quality.|Keep on.
+ refer to|ссылаться на|Please [refer to] the original document.|Keep to.
+ respond to|отвечать на|We must [respond to] the request.|Keep to.
+ deal with|заниматься, справляться с|We need to [deal with] the problem.|Keep with.
+ apply for|подавать заявку на|She will [apply for] the job.|For introduces what is requested.
+ participate in|участвовать в|Staff can [participate in] the workshop.|Keep in.
+ contribute to|вносить вклад в|These changes may [contribute to] better results.|To is a preposition here.
+#Adjective and preposition|Прилагательное и предлог|После прилагательных употребляются определённые предлоги: responsible for, interested in. После предлога выбирайте правильную форму слова.|Опишите обязанности и интересы нового сотрудника.|She is responsible for reporting and interested in data analysis. She is familiar with the system and ready for the next task.
+ responsible for|ответственный за|He is [responsible for] the project.|Use for before the responsibility.
+ interested in|заинтересованный в|She is [interested in] research.|Use in.
+ familiar with|знакомый с|Are you [familiar with] this tool?|Use with.
+ aware of|осведомлённый о|We are [aware of] the problem.|Use of.
+ good at|хорошо умеющий|He is [good at] explaining ideas.|At + -ing form.
+ ready for|готовый к|The team is [ready for] the meeting.|For introduces an event.
+ suitable for|подходящий для|This guide is [suitable for] beginners.|For introduces intended users.
+ similar to|похожий на|This case is [similar to] the first one.|Use to.
+#Phrasal verbs: everyday|Фразовые глаголы: повседневные|Изучайте глагол с частицей и его значение в конкретном контексте. Один и тот же глагол может иметь несколько значений.|Напишите план утренних действий и объясните другу маршрут.|I get up early, turn on the computer and look for my notes. Before leaving, I turn off the lights.
+ get up|вставать с постели|I [get up] at seven.|Intransitive in this sense.
+ turn on|включать|Please [turn on] the light.|Separable: turn it on.
+ turn off|выключать|Please [turn off] the computer.|Separable: turn it off.
+ look for|искать|I need to [look for] my keys.|Object follows for.
+ find out|выяснять|We must [find out] what happened.|Can introduce a question clause.
+ pick up|забирать, поднимать|I will [pick up] the parcel.|Separable: pick it up.
+ put away|убирать на место|Please [put away] your books.|Separable: put them away.
+ come back|возвращаться|I will [come back] at six.|Intransitive in this sense.
+#Phrasal verbs: work|Фразовые глаголы: работа|В деловом общении фразовые глаголы часто обозначают рабочие действия. Проверяйте, можно ли разделять глагол и частицу, и где ставить местоимение.|Напишите план запуска небольшого проекта и последующей связи с командой.|We will set up a meeting and work out the details. Please follow up on the request and carry out the agreed tasks.
+ set up|организовывать, настраивать|We will [set up] a meeting.|Separable: set it up.
+ carry out|выполнять, проводить|We must [carry out] the test.|Separable: carry it out.
+ follow up on|уточнять ход, продолжать работу по|Please [follow up on] the request.|Object follows on.
+ work out|разрабатывать, находить решение|We need to [work out] the details.|Separable: work them out.
+ look into|изучать, расследовать|We will [look into] the complaint.|Object follows into.
+ put off|откладывать|Do not [put off] the meeting.|Separable: put it off.
+ hand in|сдавать|Please [hand in] the report.|Separable: hand it in.
+ go over|просматривать, разбирать|Let's [go over] the plan.|Review the whole plan.
+#Phrasal verbs: order and objects|Порядок слов и дополнение|У разделяемых фразовых глаголов короткое личное местоимение ставится между глаголом и частицей: turn it off. У неразделяемых — после всей конструкции.|Перепишите инструкции с местоимениями it/them и объясните правило.|The printer is on. Turn it off. The files need checking. Go over them. If the team has a problem, look into it.
+ turn it off|выключить это|The screen is too bright. Please [turn it off].|Pronoun between verb and particle.
+ pick them up|забрать их|The parcels are ready. Please [pick them up].|Pronoun between verb and particle.
+ write it down|записать это|Here is the number. Please [write it down].|Pronoun between verb and particle.
+ set it up|настроить это|The device is new. Can you [set it up]?|Pronoun between verb and particle.
+ look after it|присматривать за этим|This plant needs care. Please [look after it].|Pronoun after after.
+ look into it|изучить это|There is a complaint. We will [look into it].|Pronoun after into.
+ deal with it|разобраться с этим|This problem is urgent. We must [deal with it].|Pronoun after with.
+ go over them|просмотреть их|These notes are important. Let's [go over them].|Object follows over in this sense.
+#Requests and polite patterns|Просьбы и вежливые конструкции|В просьбах полезны рамки could you + глагол, would you mind + -ing, I would appreciate it if + предложение. Учитывайте адресата и ясность срока.|Напишите вежливый запрос двух документов с указанием срока.|Could you send the draft by Friday? I would appreciate it if you could confirm receipt. Thank you for your help.
+ could you send|не могли бы вы отправить|[Could you send] the file today?|Modal + subject + base verb.
+ would you mind checking|не могли бы вы проверить|[Would you mind checking] the figures?|Mind + -ing.
+ please confirm|пожалуйста, подтвердите|[Please confirm] receipt by noon.|Please + imperative.
+ I would appreciate it if|буду признателен, если|[I would appreciate it if] you could reply today.|If introduces the request clause.
+ let me know|сообщите мне|Please [let me know] if you need help.|Let + object + base verb.
+ as soon as possible|как можно скорее|Please reply [as soon as possible].|Avoid when an exact deadline is necessary.
+ thank you for|спасибо за|[Thank you for] your assistance.|For + noun or -ing.
+ feel free to|не стесняйтесь, можете|Please [feel free to] ask questions.|To + base verb.
+#Connectors and argument|Связки и аргументация|Связки показывают отношение между мыслями: причина, результат, контраст, пример. Не путайте because + предложение и because of + именная группа.|Объясните преимущество и ограничение пилотного проекта; сделайте вывод.|The pilot is small. However, it can reveal important issues. As a result, we may avoid costly changes later.
+ because of|из-за, вследствие|The meeting was delayed [because of] heavy traffic.|Preposition + noun phrase.
+ as a result|в результате|The system failed. [As a result], work stopped.|Links cause to consequence.
+ however|однако|The plan is useful. [However], it is costly.|Signals contrast.
+ in addition|кроме того|The tool saves time. [In addition], it reduces errors.|Adds a point.
+ for example|например|Some tasks can be automated. [For example], reminders can be sent daily.|Introduces an illustration.
+ in contrast|в противоположность|The first plan is expensive. [In contrast], the second costs less.|Highlights a difference.
+ therefore|следовательно|The data are incomplete. [Therefore], we cannot draw a conclusion.|Signals inference.
+ in conclusion|в заключение|[In conclusion], further testing is needed.|Signals closing summary.
+#Analytical collocations|Аналитические сочетания|В аналитике используйте точные сочетания: collect data, identify trends, draw conclusions. Отделяйте наблюдения от причин и не обещайте доказательств без данных.|Опишите исследование: данные, динамика, ограничение, вывод.|We will collect data, compare results and identify trends. We should assess the impact before we draw conclusions.
+ collect data|собирать данные|We need to [collect data] from all units.|Data is commonly plural or mass.
+ compare results|сравнивать результаты|We can [compare results] across periods.|Use comparable periods.
+ identify trends|выявлять тенденции|The chart helps us [identify trends].|Trend is a pattern over time.
+ draw conclusions|делать выводы|We cannot [draw conclusions] from one example.|Conclusions must be supported.
+ assess the impact|оценивать влияние|We will [assess the impact] of the change.|Impact takes of here.
+ measure performance|измерять результативность|We need to [measure performance] monthly.|Performance is normally uncountable.
+ highlight limitations|отмечать ограничения|The report should [highlight limitations].|State limits on interpretation.
+ support a claim|подкреплять утверждение|We need evidence to [support a claim].|A claim requires evidence.
+#Project and management|Проектное управление|Выбирайте точные глаголы для управленческих действий: allocate, assign, monitor, meet. Различайте запланированный результат и уже достигнутый.|Составьте план небольшого проекта с исполнителями и сроками.|We must define objectives, assign tasks and allocate resources. We will monitor progress and review risks every week.
+ define objectives|определять цели|First, we need to [define objectives].|Objectives should be specific.
+ assign tasks|назначать задачи|The manager will [assign tasks].|Specify owners in real plans.
+ allocate resources|распределять ресурсы|We must [allocate resources] fairly.|Allocate means distribute for a purpose.
+ meet a deadline|уложиться в срок|We need to [meet a deadline] this month.|Meet means satisfy a time limit.
+ monitor progress|отслеживать прогресс|We will [monitor progress] every week.|Monitor means observe regularly.
+ review risks|пересматривать риски|The team should [review risks] regularly.|Review means examine again.
+ achieve results|достигать результатов|The project aims to [achieve results].|Results are outcomes.
+ implement a plan|реализовывать план|We are ready to [implement a plan].|Implement means put into effect.
+#Technical writing patterns|Технические конструкции|Требование должно быть проверяемым. Используйте shall для обязательства в спецификации, must для обязательной инструкции; should — для рекомендации, если стандарт проекта не задаёт другое.|Напишите четыре проверяемых требования к системе регистрации заявок.|The system shall assign a unique ID to each request. It shall display the status and record the time of each update.
+ the system shall|система должна (требование)|[The system shall] display the status.|Shall + base verb.
+ users must|пользователи должны|[Users must] enter a valid email address.|Must + base verb.
+ acceptance criteria|критерии приёмки|Define the [acceptance criteria] before development.|Criteria is plural.
+ functional requirements|функциональные требования|List the [functional requirements] for the system.|Describe observable functions.
+ error message|сообщение об ошибке|The system displays an [error message].|Specify the triggering condition.
+ access control|управление доступом|The system requires [access control].|Control who can do what.
+ test case|тестовый сценарий|Create a [test case] for invalid input.|Include input and expected outcome.
+ expected result|ожидаемый результат|Record the [expected result] before testing.|Describe observable behaviour.
+#Executive writing|Письмо для руководства|Профессиональные конструкции связывают цель, факт, ограничение и рекомендацию. Не заменяйте доказательства формальным стилем.|Подготовьте краткую записку: цель, факт, ограничение, предложение. Используйте только учебные данные: 80 из 100 заявок обработаны вовремя.|The purpose of this note is to review processing times. The available data show that 80% of requests were processed on time. We recommend examining the remaining cases before selecting a solution.
+ the purpose of this note|цель этой записки|[The purpose of this note] is to review the results.|Follow with is + infinitive or noun phrase.
+ the available data show|доступные данные показывают|[The available data show] that delays increased.|Avoid unsupported causal claims.
+ based on the evidence|на основании доказательств|[Based on the evidence], we recommend further testing.|Signal the basis of a recommendation.
+ it remains unclear|остаётся неясным|[It remains unclear] why the delay occurred.|Signal uncertainty explicitly.
+ we recommend|мы рекомендуем|[We recommend] reviewing the process.|Recommend + -ing or that-clause.
+ to reduce the risk|чтобы снизить риск|We need additional checks [to reduce the risk].|Infinitive expresses purpose.
+ next steps|следующие шаги|The report lists the [next steps].|Use concrete actions and owners.
+ further investigation|дальнейшее исследование|The issue requires [further investigation].|Investigation is often uncountable here.

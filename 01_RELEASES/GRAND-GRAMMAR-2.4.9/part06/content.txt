@@ -1,0 +1,260 @@
+# Position of adjectives|Позиция прилагательного
+R|Прилагательное описывает существительное или состояние подлежащего. Перед существительным оно обычно предшествует ему; после be, seem, become, feel, look и других связочных глаголов прилагательное характеризует подлежащее. В английском оно не согласуется по числу. Некоторые прилагательные преимущественно употребляются после связки (asleep, afraid, alive). Не путайте описание состояния с наречием образа действия.
+C|a quiet room|The room is quiet.|Перед существительным и после связки описывается один и тот же признак.
+C|The children are asleep.|asleep children|Asleep обычно стоит после связки; перед существительным естественно sleeping children.
+C|The documents are ready.|The documents are readies.|Прилагательное не получает окончание множественного числа.
+F|a [clean/cleans] kitchen|Прилагательное неизменно.
+F|The room looks [bright/brightly].|Look здесь связка.
+F|The baby is [asleep/sleepingly].|Asleep обозначает состояние.
+F|two [large/larges] windows|Число выражает существительное.
+F|The soup smells [good/wellness].|Smell здесь связка.
+X|The folders are [empty/empties].|Нет согласования по числу.
+X|The plan seems [reasonable/reasonably].|Seem + adjective.
+X|The workers became [tired/tiredly].|Become описывает изменение состояния.
+T|The desk is tidy.|It is a tidy desk.|Перенос признака перед существительным.
+T|It is a spacious office.|The office is spacious.|Перенос признака после be.
+T|This is a useful tool.|These are useful tools.|Перевод во множественное число.
+T|The hall is dark.|It is a dark hall.|Атрибутивная позиция.
+READ|A new office|The new office is bright.|What is bright?|the new office
+R2|There are two comfortable chairs.|How many chairs?|two
+R2|The desk looks clean.|How does the desk look?|clean
+R4|The team seems happy with the room.
+L|The waiting room is quiet.|Which room is quiet?|the waiting room
+L2|The seats are comfortable.|How are the seats?|comfortable
+L2|The receptionist looks busy.|Who looks busy?|the receptionist
+S|Опишите комнату, используя три прилагательных до существительного и два после связки.|It is a small room with large windows. The chairs are comfortable. The desk looks clean.
+W|Составьте описание рабочего места для нового коллеги; употребите be, look и два прилагательных перед существительными.|Our office is bright. It has a large desk and two quiet rooms. The entrance looks modern.
+# Order of adjectives|Порядок прилагательных
+R|При нескольких прилагательных перед существительным обычный нейтральный порядок: мнение, размер, физическое качество, форма, возраст, цвет, происхождение, материал, назначение. Это тенденция, а не жёсткий закон: смысловой акцент и устойчивые сочетания меняют порядок. Не перечисляйте чрезмерно много признаков. Равноправные признаки могут разделяться запятой.
+C|a beautiful old house|an old beautiful house (иной акцент)|Оценка обычно предшествует возрасту.
+C|a small round table|a round small table (необычно)|Размер обычно раньше формы.
+C|a black leather bag|a leather black bag (необычно)|Цвет обычно раньше материала.
+F|a [nice small/small nice] café (нейтрально)|Мнение перед размером.
+F|a [large wooden/wooden large] desk|Размер перед материалом.
+F|an [old red/red old] bicycle|Возраст перед цветом.
+F|a [round glass/glass round] bowl|Форма перед материалом.
+F|a [lovely Italian/Italian lovely] restaurant|Мнение перед происхождением.
+X|a [small blue/blue small] box|Размер перед цветом.
+X|a [new metal/metal new] cabinet|Возраст перед материалом.
+X|a [beautiful round/round beautiful] mirror|Оценка перед формой.
+T|a bag (small, brown)|a small brown bag|Размер перед цветом.
+T|a chair (wooden, old)|an old wooden chair|Возраст перед материалом.
+T|a table (round, large)|a large round table|Размер перед формой.
+T|a jacket (black, nice)|a nice black jacket|Оценка перед цветом.
+READ|A furniture delivery|A large wooden table arrived.|What arrived?|a large wooden table
+R2|Two small grey chairs came with it.|What colour were the chairs?|grey
+R2|A lovely round mirror was missing.|What was missing?|a lovely round mirror
+R4|We reported the missing item to the shop.
+L|I ordered a small black bag.|What colour is the bag?|black
+L2|My colleague chose an old wooden desk.|What material is the desk made of?|wood
+L2|We also need a large white board.|What else is needed?|a large white board
+S|Опишите три предмета в магазине, комбинируя два признака.|I prefer a small black bag, a large wooden desk and a comfortable blue chair.
+W|Напишите перечень трёх предметов для закупки, указав размер, цвет или материал.|We need a large wooden table, two small grey chairs and a new white board.
+# Comparative forms|Сравнительная степень
+R|Короткие прилагательные обычно образуют сравнительную степень с -er; конечное e даёт -r, конечная согласная после короткой ударной гласной иногда удваивается, y после согласной меняется на i. Длинные прилагательные чаще требуют more. Good → better, bad → worse. Than вводит второй объект сравнения. Не объединяйте more и -er в одной форме.
+C|This room is smaller than that one.|more smaller|Не используйте два показателя сравнения.
+C|This method is more reliable.|reliabler|Длинное reliable требует more.
+C|The result is better.|The result is gooder.|Неправильная форма better.
+F|This road is [wider/more wider] than that one.|Wide + r.
+F|Today is [hotter/hoter] than yesterday.|Удваивается t.
+F|The second task is [easier/easyer].|Y → i.
+F|The new system is [more efficient/efficienter].|Длинное прилагательное.
+F|This result is [worse/badder].|Bad → worse.
+X|The box is [heavier/heavyer] than mine.|Y → i.
+X|This route is [shorter/more shorter].|Не дублируйте показатель.
+X|The second proposal is [more practical/practicaler].|More + adjective.
+T|The first room is big. The second is small. (compare the second)|The second room is smaller than the first.|Сравнение размера.
+T|The old process is slow. The new one is fast. (compare the new)|The new process is faster than the old one.|Fast → faster.
+T|Plan A is good. Plan B is superior. (use better)|Plan B is better than plan A.|Better.
+T|The old chair is comfortable. The new one is even more so.|The new chair is more comfortable than the old one.|More + adjective.
+READ|Choosing a route|The northern route is shorter.|Which route is shorter?|the northern route
+R2|The southern road is wider.|Which road is wider?|the southern road
+R2|The northern option is cheaper.|Which option costs less?|the northern option
+R4|We chose the shorter route for the delivery.
+L|The new printer is faster.|Which printer is faster?|the new printer
+L2|The old printer is cheaper.|Which printer is cheaper?|the old printer
+L2|The team prefers the faster model.|Which model does the team prefer?|the faster model
+S|Сравните два маршрута по цене, времени и удобству.|Route A is shorter and cheaper. Route B is more comfortable, but I prefer route A.
+W|Сравните два варианта закупки, укажите три критерия и вывод.|The new model is faster than the old one. It is more expensive but more reliable. We recommend the new model.
+# Superlative forms|Превосходная степень
+R|Превосходная степень выделяет объект из группы: the smallest, the most useful. Обычно нужен the, но притяжательное слово может заменить артикль (my best result). Good → best, bad → worst. In обычно обозначает место или группу, of — набор объектов. One of the + superlative + plural noun выделяет один элемент из множества.
+C|the tallest building in the city|the taller building in the city (другой смысл)|Superlative выделяет максимум; comparative сравнивает.
+C|my best result|my the best result|My заменяет артикль.
+C|one of the busiest stations|one of the busiest station|После one of — множественное число.
+F|This is the [smallest/most small] room.|Small + est.
+F|It is the [most expensive/expensivest] option.|Длинная форма.
+F|That was my [best/goodest] result.|Good → best.
+F|One of the [largest/most largest] cities|Не дублируйте степень.
+F|the worst [of/than] the three plans|Of + набор.
+X|the [hottest/hotest] day of the year|Удвоение t.
+X|one of the best [routes/route]|Множественное число.
+X|the [most useful/usefulest] tool|Most + adjective.
+T|No other room is larger. (the largest)|This is the largest room.|Выделение максимума.
+T|No other route is shorter. (the shortest)|This is the shortest route.|Short → shortest.
+T|No other option is more reliable. (the most)|This is the most reliable option.|Most + adjective.
+T|No other result of mine is better. (my best)|This is my best result.|Притяжательное вместо the.
+READ|A team award|Maya achieved the best result.|Who achieved the best result?|Maya
+R2|Her report was the most detailed.|What was the most detailed?|her report
+R2|The team finished its biggest project.|What did the team finish?|its biggest project
+R4|The award recognised their effort.
+L|The cheapest ticket costs ten pounds.|How much is the cheapest ticket?|ten pounds
+L2|The fastest train leaves at noon.|When does the fastest train leave?|at noon
+L2|The last bus is the slowest option.|Which option is the slowest?|the last bus
+S|Назовите три лучших или наиболее удобных места в знакомом городе.|The central library is the quietest place. The metro is the fastest way to travel. This park is my favourite place.
+W|Напишите короткий выбор поставщика из трёх вариантов с суперлативами и критериями.|Of the three suppliers, A offers the lowest price. B has the fastest delivery. C is the most reliable according to our records.
+# Equality and degree|Равенство и степень признака
+R|As + adjective + as выражает равенство по признаку. Not as ... as — меньшую степень. Too означает чрезмерность относительно цели, а enough — достаточность. Enough после прилагательного, но перед существительным. Very усиливает без обязательного отрицательного последствия. Указывайте критерий сравнения, а не только оценочное слово.
+C|as wide as the door|as wider as the door|В as ... as нужна базовая форма.
+C|The room is too small for ten people.|The room is very small.|Too small указывает на проблему для цели.
+C|The hall is large enough.|The hall is enough large.|Enough после прилагательного.
+F|This chair is as [comfortable/more comfortable] as that one.|Базовая степень.
+F|The box is [too/very] heavy to lift alone.|Too ... to обозначает препятствие.
+F|The water is warm [enough/too enough] to swim in.|Enough после признака.
+F|It is not as [cheap/cheaper] as the old one.|Базовая форма.
+F|The screen is [very/enough] bright, but usable.|Very усиливает.
+X|The bag is light [enough/too enough] to carry.|Enough после adjective.
+X|The room is as [quiet/quieter] as mine.|Равенство.
+X|The door is [too/very] narrow for the trolley to pass.|Too ... for.
+T|Both rooms are equally large. (as ... as)|This room is as large as that one.|Равенство.
+T|The bag is so heavy that I cannot lift it. (too)|The bag is too heavy for me to lift.|Чрезмерность.
+T|The chair is sufficiently strong. (enough)|The chair is strong enough.|Достаточность.
+T|The old printer is faster than the new one. (not as ... as)|The new printer is not as fast as the old one.|Обратное сравнение.
+READ|Testing a meeting room|The room is large enough for six people.|How many people can use the room?|six
+R2|The screen is as wide as the old one.|What is equally wide?|the screen
+R2|The door is too narrow for a large table.|What cannot pass easily?|a large table
+R4|We will bring smaller furniture.
+L|The suitcase is too heavy for the flight limit.|What is too heavy?|the suitcase
+L2|The smaller bag is light enough.|Which bag is light enough?|the smaller bag
+L2|Both bags are equally strong.|Are the bags equally strong?|yes
+S|Оцените пригодность комнаты для встречи: enough, too и as ... as.|The room is large enough for us. The door is too narrow for our table. It is as quiet as the other room.
+W|Опишите ограничения оборудования без преувеличений.|The cable is too short for the new desk. The screen is large enough for basic work. The replacement is as bright as the current model.
+# -ed and -ing adjectives|Прилагательные на -ed и -ing
+R|Многие пары прилагательных от глаголов различаются по смыслу: -ing описывает то, что вызывает чувство, -ed — испытываемое чувство или состояние. A boring talk вызывает скуку; a bored listener испытывает её. Не все слова с этими окончаниями образуют такую пару. Предлоги важны: interested in, excited about, worried about.
+C|The lecture is boring.|The students are bored.|Источник чувства и его носитель.
+C|The news is surprising.|We are surprised.|Событие вызывает реакцию.
+C|She is interested in the topic.|She is interesting. (иной смысл)|Interesting характеризует человека как вызывающего интерес.
+F|The film was [exciting/excited].|Фильм вызывает эмоцию.
+F|I was [confused/confusing] by the instructions.|Человек испытывает замешательство.
+F|The children felt [bored/boring] during the wait.|Испытываемая эмоция.
+F|The instructions are [confusing/confused].|Инструкция вызывает замешательство.
+F|We are interested [in/on] the course.|Устойчивый предлог.
+X|The result was [surprising/surprised].|Результат вызывает удивление.
+X|She felt [relaxed/relaxing] after the walk.|Состояние человека.
+X|The long journey was [tiring/tired].|Причина усталости.
+T|The story bores me. (I feel ...)|I feel bored.|Реакция.
+T|The game excites them. (The game is ...)|The game is exciting.|Причина эмоции.
+T|The news surprised us. (We were ...)|We were surprised.|Испытанная эмоция.
+T|The instructions confuse users. (The instructions are ...)|The instructions are confusing.|Причина замешательства.
+READ|Training feedback|The first talk was interesting.|How was the first talk?|interesting
+R2|Some staff felt confused by the second task.|Who felt confused?|some staff
+R2|The practical session was exciting.|Which session was exciting?|the practical session
+R4|The trainer revised the instructions.
+L|I am interested in the workshop.|What interests the speaker?|the workshop
+L2|The schedule looks confusing.|What looks confusing?|the schedule
+L2|My colleague is worried about the deadline.|What worries the colleague?|the deadline
+S|Расскажите о занятии, назовите причину чувства и свою реакцию.|The lesson was interesting. I was excited about the project. The instructions were confusing, so I asked a question.
+W|Напишите отзыв о тренинге с тремя парами -ed/-ing.|The training was useful and interesting. Some participants were confused by the form. The final activity was exciting, and everyone felt relaxed afterwards.
+# Adjective complements|Дополнения прилагательных
+R|Некоторые прилагательные требуют определённого предлога или конструкции: responsible for, familiar with, interested in, aware of, ready to, able to. Предлог может меняться по смыслу (good at a skill, good for health). После предлога употребляется существительное, местоимение или -ing. После ready/able обычно to + базовая форма глагола.
+C|responsible for the report|responsible of the report|Устойчивое сочетание responsible for.
+C|good at maths|good for health|At — навык, for — польза.
+C|ready to begin|ready for the meeting|To + глагол; for + существительное.
+F|She is familiar [with/to] the process.|Familiar with.
+F|We are aware [of/at] the problem.|Aware of.
+F|He is capable [of/to] solving it.|Capable of + -ing.
+F|They are ready [to/for] start.|Ready to + verb.
+F|This team is responsible [for/of] testing.|Responsible for.
+X|She is good [at/for] drawing.|Навык.
+X|The system is able [to/for] process files.|Able to + verb.
+X|I am satisfied [with/at] the result.|Satisfied with.
+T|She manages the budget. (responsible for)|She is responsible for the budget.|Ответственность.
+T|He knows the procedure well. (familiar with)|He is familiar with the procedure.|Знакомство.
+T|We can start now. (ready to)|We are ready to start now.|Готовность.
+T|She can solve the problem. (capable of)|She is capable of solving the problem.|Of + -ing.
+READ|Assigning duties|Lena is responsible for the schedule.|Who manages the schedule?|Lena
+R2|Omar is familiar with the new system.|Who knows the new system?|Omar
+R2|The team is ready to begin.|Is the team ready?|yes
+R4|We are aware of the remaining risks.
+L|I am responsible for the invoices.|What is the speaker responsible for?|the invoices
+L2|Nora is good at checking figures.|Who checks figures well?|Nora
+L2|The manager is satisfied with the result.|What satisfies the manager?|the result
+S|Представьте роли команды, используя responsible for, good at и ready to.|I am responsible for the calendar. My colleague is good at analysing data. We are ready to start.
+W|Напишите распределение ответственности и компетенций в проекте.|Anna is responsible for testing. Sam is familiar with the platform. Both are capable of solving technical problems.
+# Compound adjectives|Сложные прилагательные
+R|Сложное прилагательное перед существительным часто пишется через дефис: a two-day trip, a well-known author. В числовых сочетаниях единица измерения остаётся в единственном числе. После связки многие сочетания пишутся раздельно: the trip lasted two days. Наречия на -ly обычно не требуют дефиса перед причастием: a carefully written report. Следуйте стилю словаря и документа.
+C|a three-hour meeting|a three-hours meeting|Hour в сложном определении в единственном числе.
+C|a well-written report|a carefully written report|После -ly дефис обычно не нужен.
+C|a five-page document|The document is five pages long.|Различие определения и предикативной меры.
+F|a [two-week/two-weeks] course|Единица в единственном числе.
+F|a [ten-page/ten-pages] report|Числовое определение.
+F|a [well-known/well known] brand (перед noun)|Обычный дефис.
+F|a [carefully written/carefully-written] note|Наречие на -ly.
+F|a [full-time/full time] job (перед noun)|Сложное определение.
+X|a [six-month/six-months] contract|Единственное число.
+X|a [high-quality/high quality] product (перед noun)|Дефис связывает определение.
+X|a [three-day/three-days] visit|Day без s.
+T|a trip lasting four days|a four-day trip|Число + единица.
+T|a report of seven pages|a seven-page report|Числовое определение.
+T|a meeting lasting two hours|a two-hour meeting|Hour без s.
+T|a contract lasting one year|a one-year contract|Year без s.
+READ|A short project|We planned a three-day workshop.|How long is the workshop?|three days
+R2|The trainer sent a ten-page guide.|How long is the guide?|ten pages
+R2|We booked a full-time assistant.|What kind of assistant?|full-time
+R4|The team needs high-quality materials.
+L|The meeting is a two-hour session.|How long is the session?|two hours
+L2|We prepared a five-page handout.|How many pages?|five
+L2|The client requested a one-year contract.|How long is the contract?|one year
+S|Опишите план мероприятия, используя три числовых сложных прилагательных.|We have a two-day event, a one-hour talk and a five-page guide.
+W|Подготовьте краткое описание проекта и объёма документации.|This is a six-month project. We propose a three-day workshop and a ten-page implementation guide.
+# Gradable and extreme adjectives|Степень и усиление
+R|Градуируемые признаки допускают степени: slightly cold, quite cold, very cold. Сильные или предельные прилагательные часто сочетаются с absolutely, completely, totally: absolutely freezing, completely full. Это типичные сочетания, не абсолютный запрет; very unique встречается, но в формальном тексте лучше precise wording. Rather, quite и fairly могут менять оттенок по диалекту и контексту. Не усиливайте без фактического основания.
+C|very cold|absolutely freezing|Freezing уже выражает сильную степень.
+C|slightly warm|very warm|Разная интенсивность признака.
+C|completely empty|slightly empty (необычно)|Empty часто воспринимается как предельное состояние.
+F|The room is [slightly/absolutely] cool, not cold.|Небольшая степень.
+F|The tank is [completely/slightly] empty: nothing is left.|Полное отсутствие.
+F|The task is [very/entirely] difficult. (обычный усилитель)|Very + gradable.
+F|The answer is [absolutely/slightly] impossible under these rules.|Предельное значение.
+F|The water is [quite/completely] warm. (умеренная степень)|Quite в данном контексте.
+X|The bottle is [completely/very] full. (до краёв)|Completely.
+X|The room is [slightly/absolutely] dark. (немного)|Slightly.
+X|The view is [absolutely/slightly] magnificent. (сильная оценка)|Усилитель крайней степени.
+T|The room is a little cold. (slightly)|The room is slightly cold.|Малая степень.
+T|The tank has no water. (completely empty)|The tank is completely empty.|Предельное состояние.
+T|The task is extremely hard. (very difficult)|The task is very difficult.|Сходный смысл.
+T|The box has no space left. (completely full)|The box is completely full.|Полнота.
+READ|Inspecting a storeroom|The room was slightly cold.|How cold was the room?|slightly cold
+R2|One shelf was completely empty.|What was empty?|one shelf
+R2|The main cabinet was very heavy.|What was heavy?|the main cabinet
+R4|We asked for help moving it.
+L|The box is completely full.|What is full?|the box
+L2|The new shelf is slightly narrow.|How is the new shelf?|slightly narrow
+L2|The old cabinet is very large.|Which cabinet is very large?|the old cabinet
+S|Опишите температуру, место и качество, различая слабую и сильную степень.|The room is slightly cold. The shelves are completely full. The desk is very large.
+W|Напишите нейтральный акт осмотра с точными описаниями вместо эмоциональных оценок.|The storage room is slightly cold. Two cabinets are completely empty. The entrance is very narrow, so large items require another route.
+# Precise professional description|Точное профессиональное описание
+R|В отчётах прилагательные должны указывать на проверяемый критерий: accurate figures, reliable source, feasible plan, relevant evidence. Не подменяйте факт словами excellent или terrible. Сравнение требует общей меры и периода. Различайте objective (беспристрастный), subjective (субъективный), effective (дающий нужный эффект) и efficient (рационально использующий ресурсы). Указывайте основания для оценок.
+C|an effective process|an efficient process|Effective — результативный; efficient — экономный по ресурсам.
+C|relevant evidence|irrelevant evidence|Relevant связано с вопросом, irrelevant не относится к нему.
+C|a feasible plan|an ambitious plan|Feasible выполним; ambitious масштабен, но не обязательно выполним.
+F|The figures match the records, so they are [accurate/irrelevant].|Точность.
+F|The plan can be carried out with our resources. It is [feasible/impossible].|Выполнимость.
+F|The process saves time and money. It is [efficient/irrelevant].|Эффективность ресурсов.
+F|The measure achieves its goal. It is [effective/inaccurate].|Результативность.
+F|This evidence directly addresses the question. It is [relevant/irrelevant].|Относимость.
+X|The source can be trusted. It is [reliable/unrelated].|Надёжность.
+X|The data contain errors. They are [inaccurate/accurate].|Неточность.
+X|The comparison uses the same criteria. It is [consistent/random].|Согласованность.
+T|The plan is possible to carry out. (feasible)|The plan is feasible.|Точная оценка.
+T|The figures are free from known errors. (accurate)|The figures are accurate.|Точность.
+T|The evidence relates to the issue. (relevant)|The evidence is relevant.|Относимость.
+T|The source can be trusted. (reliable)|The source is reliable.|Надёжность.
+READ|Evaluating a proposal|The initial plan is feasible.|How is the initial plan described?|feasible
+R2|The cost figures are accurate.|Which figures are accurate?|the cost figures
+R2|The second method is more efficient.|Which method uses resources better?|the second method
+R4|We need relevant evidence before approval.
+L|The initial figures were inaccurate.|What was inaccurate?|the initial figures
+L2|The revised report is more detailed.|Which report is more detailed?|the revised report
+L2|The proposed schedule is feasible.|What is feasible?|the proposed schedule
+S|Сравните два предложения с указанием критерия и основания.|Plan A is feasible because the staff are available. Plan B is more efficient because it requires fewer hours.
+W|Подготовьте короткий вывод об учебном проекте, используя четыре точных прилагательных и основания.|The plan is feasible because the budget is available. The figures are accurate according to the register. The source is reliable. The revised process is more efficient because it takes less time.

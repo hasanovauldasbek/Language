@@ -1,0 +1,2901 @@
+[
+  {
+    "en": "Main and auxiliary verbs",
+    "ru": "Смысловые и вспомогательные глаголы",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "Does Mia ___ here? (work/works)",
+        "a": "work",
+        "why": "Does несёт согласование, основной глагол в V1.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "We have ___ the review. (finish/finished)",
+        "a": "finished",
+        "why": "Have + V3 выражает Perfect.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "They are ___ outside. (waiting/wait)",
+        "a": "waiting",
+        "why": "Be + V-ing выражает процесс.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "He ___ a new desk. (have/has)",
+        "a": "has",
+        "why": "Has здесь смысловой глагол владения.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "I did ___ yesterday. (not call/not called)",
+        "a": "not call",
+        "why": "Did + not + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Leila answers calls at reception.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "answers",
+          "Leila",
+          "at",
+          "calls",
+          "reception."
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her colleague is updating the ticket list.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "colleague",
+          "the",
+          "list.",
+          "Her",
+          "updating",
+          "ticket"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician has fixed the printer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "has",
+          "printer.",
+          "fixed",
+          "the",
+          "technician"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team does not close open tickets without a reply.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "without",
+          "close",
+          "The",
+          "a",
+          "not",
+          "reply.",
+          "open",
+          "tickets",
+          "team",
+          "does"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: He works remotely.",
+        "a": "Does he work remotely?",
+        "why": "Does + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: They have arrived.",
+        "a": "They have not arrived.",
+        "why": "Have + not + V3.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She is checking the list.",
+        "a": "Is she checking the list?",
+        "why": "Be перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Замените yesterday на every Monday, изменив время: We called yesterday.",
+        "a": "We call every Monday.",
+        "why": "Регулярность: Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "Does Mia [works] here? — замените только форму в скобках.",
+        "a": "work",
+        "why": "Does несёт согласование, основной глагол в V1.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "We have [finish] the review. — замените только форму в скобках.",
+        "a": "finished",
+        "why": "Have + V3 выражает Perfect.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "They are [wait] outside. — замените только форму в скобках.",
+        "a": "waiting",
+        "why": "Be + V-ing выражает процесс.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "Who answers calls?",
+        "a": "Leila",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "What is her colleague updating?",
+        "a": "the ticket list",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "What has the technician fixed?",
+        "a": "the printer",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "What does the speaker have?",
+        "a": "a short question",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "What is restarting?",
+        "a": "my computer",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "What has the technician sent?",
+        "a": "a message",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "Has the driver ___? (arrived/arrive)",
+        "a": "arrived",
+        "why": "Has + V3.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "Do your colleagues ___ this app? (uses/use)",
+        "a": "use",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The children are ___ upstairs. (playing/play)",
+        "a": "playing",
+        "why": "Are + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I have a short question.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Does Mia",
+        "work here?",
+        "Does несёт согласование, основной глагол в V1."
+      ],
+      [
+        "We have",
+        "finished the review.",
+        "Have + V3 выражает Perfect."
+      ],
+      [
+        "They are",
+        "waiting outside.",
+        "Be + V-ing выражает процесс."
+      ]
+    ],
+    "contrast": [
+      [
+        "Does Mia work here?",
+        "Does Mia works here?",
+        "Does несёт согласование, основной глагол в V1."
+      ],
+      [
+        "We have finished the review.",
+        "We have finish the review.",
+        "Have + V3 выражает Perfect."
+      ],
+      [
+        "They are waiting outside.",
+        "They are wait outside.",
+        "Be + V-ing выражает процесс."
+      ]
+    ],
+    "rule": "Смысловой глагол передаёт действие или состояние. Be, have и do могут быть смысловыми или вспомогательными: She has a car / She has arrived. Вспомогательный глагол формирует время, вопрос, отрицание или залог. После do/does/did ставится базовая форма; после perfect have — V3; после continuous be — V-ing.",
+    "reading": [
+      "A support desk",
+      "Leila answers calls at reception. Her colleague is updating the ticket list. The technician has fixed the printer. The team does not close open tickets without a reply."
+    ],
+    "listening": "I have a short question. My computer is restarting. The technician has sent a message.",
+    "S": [
+      "Расскажите о постоянной обязанности, текущем процессе и готовом результате.",
+      "I answer calls. I am checking a ticket. I have sent the reply."
+    ],
+    "W": [
+      "Напишите три предложения о работе отдела: функция, текущая работа, завершённое действие.",
+      "The team handles requests. It is updating the database. It has repaired the printer."
+    ]
+  },
+  {
+    "en": "Base and regular forms",
+    "ru": "V1, V2, V3: правильные формы",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "She ___ last night. (studied/studyed)",
+        "a": "studied",
+        "why": "Согласная + y → ied.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "The bus ___ suddenly. (stoped/stopped)",
+        "a": "stopped",
+        "why": "Stop → stopped.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "We have ___ the desk. (moved/move)",
+        "a": "moved",
+        "why": "Move → moved (V3).",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "The officer ___ the request. (approveed/approved)",
+        "a": "approved",
+        "why": "После e только d.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "They ___ yesterday. (played/plaied)",
+        "a": "played",
+        "why": "Гласная + y сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Aziz cleaned the meeting room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cleaned",
+          "Aziz",
+          "the",
+          "room.",
+          "meeting"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He moved two chairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "two",
+          "moved",
+          "chairs.",
+          "He"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He checked the screen.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "screen.",
+          "He",
+          "the",
+          "checked"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "His colleague has printed the agenda.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "agenda.",
+          "printed",
+          "His",
+          "colleague",
+          "the",
+          "has"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Поставьте в Past Simple: She studies at home.",
+        "a": "She studied at home.",
+        "why": "Study → studied.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Поставьте в Present Perfect: They repair the door.",
+        "a": "They have repaired the door.",
+        "why": "Have + repaired.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Замените yesterday на every day: He checked the screen yesterday.",
+        "a": "He checks the screen every day.",
+        "why": "Present Simple: he + -s.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: We planned the trip.",
+        "a": "We did not plan the trip.",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "She [studyed] last night. — замените только форму в скобках.",
+        "a": "studied",
+        "why": "Согласная + y → ied.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "The bus [stoped] suddenly. — замените только форму в скобках.",
+        "a": "stopped",
+        "why": "Stop → stopped.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "We have [move] the desk. — замените только форму в скобках.",
+        "a": "moved",
+        "why": "Move → moved (V3).",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What did Aziz clean?",
+        "a": "the meeting room",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "How many chairs did he move?",
+        "a": "two",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "What did he check?",
+        "a": "the screen",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What did we plan?",
+        "a": "a short visit",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "Where did the driver stop?",
+        "a": "near the entrance",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "How long did we wait?",
+        "a": "ten minutes",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "He ___ the trip. (planned/planed)",
+        "a": "planned",
+        "why": "Plan → planned.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "We have ___ the boxes. (carryed/carried)",
+        "a": "carried",
+        "why": "Carry → carried.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "She ___ the museum. (visited/visitted)",
+        "a": "visited",
+        "why": "Visit не удваивает t.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We planned a short visit.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She studied",
+        "last night.",
+        "Согласная + y → ied."
+      ],
+      [
+        "The bus",
+        "stopped suddenly.",
+        "Stop → stopped."
+      ],
+      [
+        "We have",
+        "moved the desk.",
+        "Move → moved (V3)."
+      ]
+    ],
+    "contrast": [
+      [
+        "She studied last night.",
+        "She studyed last night.",
+        "Согласная + y → ied."
+      ],
+      [
+        "The bus stopped suddenly.",
+        "The bus stoped suddenly.",
+        "Stop → stopped."
+      ],
+      [
+        "We have moved the desk.",
+        "We have move the desk.",
+        "Move → moved (V3)."
+      ]
+    ],
+    "rule": "V1 — базовая форма: work. У правильных глаголов V2 и V3 совпадают: worked. После согласной + y пишется -ied (study → studied), после конечного e — d (move → moved). У некоторых глаголов удваивается последняя согласная (stop → stopped). Согласование -s относится к Present Simple, не к V2/V3.",
+    "reading": [
+      "A completed task",
+      "Aziz cleaned the meeting room. He moved two chairs. He checked the screen. His colleague has printed the agenda."
+    ],
+    "listening": "We planned a short visit. The driver stopped near the entrance. We waited for ten minutes.",
+    "S": [
+      "Опишите три вчерашних действия правильными глаголами.",
+      "I cleaned the desk. I checked the files. I called a colleague."
+    ],
+    "W": [
+      "Напишите краткий отчёт о подготовке комнаты, используя пять форм на -ed.",
+      "We cleaned the room, moved the chairs, tested the screen, printed the agenda and checked the lights."
+    ]
+  },
+  {
+    "en": "Irregular verb families",
+    "ru": "Неправильные глаголы: семейства форм",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "She ___ the keys yesterday. (took/taken)",
+        "a": "took",
+        "why": "Take → took (V2).",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "He has ___ the letter. (wrote/written)",
+        "a": "written",
+        "why": "Write → written (V3).",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "We ___ the file on Monday. (sent/sended)",
+        "a": "sent",
+        "why": "Send → sent.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "Did you ___ the message? (saw/see)",
+        "a": "see",
+        "why": "Did + see.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "The paper was ___ in half. (cut/cutted)",
+        "a": "cut",
+        "why": "Cut имеет одинаковые формы.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Lina took a train to the city.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Lina",
+          "city.",
+          "a",
+          "train",
+          "the",
+          "to",
+          "took"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She bought a return ticket.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "She",
+          "ticket.",
+          "bought",
+          "return"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She met a client at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "met",
+          "client",
+          "a",
+          "at",
+          "noon."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She sent a short summary to her manager.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "her",
+          "to",
+          "summary",
+          "manager.",
+          "short",
+          "sent",
+          "a"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Поставьте в Past Simple: We take notes.",
+        "a": "We took notes.",
+        "why": "Take → took.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Поставьте в Present Perfect: She writes the draft.",
+        "a": "She has written the draft.",
+        "why": "Write → written.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Сделайте вопрос: He bought a ticket.",
+        "a": "Did he buy a ticket?",
+        "why": "Did + buy.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: They found the file.",
+        "a": "They did not find the file.",
+        "why": "Did + find.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "She [taken] the keys yesterday. — замените только форму в скобках.",
+        "a": "took",
+        "why": "Take → took (V2).",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "He has [wrote] the letter. — замените только форму в скобках.",
+        "a": "written",
+        "why": "Write → written (V3).",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "We [sended] the file on Monday. — замените только форму в скобках.",
+        "a": "sent",
+        "why": "Send → sent.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "How did Lina travel?",
+        "a": "by train",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What kind of ticket did she buy?",
+        "a": "a return ticket",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "When did she meet a client?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "What did the speaker find?",
+        "a": "the lost key",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What did the colleague bring?",
+        "a": "a new folder",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "Which design did we choose?",
+        "a": "the blue design",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "They have ___ a supplier. (chosen/chose)",
+        "a": "chosen",
+        "why": "Choose → chosen.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "I ___ a ticket yesterday. (buyed/bought)",
+        "a": "bought",
+        "why": "Buy → bought.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The glass has ___. (broken/broke)",
+        "a": "broken",
+        "why": "Break → broken.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I found the lost key.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She took",
+        "the keys yesterday.",
+        "Take → took (V2)."
+      ],
+      [
+        "He has",
+        "written the letter.",
+        "Write → written (V3)."
+      ],
+      [
+        "We sent the",
+        "file on Monday.",
+        "Send → sent."
+      ]
+    ],
+    "contrast": [
+      [
+        "She took the keys yesterday.",
+        "She taken the keys yesterday.",
+        "Take → took (V2)."
+      ],
+      [
+        "He has written the letter.",
+        "He has wrote the letter.",
+        "Write → written (V3)."
+      ],
+      [
+        "We sent the file on Monday.",
+        "We sended the file on Monday.",
+        "Send → sent."
+      ]
+    ],
+    "rule": "Формы неправильных глаголов нужно запоминать вместе: take–took–taken, write–wrote–written, send–sent–sent, cut–cut–cut. V2 используется в утвердительном Past Simple, V3 — после have в Perfect и после be в пассиве. После did сохраняется V1.",
+    "reading": [
+      "A business trip",
+      "Lina took a train to the city. She bought a return ticket. She met a client at noon. She sent a short summary to her manager."
+    ],
+    "listening": "I found the lost key. My colleague brought a new folder. We have chosen the blue design.",
+    "S": [
+      "Расскажите о поездке с take, go, buy, meet и send.",
+      "I went to town. I took a bus, bought a ticket, met a client and sent a message."
+    ],
+    "W": [
+      "Составьте рабочий отчёт с пятью неправильными глаголами в прошлом.",
+      "We found the issue, spoke to the supplier, chose a solution, wrote a note and sent it."
+    ]
+  },
+  {
+    "en": "Be, have and do",
+    "ru": "Be, have, do в разных ролях",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The room ___ ready. (is/does)",
+        "a": "is",
+        "why": "Be + характеристика.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "Do you ___ a key? (has/have)",
+        "a": "have",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "He ___ his homework every evening. (does/makes)",
+        "a": "does",
+        "why": "Do homework — устойчивое сочетание.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "She has ___ the parcel. (receive/received)",
+        "a": "received",
+        "why": "Has + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "___ they waiting outside? (Are/Do)",
+        "a": "Are",
+        "why": "Are + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The office is on the first floor.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "first",
+          "the",
+          "is",
+          "floor.",
+          "on",
+          "office",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager has a private room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "manager",
+          "has",
+          "private",
+          "room.",
+          "a"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Two assistants do administrative work.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "work.",
+          "assistants",
+          "administrative",
+          "do",
+          "Two"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They are arranging a meeting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "They",
+          "meeting.",
+          "arranging",
+          "a"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The office is open.",
+        "a": "Is the office open?",
+        "why": "Be перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Сделайте вопрос через do: You have a badge.",
+        "a": "Do you have a badge?",
+        "why": "Have — владение.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: She does the filing.",
+        "a": "She does not do the filing.",
+        "why": "Первое does вспомогательное.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Поставьте в Perfect: We finish the work.",
+        "a": "We have finished the work.",
+        "why": "Have + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The room [does] ready. — замените только форму в скобках.",
+        "a": "is",
+        "why": "Be + характеристика.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "Do you [has] a key? — замените только форму в скобках.",
+        "a": "have",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "He [makes] his homework every evening. — замените только форму в скобках.",
+        "a": "does",
+        "why": "Do homework — устойчивое сочетание.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Where is the office?",
+        "a": "on the first floor",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What does the manager have?",
+        "a": "a private room",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What do the assistants do?",
+        "a": "administrative work",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "Is the speaker ready?",
+        "a": "yes",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "What does the speaker have?",
+        "a": "the contact details",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Does the speaker have the link?",
+        "a": "no",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The report ___ on the desk. (is/does)",
+        "a": "is",
+        "why": "Be + место.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "We ___ not have enough time. (are/do)",
+        "a": "do",
+        "why": "Do + not + have.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "She ___ the work yesterday. (did/done)",
+        "a": "did",
+        "why": "Do → did.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am ready for the call.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The room",
+        "is ready.",
+        "Be + характеристика."
+      ],
+      [
+        "Do you",
+        "have a key?",
+        "Do + V1."
+      ],
+      [
+        "He does his",
+        "homework every evening.",
+        "Do homework — устойчивое сочетание."
+      ]
+    ],
+    "contrast": [
+      [
+        "The room is ready.",
+        "The room does ready.",
+        "Be + характеристика."
+      ],
+      [
+        "Do you have a key?",
+        "Do you has a key?",
+        "Do + V1."
+      ],
+      [
+        "He does his homework every evening.",
+        "He makes his homework every evening.",
+        "Do homework — устойчивое сочетание."
+      ]
+    ],
+    "rule": "Be связывает подлежащее с описанием или образует Continuous/Passive. Have выражает владение, опыт или используется в Perfect. Do означает выполнять действие или помогает строить вопросы и отрицания в Simple. В вопросах владения нейтральная современная модель Do you have...?; Have you got...? также употребляется, особенно в британской речи.",
+    "reading": [
+      "A small office",
+      "The office is on the first floor. The manager has a private room. Two assistants do administrative work. They are arranging a meeting."
+    ],
+    "listening": "I am ready for the call. I have the contact details. I do not have the meeting link.",
+    "S": [
+      "Опишите своё рабочее место, ресурсы и обязанности с be, have и do.",
+      "My desk is small. I have a laptop. I do administrative work."
+    ],
+    "W": [
+      "Напишите сообщение о готовности встречи: место, оборудование, задачи.",
+      "The room is ready. We have a projector. The assistant does the printing. We have sent the agenda."
+    ]
+  },
+  {
+    "en": "Transitive and intransitive verbs",
+    "ru": "Переходные и непереходные глаголы",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "We discussed ___ at noon. (the issue/about the issue)",
+        "a": "the issue",
+        "why": "Discuss + прямое дополнение.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "They arrived ___. (the station/at the station)",
+        "a": "at the station",
+        "why": "Arrive требует at для станции.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "She listened ___. (to the recording/the recording)",
+        "a": "to the recording",
+        "why": "Listen to.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "The door ___ by itself. (opened it/opened)",
+        "a": "opened",
+        "why": "Open может быть непереходным.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "He entered ___. (the room/to the room)",
+        "a": "the room",
+        "why": "Enter + объект.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The van arrived at the warehouse.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "at",
+          "warehouse.",
+          "the",
+          "arrived",
+          "van"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The driver opened the rear door.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "driver",
+          "rear",
+          "door.",
+          "opened",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Two workers moved the boxes.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "moved",
+          "Two",
+          "boxes.",
+          "workers",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supervisor discussed the delivery with the driver.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "driver.",
+          "delivery",
+          "supervisor",
+          "discussed",
+          "with",
+          "The",
+          "the",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Уберите лишний предлог: We discussed about the plan.",
+        "a": "We discussed the plan.",
+        "why": "Discuss + object.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Добавьте предлог: She listened the news.",
+        "a": "She listened to the news.",
+        "why": "Listen to.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Сделайте предложение непереходным, опуская деятеля: He opened the window.",
+        "a": "The window opened.",
+        "why": "Open допускает обе модели.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Исправьте предлог: They reached to the office.",
+        "a": "They reached the office.",
+        "why": "Reach + object.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "We discussed [about the issue] at noon. — замените только форму в скобках.",
+        "a": "the issue",
+        "why": "Discuss + прямое дополнение.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "They arrived [the station]. — замените только форму в скобках.",
+        "a": "at the station",
+        "why": "Arrive требует at для станции.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "She listened [the recording]. — замените только форму в скобках.",
+        "a": "to the recording",
+        "why": "Listen to.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "Where did the van arrive?",
+        "a": "at the warehouse",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What did the driver open?",
+        "a": "the rear door",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "What did the workers move?",
+        "a": "the boxes",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What did the speaker listen to?",
+        "a": "the announcement",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "Where did the train arrive?",
+        "a": "at platform four",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What did we enter?",
+        "a": "the building",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "We reached ___ at six. (the hotel/to the hotel)",
+        "a": "the hotel",
+        "why": "Reach + объект.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "She answered ___. (to the question/the question)",
+        "a": "the question",
+        "why": "Answer + прямое дополнение.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "The baby ___ peacefully. (slept/slept the bed)",
+        "a": "slept",
+        "why": "Sleep непереходный.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I listened to the announcement.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We discussed the",
+        "issue at noon.",
+        "Discuss + прямое дополнение."
+      ],
+      [
+        "They arrived",
+        "at the station.",
+        "Arrive требует at для станции."
+      ],
+      [
+        "She listened",
+        "to the recording.",
+        "Listen to."
+      ]
+    ],
+    "contrast": [
+      [
+        "We discussed the issue at noon.",
+        "We discussed about the issue at noon.",
+        "Discuss + прямое дополнение."
+      ],
+      [
+        "They arrived at the station.",
+        "They arrived the station.",
+        "Arrive требует at для станции."
+      ],
+      [
+        "She listened to the recording.",
+        "She listened the recording.",
+        "Listen to."
+      ]
+    ],
+    "rule": "Переходный глагол принимает прямое дополнение: open the door. Непереходный — не требует прямого объекта: arrive at the station. Некоторые глаголы имеют обе модели: The door opened / She opened the door. Предлоги зависят от конструкции: discuss the issue (без about), listen to music, arrive at a station/in a city.",
+    "reading": [
+      "A delivery",
+      "The van arrived at the warehouse. The driver opened the rear door. Two workers moved the boxes. The supervisor discussed the delivery with the driver."
+    ],
+    "listening": "I listened to the announcement. The train arrived at platform four. We entered the building.",
+    "S": [
+      "Опишите прибытие в офис и три действия с объектом.",
+      "I arrived at the office. I opened the door, checked the inbox and answered a call."
+    ],
+    "W": [
+      "Напишите инструкцию по приёму доставки с arrive, open, check, discuss.",
+      "When the driver arrives at the warehouse, open the gate, check the boxes and discuss any damage."
+    ]
+  },
+  {
+    "en": "Linking verbs",
+    "ru": "Глаголы-связки и признаки",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "The proposal seems ___. (reasonable/reasonably)",
+        "a": "reasonable",
+        "why": "Seem + adjective.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "The soup tastes ___. (well/good)",
+        "a": "good",
+        "why": "Taste + признак.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "She looked ___ at the map. (carefully/careful)",
+        "a": "carefully",
+        "why": "Look at — действие, нужно наречие.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "The room became ___. (quietly/quiet)",
+        "a": "quiet",
+        "why": "Become + adjective.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "Your idea sounds ___. (interesting/interestingly)",
+        "a": "interesting",
+        "why": "Sound + adjective.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The new office looks bright.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "bright.",
+          "office",
+          "looks",
+          "new"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The chairs feel comfortable.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "comfortable.",
+          "feel",
+          "chairs",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The plan seems practical.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "plan",
+          "seems",
+          "practical.",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager checks the details carefully.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "details",
+          "checks",
+          "the",
+          "carefully.",
+          "manager"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Исправьте форму: The idea seems reasonably.",
+        "a": "The idea seems reasonable.",
+        "why": "Seem + adjective.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Исправьте форму: He looked careful at the screen.",
+        "a": "He looked carefully at the screen.",
+        "why": "Look at + наречие.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: The plan sounds simple.",
+        "a": "The plan does not sound simple.",
+        "why": "Does + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Поставьте в прошлое: The office becomes quiet.",
+        "a": "The office became quiet.",
+        "why": "Become → became.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "The proposal seems [reasonably]. — замените только форму в скобках.",
+        "a": "reasonable",
+        "why": "Seem + adjective.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "The soup tastes [well]. — замените только форму в скобках.",
+        "a": "good",
+        "why": "Taste + признак.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "She looked [careful] at the map. — замените только форму в скобках.",
+        "a": "carefully",
+        "why": "Look at — действие, нужно наречие.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "How does the office look?",
+        "a": "bright",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "How do the chairs feel?",
+        "a": "comfortable",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "How does the plan seem?",
+        "a": "practical",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "How did the room become?",
+        "a": "quiet",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "How did the speaker sound?",
+        "a": "confident",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "How did we listen?",
+        "a": "carefully",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "The engineer feels ___ about the test. (confident/confidently)",
+        "a": "confident",
+        "why": "Feel + adjective.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "The flowers smell ___. (nicely/nice)",
+        "a": "nice",
+        "why": "Smell + признак.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "He examined the file ___. (carefully/careful)",
+        "a": "carefully",
+        "why": "Examine — действие.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The room became quiet.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The proposal",
+        "seems reasonable.",
+        "Seem + adjective."
+      ],
+      [
+        "The soup",
+        "tastes good.",
+        "Taste + признак."
+      ],
+      [
+        "She looked carefully",
+        "at the map.",
+        "Look at — действие, нужно наречие."
+      ]
+    ],
+    "contrast": [
+      [
+        "The proposal seems reasonable.",
+        "The proposal seems reasonably.",
+        "Seem + adjective."
+      ],
+      [
+        "The soup tastes good.",
+        "The soup tastes well.",
+        "Taste + признак."
+      ],
+      [
+        "She looked carefully at the map.",
+        "She looked careful at the map.",
+        "Look at — действие, нужно наречие."
+      ]
+    ],
+    "rule": "Linking verbs (be, become, seem, look, feel, sound, taste) соединяют подлежащее с признаком: The plan seems reasonable. После связки обычно прилагательное, а не наречие. Если глагол обозначает действие, наречие возможно: She looked carefully at the map. Become описывает изменение состояния.",
+    "reading": [
+      "A first impression",
+      "The new office looks bright. The chairs feel comfortable. The plan seems practical. The manager checks the details carefully."
+    ],
+    "listening": "The room became quiet. The speaker sounded confident. We listened carefully to the instructions.",
+    "S": [
+      "Опишите впечатления от помещения с look, feel, seem и sound.",
+      "The room looks clean. The chairs feel comfortable. The layout seems practical. The plan sounds good."
+    ],
+    "W": [
+      "Напишите оценку проекта, различая признаки и действия.",
+      "The proposal seems realistic. The team works efficiently. The results look promising. We checked the figures carefully."
+    ]
+  },
+  {
+    "en": "Phrasal verbs and particles",
+    "ru": "Фразовые глаголы и частицы",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "Please turn ___. (it off/off it)",
+        "a": "it off",
+        "why": "Местоимение перед частицей off.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "She looks ___. (the children after/after the children)",
+        "a": "after the children",
+        "why": "Look after не разделяется.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "We put ___. (off the meeting/of the meeting)",
+        "a": "off the meeting",
+        "why": "Put off — отложить.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "Please fill ___. (in it/it in)",
+        "a": "it in",
+        "why": "Fill in разделяется местоимением.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "They are looking ___. (for the key/the key for)",
+        "a": "for the key",
+        "why": "Look for — искать.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant puts off the meeting until Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "until",
+          "Friday.",
+          "assistant",
+          "off",
+          "meeting",
+          "puts",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She calls back the client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "calls",
+          "the",
+          "back",
+          "client."
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician sets up the projector.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "projector.",
+          "technician",
+          "up",
+          "sets",
+          "the",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team looks after the guests.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "after",
+          "team",
+          "guests.",
+          "the",
+          "looks",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Замените the light на it: Turn off the light.",
+        "a": "Turn it off.",
+        "why": "Разделяемый глагол + pronoun.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Замените the files на them: Pick up the files.",
+        "a": "Pick them up.",
+        "why": "Them перед up.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Замените the guests на them: Look after the guests.",
+        "a": "Look after them.",
+        "why": "Look after не разделяется.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Поставьте в прошлое: We put off the meeting today. (yesterday)",
+        "a": "We put off the meeting yesterday.",
+        "why": "Put → put.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "Please turn [off it]. — замените только форму в скобках.",
+        "a": "it off",
+        "why": "Местоимение перед частицей off.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "She looks [the children after]. — замените только форму в скобках.",
+        "a": "after the children",
+        "why": "Look after не разделяется.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "We put [of the meeting]. — замените только форму в скобках.",
+        "a": "off the meeting",
+        "why": "Put off — отложить.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "When is the meeting now planned?",
+        "a": "Friday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Who does she call back?",
+        "a": "the client",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "What does the technician set up?",
+        "a": "the projector",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What should be switched off?",
+        "a": "the monitor",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Where should the documents be picked up?",
+        "a": "at reception",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "When should the form be filled in?",
+        "a": "before noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "Pick ___ at reception. (them up/up them)",
+        "a": "them up",
+        "why": "Pick up + местоимение в середине.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "He ran ___. (out paper/out of paper)",
+        "a": "out of paper",
+        "why": "Run out of — исчерпать запас.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "We need to find ___. (out the reason/off the reason)",
+        "a": "out the reason",
+        "why": "Find out — выяснить.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Please switch off the monitor.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Please turn",
+        "it off.",
+        "Местоимение перед частицей off."
+      ],
+      [
+        "She looks",
+        "after the children.",
+        "Look after не разделяется."
+      ],
+      [
+        "We put",
+        "off the meeting.",
+        "Put off — отложить."
+      ]
+    ],
+    "contrast": [
+      [
+        "Please turn it off.",
+        "Please turn off it.",
+        "Местоимение перед частицей off."
+      ],
+      [
+        "She looks after the children.",
+        "She looks the children after.",
+        "Look after не разделяется."
+      ],
+      [
+        "We put off the meeting.",
+        "We put of the meeting.",
+        "Put off — отложить."
+      ]
+    ],
+    "rule": "Фразовые глаголы состоят из глагола и частицы: turn off, pick up, put off. У разделяемых переходных глаголов именное дополнение часто можно поставить в двух позициях, но местоимение — между глаголом и частицей: turn it off. У неразделяемых look after, look for объект следует за предлогом. Значение не всегда выводится из отдельных слов.",
+    "reading": [
+      "A rescheduled meeting",
+      "The assistant puts off the meeting until Friday. She calls back the client. The technician sets up the projector. The team looks after the guests."
+    ],
+    "listening": "Please switch off the monitor. Pick up the documents at reception. Fill in the form before noon.",
+    "S": [
+      "Дайте четыре рабочих поручения с turn off, pick up, fill in, call back.",
+      "Turn off the screen. Pick up the folder. Fill in the form. Call back the client."
+    ],
+    "W": [
+      "Напишите сообщение об изменении встречи с put off и call back.",
+      "We have put off the meeting until Friday. Please call back the client and set up the room before noon."
+    ]
+  },
+  {
+    "en": "Verb complementation",
+    "ru": "Глагольное управление",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "She decided ___ early. (to leave/leaving)",
+        "a": "to leave",
+        "why": "Decide + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "He enjoys ___ reports. (to reading/reading)",
+        "a": "reading",
+        "why": "Enjoy + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "We avoid ___ the same error. (making/to make)",
+        "a": "making",
+        "why": "Avoid + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "They let us ___ the room. (to use/use)",
+        "a": "use",
+        "why": "Let + object + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "The manager asked me ___ the client. (to call/call)",
+        "a": "to call",
+        "why": "Ask + object + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Maya wants to learn English.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "English.",
+          "Maya",
+          "wants",
+          "learn"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She enjoys reading short stories.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "stories.",
+          "enjoys",
+          "reading",
+          "She",
+          "short"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her tutor asks her to practise aloud.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "aloud.",
+          "her",
+          "to",
+          "tutor",
+          "Her",
+          "practise",
+          "asks"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She avoids translating every word.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "avoids",
+          "word.",
+          "every",
+          "translating"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Исправьте управление: He enjoys to read novels.",
+        "a": "He enjoys reading novels.",
+        "why": "Enjoy + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Исправьте управление: She decided leaving early.",
+        "a": "She decided to leave early.",
+        "why": "Decide + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Исправьте управление: They let me to use the printer.",
+        "a": "They let me use the printer.",
+        "why": "Let + object + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Исправьте управление: He asked me call the client.",
+        "a": "He asked me to call the client.",
+        "why": "Ask + object + to.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "She decided [leaving] early. — замените только форму в скобках.",
+        "a": "to leave",
+        "why": "Decide + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "He enjoys [to reading] reports. — замените только форму в скобках.",
+        "a": "reading",
+        "why": "Enjoy + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "We avoid [to make] the same error. — замените только форму в скобках.",
+        "a": "making",
+        "why": "Avoid + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What does Maya want to learn?",
+        "a": "English",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "What does she enjoy reading?",
+        "a": "short stories",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What does the tutor ask her to do?",
+        "a": "practise aloud",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "What did the speaker decide to join?",
+        "a": "the course",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What did the friend suggest?",
+        "a": "taking notes",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "How do we plan to study?",
+        "a": "together",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "I hope ___ today. (to finish/finishing)",
+        "a": "to finish",
+        "why": "Hope + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "She stopped ___ last year and never smoked again. (to smoke/smoking)",
+        "a": "smoking",
+        "why": "Stop doing — прекратить.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "We finished ___ the list. (checking/to check)",
+        "a": "checking",
+        "why": "Finish + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I decided to join the course.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She decided",
+        "to leave early.",
+        "Decide + to-infinitive."
+      ],
+      [
+        "He enjoys",
+        "reading reports.",
+        "Enjoy + -ing."
+      ],
+      [
+        "We avoid making",
+        "the same error.",
+        "Avoid + -ing."
+      ]
+    ],
+    "contrast": [
+      [
+        "She decided to leave early.",
+        "She decided leaving early.",
+        "Decide + to-infinitive."
+      ],
+      [
+        "He enjoys reading reports.",
+        "He enjoys to reading reports.",
+        "Enjoy + -ing."
+      ],
+      [
+        "We avoid making the same error.",
+        "We avoid to make the same error.",
+        "Avoid + -ing."
+      ]
+    ],
+    "rule": "После разных глаголов требуются разные дополнения: want to do, enjoy doing, decide to do, avoid doing, let someone do, ask someone to do. Некоторые допускают обе формы с разным смыслом: stop doing — прекратить действие; stop to do — остановиться, чтобы сделать другое. Подробнее формы изучаются в части 20.",
+    "reading": [
+      "A training plan",
+      "Maya wants to learn English. She enjoys reading short stories. Her tutor asks her to practise aloud. She avoids translating every word."
+    ],
+    "listening": "I decided to join the course. My friend suggested taking notes. We plan to study together.",
+    "S": [
+      "Расскажите, что хотите, любите и стараетесь не делать при обучении.",
+      "I want to improve my English. I enjoy listening to stories. I avoid copying answers."
+    ],
+    "W": [
+      "Составьте план развития сотрудника с decide, plan, enjoy, avoid и ask.",
+      "We decided to start training. We plan to practise daily. The tutor asks us to speak. We enjoy working together and avoid repeating errors."
+    ]
+  },
+  {
+    "en": "Do, make, take and give",
+    "ru": "Глаголы широкого значения и сочетания",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "We need to ___ a decision. (make/do)",
+        "a": "make",
+        "why": "Make a decision.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "She ___ research at the university. (makes/does)",
+        "a": "does",
+        "why": "Do research.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "Please ___ notes during the meeting. (take/do)",
+        "a": "take",
+        "why": "Take notes.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "The tutor ___ feedback. (took/gave)",
+        "a": "gave",
+        "why": "Give feedback.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "He ___ a mistake in the report. (made/did)",
+        "a": "made",
+        "why": "Make a mistake.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager makes a decision.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "manager",
+          "a",
+          "decision.",
+          "makes"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant takes notes.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "notes.",
+          "takes",
+          "assistant",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The analyst does research.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "analyst",
+          "does",
+          "The",
+          "research."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team gives feedback after the meeting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "gives",
+          "after",
+          "meeting.",
+          "team",
+          "feedback",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Исправьте сочетание: We did a decision.",
+        "a": "We made a decision.",
+        "why": "Make a decision.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Исправьте сочетание: She made research.",
+        "a": "She did research.",
+        "why": "Do research.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Исправьте сочетание: Please make notes during the call. (используйте take)",
+        "a": "Please take notes during the call.",
+        "why": "Take notes — целевая модель.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Поставьте в Past Simple: He gives feedback.",
+        "a": "He gave feedback.",
+        "why": "Give → gave.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "We need to [do] a decision. — замените только форму в скобках.",
+        "a": "make",
+        "why": "Make a decision.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "She [makes] research at the university. — замените только форму в скобках.",
+        "a": "does",
+        "why": "Do research.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "Please [do] notes during the meeting. — замените только форму в скобках.",
+        "a": "take",
+        "why": "Take notes.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What does the manager make?",
+        "a": "a decision",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What does the assistant take?",
+        "a": "notes",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What does the analyst do?",
+        "a": "research",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What did we make?",
+        "a": "a plan",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "When did we take a break?",
+        "a": "at eleven",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "What did the trainer give?",
+        "a": "advice",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "Let's ___ a short break. (take/do)",
+        "a": "take",
+        "why": "Take a break.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "The analyst ___ the work yesterday. (made/did)",
+        "a": "did",
+        "why": "Do the work.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "She will ___ a presentation tomorrow. (give/take)",
+        "a": "give",
+        "why": "Give a presentation.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We made a plan yesterday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We need to",
+        "make a decision.",
+        "Make a decision."
+      ],
+      [
+        "She does research",
+        "at the university.",
+        "Do research."
+      ],
+      [
+        "Please take notes",
+        "during the meeting.",
+        "Take notes."
+      ]
+    ],
+    "contrast": [
+      [
+        "We need to make a decision.",
+        "We need to do a decision.",
+        "Make a decision."
+      ],
+      [
+        "She does research at the university.",
+        "She makes research at the university.",
+        "Do research."
+      ],
+      [
+        "Please take notes during the meeting.",
+        "Please do notes during the meeting.",
+        "Take notes."
+      ]
+    ],
+    "rule": "Do, make, take и give входят в устойчивые сочетания. Do обычно используется с work, homework, research; make — a decision, a mistake, a plan; take — notes, a break, responsibility; give — advice, feedback, a presentation. Это лексические модели, а не универсальное правило для любого существительного.",
+    "reading": [
+      "A project meeting",
+      "The manager makes a decision. The assistant takes notes. The analyst does research. The team gives feedback after the meeting."
+    ],
+    "listening": "We made a plan yesterday. We took a break at eleven. The trainer gave advice.",
+    "S": [
+      "Опишите рабочее совещание с четырьмя сочетаниями.",
+      "We made a decision, took notes, did some research and gave feedback."
+    ],
+    "W": [
+      "Напишите план действий с make a plan, do research, take responsibility и give feedback.",
+      "Make a plan first. Do research, take responsibility for your task and give feedback on Friday."
+    ]
+  },
+  {
+    "en": "Precise professional verbs",
+    "ru": "Точные профессиональные глаголы",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "Please ___ the report by Friday. (submit/submission)",
+        "a": "submit",
+        "why": "После please нужна базовая форма глагола.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "We need to ___ the figures. (verification/verify)",
+        "a": "verify",
+        "why": "После to — глагол verify.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The team complies ___ the requirements. (with/to)",
+        "a": "with",
+        "why": "Comply with.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "She responds ___ requests. (on/to)",
+        "a": "to",
+        "why": "Respond to.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The director has ___ the plan. (approved/approval)",
+        "a": "approved",
+        "why": "Has + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The analyst assessed the risks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "analyst",
+          "assessed",
+          "risks.",
+          "the"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager approved the budget.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "budget.",
+          "manager",
+          "the",
+          "The",
+          "approved"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team implemented the change.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "implemented",
+          "change.",
+          "the",
+          "team",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant monitors the results every week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "assistant",
+          "every",
+          "week.",
+          "The",
+          "monitors",
+          "the",
+          "results"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Замените check на verify: We check the totals.",
+        "a": "We verify the totals.",
+        "why": "Verify — проверять достоверность.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Поставьте в Perfect: They implement the update.",
+        "a": "They have implemented the update.",
+        "why": "Have + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: She approved the budget.",
+        "a": "She did not approve the budget.",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Исправьте предлог: We comply to the rules.",
+        "a": "We comply with the rules.",
+        "why": "Comply with.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "Please [submission] the report by Friday. — замените только форму в скобках.",
+        "a": "submit",
+        "why": "После please нужна базовая форма глагола.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "We need to [verification] the figures. — замените только форму в скобках.",
+        "a": "verify",
+        "why": "После to — глагол verify.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The team complies [to] the requirements. — замените только форму в скобках.",
+        "a": "with",
+        "why": "Comply with.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "What did the analyst assess?",
+        "a": "the risks",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What did the manager approve?",
+        "a": "the budget",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What did the team implement?",
+        "a": "the change",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What should be verified?",
+        "a": "the totals",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "Who should receive the report?",
+        "a": "the director",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "Until when should the process be monitored?",
+        "a": "Friday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "We will ___ the results. (monitor/monitoring)",
+        "a": "monitor",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "They ___ the change last month. (implementation/implemented)",
+        "a": "implemented",
+        "why": "Past Simple требует глагола.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The technician resolved ___. (the issue/to the issue)",
+        "a": "the issue",
+        "why": "Resolve + object.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Please verify the totals.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Please submit the",
+        "report by Friday.",
+        "После please нужна базовая форма глагола."
+      ],
+      [
+        "We need to",
+        "verify the figures.",
+        "После to — глагол verify."
+      ],
+      [
+        "The team complies",
+        "with the requirements.",
+        "Comply with."
+      ]
+    ],
+    "contrast": [
+      [
+        "Please submit the report by Friday.",
+        "Please submission the report by Friday.",
+        "После please нужна базовая форма глагола."
+      ],
+      [
+        "We need to verify the figures.",
+        "We need to verification the figures.",
+        "После to — глагол verify."
+      ],
+      [
+        "The team complies with the requirements.",
+        "The team complies to the requirements.",
+        "Comply with."
+      ]
+    ],
+    "rule": "Для отчётов выбирайте глагол по цели: assess — оценивать, verify — проверять достоверность, approve — одобрять, submit — подавать, implement — внедрять, monitor — отслеживать, resolve — решать проблему. Указывайте объект, результат, ответственного и срок; избегайте расплывчатого do things. Submit a report to a person; comply with a requirement; respond to a request.",
+    "reading": [
+      "A project update",
+      "The analyst assessed the risks. The manager approved the budget. The team implemented the change. The assistant monitors the results every week."
+    ],
+    "listening": "Please verify the totals. Submit the final report to the director. Monitor the process until Friday.",
+    "S": [
+      "Доложите о проекте: что оценили, одобрили, внедрили и отслеживаете.",
+      "We assessed the risks. The manager approved the plan. We implemented the change and monitor the results."
+    ],
+    "W": [
+      "Подготовьте краткий статус поручения, используя verify, submit, implement, monitor, resolve.",
+      "We verified the data and submitted the proposal. The team will implement the changes, monitor the results and resolve any issues."
+    ]
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "title": "Finding your way",
+    "ru": "Ориентация в городе",
+    "goal": "Спросить дорогу и объяснить маршрут из нескольких шагов.",
+    "grammar": "Imperatives and directions",
+    "rule": "Для инструкций используйте базовую форму: Cross the bridge. Don't turn left. Предлоги помогают уточнить маршрут: along the avenue, across the square.",
+    "reading": "Lena wants to reach the museum. From the square she walks along the avenue, crosses the bridge and turns right at the traffic light. The museum entrance is beside a tall tower. She arrives in ten minutes.",
+    "listen": "You are at the square. Walk along King Avenue and cross the bridge. Turn left at the roundabout. The library is the second building on your right.",
+    "rq": [
+      [
+        "What does Lena cross?",
+        "the bridge"
+      ],
+      [
+        "What is beside the entrance?",
+        "a tall tower"
+      ]
+    ],
+    "lq": [
+      [
+        "Where do you turn left?",
+        "at the roundabout"
+      ],
+      [
+        "Which building is the library?",
+        "the second building"
+      ]
+    ],
+    "gq": [
+      [
+        "___ the bridge. (Cross/Crosses)",
+        "Cross"
+      ],
+      [
+        "Don't ___ left. (turn/turns)",
+        "turn"
+      ],
+      [
+        "Walk ___ the avenue. (along/under)",
+        "along"
+      ]
+    ],
+    "speak": "Ask for directions from a square to a museum. Give three steps, then check the destination.",
+    "write": "Write directions to a visitor using three instructions and one landmark.",
+    "model": "Walk along the avenue. Cross the bridge and turn right at the traffic light. The museum is next to the tower. Use the entrance on the left.",
+    "feyn": "Объясните разницу между указанием направления и описанием места.",
+    "words": [
+      {
+        "id": "l03u01w01",
+        "en": "avenue",
+        "ru": "проспект",
+        "example": "The museum is on this avenue."
+      },
+      {
+        "id": "l03u01w02",
+        "en": "square",
+        "ru": "площадь",
+        "example": "We meet in the square."
+      },
+      {
+        "id": "l03u01w03",
+        "en": "bridge",
+        "ru": "мост",
+        "example": "Cross the bridge."
+      },
+      {
+        "id": "l03u01w04",
+        "en": "river",
+        "ru": "река",
+        "example": "The river is wide."
+      },
+      {
+        "id": "l03u01w05",
+        "en": "building",
+        "ru": "здание",
+        "example": "That building is tall."
+      },
+      {
+        "id": "l03u01w06",
+        "en": "entrance",
+        "ru": "вход",
+        "example": "The entrance is on the left."
+      },
+      {
+        "id": "l03u01w07",
+        "en": "exit",
+        "ru": "выход",
+        "example": "Follow the exit sign."
+      },
+      {
+        "id": "l03u01w08",
+        "en": "pavement",
+        "ru": "тротуар",
+        "example": "Walk on the pavement."
+      },
+      {
+        "id": "l03u01w09",
+        "en": "crossing",
+        "ru": "переход",
+        "example": "Use the crossing."
+      },
+      {
+        "id": "l03u01w10",
+        "en": "traffic",
+        "ru": "дорожное движение",
+        "example": "Traffic is heavy today."
+      },
+      {
+        "id": "l03u01w11",
+        "en": "light",
+        "ru": "светофор (traffic light)",
+        "example": "Wait at the traffic light."
+      },
+      {
+        "id": "l03u01w12",
+        "en": "block",
+        "ru": "квартал",
+        "example": "Walk one block."
+      },
+      {
+        "id": "l03u01w13",
+        "en": "route",
+        "ru": "маршрут",
+        "example": "This route is shorter."
+      },
+      {
+        "id": "l03u01w14",
+        "en": "distance",
+        "ru": "расстояние",
+        "example": "The distance is two kilometres."
+      },
+      {
+        "id": "l03u01w15",
+        "en": "kilometre",
+        "ru": "километр",
+        "example": "It is one kilometre away."
+      },
+      {
+        "id": "l03u01w16",
+        "en": "landmark",
+        "ru": "ориентир",
+        "example": "The tower is a landmark."
+      },
+      {
+        "id": "l03u01w17",
+        "en": "tower",
+        "ru": "башня",
+        "example": "You can see the tower."
+      },
+      {
+        "id": "l03u01w18",
+        "en": "roundabout",
+        "ru": "круговой перекрёсток",
+        "example": "Turn at the roundabout."
+      },
+      {
+        "id": "l03u01w19",
+        "en": "path",
+        "ru": "тропинка",
+        "example": "Follow the path."
+      },
+      {
+        "id": "l03u01w20",
+        "en": "location",
+        "ru": "местоположение",
+        "example": "Send me the location."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Culture and facilities",
+    "ru": "Культурные учреждения",
+    "goal": "Узнать режим работы, цену и доступность помещения.",
+    "grammar": "There is / there are; can",
+    "rule": "There is вводит один предмет, there are — несколько. Can + базовая форма спрашивает о возможности: Can I borrow a book?",
+    "reading": "The city library has two floors. There is a lift near the entrance. On the first floor there are books for children. The exhibition upstairs is free, but visitors need a ticket for the theatre next door.",
+    "listen": "The gallery opens at ten and closes at five. Admission is free on Tuesday. There are toilets downstairs and a lift near the entrance. You can ask a guide for help.",
+    "rq": [
+      [
+        "Where is the lift?",
+        "near the entrance"
+      ],
+      [
+        "Which event is free?",
+        "the exhibition"
+      ]
+    ],
+    "lq": [
+      [
+        "When is admission free?",
+        "Tuesday"
+      ],
+      [
+        "Where are the toilets?",
+        "downstairs"
+      ]
+    ],
+    "gq": [
+      [
+        "There ___ a lift. (is/are)",
+        "is"
+      ],
+      [
+        "There ___ two floors. (is/are)",
+        "are"
+      ],
+      [
+        "Can I ___ a book? (borrow/borrows)",
+        "borrow"
+      ]
+    ],
+    "speak": "Ask a museum worker about the opening time, admission and accessible entrance.",
+    "write": "Write an information notice for a library with hours, facilities and one rule.",
+    "model": "The library opens at ten and closes at five. There is a lift near the entrance. You can borrow books. Please be quiet.",
+    "feyn": "Как объяснить there is и there are на примере здания?",
+    "words": [
+      {
+        "id": "l03u02w01",
+        "en": "museum",
+        "ru": "музей",
+        "example": "The museum opens at ten."
+      },
+      {
+        "id": "l03u02w02",
+        "en": "library",
+        "ru": "библиотека",
+        "example": "I borrow books from the library."
+      },
+      {
+        "id": "l03u02w03",
+        "en": "theatre",
+        "ru": "театр",
+        "example": "The theatre is near the square."
+      },
+      {
+        "id": "l03u02w04",
+        "en": "gallery",
+        "ru": "галерея",
+        "example": "The gallery is upstairs."
+      },
+      {
+        "id": "l03u02w05",
+        "en": "exhibition",
+        "ru": "выставка",
+        "example": "The exhibition ends on Sunday."
+      },
+      {
+        "id": "l03u02w06",
+        "en": "visitor",
+        "ru": "посетитель",
+        "example": "Every visitor needs a ticket."
+      },
+      {
+        "id": "l03u02w07",
+        "en": "guide",
+        "ru": "гид",
+        "example": "The guide speaks English."
+      },
+      {
+        "id": "l03u02w08",
+        "en": "admission",
+        "ru": "входная плата",
+        "example": "Admission is free today."
+      },
+      {
+        "id": "l03u02w09",
+        "en": "entrance fee",
+        "ru": "плата за вход",
+        "example": "The entrance fee is five pounds."
+      },
+      {
+        "id": "l03u02w10",
+        "en": "opening",
+        "ru": "открытие",
+        "example": "The opening is at nine."
+      },
+      {
+        "id": "l03u02w11",
+        "en": "closing",
+        "ru": "закрытие",
+        "example": "Closing time is six."
+      },
+      {
+        "id": "l03u02w12",
+        "en": "floor",
+        "ru": "этаж",
+        "example": "The café is on the first floor."
+      },
+      {
+        "id": "l03u02w13",
+        "en": "stairs",
+        "ru": "лестница",
+        "example": "Take the stairs."
+      },
+      {
+        "id": "l03u02w14",
+        "en": "lift",
+        "ru": "лифт",
+        "example": "The lift is over there."
+      },
+      {
+        "id": "l03u02w15",
+        "en": "upstairs",
+        "ru": "наверх, наверху",
+        "example": "Go upstairs."
+      },
+      {
+        "id": "l03u02w16",
+        "en": "downstairs",
+        "ru": "вниз, внизу",
+        "example": "The toilets are downstairs."
+      },
+      {
+        "id": "l03u02w17",
+        "en": "toilet",
+        "ru": "туалет",
+        "example": "Where is the toilet?"
+      },
+      {
+        "id": "l03u02w18",
+        "en": "accessible",
+        "ru": "доступный",
+        "example": "The entrance is accessible."
+      },
+      {
+        "id": "l03u02w19",
+        "en": "quiet",
+        "ru": "тихий",
+        "example": "Please be quiet in the library."
+      },
+      {
+        "id": "l03u02w20",
+        "en": "borrow",
+        "ru": "брать взаймы",
+        "example": "Can I borrow this book?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Public transport",
+    "ru": "Общественный транспорт",
+    "goal": "Купить билет, уточнить пересадку и разобраться в расписании.",
+    "grammar": "Questions with does / do; how long",
+    "rule": "Does this tram go to Central? Do these services stop here? How long does the journey take? После does используйте базовую форму глагола.",
+    "reading": "A tram leaves West Square at 8:20. It reaches Central at 8:35. A coach leaves Central at 8:45. A passenger has ten minutes for the transfer. She buys a return ticket and checks the platform.",
+    "listen": "The next underground service is at 9:15. There is a five-minute delay. Change at Central for the airport. A single ticket costs three pounds.",
+    "rq": [
+      [
+        "When does the tram reach Central?",
+        "8:35"
+      ],
+      [
+        "How many minutes are available for the transfer?",
+        "ten"
+      ]
+    ],
+    "lq": [
+      [
+        "What is the scheduled departure time?",
+        "9:15"
+      ],
+      [
+        "Where should passengers change?",
+        "Central"
+      ]
+    ],
+    "gq": [
+      [
+        "Does this tram ___ to Central? (go/goes)",
+        "go"
+      ],
+      [
+        "How long ___ the journey take? (do/does)",
+        "does"
+      ],
+      [
+        "___ these services stop here? (Do/Does)",
+        "Do"
+      ]
+    ],
+    "speak": "Buy a ticket to Central, ask the fare, departure and where to change.",
+    "write": "Write a short travel plan with two services, a transfer time and a ticket choice.",
+    "model": "Take the tram at 8:20 and arrive at Central at 8:35. Change to the coach at 8:45. Buy a return ticket and check the timetable before you leave.",
+    "feyn": "Почему после does не нужно добавлять -s к глаголу?",
+    "words": [
+      {
+        "id": "l03u03w01",
+        "en": "underground",
+        "ru": "метро",
+        "example": "We take the underground."
+      },
+      {
+        "id": "l03u03w02",
+        "en": "tram",
+        "ru": "трамвай",
+        "example": "The tram is coming."
+      },
+      {
+        "id": "l03u03w03",
+        "en": "coach",
+        "ru": "междугородний автобус",
+        "example": "The coach leaves at noon."
+      },
+      {
+        "id": "l03u03w04",
+        "en": "taxi",
+        "ru": "такси",
+        "example": "Let's book a taxi."
+      },
+      {
+        "id": "l03u03w05",
+        "en": "fare",
+        "ru": "стоимость проезда",
+        "example": "The fare is two pounds."
+      },
+      {
+        "id": "l03u03w06",
+        "en": "service",
+        "ru": "рейс, обслуживание",
+        "example": "The next service is at ten."
+      },
+      {
+        "id": "l03u03w07",
+        "en": "connection",
+        "ru": "пересадка, соединение",
+        "example": "We have a connection at Central."
+      },
+      {
+        "id": "l03u03w08",
+        "en": "transfer",
+        "ru": "пересадка",
+        "example": "Allow time for the transfer."
+      },
+      {
+        "id": "l03u03w09",
+        "en": "single",
+        "ru": "билет в одну сторону",
+        "example": "A single, please."
+      },
+      {
+        "id": "l03u03w10",
+        "en": "return ticket",
+        "ru": "билет туда и обратно",
+        "example": "I need a return ticket."
+      },
+      {
+        "id": "l03u03w11",
+        "en": "queue",
+        "ru": "очередь",
+        "example": "Join the queue."
+      },
+      {
+        "id": "l03u03w12",
+        "en": "seat",
+        "ru": "сиденье",
+        "example": "Is this seat free?"
+      },
+      {
+        "id": "l03u03w13",
+        "en": "conductor",
+        "ru": "кондуктор",
+        "example": "Ask the conductor."
+      },
+      {
+        "id": "l03u03w14",
+        "en": "timetable",
+        "ru": "расписание",
+        "example": "Check the timetable."
+      },
+      {
+        "id": "l03u03w15",
+        "en": "delay",
+        "ru": "задержка",
+        "example": "There is a ten-minute delay."
+      },
+      {
+        "id": "l03u03w16",
+        "en": "cancel",
+        "ru": "отменять",
+        "example": "They may cancel the service."
+      },
+      {
+        "id": "l03u03w17",
+        "en": "departure",
+        "ru": "отправление",
+        "example": "Departure is at eight."
+      },
+      {
+        "id": "l03u03w18",
+        "en": "arrival",
+        "ru": "прибытие",
+        "example": "Arrival is at nine."
+      },
+      {
+        "id": "l03u03w19",
+        "en": "board",
+        "ru": "садиться в транспорт",
+        "example": "Board the train now."
+      },
+      {
+        "id": "l03u03w20",
+        "en": "validate",
+        "ru": "валидировать билет",
+        "example": "Validate your ticket before boarding."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Airport and travel",
+    "ru": "Аэропорт и поездки",
+    "goal": "Понять информацию о регистрации, выходе на посадку и багаже.",
+    "grammar": "Must / mustn't; before / after",
+    "rule": "Must + базовая форма выражает обязательное требование. Mustn't выражает запрет. Before и after обозначают последовательность действий.",
+    "reading": "Ravi has an international flight at nine. His check-in closes at seven. After check-in he goes through security. Boarding begins at eight at Gate Four. He keeps his passport ready and checks the departure screen.",
+    "listen": "Flight 204 departs at eleven. Check-in closes at nine. Boarding starts at ten at Gate Six. After landing, collect your baggage from belt two.",
+    "rq": [
+      [
+        "When does check-in close?",
+        "at seven"
+      ],
+      [
+        "Which gate is used?",
+        "Gate Four"
+      ]
+    ],
+    "lq": [
+      [
+        "When does boarding start?",
+        "at ten"
+      ],
+      [
+        "Which baggage belt is mentioned?",
+        "belt two"
+      ]
+    ],
+    "gq": [
+      [
+        "You must ___ your passport. (show/shows)",
+        "show"
+      ],
+      [
+        "You mustn't ___ the flight. (miss/misses)",
+        "miss"
+      ],
+      [
+        "Collect baggage ___ landing. (after/during)",
+        "after"
+      ]
+    ],
+    "speak": "Ask an airport worker about check-in, gate and boarding time.",
+    "write": "Write a checklist for a fictional flight using must, before and after.",
+    "model": "Check the terminal before leaving home. You must bring your passport. Go through security after check-in. Check the gate and boarding time.",
+    "feyn": "Чем mustn't отличается от отсутствия необходимости?",
+    "words": [
+      {
+        "id": "l03u04w01",
+        "en": "luggage",
+        "ru": "багаж",
+        "example": "Keep your luggage with you."
+      },
+      {
+        "id": "l03u04w02",
+        "en": "suitcase",
+        "ru": "чемодан",
+        "example": "This suitcase is heavy."
+      },
+      {
+        "id": "l03u04w03",
+        "en": "backpack",
+        "ru": "рюкзак",
+        "example": "My backpack is small."
+      },
+      {
+        "id": "l03u04w04",
+        "en": "passport",
+        "ru": "паспорт",
+        "example": "Show your passport."
+      },
+      {
+        "id": "l03u04w05",
+        "en": "visa",
+        "ru": "виза",
+        "example": "Check whether you need a visa."
+      },
+      {
+        "id": "l03u04w06",
+        "en": "terminal",
+        "ru": "терминал",
+        "example": "We need Terminal Two."
+      },
+      {
+        "id": "l03u04w07",
+        "en": "gate",
+        "ru": "выход на посадку",
+        "example": "Go to Gate Twelve."
+      },
+      {
+        "id": "l03u04w08",
+        "en": "boarding",
+        "ru": "посадка",
+        "example": "Boarding begins at seven."
+      },
+      {
+        "id": "l03u04w09",
+        "en": "security",
+        "ru": "служба безопасности",
+        "example": "We go through security."
+      },
+      {
+        "id": "l03u04w10",
+        "en": "customs",
+        "ru": "таможня",
+        "example": "Follow the signs to customs."
+      },
+      {
+        "id": "l03u04w11",
+        "en": "check-in",
+        "ru": "регистрация",
+        "example": "Check-in closes at six."
+      },
+      {
+        "id": "l03u04w12",
+        "en": "baggage",
+        "ru": "багаж",
+        "example": "Where is baggage reclaim?"
+      },
+      {
+        "id": "l03u04w13",
+        "en": "belt",
+        "ru": "лента, ремень",
+        "example": "The bags are on belt three."
+      },
+      {
+        "id": "l03u04w14",
+        "en": "domestic",
+        "ru": "внутренний",
+        "example": "This is a domestic flight."
+      },
+      {
+        "id": "l03u04w15",
+        "en": "international",
+        "ru": "международный",
+        "example": "It is an international flight."
+      },
+      {
+        "id": "l03u04w16",
+        "en": "destination",
+        "ru": "пункт назначения",
+        "example": "What is your destination?"
+      },
+      {
+        "id": "l03u04w17",
+        "en": "abroad",
+        "ru": "за границей",
+        "example": "She works abroad."
+      },
+      {
+        "id": "l03u04w18",
+        "en": "land",
+        "ru": "приземляться",
+        "example": "We land at noon."
+      },
+      {
+        "id": "l03u04w19",
+        "en": "depart",
+        "ru": "отправляться",
+        "example": "We depart at eight."
+      },
+      {
+        "id": "l03u04w20",
+        "en": "miss",
+        "ru": "пропускать",
+        "example": "Do not miss your flight."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Accommodation",
+    "ru": "Гостиницы и жильё",
+    "goal": "Забронировать комнату, уточнить условия и сообщить о проблеме.",
+    "grammar": "Would like / could; polite requests",
+    "rule": "Would like + существительное или to + глагол обозначает вежливое желание. Could you + базовая форма — вежливая просьба.",
+    "reading": "Sara has a reservation for two nights. Breakfast is included, but parking has an extra charge. Checkout is at eleven. Her room is noisy, so she asks reception for a quieter room.",
+    "listen": "Good afternoon. We have a double room available for two nights. Breakfast is included. A deposit of twenty pounds is required. Checkout is at ten.",
+    "rq": [
+      [
+        "How many nights is the booking for?",
+        "two"
+      ],
+      [
+        "What is not included?",
+        "parking"
+      ]
+    ],
+    "lq": [
+      [
+        "How much is the deposit?",
+        "twenty pounds"
+      ],
+      [
+        "What time is checkout?",
+        "at ten"
+      ]
+    ],
+    "gq": [
+      [
+        "I would like ___ a room. (to book/book)",
+        "to book"
+      ],
+      [
+        "Could you ___ the booking? (confirm/confirms)",
+        "confirm"
+      ],
+      [
+        "Is breakfast ___? (included/include)",
+        "included"
+      ]
+    ],
+    "speak": "Make a reservation for two nights and request a quiet room. Ask about the deposit.",
+    "write": "Write a polite message confirming a reservation and asking about checkout.",
+    "model": "Hello, I have a reservation for two nights. Could you confirm that breakfast is included? I would like a quiet room. What time is checkout? Thank you.",
+    "feyn": "Объясните, почему Could you confirm звучит как просьба, а не приказ.",
+    "words": [
+      {
+        "id": "l03u05w01",
+        "en": "hotel",
+        "ru": "гостиница",
+        "example": "The hotel is near the station."
+      },
+      {
+        "id": "l03u05w02",
+        "en": "reception",
+        "ru": "стойка регистрации",
+        "example": "Ask at reception."
+      },
+      {
+        "id": "l03u05w03",
+        "en": "reservation",
+        "ru": "бронирование",
+        "example": "I have a reservation."
+      },
+      {
+        "id": "l03u05w04",
+        "en": "confirm",
+        "ru": "подтвердить",
+        "example": "Please confirm the booking."
+      },
+      {
+        "id": "l03u05w05",
+        "en": "booking",
+        "ru": "бронирование",
+        "example": "Your booking is for two nights."
+      },
+      {
+        "id": "l03u05w06",
+        "en": "guest",
+        "ru": "гость",
+        "example": "The guest needs a key."
+      },
+      {
+        "id": "l03u05w07",
+        "en": "hostel",
+        "ru": "хостел",
+        "example": "The hostel has a kitchen."
+      },
+      {
+        "id": "l03u05w08",
+        "en": "accommodation",
+        "ru": "жильё",
+        "example": "We need accommodation."
+      },
+      {
+        "id": "l03u05w09",
+        "en": "double",
+        "ru": "двухместный",
+        "example": "We booked a double room."
+      },
+      {
+        "id": "l03u05w10",
+        "en": "available",
+        "ru": "доступный, свободный",
+        "example": "Is a room available?"
+      },
+      {
+        "id": "l03u05w11",
+        "en": "included",
+        "ru": "включённый",
+        "example": "Is breakfast included?"
+      },
+      {
+        "id": "l03u05w12",
+        "en": "deposit",
+        "ru": "залог",
+        "example": "A deposit is required."
+      },
+      {
+        "id": "l03u05w13",
+        "en": "charge",
+        "ru": "плата",
+        "example": "There is an extra charge."
+      },
+      {
+        "id": "l03u05w14",
+        "en": "bill",
+        "ru": "счёт",
+        "example": "Could I have the bill?"
+      },
+      {
+        "id": "l03u05w15",
+        "en": "checkout",
+        "ru": "выезд",
+        "example": "Checkout is at eleven."
+      },
+      {
+        "id": "l03u05w16",
+        "en": "towel rail",
+        "ru": "держатель полотенца",
+        "example": "The towel rail is broken."
+      },
+      {
+        "id": "l03u05w17",
+        "en": "blanket",
+        "ru": "одеяло",
+        "example": "Could I have a blanket?"
+      },
+      {
+        "id": "l03u05w18",
+        "en": "pillow",
+        "ru": "подушка",
+        "example": "I need another pillow."
+      },
+      {
+        "id": "l03u05w19",
+        "en": "noisy",
+        "ru": "шумный",
+        "example": "The room is noisy."
+      },
+      {
+        "id": "l03u05w20",
+        "en": "comfortable",
+        "ru": "удобный",
+        "example": "The bed is comfortable."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Post and delivery",
+    "ru": "Почта и доставка",
+    "goal": "Отправить посылку, правильно заполнить данные и уточнить доставку.",
+    "grammar": "Need to / have to; sequencing",
+    "rule": "Need to и have to + базовая форма выражают необходимость. First, then, finally помогают описать порядок действий.",
+    "reading": "Maya wants to send a fragile parcel. The clerk weighs it and asks for the recipient's postcode. She writes the label, pays the fee and keeps the tracking number. Delivery takes three days.",
+    "listen": "Your parcel is ready to collect at counter three. You need to bring identification and the tracking number. Collection is available until six today.",
+    "rq": [
+      [
+        "What does the clerk ask for?",
+        "the postcode"
+      ],
+      [
+        "What does Maya keep?",
+        "the tracking number"
+      ]
+    ],
+    "lq": [
+      [
+        "Which counter is it?",
+        "counter three"
+      ],
+      [
+        "Until what time can you collect it?",
+        "six"
+      ]
+    ],
+    "gq": [
+      [
+        "You need to ___ the postcode. (write/writes)",
+        "write"
+      ],
+      [
+        "She has to ___ the label. (sign/signs)",
+        "sign"
+      ],
+      [
+        "First weigh it, ___ pay. (then/because)",
+        "then"
+      ]
+    ],
+    "speak": "Ask about sending a parcel, delivery time, tracking and insurance.",
+    "write": "Write four steps for collecting a parcel at a post office.",
+    "model": "First check the tracking number. Then go to counter three. Bring identification and sign for the parcel. Finally, keep the receipt.",
+    "feyn": "Объясните порядок действий словами first, then, finally.",
+    "words": [
+      {
+        "id": "l03u06w01",
+        "en": "post",
+        "ru": "почта",
+        "example": "I send the letter by post."
+      },
+      {
+        "id": "l03u06w02",
+        "en": "parcel",
+        "ru": "посылка",
+        "example": "I need to send a parcel."
+      },
+      {
+        "id": "l03u06w03",
+        "en": "envelope",
+        "ru": "конверт",
+        "example": "Put the letter in the envelope."
+      },
+      {
+        "id": "l03u06w04",
+        "en": "stamp",
+        "ru": "марка",
+        "example": "I need a stamp."
+      },
+      {
+        "id": "l03u06w05",
+        "en": "delivery",
+        "ru": "доставка",
+        "example": "Delivery takes two days."
+      },
+      {
+        "id": "l03u06w06",
+        "en": "collect",
+        "ru": "забирать",
+        "example": "Collect your parcel here."
+      },
+      {
+        "id": "l03u06w07",
+        "en": "counter",
+        "ru": "стойка",
+        "example": "Go to counter four."
+      },
+      {
+        "id": "l03u06w08",
+        "en": "clerk",
+        "ru": "служащий",
+        "example": "Ask the clerk for help."
+      },
+      {
+        "id": "l03u06w09",
+        "en": "weigh",
+        "ru": "взвешивать",
+        "example": "Please weigh this parcel."
+      },
+      {
+        "id": "l03u06w10",
+        "en": "weight",
+        "ru": "вес",
+        "example": "What is the weight?"
+      },
+      {
+        "id": "l03u06w11",
+        "en": "package",
+        "ru": "упаковка, посылка",
+        "example": "The package is sealed."
+      },
+      {
+        "id": "l03u06w12",
+        "en": "tracking",
+        "ru": "отслеживание",
+        "example": "Here is the tracking number."
+      },
+      {
+        "id": "l03u06w13",
+        "en": "signature",
+        "ru": "подпись",
+        "example": "We need your signature."
+      },
+      {
+        "id": "l03u06w14",
+        "en": "sign",
+        "ru": "подписывать",
+        "example": "Sign here, please."
+      },
+      {
+        "id": "l03u06w15",
+        "en": "postcode",
+        "ru": "почтовый индекс",
+        "example": "Write the postcode clearly."
+      },
+      {
+        "id": "l03u06w16",
+        "en": "sender",
+        "ru": "отправитель",
+        "example": "The sender lives in London."
+      },
+      {
+        "id": "l03u06w17",
+        "en": "recipient",
+        "ru": "получатель",
+        "example": "The recipient signs for the parcel."
+      },
+      {
+        "id": "l03u06w18",
+        "en": "label",
+        "ru": "этикетка",
+        "example": "Put the label on the box."
+      },
+      {
+        "id": "l03u06w19",
+        "en": "fragile",
+        "ru": "хрупкий",
+        "example": "The contents are fragile."
+      },
+      {
+        "id": "l03u06w20",
+        "en": "insured",
+        "ru": "застрахованный",
+        "example": "Is the parcel insured?"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Banking and payments",
+    "ru": "Банковские услуги",
+    "goal": "Уточнить комиссию, сумму и порядок оплаты на английском.",
+    "grammar": "How much / how many; amounts",
+    "rule": "How much относится к сумме и неисчисляемым понятиям: How much is the fee? How many относится к исчисляемым предметам во множественном числе.",
+    "reading": "Leo wants to exchange money. The clerk explains that the transaction has a fee of two pounds. Leo checks the amount before confirming the payment. He keeps the receipt and never shares his PIN.",
+    "listen": "Your balance is forty pounds. The payment is twelve pounds and the fee is one pound. The total charge is thirteen pounds. Please check the amount before confirming.",
+    "rq": [
+      [
+        "How much is the fee?",
+        "two pounds"
+      ],
+      [
+        "What does Leo keep?",
+        "the receipt"
+      ]
+    ],
+    "lq": [
+      [
+        "What is the total charge?",
+        "thirteen pounds"
+      ],
+      [
+        "How much is the fee?",
+        "one pound"
+      ]
+    ],
+    "gq": [
+      [
+        "How ___ is the fee? (much/many)",
+        "much"
+      ],
+      [
+        "How ___ transactions are listed? (many/much)",
+        "many"
+      ],
+      [
+        "Please ___ the amount. (check/checks)",
+        "check"
+      ]
+    ],
+    "speak": "Ask a clerk about a payment fee and total amount. Use fictional values only.",
+    "write": "Write a payment confirmation showing amount, fee and total. Use 20, 2 and 22 pounds.",
+    "model": "The payment amount is twenty pounds. The fee is two pounds. The total charge is twenty-two pounds. Please confirm the amount and keep the receipt.",
+    "feyn": "Как различить how much и how many на примере денег и платежей?",
+    "words": [
+      {
+        "id": "l03u07w01",
+        "en": "account",
+        "ru": "счёт",
+        "example": "I need to open an account."
+      },
+      {
+        "id": "l03u07w02",
+        "en": "balance",
+        "ru": "остаток",
+        "example": "Check your balance."
+      },
+      {
+        "id": "l03u07w03",
+        "en": "withdraw",
+        "ru": "снимать деньги",
+        "example": "I want to withdraw cash."
+      },
+      {
+        "id": "l03u07w04",
+        "en": "exchange",
+        "ru": "обменивать",
+        "example": "Where can I exchange money?"
+      },
+      {
+        "id": "l03u07w05",
+        "en": "currency",
+        "ru": "валюта",
+        "example": "What currency do you use?"
+      },
+      {
+        "id": "l03u07w06",
+        "en": "rate",
+        "ru": "курс",
+        "example": "What is the exchange rate?"
+      },
+      {
+        "id": "l03u07w07",
+        "en": "fee",
+        "ru": "комиссия",
+        "example": "There is a small fee."
+      },
+      {
+        "id": "l03u07w08",
+        "en": "amount",
+        "ru": "сумма",
+        "example": "Enter the amount."
+      },
+      {
+        "id": "l03u07w09",
+        "en": "payment",
+        "ru": "платёж",
+        "example": "The payment is complete."
+      },
+      {
+        "id": "l03u07w10",
+        "en": "machine",
+        "ru": "автомат",
+        "example": "Use the ticket machine."
+      },
+      {
+        "id": "l03u07w11",
+        "en": "PIN",
+        "ru": "ПИН-код",
+        "example": "Never share your PIN."
+      },
+      {
+        "id": "l03u07w12",
+        "en": "transaction",
+        "ru": "операция",
+        "example": "The transaction is complete."
+      },
+      {
+        "id": "l03u07w13",
+        "en": "statement",
+        "ru": "выписка",
+        "example": "I need a bank statement."
+      },
+      {
+        "id": "l03u07w14",
+        "en": "branch",
+        "ru": "отделение",
+        "example": "This branch opens at nine."
+      },
+      {
+        "id": "l03u07w15",
+        "en": "refund",
+        "ru": "возврат денег",
+        "example": "Can I get a refund?"
+      },
+      {
+        "id": "l03u07w16",
+        "en": "contactless",
+        "ru": "бесконтактный",
+        "example": "Can I pay contactless?"
+      },
+      {
+        "id": "l03u07w17",
+        "en": "total",
+        "ru": "итоговая сумма",
+        "example": "The total is twelve pounds."
+      },
+      {
+        "id": "l03u07w18",
+        "en": "receipt number",
+        "ru": "номер квитанции",
+        "example": "Keep the receipt number."
+      },
+      {
+        "id": "l03u07w19",
+        "en": "secure",
+        "ru": "безопасный",
+        "example": "Use a secure connection."
+      },
+      {
+        "id": "l03u07w20",
+        "en": "limit",
+        "ru": "лимит",
+        "example": "What is the daily limit?"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Help and safety",
+    "ru": "Помощь и безопасность",
+    "goal": "Понятно описать проблему и запросить помощь.",
+    "grammar": "Past Simple: was / were; basic past forms",
+    "rule": "Для завершённой ситуации используйте Past Simple: I lost my bag. It was blue. My keys were inside. Для текущей просьбы: Could you help me?",
+    "reading": "Tom lost his backpack near the station yesterday. It was black with a red label. His notebook and keys were inside. He asks an officer for help and gives a contact number.",
+    "listen": "A visitor lost a blue suitcase near the museum at two. A white label was on the suitcase. The visitor asks for help and leaves a contact number.",
+    "rq": [
+      [
+        "What colour was the backpack?",
+        "black"
+      ],
+      [
+        "What was inside?",
+        "a notebook and keys"
+      ]
+    ],
+    "lq": [
+      [
+        "Where was the suitcase lost?",
+        "near the museum"
+      ],
+      [
+        "What colour was the label?",
+        "white"
+      ]
+    ],
+    "gq": [
+      [
+        "The bag ___ black. (was/were)",
+        "was"
+      ],
+      [
+        "The keys ___ inside. (was/were)",
+        "were"
+      ],
+      [
+        "I ___ my bag yesterday. (lost/lose)",
+        "lost"
+      ]
+    ],
+    "speak": "Describe a lost fictional item: place, time, colour, contents and a request for help.",
+    "write": "Write a brief lost-property report without real personal information.",
+    "model": "I lost a black backpack near the station yesterday. It had a red label. My keys were inside. Could you help me find it? I can provide a contact number.",
+    "feyn": "Почему was используется с одним предметом, а were с несколькими?",
+    "words": [
+      {
+        "id": "l03u08w01",
+        "en": "clinic",
+        "ru": "клиника",
+        "example": "The clinic opens at nine."
+      },
+      {
+        "id": "l03u08w02",
+        "en": "dentist",
+        "ru": "стоматолог",
+        "example": "I need to see a dentist."
+      },
+      {
+        "id": "l03u08w03",
+        "en": "emergency",
+        "ru": "экстренная ситуация",
+        "example": "Call for help in an emergency."
+      },
+      {
+        "id": "l03u08w04",
+        "en": "ambulance",
+        "ru": "скорая помощь",
+        "example": "An ambulance is on its way."
+      },
+      {
+        "id": "l03u08w05",
+        "en": "police",
+        "ru": "полиция",
+        "example": "Ask the police for help."
+      },
+      {
+        "id": "l03u08w06",
+        "en": "officer",
+        "ru": "сотрудник, офицер",
+        "example": "The officer asks for my name."
+      },
+      {
+        "id": "l03u08w07",
+        "en": "lost",
+        "ru": "потерянный",
+        "example": "My bag is lost."
+      },
+      {
+        "id": "l03u08w08",
+        "en": "stolen",
+        "ru": "украденный",
+        "example": "My bicycle was stolen."
+      },
+      {
+        "id": "l03u08w09",
+        "en": "describe",
+        "ru": "описывать",
+        "example": "Can you describe the bag?"
+      },
+      {
+        "id": "l03u08w10",
+        "en": "details",
+        "ru": "подробности",
+        "example": "Write down the details."
+      },
+      {
+        "id": "l03u08w11",
+        "en": "contact",
+        "ru": "контакт",
+        "example": "Give us a contact number."
+      },
+      {
+        "id": "l03u08w12",
+        "en": "safe",
+        "ru": "безопасный",
+        "example": "Stay in a safe place."
+      },
+      {
+        "id": "l03u08w13",
+        "en": "danger",
+        "ru": "опасность",
+        "example": "Keep away from danger."
+      },
+      {
+        "id": "l03u08w14",
+        "en": "injury",
+        "ru": "травма",
+        "example": "Tell the nurse about the injury."
+      },
+      {
+        "id": "l03u08w15",
+        "en": "accident",
+        "ru": "несчастный случай",
+        "example": "There was an accident."
+      },
+      {
+        "id": "l03u08w16",
+        "en": "assistance",
+        "ru": "помощь",
+        "example": "I need assistance."
+      },
+      {
+        "id": "l03u08w17",
+        "en": "report number",
+        "ru": "номер заявления",
+        "example": "Keep the report number."
+      },
+      {
+        "id": "l03u08w18",
+        "en": "witness",
+        "ru": "свидетель",
+        "example": "A witness saw the accident."
+      },
+      {
+        "id": "l03u08w19",
+        "en": "identify",
+        "ru": "опознать",
+        "example": "Can you identify the suitcase?"
+      },
+      {
+        "id": "l03u08w20",
+        "en": "missing",
+        "ru": "пропавший",
+        "example": "My wallet is missing."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Public services",
+    "ru": "Государственные услуги",
+    "goal": "Составить запрос в учреждение и уточнить требования к заявлению.",
+    "grammar": "Indirect questions; polite information requests",
+    "rule": "Вежливые вопросы: Could you tell me where the office is? После where в косвенном вопросе порядок слов прямой: the office is, не is the office.",
+    "reading": "A resident wants a parking permit. She visits the local authority website, reads the requirements and submits an application. She receives a reference number. She checks the status two days later. The deadline is Friday.",
+    "listen": "To request a certificate, complete the application and bring identification. Submit the form by Thursday. The department will provide a reference number so you can check the status.",
+    "rq": [
+      [
+        "What does the resident apply for?",
+        "a parking permit"
+      ],
+      [
+        "When is the deadline?",
+        "Friday"
+      ]
+    ],
+    "lq": [
+      [
+        "What must the applicant bring?",
+        "identification"
+      ],
+      [
+        "When should the form be submitted?",
+        "Thursday"
+      ]
+    ],
+    "gq": [
+      [
+        "Could you tell me where the office ___? (is/is it)",
+        "is"
+      ],
+      [
+        "Could you ___ me the requirements? (tell/tells)",
+        "tell"
+      ],
+      [
+        "I would like to ___ an application. (submit/submits)",
+        "submit"
+      ]
+    ],
+    "speak": "Ask a public service clerk about requirements, submission, deadline and status.",
+    "write": "Write a formal short request for information about a fictional certificate.",
+    "model": "Dear Sir or Madam, I would like to request information about the application for a certificate. Could you tell me which documents are required and when the deadline is? Thank you for your assistance.",
+    "feyn": "Объясните порядок слов в прямом и косвенном вопросе.",
+    "words": [
+      {
+        "id": "l03u09w01",
+        "en": "institution",
+        "ru": "учреждение",
+        "example": "This institution serves the public."
+      },
+      {
+        "id": "l03u09w02",
+        "en": "authority",
+        "ru": "орган власти",
+        "example": "Contact the local authority."
+      },
+      {
+        "id": "l03u09w03",
+        "en": "council",
+        "ru": "муниципальный совет",
+        "example": "The council provides local services."
+      },
+      {
+        "id": "l03u09w04",
+        "en": "department",
+        "ru": "отдел",
+        "example": "Which department handles requests?"
+      },
+      {
+        "id": "l03u09w05",
+        "en": "public",
+        "ru": "общественный",
+        "example": "This is a public service."
+      },
+      {
+        "id": "l03u09w06",
+        "en": "citizen",
+        "ru": "гражданин",
+        "example": "Every citizen can ask for information."
+      },
+      {
+        "id": "l03u09w07",
+        "en": "resident",
+        "ru": "житель",
+        "example": "Residents can use this service."
+      },
+      {
+        "id": "l03u09w08",
+        "en": "application",
+        "ru": "заявление",
+        "example": "Complete the application."
+      },
+      {
+        "id": "l03u09w09",
+        "en": "applicant",
+        "ru": "заявитель",
+        "example": "The applicant needs identification."
+      },
+      {
+        "id": "l03u09w10",
+        "en": "request",
+        "ru": "запрос",
+        "example": "Submit a request online."
+      },
+      {
+        "id": "l03u09w11",
+        "en": "submit",
+        "ru": "подавать",
+        "example": "Submit the form by Friday."
+      },
+      {
+        "id": "l03u09w12",
+        "en": "required",
+        "ru": "необходимый",
+        "example": "A signature is required."
+      },
+      {
+        "id": "l03u09w13",
+        "en": "copy of ID",
+        "ru": "копия удостоверения",
+        "example": "Bring a copy of ID."
+      },
+      {
+        "id": "l03u09w14",
+        "en": "identification",
+        "ru": "удостоверение личности",
+        "example": "Please bring identification."
+      },
+      {
+        "id": "l03u09w15",
+        "en": "certificate",
+        "ru": "справка, сертификат",
+        "example": "I need a certificate."
+      },
+      {
+        "id": "l03u09w16",
+        "en": "permit",
+        "ru": "разрешение",
+        "example": "Apply for a parking permit."
+      },
+      {
+        "id": "l03u09w17",
+        "en": "deadline",
+        "ru": "крайний срок",
+        "example": "The deadline is Friday."
+      },
+      {
+        "id": "l03u09w18",
+        "en": "process",
+        "ru": "процесс, обрабатывать",
+        "example": "The process takes five days."
+      },
+      {
+        "id": "l03u09w19",
+        "en": "status",
+        "ru": "статус",
+        "example": "Check the application status."
+      },
+      {
+        "id": "l03u09w20",
+        "en": "outcome",
+        "ru": "результат",
+        "example": "We will explain the outcome."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Complaints and follow-up",
+    "ru": "Жалобы и последующие обращения",
+    "goal": "Сообщить о проблеме, указать факт и запросить решение.",
+    "grammar": "Past Simple and polite requests; because / so",
+    "rule": "Опишите факт в Past Simple, затем просьбу с could. Because вводит причину, so — следствие. Не придумывайте неизвестную причину проблемы.",
+    "reading": "A resident received a damaged parcel on Monday. She took a photo and kept the receipt. She wrote to the service department with the reference number and asked for a replacement. The department promised a response on Wednesday.",
+    "listen": "We received your complaint on Tuesday. We apologise for the inconvenience. Please send a photo of the damaged item and the reference number. We expect to respond by Friday.",
+    "rq": [
+      [
+        "When did the parcel arrive?",
+        "Monday"
+      ],
+      [
+        "What did she request?",
+        "a replacement"
+      ]
+    ],
+    "lq": [
+      [
+        "What should the customer send?",
+        "a photo and the reference number"
+      ],
+      [
+        "When is the expected response?",
+        "Friday"
+      ]
+    ],
+    "gq": [
+      [
+        "I ___ a damaged parcel yesterday. (received/receive)",
+        "received"
+      ],
+      [
+        "Could you ___ the item? (replace/replaces)",
+        "replace"
+      ],
+      [
+        "The lift is broken, ___ we need a repair. (so/because)",
+        "so"
+      ]
+    ],
+    "speak": "Role-play a polite complaint. Give a fact, a reference and a clear requested solution.",
+    "write": "Write a short complaint with a fact, impact, requested solution and response date.",
+    "model": "Dear Service Team, I received a damaged parcel on Monday. The item cannot be used. Could you arrange a replacement and confirm the expected date by Friday? My reference number is ABC123. Thank you.",
+    "feyn": "Объясните, почему в жалобе важно отделять наблюдаемые факты от предположений.",
+    "words": [
+      {
+        "id": "l03u10w01",
+        "en": "complaint",
+        "ru": "жалоба",
+        "example": "I want to make a complaint."
+      },
+      {
+        "id": "l03u10w02",
+        "en": "issue",
+        "ru": "вопрос, проблема",
+        "example": "Please explain the issue."
+      },
+      {
+        "id": "l03u10w03",
+        "en": "fault",
+        "ru": "неисправность",
+        "example": "There is a fault with the lift."
+      },
+      {
+        "id": "l03u10w04",
+        "en": "repair",
+        "ru": "ремонтировать",
+        "example": "They will repair the lift."
+      },
+      {
+        "id": "l03u10w05",
+        "en": "replace",
+        "ru": "заменять",
+        "example": "Can you replace this item?"
+      },
+      {
+        "id": "l03u10w06",
+        "en": "damaged",
+        "ru": "повреждённый",
+        "example": "The package is damaged."
+      },
+      {
+        "id": "l03u10w07",
+        "en": "incorrect",
+        "ru": "неверный",
+        "example": "The address is incorrect."
+      },
+      {
+        "id": "l03u10w08",
+        "en": "solution",
+        "ru": "решение проблемы",
+        "example": "We need a solution."
+      },
+      {
+        "id": "l03u10w09",
+        "en": "resolve",
+        "ru": "решать проблему",
+        "example": "We will resolve the issue."
+      },
+      {
+        "id": "l03u10w10",
+        "en": "apologise",
+        "ru": "извиняться",
+        "example": "We apologise for the delay."
+      },
+      {
+        "id": "l03u10w11",
+        "en": "inconvenience",
+        "ru": "неудобство",
+        "example": "Sorry for the inconvenience."
+      },
+      {
+        "id": "l03u10w12",
+        "en": "arrange",
+        "ru": "организовать",
+        "example": "We can arrange a repair."
+      },
+      {
+        "id": "l03u10w13",
+        "en": "follow-up",
+        "ru": "последующее обращение",
+        "example": "Send a follow-up message."
+      },
+      {
+        "id": "l03u10w14",
+        "en": "reference",
+        "ru": "ссылочный номер",
+        "example": "Quote your reference number."
+      },
+      {
+        "id": "l03u10w15",
+        "en": "evidence",
+        "ru": "доказательство",
+        "example": "Keep the evidence of payment."
+      },
+      {
+        "id": "l03u10w16",
+        "en": "update",
+        "ru": "обновление",
+        "example": "Please send an update."
+      },
+      {
+        "id": "l03u10w17",
+        "en": "expected",
+        "ru": "ожидаемый",
+        "example": "What is the expected date?"
+      },
+      {
+        "id": "l03u10w18",
+        "en": "response",
+        "ru": "ответ",
+        "example": "We await your response."
+      },
+      {
+        "id": "l03u10w19",
+        "en": "escalate",
+        "ru": "передавать на более высокий уровень",
+        "example": "Please escalate the issue if necessary."
+      },
+      {
+        "id": "l03u10w20",
+        "en": "satisfaction",
+        "ru": "удовлетворённость",
+        "example": "We measure customer satisfaction."
+      }
+    ]
+  }
+]

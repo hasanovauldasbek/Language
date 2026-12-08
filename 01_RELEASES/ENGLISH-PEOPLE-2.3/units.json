@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "title": "People and relationships",
+    "ru": "Люди и отношения",
+    "goal": "Представить родственника и рассказать, кто чем занимается сейчас.",
+    "grammar": "Present Continuous: affirmative",
+    "rule": "Для действия сейчас используйте am/is/are + глагол с -ing: My cousin is visiting us. Для регулярных действий используйте Present Simple: She visits us every year.",
+    "reading": "Mira lives with her partner. Today her cousin and nephew are visiting. Her neighbour is helping to prepare lunch. The adults are talking in the kitchen, and her nephew is drawing a picture. Mira is happy to see her relatives.",
+    "listen": "My aunt is staying with us this week. Her daughter is studying in the library now. My uncle is coming on Saturday. We are having lunch together at home.",
+    "rq": [
+      [
+        "Who is helping with lunch?",
+        "her neighbour"
+      ],
+      [
+        "What is the nephew doing?",
+        "drawing a picture"
+      ]
+    ],
+    "lq": [
+      [
+        "Who is staying with us?",
+        "my aunt"
+      ],
+      [
+        "When is my uncle coming?",
+        "on Saturday"
+      ]
+    ],
+    "gq": [
+      [
+        "My cousin ___ visiting us. (is/are)",
+        "is"
+      ],
+      [
+        "They are ___ lunch. (prepare/preparing)",
+        "preparing"
+      ],
+      [
+        "I ___ reading now. (am/is)",
+        "am"
+      ]
+    ],
+    "speak": "Introduce two people you know. Say what they usually do and what they are doing now.",
+    "write": "Write 5 sentences about relatives or imaginary people. Include two actions happening now.",
+    "model": "My cousin works in a shop. Today she is visiting us. Her son is playing outside. My aunt is cooking lunch. We are talking together.",
+    "feyn": "Объясните, почему I am reading, а не I is reading.",
+    "words": [
+      {
+        "id": "l04u01w01",
+        "en": "neighbour",
+        "ru": "сосед",
+        "example": "Our neighbour is friendly."
+      },
+      {
+        "id": "l04u01w02",
+        "en": "adult",
+        "ru": "взрослый",
+        "example": "Every adult can join."
+      },
+      {
+        "id": "l04u01w03",
+        "en": "teenager",
+        "ru": "подросток",
+        "example": "The teenager is reading."
+      },
+      {
+        "id": "l04u01w04",
+        "en": "relative",
+        "ru": "родственник",
+        "example": "A relative is staying with us."
+      },
+      {
+        "id": "l04u01w05",
+        "en": "cousin",
+        "ru": "двоюродный брат или сестра",
+        "example": "My cousin lives nearby."
+      },
+      {
+        "id": "l04u01w06",
+        "en": "uncle",
+        "ru": "дядя",
+        "example": "My uncle is visiting us."
+      },
+      {
+        "id": "l04u01w07",
+        "en": "aunt",
+        "ru": "тётя",
+        "example": "Her aunt is a nurse."
+      },
+      {
+        "id": "l04u01w08",
+        "en": "nephew",
+        "ru": "племянник",
+        "example": "His nephew is eight."
+      },
+      {
+        "id": "l04u01w09",
+        "en": "niece",
+        "ru": "племянница",
+        "example": "My niece loves music."
+      },
+      {
+        "id": "l04u01w10",
+        "en": "grandparent",
+        "ru": "бабушка или дедушка",
+        "example": "A grandparent is coming to dinner."
+      },
+      {
+        "id": "l04u01w11",
+        "en": "grandson",
+        "ru": "внук",
+        "example": "Their grandson is at school."
+      },
+      {
+        "id": "l04u01w12",
+        "en": "granddaughter",
+        "ru": "внучка",
+        "example": "Their granddaughter is drawing."
+      },
+      {
+        "id": "l04u01w13",
+        "en": "partner",
+        "ru": "партнёр",
+        "example": "Her partner works here."
+      },
+      {
+        "id": "l04u01w14",
+        "en": "couple",
+        "ru": "пара",
+        "example": "The couple is moving house."
+      },
+      {
+        "id": "l04u01w15",
+        "en": "stranger",
+        "ru": "незнакомец",
+        "example": "A stranger is asking for directions."
+      },
+      {
+        "id": "l04u01w16",
+        "en": "friendship",
+        "ru": "дружба",
+        "example": "Their friendship is strong."
+      },
+      {
+        "id": "l04u01w17",
+        "en": "relationship",
+        "ru": "отношения",
+        "example": "We have a good relationship."
+      },
+      {
+        "id": "l04u01w18",
+        "en": "familiar",
+        "ru": "знакомый",
+        "example": "That voice sounds familiar."
+      },
+      {
+        "id": "l04u01w19",
+        "en": "friendly",
+        "ru": "дружелюбный",
+        "example": "Our new colleague is friendly."
+      },
+      {
+        "id": "l04u01w20",
+        "en": "sociable",
+        "ru": "общительный",
+        "example": "He is sociable and kind."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Describing people",
+    "ru": "Описание людей",
+    "goal": "Описать внешность и характер человека без оценочных ярлыков.",
+    "grammar": "Adjectives; look and seem",
+    "rule": "Прилагательное ставится перед существительным или после be, look, seem: a cheerful person; She looks cheerful. Для волос и очков используйте has и wears.",
+    "reading": "Daniel is tall and has curly hair. He wears glasses. He is usually quiet, but he is cheerful with his friends. At work he is patient with new colleagues. His sister looks confident and speaks calmly during meetings.",
+    "listen": "The visitor is wearing a blue coat and glasses. He has a short beard. He looks serious, but he is polite and helpful. He is waiting near the reception desk.",
+    "rq": [
+      [
+        "What does Daniel wear?",
+        "glasses"
+      ],
+      [
+        "How does he behave with new colleagues?",
+        "patiently"
+      ]
+    ],
+    "lq": [
+      [
+        "What colour is the coat?",
+        "blue"
+      ],
+      [
+        "Where is he waiting?",
+        "near the reception desk"
+      ]
+    ],
+    "gq": [
+      [
+        "She ___ curly hair. (has/is)",
+        "has"
+      ],
+      [
+        "He looks ___. (calm/calmly)",
+        "calm"
+      ],
+      [
+        "She is a ___ person. (friendly/friend)",
+        "friendly"
+      ]
+    ],
+    "speak": "Describe an imaginary visitor. Give two visible details and two personality traits from their actions.",
+    "write": "Write a short description of a fictional colleague, including what they do well.",
+    "model": "My colleague is tall and wears glasses. She is patient and polite. She helps new staff and explains tasks clearly. Today she is welcoming a visitor.",
+    "feyn": "Объясните разницу между She has curly hair и She is cheerful.",
+    "words": [
+      {
+        "id": "l04u02w01",
+        "en": "tall",
+        "ru": "высокий",
+        "example": "Her brother is tall."
+      },
+      {
+        "id": "l04u02w02",
+        "en": "slim",
+        "ru": "стройный",
+        "example": "The man in the photo is slim."
+      },
+      {
+        "id": "l04u02w03",
+        "en": "curly",
+        "ru": "кудрявый",
+        "example": "She has curly hair."
+      },
+      {
+        "id": "l04u02w04",
+        "en": "blond",
+        "ru": "светловолосый",
+        "example": "He has blond hair."
+      },
+      {
+        "id": "l04u02w05",
+        "en": "beard",
+        "ru": "борода",
+        "example": "My uncle has a beard."
+      },
+      {
+        "id": "l04u02w06",
+        "en": "moustache",
+        "ru": "усы",
+        "example": "The driver has a moustache."
+      },
+      {
+        "id": "l04u02w07",
+        "en": "glasses",
+        "ru": "очки",
+        "example": "She is wearing glasses."
+      },
+      {
+        "id": "l04u02w08",
+        "en": "appearance",
+        "ru": "внешность",
+        "example": "Describe the person's appearance."
+      },
+      {
+        "id": "l04u02w09",
+        "en": "personality",
+        "ru": "характер",
+        "example": "He has a calm personality."
+      },
+      {
+        "id": "l04u02w10",
+        "en": "cheerful",
+        "ru": "жизнерадостный",
+        "example": "Our neighbour is cheerful."
+      },
+      {
+        "id": "l04u02w11",
+        "en": "shy",
+        "ru": "застенчивый",
+        "example": "The child is shy at first."
+      },
+      {
+        "id": "l04u02w12",
+        "en": "polite",
+        "ru": "вежливый",
+        "example": "Please be polite to visitors."
+      },
+      {
+        "id": "l04u02w13",
+        "en": "honest",
+        "ru": "честный",
+        "example": "She is honest about her mistakes."
+      },
+      {
+        "id": "l04u02w14",
+        "en": "patient",
+        "ru": "терпеливый",
+        "example": "He is patient with children."
+      },
+      {
+        "id": "l04u02w15",
+        "en": "helpful",
+        "ru": "отзывчивый",
+        "example": "The new clerk is helpful."
+      },
+      {
+        "id": "l04u02w16",
+        "en": "generous",
+        "ru": "щедрый",
+        "example": "My aunt is generous."
+      },
+      {
+        "id": "l04u02w17",
+        "en": "serious",
+        "ru": "серьёзный",
+        "example": "He looks serious today."
+      },
+      {
+        "id": "l04u02w18",
+        "en": "calm",
+        "ru": "спокойный",
+        "example": "Stay calm during the meeting."
+      },
+      {
+        "id": "l04u02w19",
+        "en": "confident",
+        "ru": "уверенный",
+        "example": "She sounds confident."
+      },
+      {
+        "id": "l04u02w20",
+        "en": "careful",
+        "ru": "внимательный",
+        "example": "Be careful with the details."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Conversations and opinions",
+    "ru": "Разговоры и мнения",
+    "goal": "Начать разговор, уточнить смысл и вежливо выразить несогласие.",
+    "grammar": "Present Continuous: questions and negatives",
+    "rule": "В вопросе am/is/are ставится перед подлежащим: Are you listening? В отрицании добавьте not: I am not interrupting. Agree with обозначает согласие с человеком.",
+    "reading": "At a language club, Sara is introducing a new member. Amir is talking about his favourite book. Lina does not agree with one point, but she waits for him to finish. She asks a question to clarify his opinion. Everyone listens carefully.",
+    "listen": "Are you talking about the new course? I am listening, but I do not understand the last point. Could you explain it again? I agree with your first idea, but I have a different opinion about the second.",
+    "rq": [
+      [
+        "Who is introducing a new member?",
+        "Sara"
+      ],
+      [
+        "Why does Lina ask a question?",
+        "to clarify his opinion"
+      ]
+    ],
+    "lq": [
+      [
+        "What does the speaker not understand?",
+        "the last point"
+      ],
+      [
+        "Which idea does the speaker agree with?",
+        "the first idea"
+      ]
+    ],
+    "gq": [
+      [
+        "___ you listening? (Are/Is)",
+        "Are"
+      ],
+      [
+        "I am not ___. (interrupt/interruption/interrupting)",
+        "interrupting"
+      ],
+      [
+        "I agree ___ you. (with/to)",
+        "with"
+      ]
+    ],
+    "speak": "Discuss a hobby. Ask a follow-up question, express agreement and then politely disagree with a different point.",
+    "write": "Write a six-line dialogue with a clarification question and a polite disagreement.",
+    "model": "A: What do you think of the course? B: I like it. A: I agree, but the lessons are long. B: Could you explain what you mean? A: I need more breaks. B: That is a good point.",
+    "feyn": "Объясните порядок слов в Are you listening?",
+    "words": [
+      {
+        "id": "l04u03w01",
+        "en": "conversation",
+        "ru": "разговор",
+        "example": "We are having a conversation."
+      },
+      {
+        "id": "l04u03w02",
+        "en": "discussion",
+        "ru": "обсуждение",
+        "example": "The discussion is about travel."
+      },
+      {
+        "id": "l04u03w03",
+        "en": "chat",
+        "ru": "непринуждённая беседа",
+        "example": "We had a chat after class."
+      },
+      {
+        "id": "l04u03w04",
+        "en": "introduce",
+        "ru": "представлять",
+        "example": "Let me introduce my cousin."
+      },
+      {
+        "id": "l04u03w05",
+        "en": "greet",
+        "ru": "приветствовать",
+        "example": "Greet the guests politely."
+      },
+      {
+        "id": "l04u03w06",
+        "en": "welcome",
+        "ru": "приветствовать",
+        "example": "We welcome new members."
+      },
+      {
+        "id": "l04u03w07",
+        "en": "mention",
+        "ru": "упоминать",
+        "example": "Please mention the date."
+      },
+      {
+        "id": "l04u03w08",
+        "en": "suggest",
+        "ru": "предлагать",
+        "example": "I suggest a short break."
+      },
+      {
+        "id": "l04u03w09",
+        "en": "agree",
+        "ru": "соглашаться",
+        "example": "I agree with your idea."
+      },
+      {
+        "id": "l04u03w10",
+        "en": "disagree",
+        "ru": "не соглашаться",
+        "example": "We disagree about the time."
+      },
+      {
+        "id": "l04u03w11",
+        "en": "opinion",
+        "ru": "мнение",
+        "example": "What is your opinion?"
+      },
+      {
+        "id": "l04u03w12",
+        "en": "point",
+        "ru": "мысль, довод",
+        "example": "That is a useful point."
+      },
+      {
+        "id": "l04u03w13",
+        "en": "topic",
+        "ru": "тема",
+        "example": "Choose a topic for the discussion."
+      },
+      {
+        "id": "l04u03w14",
+        "en": "interrupt",
+        "ru": "перебивать",
+        "example": "Try not to interrupt the speaker."
+      },
+      {
+        "id": "l04u03w15",
+        "en": "clarify",
+        "ru": "уточнять",
+        "example": "Could you clarify the question?"
+      },
+      {
+        "id": "l04u03w16",
+        "en": "pronounce",
+        "ru": "произносить",
+        "example": "How do you pronounce this word?"
+      },
+      {
+        "id": "l04u03w17",
+        "en": "accent",
+        "ru": "акцент",
+        "example": "She speaks with a different accent."
+      },
+      {
+        "id": "l04u03w18",
+        "en": "voice",
+        "ru": "голос",
+        "example": "Speak in a clear voice."
+      },
+      {
+        "id": "l04u03w19",
+        "en": "aloud",
+        "ru": "вслух",
+        "example": "Read the message aloud."
+      },
+      {
+        "id": "l04u03w20",
+        "en": "expression",
+        "ru": "выражение",
+        "example": "Learn this polite expression."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Invitations and celebrations",
+    "ru": "Приглашения и события",
+    "goal": "Пригласить человека, принять или вежливо отклонить приглашение.",
+    "grammar": "Would like; present continuous for arrangements",
+    "rule": "Would you like to + глагол — вежливое приглашение. Present Continuous с указанием будущего времени может обозначать согласованную договорённость: We are meeting on Sunday.",
+    "reading": "Nadia is organising a small celebration on Saturday. She invites her cousin and two neighbours. Her cousin accepts, but one neighbour cannot attend because of work. Nadia asks everyone to bring a drink. The celebration starts at six.",
+    "listen": "We are having a small party on Friday at seven. Would you like to join us? You do not need to bring food. Please tell me by Wednesday if you can attend.",
+    "rq": [
+      [
+        "When is the celebration?",
+        "on Saturday"
+      ],
+      [
+        "What should guests bring?",
+        "a drink"
+      ]
+    ],
+    "lq": [
+      [
+        "What day is the party?",
+        "Friday"
+      ],
+      [
+        "When should guests reply?",
+        "by Wednesday"
+      ]
+    ],
+    "gq": [
+      [
+        "Would you like ___ join us? (to/for)",
+        "to"
+      ],
+      [
+        "We are ___ on Sunday. (meeting/meet)",
+        "meeting"
+      ],
+      [
+        "Thank you ___ the invitation. (for/at)",
+        "for"
+      ]
+    ],
+    "speak": "Invite a friend to a celebration. Accept an imaginary invitation, then decline another politely and give a reason.",
+    "write": "Write a short invitation with a time, place and request for a reply.",
+    "model": "Would you like to join our celebration on Saturday? We are meeting at my home at six. Please bring a drink and reply by Thursday. I hope you can come.",
+    "feyn": "Объясните, как Present Continuous может описывать будущую договорённость.",
+    "words": [
+      {
+        "id": "l04u04w01",
+        "en": "invitation",
+        "ru": "приглашение",
+        "example": "Thank you for the invitation."
+      },
+      {
+        "id": "l04u04w02",
+        "en": "occasion",
+        "ru": "событие, повод",
+        "example": "This is a special occasion."
+      },
+      {
+        "id": "l04u04w03",
+        "en": "celebration",
+        "ru": "празднование",
+        "example": "The celebration is on Sunday."
+      },
+      {
+        "id": "l04u04w04",
+        "en": "ceremony",
+        "ru": "церемония",
+        "example": "The ceremony starts at noon."
+      },
+      {
+        "id": "l04u04w05",
+        "en": "festival",
+        "ru": "фестиваль",
+        "example": "We are going to a festival."
+      },
+      {
+        "id": "l04u04w06",
+        "en": "event",
+        "ru": "мероприятие",
+        "example": "The event is in May."
+      },
+      {
+        "id": "l04u04w07",
+        "en": "host",
+        "ru": "хозяин мероприятия",
+        "example": "The host welcomes everyone."
+      },
+      {
+        "id": "l04u04w08",
+        "en": "attend",
+        "ru": "посещать",
+        "example": "Can you attend the event?"
+      },
+      {
+        "id": "l04u04w09",
+        "en": "join",
+        "ru": "присоединяться",
+        "example": "Would you like to join us?"
+      },
+      {
+        "id": "l04u04w10",
+        "en": "accept",
+        "ru": "принимать",
+        "example": "I accept your invitation."
+      },
+      {
+        "id": "l04u04w11",
+        "en": "decline",
+        "ru": "отклонять",
+        "example": "She must decline the invitation."
+      },
+      {
+        "id": "l04u04w12",
+        "en": "excuse",
+        "ru": "причина для отказа",
+        "example": "He gives an excuse for leaving early."
+      },
+      {
+        "id": "l04u04w13",
+        "en": "promise",
+        "ru": "обещать",
+        "example": "I promise to reply tomorrow."
+      },
+      {
+        "id": "l04u04w14",
+        "en": "bring",
+        "ru": "приносить",
+        "example": "Please bring a small gift."
+      },
+      {
+        "id": "l04u04w15",
+        "en": "share",
+        "ru": "делиться",
+        "example": "We share a meal."
+      },
+      {
+        "id": "l04u04w16",
+        "en": "surprise",
+        "ru": "сюрприз",
+        "example": "The party is a surprise."
+      },
+      {
+        "id": "l04u04w17",
+        "en": "celebrate",
+        "ru": "праздновать",
+        "example": "We are celebrating her birthday."
+      },
+      {
+        "id": "l04u04w18",
+        "en": "decorate",
+        "ru": "украшать",
+        "example": "They are decorating the room."
+      },
+      {
+        "id": "l04u04w19",
+        "en": "gather",
+        "ru": "собираться",
+        "example": "We gather at six."
+      },
+      {
+        "id": "l04u04w20",
+        "en": "cheerful greeting",
+        "ru": "радостное приветствие",
+        "example": "She gives everyone a cheerful greeting."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Schedules and arrangements",
+    "ru": "Графики и договорённости",
+    "goal": "Согласовать время, предложить альтернативу и перенести встречу.",
+    "grammar": "Going to; prepositions of time",
+    "rule": "Be going to + базовая форма — намерение: I am going to organise a meeting. Для согласованного времени используйте on Tuesday, at ten; для периода — in the morning.",
+    "reading": "The team is going to organise a planning meeting. Tuesday is not suitable for two members, so the organiser offers Thursday at ten. Everyone agrees. She puts the new time in the calendar and sends a reminder on Wednesday.",
+    "listen": "I am going to reschedule our call. The morning slot is no longer available. Could we meet on Thursday at two instead? Please confirm today, so I can update the calendar.",
+    "rq": [
+      [
+        "Which day is not suitable?",
+        "Tuesday"
+      ],
+      [
+        "When is the reminder sent?",
+        "on Wednesday"
+      ]
+    ],
+    "lq": [
+      [
+        "Which slot is unavailable?",
+        "the morning slot"
+      ],
+      [
+        "When is the proposed call?",
+        "on Thursday at two"
+      ]
+    ],
+    "gq": [
+      [
+        "I am going to ___ the call. (reschedule/rescheduling)",
+        "reschedule"
+      ],
+      [
+        "We can meet ___ Thursday. (on/at)",
+        "on"
+      ],
+      [
+        "The call starts ___ two. (at/in)",
+        "at"
+      ]
+    ],
+    "speak": "Negotiate a meeting time. Reject one time politely, offer two alternatives, and confirm one.",
+    "write": "Write a rescheduling message with an apology, a new time and a request for confirmation.",
+    "model": "I am sorry, but Tuesday is no longer suitable. I am going to reschedule the meeting. Could we meet on Thursday at ten instead? Please confirm today.",
+    "feyn": "Объясните разницу между I am going to organise и We are meeting at ten.",
+    "words": [
+      {
+        "id": "l04u05w01",
+        "en": "schedule",
+        "ru": "график",
+        "example": "Check your schedule for next week."
+      },
+      {
+        "id": "l04u05w02",
+        "en": "agenda",
+        "ru": "повестка",
+        "example": "The agenda has three items."
+      },
+      {
+        "id": "l04u05w03",
+        "en": "arrangement",
+        "ru": "договорённость",
+        "example": "We have an arrangement for Monday."
+      },
+      {
+        "id": "l04u05w04",
+        "en": "organise",
+        "ru": "организовывать",
+        "example": "I am going to organise the meeting."
+      },
+      {
+        "id": "l04u05w05",
+        "en": "reschedule",
+        "ru": "переносить на другое время",
+        "example": "Could we reschedule the call?"
+      },
+      {
+        "id": "l04u05w06",
+        "en": "postpone",
+        "ru": "откладывать",
+        "example": "We need to postpone the event."
+      },
+      {
+        "id": "l04u05w07",
+        "en": "remind",
+        "ru": "напоминать",
+        "example": "Please remind me on Friday."
+      },
+      {
+        "id": "l04u05w08",
+        "en": "reminder",
+        "ru": "напоминание",
+        "example": "I set a reminder for noon."
+      },
+      {
+        "id": "l04u05w09",
+        "en": "slot",
+        "ru": "временной интервал",
+        "example": "The morning slot is free."
+      },
+      {
+        "id": "l04u05w10",
+        "en": "flexible",
+        "ru": "гибкий",
+        "example": "My schedule is flexible."
+      },
+      {
+        "id": "l04u05w11",
+        "en": "convenient",
+        "ru": "удобный",
+        "example": "Is Tuesday convenient for you?"
+      },
+      {
+        "id": "l04u05w12",
+        "en": "suitable",
+        "ru": "подходящий",
+        "example": "Find a suitable time."
+      },
+      {
+        "id": "l04u05w13",
+        "en": "alternative",
+        "ru": "альтернатива",
+        "example": "Thursday is an alternative."
+      },
+      {
+        "id": "l04u05w14",
+        "en": "option",
+        "ru": "вариант",
+        "example": "We have another option."
+      },
+      {
+        "id": "l04u05w15",
+        "en": "priority",
+        "ru": "приоритет",
+        "example": "This meeting is our priority."
+      },
+      {
+        "id": "l04u05w16",
+        "en": "postpone until",
+        "ru": "отложить до",
+        "example": "Can we postpone until Friday?"
+      },
+      {
+        "id": "l04u05w17",
+        "en": "ahead",
+        "ru": "заранее",
+        "example": "We need to think ahead."
+      },
+      {
+        "id": "l04u05w18",
+        "en": "later",
+        "ru": "позже",
+        "example": "I will call you later."
+      },
+      {
+        "id": "l04u05w19",
+        "en": "meanwhile",
+        "ru": "тем временем",
+        "example": "Meanwhile, I will read the agenda."
+      },
+      {
+        "id": "l04u05w20",
+        "en": "eventually",
+        "ru": "в конце концов",
+        "example": "We eventually agree on a date."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Feelings and reactions",
+    "ru": "Чувства и реакции",
+    "goal": "Выразить эмоцию, объяснить причину и предложить поддержку.",
+    "grammar": "-ed and -ing adjectives; because",
+    "rule": "Для переживания человека часто используем -ed: I am bored. Для того, что вызывает чувство, — -ing: The talk is boring. Because вводит причину.",
+    "reading": "Lola is nervous before her first presentation. Her colleague is interested in the topic and offers to practise with her. The practice is relaxing, and Lola feels more confident. After the presentation she is pleased because the audience asks useful questions.",
+    "listen": "I am excited about the new course, but I am worried about the first test. The exercises are interesting. My friend is helping me practise, so I feel more relaxed today.",
+    "rq": [
+      [
+        "Why is Lola nervous?",
+        "before her first presentation"
+      ],
+      [
+        "How does she feel after the presentation?",
+        "pleased"
+      ]
+    ],
+    "lq": [
+      [
+        "What is the speaker worried about?",
+        "the first test"
+      ],
+      [
+        "Who is helping the speaker?",
+        "my friend"
+      ]
+    ],
+    "gq": [
+      [
+        "The lesson is ___. (interesting/interested)",
+        "interesting"
+      ],
+      [
+        "I am ___ in the lesson. (interested/interesting)",
+        "interested"
+      ],
+      [
+        "She is worried ___ the test. (about/at)",
+        "about"
+      ]
+    ],
+    "speak": "Say how you feel before a meeting or exam. Explain why and ask a friend for support.",
+    "write": "Write four sentences about feelings in a fictional situation and how someone can help.",
+    "model": "I am nervous because I have a presentation tomorrow. The topic is interesting, but I need more practice. My friend is helping me. I feel more relaxed now.",
+    "feyn": "Объясните различие между I am bored и The lesson is boring.",
+    "words": [
+      {
+        "id": "l04u06w01",
+        "en": "feeling",
+        "ru": "чувство",
+        "example": "Describe your feeling in one sentence."
+      },
+      {
+        "id": "l04u06w02",
+        "en": "emotion",
+        "ru": "эмоция",
+        "example": "Fear is an emotion."
+      },
+      {
+        "id": "l04u06w03",
+        "en": "worried",
+        "ru": "обеспокоенный",
+        "example": "She is worried about the exam."
+      },
+      {
+        "id": "l04u06w04",
+        "en": "nervous",
+        "ru": "нервничающий",
+        "example": "I feel nervous before the talk."
+      },
+      {
+        "id": "l04u06w05",
+        "en": "excited",
+        "ru": "взволнованный в хорошем смысле",
+        "example": "They are excited about the trip."
+      },
+      {
+        "id": "l04u06w06",
+        "en": "pleased",
+        "ru": "довольный",
+        "example": "I am pleased with the result."
+      },
+      {
+        "id": "l04u06w07",
+        "en": "proud",
+        "ru": "гордый",
+        "example": "She is proud of her progress."
+      },
+      {
+        "id": "l04u06w08",
+        "en": "upset",
+        "ru": "расстроенный",
+        "example": "He is upset about the delay."
+      },
+      {
+        "id": "l04u06w09",
+        "en": "disappointed",
+        "ru": "разочарованный",
+        "example": "We are disappointed with the result."
+      },
+      {
+        "id": "l04u06w10",
+        "en": "embarrassed",
+        "ru": "смущённый",
+        "example": "I feel embarrassed about my mistake."
+      },
+      {
+        "id": "l04u06w11",
+        "en": "bored",
+        "ru": "скучающий",
+        "example": "The children are bored."
+      },
+      {
+        "id": "l04u06w12",
+        "en": "boring",
+        "ru": "скучный",
+        "example": "The speech is boring."
+      },
+      {
+        "id": "l04u06w13",
+        "en": "interested",
+        "ru": "заинтересованный",
+        "example": "I am interested in the course."
+      },
+      {
+        "id": "l04u06w14",
+        "en": "interesting",
+        "ru": "интересный",
+        "example": "It is an interesting topic."
+      },
+      {
+        "id": "l04u06w15",
+        "en": "surprised",
+        "ru": "удивлённый",
+        "example": "She is surprised by the news."
+      },
+      {
+        "id": "l04u06w16",
+        "en": "surprising",
+        "ru": "удивительный",
+        "example": "That is a surprising result."
+      },
+      {
+        "id": "l04u06w17",
+        "en": "relaxed",
+        "ru": "расслабленный",
+        "example": "I feel relaxed after a walk."
+      },
+      {
+        "id": "l04u06w18",
+        "en": "relaxing",
+        "ru": "расслабляющий",
+        "example": "The music is relaxing."
+      },
+      {
+        "id": "l04u06w19",
+        "en": "uncomfortable",
+        "ru": "неуютный",
+        "example": "This chair is uncomfortable."
+      },
+      {
+        "id": "l04u06w20",
+        "en": "grateful",
+        "ru": "благодарный",
+        "example": "I am grateful for your help."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Advice and decisions",
+    "ru": "Советы и решения",
+    "goal": "Сравнить два варианта, дать совет и прийти к компромиссу.",
+    "grammar": "Should; comparative adjectives",
+    "rule": "Should + базовая форма — совет: You should compare the options. Для коротких прилагательных используйте -er, для многих длинных — more: cheaper, more convenient. Than вводит сравнение.",
+    "reading": "Two colleagues need to choose a course. The morning course is cheaper, but the evening course is more convenient for people who work. They compare both options. One colleague suggests an online course as a compromise. They decide to ask for more information.",
+    "listen": "We have two meeting rooms. Room A is larger, but Room B is quieter. Our group has only six members. I think we should choose Room B because we need a quiet discussion.",
+    "rq": [
+      [
+        "Which course is cheaper?",
+        "the morning course"
+      ],
+      [
+        "What compromise is suggested?",
+        "an online course"
+      ]
+    ],
+    "lq": [
+      [
+        "Which room is larger?",
+        "Room A"
+      ],
+      [
+        "Which room does the speaker recommend?",
+        "Room B"
+      ]
+    ],
+    "gq": [
+      [
+        "You should ___ the options. (compare/compares)",
+        "compare"
+      ],
+      [
+        "Room B is ___ than Room A. (quieter/quiet)",
+        "quieter"
+      ],
+      [
+        "This is ___ convenient. (more/muchest)",
+        "more"
+      ]
+    ],
+    "speak": "Compare two fictional courses or meeting rooms. Give one advantage and one disadvantage for each, then recommend one.",
+    "write": "Write a recommendation in five sentences, with reasons and a compromise.",
+    "model": "We should choose the evening course. It is more convenient for our team. The morning course is cheaper, but some members work then. We can ask about an online option. That may be a good compromise.",
+    "feyn": "Объясните, почему после should используется compare, а не compares.",
+    "words": [
+      {
+        "id": "l04u07w01",
+        "en": "advice",
+        "ru": "совет",
+        "example": "Thank you for your advice."
+      },
+      {
+        "id": "l04u07w02",
+        "en": "advise",
+        "ru": "советовать",
+        "example": "I advise you to check the date."
+      },
+      {
+        "id": "l04u07w03",
+        "en": "recommend",
+        "ru": "рекомендовать",
+        "example": "I recommend this course."
+      },
+      {
+        "id": "l04u07w04",
+        "en": "proposal",
+        "ru": "предложение",
+        "example": "We are discussing a proposal."
+      },
+      {
+        "id": "l04u07w05",
+        "en": "propose",
+        "ru": "предлагать",
+        "example": "I propose a different time."
+      },
+      {
+        "id": "l04u07w06",
+        "en": "decision",
+        "ru": "решение",
+        "example": "We need to make a decision."
+      },
+      {
+        "id": "l04u07w07",
+        "en": "decide",
+        "ru": "решать",
+        "example": "Let's decide together."
+      },
+      {
+        "id": "l04u07w08",
+        "en": "choice",
+        "ru": "выбор",
+        "example": "This is a difficult choice."
+      },
+      {
+        "id": "l04u07w09",
+        "en": "compare",
+        "ru": "сравнивать",
+        "example": "Compare the two options."
+      },
+      {
+        "id": "l04u07w10",
+        "en": "advantage",
+        "ru": "преимущество",
+        "example": "The main advantage is the price."
+      },
+      {
+        "id": "l04u07w11",
+        "en": "disadvantage",
+        "ru": "недостаток",
+        "example": "The disadvantage is the distance."
+      },
+      {
+        "id": "l04u07w12",
+        "en": "benefit",
+        "ru": "польза",
+        "example": "The course has a clear benefit."
+      },
+      {
+        "id": "l04u07w13",
+        "en": "concern",
+        "ru": "опасение",
+        "example": "I have one concern about the plan."
+      },
+      {
+        "id": "l04u07w14",
+        "en": "risk",
+        "ru": "риск",
+        "example": "We need to discuss the risk."
+      },
+      {
+        "id": "l04u07w15",
+        "en": "compromise",
+        "ru": "компромисс",
+        "example": "We can reach a compromise."
+      },
+      {
+        "id": "l04u07w16",
+        "en": "negotiate",
+        "ru": "вести переговоры",
+        "example": "They are learning to negotiate."
+      },
+      {
+        "id": "l04u07w17",
+        "en": "offer",
+        "ru": "предлагать",
+        "example": "I can offer another time."
+      },
+      {
+        "id": "l04u07w18",
+        "en": "consider",
+        "ru": "рассматривать",
+        "example": "Please consider this option."
+      },
+      {
+        "id": "l04u07w19",
+        "en": "select",
+        "ru": "выбирать",
+        "example": "Select the best date."
+      },
+      {
+        "id": "l04u07w20",
+        "en": "settle",
+        "ru": "урегулировать",
+        "example": "Let's settle the question today."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Digital communication",
+    "ru": "Цифровое общение",
+    "goal": "Участвовать в онлайн-встрече и объяснить техническую проблему.",
+    "grammar": "Can / could; present continuous",
+    "rule": "Can и could + базовая форма для просьб: Could you share your screen? Present Continuous описывает проблему сейчас: The microphone is not working.",
+    "reading": "A team is having an online meeting. Ben cannot hear the speaker because his volume is low. He checks his settings and asks the organiser to repeat the last point. The organiser shares the agenda and sends the link in the chat. Ben can hear everyone now.",
+    "listen": "Could you turn on your microphone? I can see your screen, but I cannot hear your voice. Please check the volume. If the problem continues, disconnect and connect again using the same link.",
+    "rq": [
+      [
+        "Why cannot Ben hear the speaker?",
+        "his volume is low"
+      ],
+      [
+        "What does the organiser share?",
+        "the agenda"
+      ]
+    ],
+    "lq": [
+      [
+        "What can the speaker see?",
+        "your screen"
+      ],
+      [
+        "What should the listener check?",
+        "the volume"
+      ]
+    ],
+    "gq": [
+      [
+        "Could you ___ the file? (attach/attaching)",
+        "attach"
+      ],
+      [
+        "The microphone is not ___. (work/working)",
+        "working"
+      ],
+      [
+        "I cannot ___ your voice. (hear/hearing)",
+        "hear"
+      ]
+    ],
+    "speak": "Role-play an online meeting with a sound problem. Explain the issue, make two polite requests and confirm when it is fixed.",
+    "write": "Write a message to an organiser about a technical problem and ask for the meeting link.",
+    "model": "Hello, I cannot connect to the meeting. The link is not working. Could you send a new link, please? I am checking my internet connection now. Thank you.",
+    "feyn": "Объясните, как построить вежливую просьбу с Could you.",
+    "words": [
+      {
+        "id": "l04u08w01",
+        "en": "online",
+        "ru": "онлайн",
+        "example": "The meeting is online."
+      },
+      {
+        "id": "l04u08w02",
+        "en": "offline",
+        "ru": "офлайн",
+        "example": "The course works offline."
+      },
+      {
+        "id": "l04u08w03",
+        "en": "screen",
+        "ru": "экран",
+        "example": "Can you see my screen?"
+      },
+      {
+        "id": "l04u08w04",
+        "en": "keyboard",
+        "ru": "клавиатура",
+        "example": "Use the keyboard to type."
+      },
+      {
+        "id": "l04u08w05",
+        "en": "microphone",
+        "ru": "микрофон",
+        "example": "Check your microphone."
+      },
+      {
+        "id": "l04u08w06",
+        "en": "camera",
+        "ru": "камера",
+        "example": "Please turn on your camera."
+      },
+      {
+        "id": "l04u08w07",
+        "en": "speaker",
+        "ru": "динамик",
+        "example": "The speaker is not working."
+      },
+      {
+        "id": "l04u08w08",
+        "en": "volume",
+        "ru": "громкость",
+        "example": "Turn down the volume."
+      },
+      {
+        "id": "l04u08w09",
+        "en": "mute",
+        "ru": "выключить звук",
+        "example": "Please mute your microphone."
+      },
+      {
+        "id": "l04u08w10",
+        "en": "unmute",
+        "ru": "включить звук",
+        "example": "Unmute when you speak."
+      },
+      {
+        "id": "l04u08w11",
+        "en": "link",
+        "ru": "ссылка",
+        "example": "I will send the link."
+      },
+      {
+        "id": "l04u08w12",
+        "en": "attachment",
+        "ru": "вложение",
+        "example": "The attachment contains the agenda."
+      },
+      {
+        "id": "l04u08w13",
+        "en": "attach",
+        "ru": "прикреплять",
+        "example": "Please attach the document."
+      },
+      {
+        "id": "l04u08w14",
+        "en": "download",
+        "ru": "скачивать",
+        "example": "Download the file before class."
+      },
+      {
+        "id": "l04u08w15",
+        "en": "upload",
+        "ru": "загружать",
+        "example": "Upload your answer here."
+      },
+      {
+        "id": "l04u08w16",
+        "en": "password",
+        "ru": "пароль",
+        "example": "Do not share your password."
+      },
+      {
+        "id": "l04u08w17",
+        "en": "username",
+        "ru": "имя пользователя",
+        "example": "Enter your username."
+      },
+      {
+        "id": "l04u08w18",
+        "en": "access",
+        "ru": "доступ",
+        "example": "I need access to the file."
+      },
+      {
+        "id": "l04u08w19",
+        "en": "connect",
+        "ru": "подключаться",
+        "example": "Connect to the meeting."
+      },
+      {
+        "id": "l04u08w20",
+        "en": "disconnect",
+        "ru": "отключаться",
+        "example": "Do not disconnect yet."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Future intentions",
+    "ru": "Будущие намерения",
+    "goal": "Рассказать о целях и планах, отличить намерение от прогноза.",
+    "grammar": "Going to and will",
+    "rule": "Be going to часто выражает намерение или прогноз по видимым признакам: I am going to study. Will часто используется для прогноза, обещания или решения сейчас: I will help you.",
+    "reading": "Omar wants to improve his English. He is going to practise every morning and join a speaking club. His sister offers to help him. He thinks the course will be difficult at first, but he hopes to make progress over the next month.",
+    "listen": "I am going to prepare a new study plan this weekend. I will probably need help with pronunciation. My friend says she will practise with me. We hope to improve our speaking together.",
+    "rq": [
+      [
+        "When is Omar going to practise?",
+        "every morning"
+      ],
+      [
+        "Who offers to help?",
+        "his sister"
+      ]
+    ],
+    "lq": [
+      [
+        "When will the speaker prepare the plan?",
+        "this weekend"
+      ],
+      [
+        "What skill needs help?",
+        "pronunciation"
+      ]
+    ],
+    "gq": [
+      [
+        "I am going to ___ English. (study/studying)",
+        "study"
+      ],
+      [
+        "I think it ___ rain tomorrow. (will/is)",
+        "will"
+      ],
+      [
+        "I will ___ you. (help/helping)",
+        "help"
+      ]
+    ],
+    "speak": "Explain a learning goal for next month. Say what you are going to do and predict one difficulty.",
+    "write": "Write a six-sentence plan for improving one skill. Include a commitment, a schedule and a possible difficulty.",
+    "model": "I am going to improve my speaking. I am going to practise for ten minutes every morning. I will record my answers. I think pronunciation will be difficult. My friend will help me. I hope to make progress.",
+    "feyn": "Объясните отличие намерения going to от обещания will.",
+    "words": [
+      {
+        "id": "l04u09w01",
+        "en": "future",
+        "ru": "будущее",
+        "example": "We are discussing the future."
+      },
+      {
+        "id": "l04u09w02",
+        "en": "intend",
+        "ru": "намереваться",
+        "example": "I intend to study abroad."
+      },
+      {
+        "id": "l04u09w03",
+        "en": "intention",
+        "ru": "намерение",
+        "example": "My intention is to learn English."
+      },
+      {
+        "id": "l04u09w04",
+        "en": "hope",
+        "ru": "надеяться",
+        "example": "I hope to see you soon."
+      },
+      {
+        "id": "l04u09w05",
+        "en": "expect",
+        "ru": "ожидать",
+        "example": "We expect ten guests."
+      },
+      {
+        "id": "l04u09w06",
+        "en": "predict",
+        "ru": "предсказывать",
+        "example": "It is hard to predict the weather."
+      },
+      {
+        "id": "l04u09w07",
+        "en": "prediction",
+        "ru": "прогноз",
+        "example": "Her prediction is surprising."
+      },
+      {
+        "id": "l04u09w08",
+        "en": "possibility",
+        "ru": "возможность",
+        "example": "There is a possibility of rain."
+      },
+      {
+        "id": "l04u09w09",
+        "en": "possible",
+        "ru": "возможный",
+        "example": "Is a later meeting possible?"
+      },
+      {
+        "id": "l04u09w10",
+        "en": "probably",
+        "ru": "вероятно",
+        "example": "I will probably attend."
+      },
+      {
+        "id": "l04u09w11",
+        "en": "perhaps",
+        "ru": "возможно",
+        "example": "Perhaps we can meet online."
+      },
+      {
+        "id": "l04u09w12",
+        "en": "certainly",
+        "ru": "безусловно",
+        "example": "I will certainly help."
+      },
+      {
+        "id": "l04u09w13",
+        "en": "aim",
+        "ru": "стремиться",
+        "example": "We aim to finish on Monday."
+      },
+      {
+        "id": "l04u09w14",
+        "en": "objective",
+        "ru": "цель",
+        "example": "Our objective is clear."
+      },
+      {
+        "id": "l04u09w15",
+        "en": "progress",
+        "ru": "прогресс",
+        "example": "We are making progress."
+      },
+      {
+        "id": "l04u09w16",
+        "en": "improve",
+        "ru": "улучшать",
+        "example": "I want to improve my speaking."
+      },
+      {
+        "id": "l04u09w17",
+        "en": "develop",
+        "ru": "развивать",
+        "example": "We are going to develop a course."
+      },
+      {
+        "id": "l04u09w18",
+        "en": "achieve",
+        "ru": "достигать",
+        "example": "She wants to achieve her goal."
+      },
+      {
+        "id": "l04u09w19",
+        "en": "effort",
+        "ru": "усилие",
+        "example": "Learning takes effort."
+      },
+      {
+        "id": "l04u09w20",
+        "en": "opportunity",
+        "ru": "возможность",
+        "example": "This is a good opportunity to practise."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Team plans and follow-up",
+    "ru": "Командные планы и контроль",
+    "goal": "Распределить ответственность и кратко зафиксировать итоги встречи.",
+    "grammar": "Future arrangements; sequencing",
+    "rule": "Для договорённостей используйте Present Continuous, для намерений going to, для обещаний will. Связки first, then, finally помогают упорядочить действия.",
+    "reading": "A project team meets on Monday. The leader asks every participant to suggest one task. Anna is going to prepare the agenda, and Timur will send the summary. They are meeting again on Friday to check progress. Everyone knows their responsibility.",
+    "listen": "First, I will send the agenda to all participants. Then we are meeting at ten on Tuesday. Sam is going to record the decisions. Finally, we will check progress on Friday.",
+    "rq": [
+      [
+        "Who is preparing the agenda?",
+        "Anna"
+      ],
+      [
+        "When are they meeting again?",
+        "on Friday"
+      ]
+    ],
+    "lq": [
+      [
+        "Who is going to record the decisions?",
+        "Sam"
+      ],
+      [
+        "When will they check progress?",
+        "on Friday"
+      ]
+    ],
+    "gq": [
+      [
+        "Sam is going to ___ the decisions. (record/recording)",
+        "record"
+      ],
+      [
+        "We are ___ at ten tomorrow. (meet/meeting)",
+        "meeting"
+      ],
+      [
+        "I will ___ the summary. (send/sending)",
+        "send"
+      ]
+    ],
+    "speak": "Chair a short fictional planning meeting. Assign two tasks, confirm dates and summarise the decisions.",
+    "write": "Write a short action summary: two named owners, two tasks and deadlines, plus the next meeting.",
+    "model": "Anna is going to prepare the agenda by Tuesday. Timur will send the summary by Wednesday. We are meeting on Friday at ten to check progress. Please contact me if you need help.",
+    "feyn": "Объясните, почему в отчёте о встрече важно указать ответственного и срок.",
+    "words": [
+      {
+        "id": "l04u10w01",
+        "en": "responsibility",
+        "ru": "ответственность",
+        "example": "Each member has a responsibility."
+      },
+      {
+        "id": "l04u10w02",
+        "en": "responsible",
+        "ru": "ответственный",
+        "example": "Who is responsible for the agenda?"
+      },
+      {
+        "id": "l04u10w03",
+        "en": "participant",
+        "ru": "участник",
+        "example": "Every participant gets a link."
+      },
+      {
+        "id": "l04u10w04",
+        "en": "member",
+        "ru": "член группы",
+        "example": "Each member has a task."
+      },
+      {
+        "id": "l04u10w05",
+        "en": "leader",
+        "ru": "руководитель",
+        "example": "The leader opens the meeting."
+      },
+      {
+        "id": "l04u10w06",
+        "en": "coordinate",
+        "ru": "координировать",
+        "example": "I will coordinate the arrangements."
+      },
+      {
+        "id": "l04u10w07",
+        "en": "cooperation",
+        "ru": "сотрудничество",
+        "example": "Good cooperation saves time."
+      },
+      {
+        "id": "l04u10w08",
+        "en": "support",
+        "ru": "поддерживать",
+        "example": "We support the new plan."
+      },
+      {
+        "id": "l04u10w09",
+        "en": "assist",
+        "ru": "помогать",
+        "example": "Can you assist the organiser?"
+      },
+      {
+        "id": "l04u10w10",
+        "en": "organiser",
+        "ru": "организатор",
+        "example": "The organiser sends the invitation."
+      },
+      {
+        "id": "l04u10w11",
+        "en": "assign",
+        "ru": "назначать",
+        "example": "The leader will assign the tasks."
+      },
+      {
+        "id": "l04u10w12",
+        "en": "accept responsibility",
+        "ru": "принять ответственность",
+        "example": "I accept responsibility for the report."
+      },
+      {
+        "id": "l04u10w13",
+        "en": "action",
+        "ru": "действие",
+        "example": "We need to take action."
+      },
+      {
+        "id": "l04u10w14",
+        "en": "follow through",
+        "ru": "довести до конца",
+        "example": "We must follow through on the plan."
+      },
+      {
+        "id": "l04u10w15",
+        "en": "check progress",
+        "ru": "проверять ход работы",
+        "example": "We check progress every Friday."
+      },
+      {
+        "id": "l04u10w16",
+        "en": "record",
+        "ru": "записывать",
+        "example": "Please record the decisions."
+      },
+      {
+        "id": "l04u10w17",
+        "en": "summary",
+        "ru": "краткое изложение",
+        "example": "Send a short summary after the call."
+      },
+      {
+        "id": "l04u10w18",
+        "en": "summarise",
+        "ru": "обобщать",
+        "example": "Could you summarise the discussion?"
+      },
+      {
+        "id": "l04u10w19",
+        "en": "feedback",
+        "ru": "обратная связь",
+        "example": "We welcome your feedback."
+      },
+      {
+        "id": "l04u10w20",
+        "en": "achievement",
+        "ru": "достижение",
+        "example": "Finishing the course is an achievement."
+      }
+    ]
+  }
+]

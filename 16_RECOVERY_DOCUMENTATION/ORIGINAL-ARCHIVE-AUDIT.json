@@ -1,0 +1,380 @@
+{
+  "master_archives": [
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.0.zip",
+      "original_sha256": "2313720336b8592a673d8771a551c259d605452995ad1d609eab894c380ced4e",
+      "original_bytes": 49442768,
+      "entries": 437,
+      "identical_to_recovered_base": 437
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.1.zip",
+      "original_sha256": "8b41fe256cd172852fdfb5e7178830895a08d31076f18ac083b139735edc2980",
+      "original_bytes": 50009487,
+      "entries": 456,
+      "identical_to_recovered_base": 456
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.2.zip",
+      "original_sha256": "bd86902af412e177bd9d43352b62f94610c554b8e67149ee9b8e1864d790f861",
+      "original_bytes": 51394236,
+      "entries": 482,
+      "identical_to_recovered_base": 482
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.3.zip",
+      "original_sha256": "047bb9e0d83ddbd832be627e0a6e0cad538876c8e3794a574f828687c9451c27",
+      "original_bytes": 54140181,
+      "entries": 516,
+      "identical_to_recovered_base": 516
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.4.zip",
+      "original_sha256": "d1069d8f54bad3886460c837e6ed9227409d0c9b947cc25d1bbc6dc78350d483",
+      "original_bytes": 57837391,
+      "entries": 566,
+      "identical_to_recovered_base": 566
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.5.zip",
+      "original_sha256": "5683655e045eee5a54dab701bfee513669ee724b121b2130c17d3597c02031b6",
+      "original_bytes": 58127273,
+      "entries": 581,
+      "identical_to_recovered_base": 581
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.6.zip",
+      "original_sha256": "22b961b7b2f2bdcca72091b8f10d97949d6207dbb049b8c25d0caa52cd91f9b2",
+      "original_bytes": 59293097,
+      "entries": 613,
+      "identical_to_recovered_base": 613
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.7.zip",
+      "original_sha256": "6c319a96b0c0a6cd04e7458db7a74a7892bc188f7f5c2519c443dba71ddc9bf7",
+      "original_bytes": 64259348,
+      "entries": 840,
+      "identical_to_recovered_base": 840
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.8.zip",
+      "original_sha256": "e2e74baaf19f2d46309f9ac2146ae8cbb49e385c71574bd3a76a7d8cbc0bf910",
+      "original_bytes": 71404092,
+      "entries": 1095,
+      "identical_to_recovered_base": 1095
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.9.zip",
+      "original_sha256": "9e35803f10be84fde86a0d5502468857cb87124395e3a1cd3ed783f181afdbb0",
+      "original_bytes": 83812277,
+      "entries": 1359,
+      "identical_to_recovered_base": 1359
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.10.zip",
+      "original_sha256": "c1e104c13f7fcf555001c4e32004630f54381b1716ecb772447cea80c9089c93",
+      "original_bytes": 100154663,
+      "entries": 1646,
+      "identical_to_recovered_base": 1646
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.11.zip",
+      "original_sha256": "70f5f35e375f8cc2bfef51f65289e6ed8f24983884006a091e27cfea6a14c344",
+      "original_bytes": 120137411,
+      "entries": 1962,
+      "identical_to_recovered_base": 1962
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.12.zip",
+      "original_sha256": "5bb784f8f77009b9cd3b52c30b92042e420e9d812c83764236c96ff31c70f872",
+      "original_bytes": 133828170,
+      "entries": 1998,
+      "identical_to_recovered_base": 1998
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.13.zip",
+      "original_sha256": "25905deac134122272dba39dd1965f358a5cf2beea78d1dd66a22b56b2190dc3",
+      "original_bytes": 141812700,
+      "entries": 2065,
+      "identical_to_recovered_base": 2065
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.14.zip",
+      "original_sha256": "325f2450a5373de8a9a0d8f30f19af123b36320c19c198400d8521cd7518dd5b",
+      "original_bytes": 147373548,
+      "entries": 2140,
+      "identical_to_recovered_base": 2140
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.15.zip",
+      "original_sha256": "c2076ba46dc47ee82a4c525a7de456efbd42fb41f387b1ba217456c586f40b09",
+      "original_bytes": 158401103,
+      "entries": 2302,
+      "identical_to_recovered_base": 2302
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.16.zip",
+      "original_sha256": "cd17dc801285b48d4ea92eeb28947d662459dc26608ec4dc81da26bee175b91b",
+      "original_bytes": 179447275,
+      "entries": 2631,
+      "identical_to_recovered_base": 2631
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.17.zip",
+      "original_sha256": "e54ea47c43888a58a3043dd8040236cfc746afb13015f11d29de250622ccaf25",
+      "original_bytes": 205404948,
+      "entries": 3037,
+      "identical_to_recovered_base": 3037
+    },
+    {
+      "archive": "LINGUA-STUDIO-MASTER-1.18.zip",
+      "original_sha256": "ccbceb3982c260d05520b239f17f252fe363c6cd7a3126efe785ab542b33940c",
+      "original_bytes": 237720023,
+      "entries": 3530,
+      "identical_to_recovered_base": 3530
+    }
+  ],
+  "standalone_archives": [
+    {
+      "archive": "Davlat-Xizmati-PRO-2-complete.zip",
+      "entries": 28,
+      "identical_entries": 28,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "5c7934e40ce919cf034f671ee0ff36d8d4ef32f656caf5df9017dac3b5fb386c"
+    },
+    {
+      "archive": "Davlat-Xizmati-PRO-3-complete.zip",
+      "entries": 54,
+      "identical_entries": 54,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "e2915721d6384840c44c0000032d3cff05f48108a25f4a641db404d597b278ef"
+    },
+    {
+      "archive": "Davlat-Xizmati-PRO-complete.zip",
+      "entries": 14,
+      "identical_entries": 14,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "68fd97f06c5a5534f7d91d707063a111c88885d852c1738295d19c40ec18c2e1"
+    },
+    {
+      "archive": "ENGLISH-2.0-Foundation-complete.zip",
+      "entries": 36,
+      "identical_entries": 36,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "9bb6e2aee8772538338d5c939ffd85b584890ce4cad065756fcae72c2d604c1d"
+    },
+    {
+      "archive": "ENGLISH-2.0.1-Audio-Speech-complete.zip",
+      "entries": 229,
+      "identical_entries": 229,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "55a450b896e29945f87eff950e348b00a0d0eeb5b21187509e5a3a4267873ccb"
+    },
+    {
+      "archive": "ENGLISH-2.1-Daily-Life-complete.zip",
+      "entries": 265,
+      "identical_entries": 265,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "ed0d62ec17687bc7f2dbc970c84d16455adfde76587d9c4fa9c8a3bdec05d414"
+    },
+    {
+      "archive": "ENGLISH-2.2-City-complete.zip",
+      "entries": 264,
+      "identical_entries": 264,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "16bfd1da477f4b1fca43440c4e5c7959a493e98e529d76785e878347f09ee55f"
+    },
+    {
+      "archive": "ENGLISH-2.3-People-complete.zip",
+      "entries": 287,
+      "identical_entries": 287,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "882d75841a459c1835d9f796f19d24f6860daab47ebb883dcf73136f556108a9"
+    },
+    {
+      "archive": "ENGLISH-2.4-Grammar-complete.zip",
+      "entries": 316,
+      "identical_entries": 316,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "87d9a92b4fba1f28bbb6c49fea07f622dc4fd266f7904f05ce1727054efaf478"
+    },
+    {
+      "archive": "ENGLISH-2.4.1-Grand-Grammar-Part-01.zip",
+      "entries": 31,
+      "identical_entries": 31,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "8a19f626c1250d8f187ed21d14b0563e10ca43c7fad3f4711c8eacb1dd327b2e"
+    },
+    {
+      "archive": "ENGLISH-2.4.10-Unified-Grammar-Complete.zip",
+      "entries": 697,
+      "identical_entries": 697,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "213cc4bdd747816e80e9981071d7c1733cf8e4c233dc6eff2609ce292dc9c933"
+    },
+    {
+      "archive": "ENGLISH-2.4.2-Grand-Grammar-Parts-01-03.zip",
+      "entries": 64,
+      "identical_entries": 64,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "53b73851e016ab08982ccf62862c37b4cbf9e042ef22e782eb5f2aad9254239d"
+    },
+    {
+      "archive": "ENGLISH-2.4.3-Grand-Grammar-Parts-01-05.zip",
+      "entries": 72,
+      "identical_entries": 72,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "ef48285ba11fbbaafbfbf03c4c6edc19ca4db80133e98060b4340075d63963a6"
+    },
+    {
+      "archive": "ENGLISH-2.4.4-Grand-Grammar-Parts-01-08.zip",
+      "entries": 159,
+      "identical_entries": 159,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "f4bb2e7da639f7238e135335f6ed197c9c517b2af655d61ac6ea8eef7356b0dc"
+    },
+    {
+      "archive": "ENGLISH-2.4.5-Grand-Grammar-Parts-01-13.zip",
+      "entries": 326,
+      "identical_entries": 326,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "7411bc4014d4b9b07d13739bbeac0e91c7d69eb0ac90ba3364d3663b8ce6c31d"
+    },
+    {
+      "archive": "ENGLISH-2.4.6-Grand-Grammar-Parts-01-16.zip",
+      "entries": 403,
+      "identical_entries": 403,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "c8d2d7781ab50d1892d2affe70ab713c17b2e59590d2c7f47a448ba3fc347a6a"
+    },
+    {
+      "archive": "ENGLISH-2.4.7-Grand-Grammar-Parts-01-19.zip",
+      "entries": 490,
+      "identical_entries": 490,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "22b4eac630466bb5aa2a7b429d67879208e6443f23aa21bbc00a26e5942559e1"
+    },
+    {
+      "archive": "ENGLISH-2.4.8-Grand-Grammar-Parts-01-22.zip",
+      "entries": 576,
+      "identical_entries": 576,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "854f42c7200c9a87d1b7b6ee9cccf25527f65b70d87809e5b5ca095ebdd48909"
+    },
+    {
+      "archive": "ENGLISH-2.4.9-Grand-Grammar-Parts-01-25.zip",
+      "entries": 674,
+      "identical_entries": 674,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "1556edf60e12f8d9305c7ef6924303e855a80b209326393d10498f1686c1fd6d"
+    },
+    {
+      "archive": "LINGUA-7-English-Level-1.zip",
+      "entries": 16,
+      "identical_entries": 16,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "bf55c4e7ede2de5ad3b99b0d391da2f35622280f7adc8c38021086df1ba307ed"
+    },
+    {
+      "archive": "LINGUA-7.1-English-complete.zip",
+      "entries": 23,
+      "identical_entries": 23,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "dfc3669da0ce9b7f64b10b12aa74dbcfa4398cb8a1f6b060c536a581ac52e6a7"
+    },
+    {
+      "archive": "LINGUA-7.2-English-complete.zip",
+      "entries": 32,
+      "identical_entries": 32,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "0e7a4854312c447fd2f8979e0015c17ab0d5cd2a10e4eaf4d77dcfe38014b409"
+    },
+    {
+      "archive": "LINGUA-7.3-English-complete.zip",
+      "entries": 48,
+      "identical_entries": 48,
+      "same_contents": true,
+      "same_container": false,
+      "original_sha256": "9af53f1127dba621b385e284d7e7a577d3cf6dc56c8f8b5eeb0fdba923e7f4f7"
+    },
+    {
+      "archive": "Lingua-Studio-1-source.zip",
+      "entries": 5,
+      "identical_entries": 5,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "729adcc92bc981a3c3b60f7655cbb6045aebb6c70b11e1b01b8ca1e2ec3b8d52"
+    },
+    {
+      "archive": "Lingua-Studio-2-source.zip",
+      "entries": 13,
+      "identical_entries": 13,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "24124666ddd18c8afaed6419a13abeceae00c73a66a11541708d85626c3681a8"
+    },
+    {
+      "archive": "Lingua-Studio-4-complete.zip",
+      "entries": 15,
+      "identical_entries": 15,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "33b3760db0508da1f1623be57fd44b5a22fda39a6eb075e7e1f3d6eca6019de9"
+    },
+    {
+      "archive": "Lingua-Studio-5-Russian-complete.zip",
+      "entries": 23,
+      "identical_entries": 23,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "5f6ba6dfc0ebc652fd6d2fcaae43f9e86fbe1445760540f33be76d7b62244d0f"
+    },
+    {
+      "archive": "Lingua-Studio-6-Uzbek-Cyrillic.zip",
+      "entries": 22,
+      "identical_entries": 22,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "aaef81812462453672fed6a4a36334585d079e5bf7a5d0b410e2b7bfac22b3b7"
+    },
+    {
+      "archive": "Lingua-Studio-6-Uzbek-Latin.zip",
+      "entries": 22,
+      "identical_entries": 22,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "ea53041005865d48de2cf31ecc3a8849cfac9d3452cb40eb51c6360b783f4544"
+    },
+    {
+      "archive": "Lingua-Studio-6-Uzbek-complete.zip",
+      "entries": 57,
+      "identical_entries": 57,
+      "same_contents": true,
+      "same_container": true,
+      "original_sha256": "c48608d050a090a2fd9a02bf0da39379634e958804bbaa1accb9fb6667d28117"
+    }
+  ],
+  "additional_variants": []
+}

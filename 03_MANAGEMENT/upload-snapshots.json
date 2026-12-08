@@ -1,0 +1,107 @@
+[
+  {
+    "source": "256de1cb763347aea86c89e8235c0a64/mnt/data/davlat-pro-2/CYR-p57.png",
+    "stored_as": "01_RELEASES/DAVLAT-02/supplemental/davlat-pro-2/CYR-p57.png",
+    "sha256": "3c2995be10c7763637d7cac9c1e32ae29fc176e32d5bda41fbb0dc0aef21d203"
+  },
+  {
+    "source": "256de1cb763347aea86c89e8235c0a64/mnt/data/davlat-pro-2/LOT-model-preview.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/256de1cb763347aea86c89e8235c0a64/mnt/data/davlat-pro-2/LOT-model-preview.png",
+    "sha256": "ccbfe9bd43b1c7f2f9753bde1e68e7260cdfe8246554290050e1890527547da3"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/Lingua-4-uz-30p-30.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/Lingua-4-uz-30p-30.png",
+    "sha256": "8335b4e3200ddd3ddbb0d0a1c767feee4cb4696033c4a9a4c25ddaf08a6c91b4"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/contact.png",
+    "stored_as": "01_RELEASES/LINGUA-04/supplemental/lingua4/contact.png",
+    "sha256": "54ee9a501486457d39a3c444dc063a15777bdd52445a5ecdb2e8b8821c47bb93"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/final-example.png",
+    "stored_as": "01_RELEASES/LINGUA-04/supplemental/lingua4/final-example.png",
+    "sha256": "bb23bbb5cfb2fb4a622d7641b86206795ab7758f2020edff9451c69c23310ed6"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua4/updated.png",
+    "stored_as": "01_RELEASES/LINGUA-04/supplemental/lingua4/updated.png",
+    "sha256": "82d53c00bdd10736f08366ed5681ed47c21d06152cb812903fb0795e198ec7bf"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/RU-Level-01-100p-example-1.png",
+    "stored_as": "01_RELEASES/LINGUA-05-RU/supplemental/lingua5/RU-Level-01-100p-example-1.png",
+    "sha256": "e6600cba80433f280d53b608fdfd29b04b607127282ba796e07a61b99363c337"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/app-desktop.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/app-desktop.png",
+    "sha256": "08873653aa0686fc51632dccb767ca2e9b9a17debbc1430f993d1f8d03f33767"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/example-1-100.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua5/example-1-100.png",
+    "sha256": "4e75f4ed257b6cdff86d2fea51d98df75974fafa60a5d584b220fc08b9460e4b"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua6/app-desktop.png",
+    "stored_as": "01_RELEASES/LINGUA-06-UZ/supplemental/lingua6/app-desktop.png",
+    "sha256": "73439f8f6cfc4757f8655df4572f27604614d193a187ad901ba58b818bb6680c"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua6/sample-cyr.png",
+    "stored_as": "01_RELEASES/LINGUA-06-UZ/supplemental/lingua6/sample-cyr.png",
+    "sha256": "19945f26ebbd2650b06520cd3e3212f00339f41c15ce79de595d38223247e63c"
+  },
+  {
+    "source": "2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua6/sample-expert.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/2578ef60f0a045ae8fafee2ee0db5590/mnt/data/lingua6/sample-expert.png",
+    "sha256": "50db93ac954d6acefe47f862a3598abc1b739f83f60e22e4c973498c04eccb85"
+  },
+  {
+    "source": "92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/Davlat-PRO-3-CYR-160p-p1.png",
+    "stored_as": "01_RELEASES/DAVLAT-03/supplemental/davlat3/Davlat-PRO-3-CYR-160p-p1.png",
+    "sha256": "5fa0c8644db13ecee9b77272159b455c752317c0af86808fef837d1716e80fff"
+  },
+  {
+    "source": "92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/Davlat-PRO-3-CYR-160p-p159.png",
+    "stored_as": "01_RELEASES/DAVLAT-03/supplemental/davlat3/Davlat-PRO-3-CYR-160p-p159.png",
+    "sha256": "529674c50f99ac260adde9ff4c0a7d1f66681b43f44709fba2bc36722042782e"
+  },
+  {
+    "source": "92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/Davlat-PRO-3-LOT-Research-20p-p9.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/Davlat-PRO-3-LOT-Research-20p-p9.png",
+    "sha256": "c85edae7d5779ef638973a89bd58f23672ca36a93ebf32ebab54f392c7615d56"
+  },
+  {
+    "source": "92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/app-preview.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/92637a3dff50441e9c862c3b31555488/mnt/data/davlat3/app-preview.png",
+    "sha256": "89362ebf2a5ac69e06a1ab17c8e41737d2605e9b8fa1e6c608102f45f9237507"
+  },
+  {
+    "source": "9d520dbb4778491eb2db99e4b5b877c0/mnt/data/davlat-pro/app-preview.png",
+    "stored_as": "01_RELEASES/DAVLAT-01/supplemental/davlat-pro/app-preview.png",
+    "sha256": "e9706ddcbaec4b89302fd33fe4abae0418278898ae17033d44f8559c29d4a4d6"
+  },
+  {
+    "source": "9d520dbb4778491eb2db99e4b5b877c0/mnt/data/davlat-pro/check-CYR-2.png",
+    "stored_as": "01_RELEASES/DAVLAT-01/supplemental/davlat-pro/check-CYR-2.png",
+    "sha256": "9039fb0f8d02e37e082f2460434f791f50379e2b746a62c3fc89f7e7e8f19600"
+  },
+  {
+    "source": "9d520dbb4778491eb2db99e4b5b877c0/mnt/data/davlat-pro/check-LOT-113.png",
+    "stored_as": "02_EVIDENCE/upload_snapshots/9d520dbb4778491eb2db99e4b5b877c0/mnt/data/davlat-pro/check-LOT-113.png",
+    "sha256": "1544abff8b34756ad0d114430abe93859bdca263a9a7b2fb63aa7b8ea06bdcbb"
+  },
+  {
+    "source": "dd64c801ca594f568817429899374838/mnt/data/work3/check-06.png",
+    "stored_as": "01_RELEASES/LINGUA-03/supplemental/work3/check-06.png",
+    "sha256": "dec2df6871761e3c44a7e01487f71bdb62852b0bef49c37b87d64f978b3e6144"
+  },
+  {
+    "source": "dd64c801ca594f568817429899374838/mnt/data/work3/contact.jpg",
+    "stored_as": "01_RELEASES/LINGUA-03/supplemental/work3/contact.jpg",
+    "sha256": "3d1da53fd686876ec4759efb24d486afb708166a4d553bd33f36ae70f0c1ee4e"
+  }
+]

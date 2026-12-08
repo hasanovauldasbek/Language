@@ -1,0 +1,230 @@
+# Academic register and precision|Академический регистр и точность
+R|Академический текст требует ясности, проверяемых утверждений и точного значения слов. Используйте формальные, но естественные конструкции: aim to, evidence suggests, is associated with. Не считайте длинное предложение автоматически лучше короткого. Evidence, research, information обычно неисчисляемы.
+F|The study aims [to examine/examining to] the relationship.|Aim + to.
+F|The researchers collected [evidence/evidences] from interviews.|Evidence неисчисляемое.
+F|The result is associated [with/of] the change.|Associated with.
+F|The report provides [information/informations] about the sample.|Information неисчисляемое.
+F|Further research [is/are] required.|Research неисчисляемое.
+X|The findings provide [evidence/an evidence] of a change.|Evidence без a/an.
+X|The study seeks [to identify/identifying to] key factors.|Seek + to.
+X|The analysis focuses [on/at] two variables.|Focus on.
+READ|A research objective|The study aims to examine access to public services.|What does the study examine?|access to public services
+R2|The researchers collected evidence from interviews.|Where did the evidence come from?|interviews
+R2|The sample included forty participants.|How many participants were included?|forty
+R4|Further research is needed before making general claims.
+L|The report focuses on two variables.|How many variables does it focus on?|two
+L2|The researchers collected information from a survey.|Where did the information come from?|a survey
+L2|The study was completed in May.|When was it completed?|May
+T|Начните с The study aims to: The researchers want to examine access.|The study aims to examine access.|Формулировка цели.
+T|Исправьте: We collected useful informations.|We collected useful information.|Неисчисляемое.
+T|Исправьте: The change is associated of higher costs.|The change is associated with higher costs.|Associated with.
+T|Перепишите в пассиве: Researchers need further evidence.|Further evidence is needed.|Нейтральный академический стиль.
+S|Объясните цель и ограничение учебного исследования.|The study aims to examine service access. However, the sample is limited, so further evidence is needed.
+W|Напишите введение из трёх предложений: тема, цель и ограничение.|Access to public services is an important issue. This study aims to examine barriers to digital access. The analysis focuses on one local sample.
+# Task 1: trends and time|IELTS Academic Task 1: динамика и время
+R|При описании графика выбирайте время по оси: завершённый период — Past Simple, прогноз — future forms или is projected to. Rose from A to B обозначает начало и конец; rose by X — разницу. Указывайте единицы. Не объясняйте причины, которых нет в данных. Для Task 1 нужен общий обзор ключевых особенностей.
+F|In 2010, the figure [stood/has stood] at 40 units.|Past Simple с завершённым годом.
+F|Output rose [from/by] 40 to 60 units.|From + начало.
+F|The rate fell [by/to] ten percentage points. (разница)|By + изменение.
+F|The figure remained [stable/stably] throughout 2015.|Remain + adjective.
+F|Output is projected [to reach/reaching to] 90 units in 2030.|Projected to.
+X|In 2019, output [peaked/has peaked] at 80 units.|Завершённый год.
+X|The figure rose [sharply/sharp] in 2018.|Adverb.
+X|The rate increased [to/by] 75%. (конечное значение)|To + конец.
+READ|A line chart summary|In 2010, the figure stood at forty units.|What was the figure in 2010?|forty units
+R2|It rose to sixty units in 2015.|What was the figure in 2015?|sixty units
+R2|It remained stable until 2020.|Until when did it remain stable?|2020
+R4|Overall, the figure increased during the period.
+L|In 2012, output stood at fifty units.|What was output in 2012?|fifty units
+L2|It peaked at eighty units in 2018.|What was the peak?|eighty units
+L2|By 2020, it had fallen to seventy units.|What was the figure in 2020?|seventy units
+T|Запишите разницу: The rate rose from 40% to 50%. Используйте by.|The rate rose by ten percentage points.|Разница долей.
+T|Исправьте: The figure rose sharp.|The figure rose sharply.|Наречие.
+T|Сделайте прогноз: Output reaches 90 units in 2030. Используйте is projected.|Output is projected to reach 90 units in 2030.|Прогноз.
+T|Перепишите с remained: The figure did not change between 2015 and 2020.|The figure remained stable between 2015 and 2020.|Стабильность.
+S|Опишите учебные данные: 2010 — 40, 2015 — 60, 2020 — 60 единиц.|The figure increased from forty to sixty units between 2010 and 2015. It then remained stable until 2020.
+W|Напишите обзор и два детальных предложения по учебным данным 2010 — 40, 2015 — 60, 2020 — 60. Не придумывайте причины.|Overall, the figure increased and then stabilised. It rose from 40 to 60 units between 2010 and 2015. No further change was recorded by 2020.
+# Task 1: comparisons and proportions|IELTS Academic Task 1: сравнение и доли
+R|Сравнивайте одинаковые показатели и периоды: higher than, twice as high as, accounted for, compared with, whereas. Twice as high as означает вдвое выше по величине (в два раза такой же высокий). Не используйте more higher. Respectively связывает значения с элементами в указанном порядке.
+F|The rate in A was [higher/highest] than in B.|Comparative + than.
+F|A accounted [for/of] 40% of the total.|Account for.
+F|The figures were 20 and 30, [respectively/respective].|Respectively связывает пары.
+F|A was twice as high [as/than] B.|As ... as.
+F|A had 40 units, [whereas/despite of] B had 20.|Whereas + clause.
+X|A was [more common/more commoner] than B.|Одна сравнительная форма.
+X|The two groups accounted [for/of] 60% of the total.|Account for.
+X|A was the [largest/larger than] of the three categories.|Superlative.
+READ|A comparison of three categories|Category A accounted for fifty percent of the total.|What share did A account for?|fifty percent
+R2|Category B accounted for thirty percent.|What share did B account for?|thirty percent
+R2|Category C made up twenty percent.|What share did C make up?|twenty percent
+R4|Category A was the largest of the three categories.
+L|Group A recorded forty units.|How many units did A record?|forty units
+L2|Group B recorded twenty units.|How many units did B record?|twenty units
+L2|Group A recorded twice as many units as group B.|Which group recorded more units?|group A
+T|Сравните A=40 и B=20 единиц через twice as many: A recorded 40 units. B recorded 20.|A recorded twice as many units as B.|As many as.
+T|Исправьте: A was more higher than B.|A was higher than B.|Без двойной comparative.
+T|Соедините с whereas: A accounted for 50%. B accounted for 30%.|A accounted for 50%, whereas B accounted for 30%.|Контраст.
+T|Используйте respectively: A recorded 20 units. B recorded 30 units.|A and B recorded 20 and 30 units, respectively.|Порядок пар.
+S|Сравните три категории с долями 50%, 30%, 20%.|A was the largest category, accounting for fifty percent. B and C accounted for thirty and twenty percent, respectively.
+W|Опишите учебную диаграмму с тремя долями; включите обзор и два сравнения.|Overall, A accounted for the largest share. It made up 50% of the total, compared with 30% for B. C accounted for the remaining 20%.
+# Task 1: processes and maps|IELTS Academic Task 1: процессы и карты
+R|Процессы часто описываются Present Simple Passive: is collected, is transported. Для карт с завершённым прошлым используйте was built/replaced, для изменений к настоящему — has been built, для планов — will be built или is planned. Sequence markers first, then, finally обозначают порядок. Не добавляйте непоказанные этапы.
+F|The water is [filtered/filtering] before storage.|Passive be + V3.
+F|The material is then [transported/transport] to the factory.|Пассив процесса.
+F|In 2010, the road was [extended/extend].|Past Passive.
+F|A new entrance has been [built/build] since 2010.|Perfect Passive.
+F|The site is planned [to include/include to] a garden.|Planned to.
+X|The bottles are [washed/washing] before filling.|Passive.
+X|The old building was [replaced/replace] by a hall.|Past Passive.
+X|A new bridge will [be built/be building] next year.|Future Passive.
+READ|A simple recycling process|First, used bottles are collected.|What is collected first?|used bottles
+R2|Next, the bottles are washed and sorted.|What happens after collection?|the bottles are washed and sorted
+R2|Finally, the material is transported to a recycling plant.|Where is the material transported?|a recycling plant
+R4|The diagram shows three main stages.
+L|In 2010, the site contained a car park.|What did the site contain in 2010?|a car park
+L2|The car park was replaced by a garden in 2020.|What replaced the car park?|a garden
+L2|A new entrance was built on the east side.|Where was the entrance built?|on the east side
+T|Пассив: Workers collect the bottles.|The bottles are collected.|Present Passive.
+T|Пассив: Workers washed the bottles.|The bottles were washed.|Past Passive.
+T|Пассив: Workers have built a new entrance.|A new entrance has been built.|Perfect Passive.
+T|Соедините с before: The water is filtered. It is stored.|The water is filtered before it is stored.|Последовательность.
+S|Опишите учебный процесс: собрать бутылки, вымыть, перевезти.|First, the bottles are collected. Next, they are washed. Finally, they are transported to the plant.
+W|Опишите учебную карту: в 2010 парковка, в 2020 сад вместо парковки и новый восточный вход.|Overall, the site changed from a parking area into a garden with improved access. The car park was replaced by a garden in 2020. A new entrance was built on the east side.
+# Task 2: thesis and argument|IELTS Task 2: тезис и аргументация
+R|В эссе сформулируйте позицию, отвечающую на вопрос. Развивайте её через тезис, объяснение и пример. Use because + clause, for example, therefore; avoid fragments. Условные конструкции позволяют анализировать последствия. Не придумывайте исследования или статистику.
+F|I believe [that/that of] public transport should be improved.|That + content clause.
+F|This matters [because/because of] many people rely on buses.|Because + clause.
+F|If services improve, more people may [use/uses] them.|May + V1.
+F|Governments should [invest/invests] in accessible services.|Should + V1.
+F|The policy could benefit [both/both of] workers and students.|Both A and B.
+X|One reason is [that/that of] travel costs are high.|That-clause.
+X|For example, a bus network may [reduce/reduces] congestion.|Modal + V1.
+X|The proposal aims [to improve/improving to] access.|Aim + to.
+READ|An argument for public transport|The writer argues that public transport should be improved.|What should be improved?|public transport
+R2|Many workers rely on buses to reach their workplaces.|What do many workers rely on?|buses
+R2|The writer gives a local bus route as an example.|What example does the writer give?|a local bus route
+R4|The essay recommends improving access rather than reducing services.
+L|I believe that libraries should remain accessible.|What should remain accessible?|libraries
+L2|They provide a quiet place for students to study.|Who benefits from the quiet place?|students
+L2|For example, a local library may offer free internet access.|What may a library offer?|free internet access
+T|Соедините с because: Public transport matters. Many people rely on it.|Public transport matters because many people rely on it.|Причина.
+T|Начните с I believe that: Libraries should remain accessible.|I believe that libraries should remain accessible.|Позиция.
+T|Соедините с if: Services improve. More people may use them.|If services improve, more people may use them.|Условие.
+T|Исправьте: The policy may reduces congestion.|The policy may reduce congestion.|Modal + V1.
+S|Выскажите позицию о доступности общественных услуг и приведите пример.|I believe public services should be accessible. For example, a library may provide internet access to people who need it.
+W|Напишите абзац аргументации с тезисом, объяснением и учебным примером.|Public transport should receive adequate investment because many residents depend on it. For example, a reliable bus route can help workers reach their workplaces. Therefore, improving service frequency may make travel more convenient.
+# Task 2: concession and balance|IELTS Task 2: контраргумент и баланс
+R|Although/even though + clause, despite/in spite of + noun/-ing, however вводит контраст между предложениями. Признавайте разумное возражение, затем объясняйте, почему ваша позиция сохраняется или меняется. Не объединяйте although и but для одной и той же связи.
+F|[Although/Despite] the project is expensive, it may be useful.|Although + clause.
+F|[Despite/Although] the high cost, the project may be useful.|Despite + noun phrase.
+F|The plan is costly. [However/Because of] it may be effective.|However вводит контраст.
+F|While some people disagree, others [support/supports] the policy.|Plural others.
+F|Even though the evidence is limited, the issue [deserves/deserve] attention.|Singular issue.
+X|[Although/Despite] the sample was small, the result was interesting.|Although + clause.
+X|In spite [of/to] the delay, the work continued.|In spite of.
+X|The method has advantages. [Nevertheless/Because of] it has limitations.|Nevertheless — уступка.
+READ|A balanced argument|Some people argue that online learning reduces travel costs.|What costs may online learning reduce?|travel costs
+R2|Others point out that some learners lack internet access.|What do some learners lack?|internet access
+R2|The writer supports a combination of online and classroom learning.|What does the writer support?|a combination of online and classroom learning
+R4|The conclusion acknowledges both benefits and limitations.
+L|Although the plan is costly, it may save time later.|What may the plan save later?|time
+L2|Some staff are concerned about training costs.|What are staff concerned about?|training costs
+L2|The manager recommends a small pilot.|What does the manager recommend?|a small pilot
+T|Соедините с although: The plan is costly. It may be useful.|Although the plan is costly, it may be useful.|Уступка.
+T|Замените although на despite: Although the cost is high, the plan may work.|Despite the high cost, the plan may work.|Despite + noun.
+T|Исправьте: Although the sample is small, but the result is useful.|Although the sample is small, the result is useful.|Без двойной связки.
+T|Соедините с however через точку: The plan has advantages. It has limitations.|The plan has advantages. However, it has limitations.|Контраст.
+S|Назовите пользу и ограничение онлайн-обучения.|Although online learning is convenient, some students lack reliable internet access. A mixed approach may be more suitable.
+W|Напишите взвешенный абзац о цифровизации услуг с although и however.|Although digital services may save time, some residents need additional support. Online access can reduce travel. However, face-to-face options should remain available for people who need them.
+# Evidence, hedging and reporting|Доказательства и осторожные выводы
+R|Используйте suggest, indicate, may, appear, is consistent with для ограниченных выводов; prove уместно только при достаточном обосновании. According to требует указания реального источника, не выдумывайте ссылку. Отличайте reporting verbs и степень уверенности. Data допускает singular в ряде стилей; здесь используем plural academic convention.
+F|The data [suggest/suggests] that the method may work.|Plural data в выбранном стиле.
+F|The method appears [to be/be to] effective.|Appear + to.
+F|The findings are consistent [with/of] the hypothesis.|Consistent with.
+F|The result may [reflect/reflects] a seasonal change.|Modal + V1.
+F|This evidence does not [establish/establishes] causation.|Does not + V1.
+X|The estimate is likely [to change/change to].|Likely to.
+X|The findings [indicate/indicates] a possible improvement.|Plural findings.
+X|The policy might [reduce/reduces] delays.|Might + V1.
+READ|A limited trial|The trial suggests that the new method may reduce delays.|What may the method reduce?|delays
+R2|The trial involved only fifteen cases.|How many cases were involved?|fifteen
+R2|The researchers requested additional evidence.|What did they request?|additional evidence
+R4|The results do not establish a causal link.
+L|The findings indicate a possible reduction in costs.|What may have fallen?|costs
+L2|The sample covered one department.|How many departments were covered?|one department
+L2|The analyst recommended a larger sample.|What did the analyst recommend?|a larger sample
+T|Смягчите через may: The policy reduces delays.|The policy may reduce delays.|Осторожный вывод.
+T|Используйте appears to: The method works.|The method appears to work.|Appear + to.
+T|Исправьте: The findings suggests an improvement.|The findings suggest an improvement.|Plural subject.
+T|Исправьте: The result is consistent of the hypothesis.|The result is consistent with the hypothesis.|Collocation.
+S|Объясните, почему маленькая выборка ограничивает вывод.|The data suggest a possible improvement. However, the sample is small, so the findings cannot establish a causal link.
+W|Напишите учебный вывод о пилоте, не выдумывая источников или причин.|The pilot suggests that the new approach may reduce delays. However, only fifteen cases were examined. Further evidence is needed before the findings can be generalised.
+# Speaking: narrative and time|IELTS Speaking: рассказ и временные формы
+R|Speaking Part 2 требует связного ответа на заданную тему. Для прошлого опыта используйте Past Simple, для фонового процесса Past Continuous, для опыта без завершённой даты Present Perfect. Не вставляйте сложные времена ради сложности. Оценивайте понятность, точность и естественность, а не скорость любой ценой.
+F|I [visited/have visited] the museum last year.|Past Simple с last year.
+F|While I was [waiting/waited], I read a book.|Past Continuous.
+F|I have never [seen/saw] such a display before.|Present Perfect + V3.
+F|By the time I arrived, the talk had [started/start].|Past Perfect.
+F|I usually [prefer/am prefer] quiet places.|Present Simple.
+X|I [met/have met] my colleague yesterday.|Завершённое прошлое.
+X|I was reading when the phone [rang/rung].|Past Simple.
+X|I have [learned/learn] several useful skills.|V3.
+READ|A memorable visit|Nora visited a science museum last year.|Where did Nora go?|a science museum
+R2|While she was waiting, she read a guide.|What did she read?|a guide
+R2|She joined a workshop on robotics.|What was the workshop about?|robotics
+R4|She has since developed an interest in the subject.
+L|I joined a course last summer.|When did the speaker join the course?|last summer
+L2|While I was studying, I met several new people.|Who did the speaker meet?|several new people
+L2|I have learned useful skills since then.|What has the speaker learned?|useful skills
+T|Используйте yesterday: I have visited the museum.|I visited the museum yesterday.|Past Simple.
+T|Соедините через while: I was waiting. I read a guide.|While I was waiting, I read a guide.|Фон.
+T|Исправьте: I have never saw such a display.|I have never seen such a display.|V3.
+T|Используйте Past Perfect: The talk started before I arrived.|The talk had started before I arrived.|Предшествование.
+S|Учебная карточка Speaking Part 2: расскажите об интересном событии. Подготовка 1 минута, ответ до 2 минут.|Last year I visited a science museum. While I was waiting for a workshop, I read a guide. The workshop was interesting because it showed how robots work. Since then, I have been interested in robotics.
+W|Напишите план устного ответа об опыте, затем связный рассказ с тремя временами.|Last summer I joined a course. While I was studying, I met new people. I learned several practical skills and have used them at work since then.
+# Speaking: abstract discussion|IELTS Speaking: обсуждение и гипотезы
+R|Speaking Part 3 предполагает объяснение мнения, сравнение и обсуждение более общих вопросов. Используйте comparatives, modals, conditionals и относительные конструкции по смыслу. Допускайте естественные паузы и самокоррекцию. Не заучивайте готовые ответы дословно.
+F|Online courses may [offer/offers] more flexibility.|Modal + V1.
+F|A classroom can be [more interactive/interactiveer] than a video.|Comparative.
+F|If I had more time, I [would study/will studied] another language.|Гипотеза.
+F|People [who/which] work remotely may need quiet spaces.|Who относится к людям.
+F|One advantage is [that/that of] learners can study at home.|Content clause.
+X|If services improve, more people may [benefit/benefits].|Modal + V1.
+X|This method is [more flexible/flexibler] than the old one.|Comparative.
+X|People who need support [should receive/should receives] it.|Modal + V1.
+READ|A discussion about learning|Some learners prefer online courses because they are flexible.|Why do some learners prefer online courses?|they are flexible
+R2|Others prefer classroom learning because they can ask questions directly.|Why do others prefer classroom learning?|they can ask questions directly
+R2|The speaker suggests a combination of the two approaches.|What does the speaker suggest?|a combination of the two approaches
+R4|Different learners may need different arrangements.
+L|Online services may reduce travel time.|What may online services reduce?|travel time
+L2|Some residents prefer face-to-face support.|What do some residents prefer?|face-to-face support
+L2|A mixed approach could meet both needs.|What approach could meet both needs?|a mixed approach
+T|Соедините с who: Some learners need support. They study online.|Some learners who need support study online.|Relative clause.
+T|Сравните через more flexible: Online learning is flexible. Classroom learning is less flexible.|Online learning is more flexible than classroom learning.|Comparative.
+T|Сделайте гипотезу: If I have more time, I will study.|If I had more time, I would study.|Second Conditional.
+T|Исправьте: Digital services might helps residents.|Digital services might help residents.|Modal + V1.
+S|Обсудите: Should public services become entirely digital? Приведите два аргумента и ограничение.|Digital services may reduce travel time, but some residents need face-to-face support. If all services moved online, people without internet access might face difficulties.
+W|Напишите тезисы для обсуждения преимуществ и ограничений дистанционного обучения.|Online courses may be more flexible. However, learners who need immediate feedback may prefer classrooms. A mixed approach could meet both needs.
+# Grammar accuracy and range|Итоговая грамматическая редактура IELTS
+R|Grammatical Range and Accuracy — один из критериев IELTS Writing и Speaking; важны диапазон уместных структур и точность, а не количество длинных предложений. Проверяйте согласование, артикли, времена, формы глаголов, пунктуацию и смысл. Этот курс не выставляет официальный band score и не заменяет оценивание полного экзамена.
+F|The number of applicants [has/have] increased.|Number singular.
+F|Although the cost is high, the plan may [work/works].|Modal + V1.
+F|We recommend [reviewing/to reviewing] the evidence.|Recommend + -ing.
+F|The report, [which/that] was published in May, contains data.|Non-defining relative.
+F|The data suggest that further research [is/are] needed.|Research неисчисляемое.
+X|The method aims to reduce costs and [improve/improving] quality.|Параллелизм.
+X|The figure increased [sharply/sharp] in 2018.|Adverb.
+X|The results [were/was] reported yesterday.|Plural subject.
+READ|A final review|The first draft contained three agreement errors.|How many agreement errors were there?|three
+R2|The student corrected the verb forms and added a clear overview.|What did the student add?|a clear overview
+R2|The tutor recommended practising complex sentences in context.|What did the tutor recommend practising?|complex sentences in context
+R4|The revised draft was clearer, but further practice was needed.
+L|The student wrote an essay about transport.|What was the essay about?|transport
+L2|The teacher identified two unclear references.|How many unclear references were identified?|two
+L2|The student revised the paragraph before submitting it.|What did the student revise?|the paragraph
+T|Исправьте: The number of students have increased.|The number of students has increased.|Number singular.
+T|Исправьте: Although the cost is high, but the policy may work.|Although the cost is high, the policy may work.|Одна уступительная связка.
+T|Исправьте: We recommend to collecting data.|We recommend collecting data.|Recommend + -ing.
+T|Исправьте: The report, that was published yesterday, is useful.|The report, which was published yesterday, is useful.|Non-defining relative.
+S|Ответьте на вопрос о пользе обучения языкам, затем повторите ответ после самопроверки.|Learning languages can improve communication. Although progress takes time, regular practice may help learners become more confident. People who use a language at work have opportunities to practise.
+W|Учебное эссе Task 2: Some people think public services should be available online, while others prefer face-to-face services. Discuss both views and give your opinion. Напишите не менее 250 слов на отдельном листе. Ниже — образец одного абзаца, не полного эссе.|Although online services can save time, they may create difficulties for residents who lack reliable internet access. Face-to-face support therefore remains important. A mixed system could provide greater flexibility while ensuring that essential services remain accessible.

@@ -1,0 +1,1437 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LINGUA STUDIO · English Academy</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#193849;font:15px/1.6 system-ui,sans-serif}header{background:#123b39;color:#fff;padding:25px clamp(18px,5vw,60px)}header h1{font-size:clamp(25px,4vw,40px);margin:5px 0}header p{margin:0;color:#c0dcd3}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#42776a}header .eyebrow{color:#a1c8b9}.shell{max-width:1320px;margin:auto;display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;padding:24px}nav{display:flex;flex-direction:column;gap:5px}nav button{text-align:left;background:transparent;border:0;color:#314c4b;padding:10px 12px;border-radius:8px}nav button.active{background:#dcebe5;color:#153f34;font-weight:700}.panel{background:white;border:1px solid #d9e2de;border-radius:12px;padding:24px;margin-bottom:16px;overflow-wrap:anywhere}.panel h2,.panel h3{margin:0 0 10px;line-height:1.25}h2{font-size:26px}h3{font-size:19px}p{margin:8px 0 14px}button,select,input,textarea{font:inherit}button{cursor:pointer;background:#176653;color:white;border:1px solid transparent;padding:9px 15px;border-radius:7px}button.secondary{background:#fff;color:#176653;border-color:#b3cbc1}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #76b4a3;outline-offset:2px}input:not([type=checkbox]):not([type=radio]),select,textarea{display:block;width:100%;border:1px solid #bacbc5;border-radius:7px;padding:10px;background:#fbfcfb;color:#193849}textarea{min-height:110px;resize:vertical}label{display:block;margin:10px 0}label.opt{padding:8px;border:1px solid #d7e2dd;border-radius:7px}a{color:#176653}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}.tile{padding:16px;background:#f6f9f7;border:1px solid #dce6df;border-radius:9px}.big{font-size:30px;font-weight:700;line-height:1.1}.muted{color:#617670;font-size:13px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.row>*{min-width:0}.word{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #e4eae6}.sample{font-size:22px;background:#eef5f1;padding:16px;border-left:4px solid #39785f;margin:10px 0}.ok{color:#176653}.bad{color:#a04632}.notice{background:#fff5dc;color:#665025;padding:12px;border-radius:7px}.bar{height:8px;background:#dae5df;border-radius:8px;overflow:hidden}.bar>div{height:100%;background:#39785f}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.steps button{font-size:13px;padding:8px 4px}.steps button:not(.selected){background:#eef3ef;color:#31534b}.key{display:inline-block;padding:5px 7px;border:1px solid #bccdc5;border-radius:4px;margin:2px;min-width:24px;text-align:center}.hand{font-size:23px;letter-spacing:.08em;border-bottom:1px solid #a7b8b0;padding-bottom:8px;color:#68867c}small{display:block}.list{display:grid;gap:7px}.list button{text-align:left}.status{font-size:12px;color:#c0dcd3}details{margin-top:12px}.tag{font-size:11px;color:#617670;text-transform:uppercase;letter-spacing:.05em}#stage{min-width:0}footer{padding:20px;text-align:center;color:#617670}@media(max-width:750px){.shell{display:block;padding:12px}nav{display:flex;flex-direction:row;overflow:auto;margin-bottom:12px}nav button{white-space:nowrap}.panel{padding:16px}.steps{grid-template-columns:repeat(2,1fr)}.sample{font-size:18px}}@media print{header,nav,footer,button,.no-print{display:none!important}.shell{display:block;padding:0}.panel{border:0;padding:0}.sample{background:white}}
+</style></head><body><header><div class="eyebrow">MASTER PROJECT / LINGUA 7.0 · ENGLISH 1.0</div><h1>English Academy</h1><p>From first letters to professional writing.</p><div class="status" id="status"></div></header><div class="shell"><nav id="nav"></nav><main id="stage"></main></div><footer>LINGUA STUDIO · Original learning materials · CEFR-oriented, not a certified assessment</footer><script id="data" type="application/json">{
+  "schema": "lingua.lesson.v1",
+  "course": "EN",
+  "level": 1,
+  "lessons": [
+    {
+      "id": "EN01-01",
+      "title": "Letters A–M",
+      "rule": "Английское слово состоит из букв. Большая буква начинает имя; маленькие буквы используются внутри обычных слов. Начните с A–M, называйте буквы вслух.",
+      "words": [
+        {
+          "en": "apple",
+          "ru": "яблоко"
+        },
+        {
+          "en": "book",
+          "ru": "книга"
+        },
+        {
+          "en": "cat",
+          "ru": "кот"
+        },
+        {
+          "en": "desk",
+          "ru": "стол"
+        },
+        {
+          "en": "egg",
+          "ru": "яйцо"
+        },
+        {
+          "en": "fish",
+          "ru": "рыба"
+        }
+      ],
+      "model": "A book is on a desk.",
+      "reading": {
+        "q": "What is on a desk?",
+        "a": "A book"
+      },
+      "items": [
+        {
+          "q": "Write the first letter of apple in uppercase.",
+          "a": "A"
+        },
+        {
+          "q": "Write the lowercase form of B.",
+          "a": "b"
+        },
+        {
+          "q": "Complete: c_t (кот).",
+          "a": "cat"
+        }
+      ],
+      "transfer": "Напишите три слова из списка, затем закройте образцы и запишите их по памяти.",
+      "skills": "alphabet",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "EN01-02",
+      "title": "Letters N–Z",
+      "rule": "Завершите алфавит. Буквы V и W различаются формой, как и U и V. Сравнивайте печатные образцы, не ускоряйтесь.",
+      "words": [
+        {
+          "en": "name",
+          "ru": "имя"
+        },
+        {
+          "en": "pen",
+          "ru": "ручка"
+        },
+        {
+          "en": "room",
+          "ru": "комната"
+        },
+        {
+          "en": "sun",
+          "ru": "солнце"
+        },
+        {
+          "en": "water",
+          "ru": "вода"
+        },
+        {
+          "en": "zoo",
+          "ru": "зоопарк"
+        }
+      ],
+      "model": "My name is Sam.",
+      "reading": {
+        "q": "What is the name?",
+        "a": "Sam"
+      },
+      "items": [
+        {
+          "q": "Write the uppercase form of w.",
+          "a": "W"
+        },
+        {
+          "q": "Write the lowercase form of Z.",
+          "a": "z"
+        },
+        {
+          "q": "Complete: p_n (ручка).",
+          "a": "pen"
+        }
+      ],
+      "transfer": "Напишите своё имя латиницей. Затем запишите три названия предметов вокруг себя.",
+      "skills": "alphabet",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "EN01-03",
+      "title": "Short vowel patterns",
+      "rule": "В коротких словах типа cat, bed, sit, hot, cup гласная часто обозначает краткий звук. Это полезная закономерность, но не универсальное правило английского чтения.",
+      "words": [
+        {
+          "en": "bag",
+          "ru": "сумка"
+        },
+        {
+          "en": "bed",
+          "ru": "кровать"
+        },
+        {
+          "en": "sit",
+          "ru": "сидеть"
+        },
+        {
+          "en": "hot",
+          "ru": "горячий"
+        },
+        {
+          "en": "cup",
+          "ru": "чашка"
+        },
+        {
+          "en": "map",
+          "ru": "карта"
+        }
+      ],
+      "model": "The cup is hot.",
+      "reading": {
+        "q": "What is hot?",
+        "a": "The cup"
+      },
+      "items": [
+        {
+          "q": "Complete: b_g (сумка).",
+          "a": "bag"
+        },
+        {
+          "q": "Complete: b_d (кровать).",
+          "a": "bed"
+        },
+        {
+          "q": "Complete: c_p (чашка).",
+          "a": "cup"
+        }
+      ],
+      "transfer": "Назовите и запишите предметы bag, bed, cup по памяти. Составьте простое предложение.",
+      "skills": "spelling",
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "EN01-04",
+      "title": "Silent e",
+      "rule": "В парах cap/cape, kit/kite и not/note конечная e обычно не произносится и меняет чтение предыдущей гласной. Сравните слова и значения.",
+      "words": [
+        {
+          "en": "cap",
+          "ru": "кепка"
+        },
+        {
+          "en": "cape",
+          "ru": "накидка"
+        },
+        {
+          "en": "kit",
+          "ru": "набор"
+        },
+        {
+          "en": "kite",
+          "ru": "воздушный змей"
+        },
+        {
+          "en": "note",
+          "ru": "записка"
+        },
+        {
+          "en": "home",
+          "ru": "дом"
+        }
+      ],
+      "model": "I write a note at home.",
+      "reading": {
+        "q": "Where do I write a note?",
+        "a": "At home"
+      },
+      "items": [
+        {
+          "q": "Add e to kit to make a toy that flies.",
+          "a": "kite"
+        },
+        {
+          "q": "Complete: n_te (записка).",
+          "a": "note"
+        },
+        {
+          "q": "Complete: h_me (дом).",
+          "a": "home"
+        }
+      ],
+      "transfer": "Составьте короткую записку о том, что вы делаете дома.",
+      "skills": "spelling",
+      "pages": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "EN01-05",
+      "title": "I am / You are",
+      "rule": "I = я, you = ты/вы. С I употребляется am, с you — are. В английском обычно нужно явно назвать подлежащее.",
+      "words": [
+        {
+          "en": "I",
+          "ru": "я"
+        },
+        {
+          "en": "you",
+          "ru": "ты или вы"
+        },
+        {
+          "en": "ready",
+          "ru": "готов"
+        },
+        {
+          "en": "happy",
+          "ru": "счастливый"
+        },
+        {
+          "en": "here",
+          "ru": "здесь"
+        },
+        {
+          "en": "student",
+          "ru": "ученик"
+        }
+      ],
+      "model": "I am a student. You are ready.",
+      "reading": {
+        "q": "Who is a student?",
+        "a": "I am"
+      },
+      "items": [
+        {
+          "q": "I ___ ready.",
+          "a": "am"
+        },
+        {
+          "q": "You ___ here.",
+          "a": "are"
+        },
+        {
+          "q": "Complete: I am a ___. (ученик)",
+          "a": "student"
+        }
+      ],
+      "transfer": "Представьтесь в двух предложениях: I am ... / I am ready to ...",
+      "skills": "grammar",
+      "pages": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "EN01-06",
+      "title": "He, she, it",
+      "rule": "С he (он), she (она) и it (оно/это) употребляется is. В простом предложении ставьте подлежащее перед глаголом.",
+      "words": [
+        {
+          "en": "he",
+          "ru": "он"
+        },
+        {
+          "en": "she",
+          "ru": "она"
+        },
+        {
+          "en": "it",
+          "ru": "это"
+        },
+        {
+          "en": "teacher",
+          "ru": "учитель"
+        },
+        {
+          "en": "busy",
+          "ru": "занят"
+        },
+        {
+          "en": "new",
+          "ru": "новый"
+        }
+      ],
+      "model": "She is a teacher. He is busy.",
+      "reading": {
+        "q": "Who is a teacher?",
+        "a": "She is"
+      },
+      "items": [
+        {
+          "q": "He ___ busy.",
+          "a": "is"
+        },
+        {
+          "q": "She ___ a teacher.",
+          "a": "is"
+        },
+        {
+          "q": "___ is new. (это)",
+          "a": "It"
+        }
+      ],
+      "transfer": "Опишите человека и предмет двумя короткими предложениями.",
+      "skills": "grammar",
+      "pages": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "EN01-07",
+      "title": "A and an",
+      "rule": "A/an употребляются перед исчисляемым существительным в единственном числе, когда говорим об одном неопределённом предмете. An ставится перед гласным звуком, a — перед согласным звуком.",
+      "words": [
+        {
+          "en": "a pen",
+          "ru": "ручка"
+        },
+        {
+          "en": "an apple",
+          "ru": "яблоко"
+        },
+        {
+          "en": "an egg",
+          "ru": "яйцо"
+        },
+        {
+          "en": "a bag",
+          "ru": "сумка"
+        },
+        {
+          "en": "an office",
+          "ru": "офис"
+        },
+        {
+          "en": "a task",
+          "ru": "задача"
+        }
+      ],
+      "model": "I have an apple and a pen.",
+      "reading": {
+        "q": "What two things do I have?",
+        "a": "An apple and a pen"
+      },
+      "items": [
+        {
+          "q": "___ egg",
+          "a": "an"
+        },
+        {
+          "q": "___ task",
+          "a": "a"
+        },
+        {
+          "q": "___ office",
+          "a": "an"
+        }
+      ],
+      "transfer": "Напишите список из трёх предметов, используя a или an.",
+      "skills": "grammar",
+      "pages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "EN01-08",
+      "title": "Plural nouns",
+      "rule": "Обычно множественное число образуется добавлением -s; после sh, ch, s, x часто добавляют -es. Некоторые слова имеют особые формы.",
+      "words": [
+        {
+          "en": "books",
+          "ru": "книги"
+        },
+        {
+          "en": "pens",
+          "ru": "ручки"
+        },
+        {
+          "en": "boxes",
+          "ru": "коробки"
+        },
+        {
+          "en": "classes",
+          "ru": "занятия"
+        },
+        {
+          "en": "days",
+          "ru": "дни"
+        },
+        {
+          "en": "children",
+          "ru": "дети"
+        }
+      ],
+      "model": "I have two books and three boxes.",
+      "reading": {
+        "q": "How many books do I have?",
+        "a": "Two"
+      },
+      "items": [
+        {
+          "q": "One book, two ___.",
+          "a": "books"
+        },
+        {
+          "q": "One box, three ___.",
+          "a": "boxes"
+        },
+        {
+          "q": "One child, two ___.",
+          "a": "children"
+        }
+      ],
+      "transfer": "Опишите, сколько предметов лежит на вашем столе.",
+      "skills": "grammar",
+      "pages": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "EN01-09",
+      "title": "This and that",
+      "rule": "This указывает на один близкий предмет, that — на один более далёкий. These и those употребляются для нескольких предметов.",
+      "words": [
+        {
+          "en": "this",
+          "ru": "этот"
+        },
+        {
+          "en": "that",
+          "ru": "тот"
+        },
+        {
+          "en": "these",
+          "ru": "эти"
+        },
+        {
+          "en": "those",
+          "ru": "те"
+        },
+        {
+          "en": "door",
+          "ru": "дверь"
+        },
+        {
+          "en": "chair",
+          "ru": "стул"
+        }
+      ],
+      "model": "This is my chair. Those are your books.",
+      "reading": {
+        "q": "Whose books are those?",
+        "a": "Your books"
+      },
+      "items": [
+        {
+          "q": "___ is my pen. (близко)",
+          "a": "This"
+        },
+        {
+          "q": "___ are your books. (далеко)",
+          "a": "Those"
+        },
+        {
+          "q": "___ are my pens. (близко)",
+          "a": "These"
+        }
+      ],
+      "transfer": "Укажите на близкие и далёкие предметы и запишите два предложения.",
+      "skills": "grammar",
+      "pages": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "EN01-10",
+      "title": "My, your, his, her",
+      "rule": "Слова my, your, his, her показывают принадлежность и ставятся перед существительным: my book. Апостроф не нужен.",
+      "words": [
+        {
+          "en": "my",
+          "ru": "мой"
+        },
+        {
+          "en": "your",
+          "ru": "ваш"
+        },
+        {
+          "en": "his",
+          "ru": "его"
+        },
+        {
+          "en": "her",
+          "ru": "её"
+        },
+        {
+          "en": "phone",
+          "ru": "телефон"
+        },
+        {
+          "en": "folder",
+          "ru": "папка"
+        }
+      ],
+      "model": "My phone is here. Her folder is on the desk.",
+      "reading": {
+        "q": "Where is her folder?",
+        "a": "On the desk"
+      },
+      "items": [
+        {
+          "q": "___ phone (мой)",
+          "a": "my"
+        },
+        {
+          "q": "___ folder (её)",
+          "a": "her"
+        },
+        {
+          "q": "___ book (его)",
+          "a": "his"
+        }
+      ],
+      "transfer": "Опишите три предмета и кому они принадлежат.",
+      "skills": "grammar",
+      "pages": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "EN01-11",
+      "title": "Numbers and time",
+      "rule": "Числа нужны для дат, времени и количества. В английском 13 = thirteen, 30 = thirty; не путайте эти формы.",
+      "words": [
+        {
+          "en": "one",
+          "ru": "один"
+        },
+        {
+          "en": "two",
+          "ru": "два"
+        },
+        {
+          "en": "ten",
+          "ru": "десять"
+        },
+        {
+          "en": "thirteen",
+          "ru": "тринадцать"
+        },
+        {
+          "en": "thirty",
+          "ru": "тридцать"
+        },
+        {
+          "en": "time",
+          "ru": "время"
+        }
+      ],
+      "model": "The meeting is at ten.",
+      "reading": {
+        "q": "What time is the meeting?",
+        "a": "At ten"
+      },
+      "items": [
+        {
+          "q": "Write 13 in English.",
+          "a": "thirteen"
+        },
+        {
+          "q": "Write 30 in English.",
+          "a": "thirty"
+        },
+        {
+          "q": "Write 2 in English.",
+          "a": "two"
+        }
+      ],
+      "transfer": "Напишите время начала двух учебных занятий словами.",
+      "skills": "vocabulary",
+      "pages": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "EN01-12",
+      "title": "Have and has",
+      "rule": "С I, you, we, they употребляется have; с he, she, it — has. Эти формы описывают наличие или принадлежность.",
+      "words": [
+        {
+          "en": "have",
+          "ru": "иметь"
+        },
+        {
+          "en": "has",
+          "ru": "имеет"
+        },
+        {
+          "en": "we",
+          "ru": "мы"
+        },
+        {
+          "en": "they",
+          "ru": "они"
+        },
+        {
+          "en": "team",
+          "ru": "команда"
+        },
+        {
+          "en": "plan",
+          "ru": "план"
+        }
+      ],
+      "model": "We have a plan. She has a task.",
+      "reading": {
+        "q": "Who has a task?",
+        "a": "She does"
+      },
+      "items": [
+        {
+          "q": "We ___ a plan.",
+          "a": "have"
+        },
+        {
+          "q": "She ___ a task.",
+          "a": "has"
+        },
+        {
+          "q": "They ___ a team.",
+          "a": "have"
+        }
+      ],
+      "transfer": "Составьте два предложения о том, что есть у вас и у коллеги.",
+      "skills": "grammar",
+      "pages": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
+    },
+    {
+      "id": "EN01-13",
+      "title": "Present simple",
+      "rule": "Для регулярных действий употребляйте Present Simple. С he/she/it обычно добавляйте -s или -es к глаголу.",
+      "words": [
+        {
+          "en": "work",
+          "ru": "работать"
+        },
+        {
+          "en": "read",
+          "ru": "читать"
+        },
+        {
+          "en": "write",
+          "ru": "писать"
+        },
+        {
+          "en": "check",
+          "ru": "проверять"
+        },
+        {
+          "en": "start",
+          "ru": "начинать"
+        },
+        {
+          "en": "finish",
+          "ru": "заканчивать"
+        }
+      ],
+      "model": "I work every day. She checks the list.",
+      "reading": {
+        "q": "What does she check?",
+        "a": "The list"
+      },
+      "items": [
+        {
+          "q": "I ___ every day. (работать)",
+          "a": "work"
+        },
+        {
+          "q": "She ___ the list. (проверяет)",
+          "a": "checks"
+        },
+        {
+          "q": "He ___ a note. (пишет)",
+          "a": "writes"
+        }
+      ],
+      "transfer": "Опишите три действия, которые выполняете ежедневно.",
+      "skills": "grammar",
+      "pages": [
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "id": "EN01-14",
+      "title": "Questions with do",
+      "rule": "В Present Simple обычный вопрос начинается с Do или Does. После Does используйте основную форму глагола без -s.",
+      "words": [
+        {
+          "en": "do",
+          "ru": "вспомогательный глагол"
+        },
+        {
+          "en": "does",
+          "ru": "форма для he/she/it"
+        },
+        {
+          "en": "what",
+          "ru": "что"
+        },
+        {
+          "en": "where",
+          "ru": "где"
+        },
+        {
+          "en": "when",
+          "ru": "когда"
+        },
+        {
+          "en": "why",
+          "ru": "почему"
+        }
+      ],
+      "model": "Do you work here? Yes, I do.",
+      "reading": {
+        "q": "Does the speaker work here?",
+        "a": "Yes"
+      },
+      "items": [
+        {
+          "q": "___ you read books?",
+          "a": "Do"
+        },
+        {
+          "q": "___ she work here?",
+          "a": "Does"
+        },
+        {
+          "q": "Does he ___ notes? (писать)",
+          "a": "write"
+        }
+      ],
+      "transfer": "Составьте три вопроса для знакомства с коллегой.",
+      "skills": "grammar",
+      "pages": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "id": "EN01-15",
+      "title": "Not and negatives",
+      "rule": "С am/is/are используйте not. С обычными глаголами в Present Simple используйте do not или does not и основную форму глагола.",
+      "words": [
+        {
+          "en": "not",
+          "ru": "не"
+        },
+        {
+          "en": "open",
+          "ru": "открытый или открывать"
+        },
+        {
+          "en": "closed",
+          "ru": "закрытый"
+        },
+        {
+          "en": "need",
+          "ru": "нуждаться"
+        },
+        {
+          "en": "know",
+          "ru": "знать"
+        },
+        {
+          "en": "help",
+          "ru": "помогать"
+        }
+      ],
+      "model": "The office is not open. I do not need help.",
+      "reading": {
+        "q": "Is the office open?",
+        "a": "No"
+      },
+      "items": [
+        {
+          "q": "The office is ___ open.",
+          "a": "not"
+        },
+        {
+          "q": "I ___ not know.",
+          "a": "do"
+        },
+        {
+          "q": "She ___ not work here.",
+          "a": "does"
+        }
+      ],
+      "transfer": "Напишите два отрицательных предложения о своих планах.",
+      "skills": "grammar",
+      "pages": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "id": "EN01-16",
+      "title": "Place and position",
+      "rule": "In = внутри, on = на поверхности, under = под. At обозначает место как точку или пункт (at the office).",
+      "words": [
+        {
+          "en": "in",
+          "ru": "внутри"
+        },
+        {
+          "en": "on",
+          "ru": "на"
+        },
+        {
+          "en": "under",
+          "ru": "под"
+        },
+        {
+          "en": "at",
+          "ru": "в или у"
+        },
+        {
+          "en": "table",
+          "ru": "стол"
+        },
+        {
+          "en": "office",
+          "ru": "офис"
+        }
+      ],
+      "model": "The pen is on the table. The bag is under the desk.",
+      "reading": {
+        "q": "Where is the pen?",
+        "a": "On the table"
+      },
+      "items": [
+        {
+          "q": "The pen is ___ the table. (на)",
+          "a": "on"
+        },
+        {
+          "q": "The bag is ___ the desk. (под)",
+          "a": "under"
+        },
+        {
+          "q": "The books are ___ the box. (внутри)",
+          "a": "in"
+        }
+      ],
+      "transfer": "Опишите расположение трёх вещей вокруг себя.",
+      "skills": "grammar",
+      "pages": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "id": "EN01-17",
+      "title": "Requests and politeness",
+      "rule": "Для вежливой просьбы используйте Please + глагол или Can you + глагол? Завершайте коротким Thank you.",
+      "words": [
+        {
+          "en": "please",
+          "ru": "пожалуйста"
+        },
+        {
+          "en": "send",
+          "ru": "отправлять"
+        },
+        {
+          "en": "show",
+          "ru": "показывать"
+        },
+        {
+          "en": "call",
+          "ru": "звонить"
+        },
+        {
+          "en": "thank you",
+          "ru": "спасибо"
+        },
+        {
+          "en": "file",
+          "ru": "файл"
+        }
+      ],
+      "model": "Please send the file. Thank you.",
+      "reading": {
+        "q": "What is the request?",
+        "a": "Send the file"
+      },
+      "items": [
+        {
+          "q": "___ send the file.",
+          "a": "Please"
+        },
+        {
+          "q": "Can you ___ me? (позвонить)",
+          "a": "call"
+        },
+        {
+          "q": "Thank ___.",
+          "a": "you"
+        }
+      ],
+      "transfer": "Напишите просьбу коллегe прислать документ и показать список.",
+      "skills": "writing",
+      "pages": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "id": "EN01-18",
+      "title": "Spelling and tricky words",
+      "rule": "Некоторые часто употребляемые слова нельзя надёжно восстановить только по произношению. Запоминайте точную последовательность букв, закрывайте образец и проверяйте.",
+      "words": [
+        {
+          "en": "friend",
+          "ru": "друг"
+        },
+        {
+          "en": "people",
+          "ru": "люди"
+        },
+        {
+          "en": "because",
+          "ru": "потому что"
+        },
+        {
+          "en": "answer",
+          "ru": "ответ"
+        },
+        {
+          "en": "school",
+          "ru": "школа"
+        },
+        {
+          "en": "Wednesday",
+          "ru": "среда"
+        }
+      ],
+      "model": "My friend is at school on Wednesday.",
+      "reading": {
+        "q": "Where is my friend?",
+        "a": "At school"
+      },
+      "items": [
+        {
+          "q": "Complete: fr_end.",
+          "a": "friend"
+        },
+        {
+          "q": "Complete: pe_ple.",
+          "a": "people"
+        },
+        {
+          "q": "Complete: bec_use.",
+          "a": "because"
+        }
+      ],
+      "transfer": "Сделайте самодиктант из шести слов. Запишите ошибочные буквы отдельно.",
+      "skills": "spelling",
+      "pages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "id": "EN01-19",
+      "title": "A short paragraph",
+      "rule": "Абзац раскрывает одну главную мысль. Начните с темы, добавьте 2–3 связанных факта и завершите простой фразой.",
+      "words": [
+        {
+          "en": "first",
+          "ru": "сначала"
+        },
+        {
+          "en": "then",
+          "ru": "затем"
+        },
+        {
+          "en": "also",
+          "ru": "также"
+        },
+        {
+          "en": "day",
+          "ru": "день"
+        },
+        {
+          "en": "study",
+          "ru": "учиться"
+        },
+        {
+          "en": "learn",
+          "ru": "изучать"
+        }
+      ],
+      "model": "I study English every day. First, I read. Then, I write. I also practise typing.",
+      "reading": {
+        "q": "What do I do after reading?",
+        "a": "Write"
+      },
+      "items": [
+        {
+          "q": "___, I read. (сначала)",
+          "a": "First"
+        },
+        {
+          "q": "___, I write. (затем)",
+          "a": "Then"
+        },
+        {
+          "q": "I ___ practise typing. (также)",
+          "a": "also"
+        }
+      ],
+      "transfer": "Напишите 4 предложения о своём учебном дне, используя first и then.",
+      "skills": "writing",
+      "pages": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "id": "EN01-20",
+      "title": "First professional message",
+      "rule": "Короткое рабочее сообщение: приветствие, цель, просьба или действие, завершение. Используйте простые предложения и проверяйте имя адресата.",
+      "words": [
+        {
+          "en": "hello",
+          "ru": "здравствуйте"
+        },
+        {
+          "en": "report",
+          "ru": "отчёт"
+        },
+        {
+          "en": "meeting",
+          "ru": "встреча"
+        },
+        {
+          "en": "today",
+          "ru": "сегодня"
+        },
+        {
+          "en": "tomorrow",
+          "ru": "завтра"
+        },
+        {
+          "en": "thanks",
+          "ru": "спасибо"
+        }
+      ],
+      "model": "Hello, Anna. Please send the report today. Thank you.",
+      "reading": {
+        "q": "When should Anna send the report?",
+        "a": "Today"
+      },
+      "items": [
+        {
+          "q": "Please ___ the report. (отправьте)",
+          "a": "send"
+        },
+        {
+          "q": "The meeting is ___. (завтра)",
+          "a": "tomorrow"
+        },
+        {
+          "q": "___ you.",
+          "a": "Thank"
+        }
+      ],
+      "transfer": "Напишите рабочее сообщение: попросите коллегу прислать план завтра. Проверьте, есть ли цель и срок.",
+      "skills": "writing",
+      "pages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "id": "D01",
+      "skill": "alphabet",
+      "q": "Lowercase form of R",
+      "a": "r",
+      "options": [
+        "r",
+        "p",
+        "n",
+        "b"
+      ]
+    },
+    {
+      "id": "D02",
+      "skill": "alphabet",
+      "q": "Uppercase form of q",
+      "a": "Q",
+      "options": [
+        "O",
+        "G",
+        "Q",
+        "P"
+      ]
+    },
+    {
+      "id": "D03",
+      "skill": "alphabet",
+      "q": "Which letter follows J?",
+      "a": "K",
+      "options": [
+        "H",
+        "I",
+        "K",
+        "L"
+      ]
+    },
+    {
+      "id": "D04",
+      "skill": "spelling",
+      "q": "Choose the word for «день».",
+      "a": "day",
+      "options": [
+        "dya",
+        "day",
+        "dey",
+        "dai"
+      ]
+    },
+    {
+      "id": "D05",
+      "skill": "spelling",
+      "q": "Choose the correct spelling for «люди».",
+      "a": "people",
+      "options": [
+        "peaple",
+        "pepole",
+        "people",
+        "peple"
+      ]
+    },
+    {
+      "id": "D06",
+      "skill": "spelling",
+      "q": "Choose the correct spelling for «друг».",
+      "a": "friend",
+      "options": [
+        "frend",
+        "freind",
+        "friend",
+        "friand"
+      ]
+    },
+    {
+      "id": "D07",
+      "skill": "vocabulary",
+      "q": "What is a «стул»?",
+      "a": "chair",
+      "options": [
+        "desk",
+        "chair",
+        "door",
+        "room"
+      ]
+    },
+    {
+      "id": "D08",
+      "skill": "vocabulary",
+      "q": "Choose «завтра».",
+      "a": "tomorrow",
+      "options": [
+        "today",
+        "yesterday",
+        "tomorrow",
+        "now"
+      ]
+    },
+    {
+      "id": "D09",
+      "skill": "vocabulary",
+      "q": "Choose «проверять».",
+      "a": "check",
+      "options": [
+        "send",
+        "read",
+        "check",
+        "call"
+      ]
+    },
+    {
+      "id": "D10",
+      "skill": "grammar",
+      "q": "They ___ ready.",
+      "a": "are",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ]
+    },
+    {
+      "id": "D11",
+      "skill": "grammar",
+      "q": "He ___ a phone.",
+      "a": "has",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "haves"
+      ]
+    },
+    {
+      "id": "D12",
+      "skill": "grammar",
+      "q": "I see ___ orange.",
+      "a": "an",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "are"
+      ]
+    },
+    {
+      "id": "D13",
+      "skill": "grammar",
+      "q": "Does she ___ English?",
+      "a": "study",
+      "options": [
+        "studies",
+        "study",
+        "studying",
+        "studied"
+      ]
+    },
+    {
+      "id": "D14",
+      "skill": "grammar",
+      "q": "Two ___. (стол) ",
+      "a": "tables",
+      "options": [
+        "table",
+        "tables",
+        "tablees",
+        "tabls"
+      ]
+    },
+    {
+      "id": "D15",
+      "skill": "writing",
+      "q": "Which sentence starts with a capital and ends with a period?",
+      "a": "We study English.",
+      "options": [
+        "we study English.",
+        "We study English",
+        "We study English.",
+        "we study English"
+      ]
+    },
+    {
+      "id": "D16",
+      "skill": "writing",
+      "q": "Which is a clear request to send a plan on Monday?",
+      "a": "Please send the plan on Monday.",
+      "options": [
+        "Plan Monday send.",
+        "The plan is good.",
+        "Please send the plan on Monday.",
+        "Monday is a day."
+      ]
+    },
+    {
+      "id": "D17",
+      "skill": "writing",
+      "q": "Which sentence gives a specific number?",
+      "a": "We completed five tasks.",
+      "options": [
+        "We worked well.",
+        "We completed five tasks.",
+        "We were busy.",
+        "Tasks are important."
+      ]
+    },
+    {
+      "id": "D18",
+      "skill": "writing",
+      "q": "Which order is logical?",
+      "a": "First, read. Then, write.",
+      "options": [
+        "Then read first write.",
+        "First, read. Then, write.",
+        "Write first then first.",
+        "Read then then."
+      ]
+    }
+  ]
+}</script><script>
+'use strict';const C=JSON.parse(document.getElementById('data').textContent),L=C.lessons,D=C.diagnostic,KEY='lingua.en.v1', $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), norm=x=>String(x??'').trim().replace(/\s+/g,' ').toLowerCase();
+const fresh=()=>({schema:'lingua.en.progress.v1',lessons:{},errors:{},review:{},typing:[],hands:[],diagnostic:null});let S=fresh(),page='home',li=0,phase=0,storage=true,tStart=0,diagAnswers={},diagDone=false,reviewId=null;const keys=new Set(L.map(x=>x.id));
+function valid(x){if(!x||x.schema!=='lingua.en.progress.v1'||!x.lessons||!x.errors||!x.review||!Array.isArray(x.typing)||!Array.isArray(x.hands))return false; if(!['lessons','errors','review'].every(k=>x[k]&&typeof x[k]==='object'&&!Array.isArray(x[k])))return false;return Object.entries(x.lessons).every(([k,v])=>keys.has(k)&&v&&typeof v==='object'&&!Array.isArray(v)&&['draft','revision','explain'].every(f=>v[f]===undefined||typeof v[f]==='string'))&&Object.values(x.errors).every(v=>v&&typeof v.q==='string'&&typeof v.a==='string'&&typeof v.count==='number')&&Object.values(x.review).every(v=>v&&typeof v.due==='number'&&Number.isFinite(v.due)&&typeof v.step==='number')&&x.typing.every(v=>v&&Number.isFinite(v.accuracy)&&Number.isFinite(v.cpm))&&x.hands.every(v=>v&&['left','right'].includes(v.hand)&&Number.isFinite(v.score))&&(x.diagnostic===null||(x.diagnostic&&typeof x.diagnostic.profile==='object'));}
+try{let x=JSON.parse(localStorage.getItem(KEY)||'null');if(valid(x))S=x}catch(e){storage=false}function save(){try{localStorage.setItem(KEY,JSON.stringify(S));storage=true}catch(e){storage=false}status()}function status(){$('status').textContent=storage?'Локальный профиль EN · данные сохраняются в этом браузере':'Хранилище недоступно · экспортируйте резервную копию';}
+const state=()=>S.lessons[L[li].id]??(S.lessons[L[li].id]={});const done=()=>L.filter(l=>S.lessons[l.id]?.passed).length;const unlocked=i=>i===0||!!S.lessons[L[i-1].id]?.passed;const today=()=>Date.now();const days=[1,3,7,14,30];function recordError(id,q,a,user){S.errors[id]={q,a,user:String(user),count:(S.errors[id]?.count||0)+1};S.review[id]={due:today(),step:0,q,a};}function schedule(id,q,a){let prev=S.review[id];if(prev&&prev.due>today())return;let step=Math.min((prev?.step??-1)+1,days.length-1);S.review[id]={q,a,step,due:today()+days[step]*86400000};}function due(){return Object.entries(S.review).filter(([k,v])=>v.due<=today())}
+const sections=[['home','Главная'],['diagnostic','Диагностика'],['lesson','Уроки · Level 01'],['typing','Скоростная печать'],['hand','Письмо обеими руками'],['dictation','Диктант'],['review','Повторение и ошибки'],['writing','Writing Lab'],['roadmap','20 уровней'],['settings','Печать и данные']];function go(p){if(page!==p)tStart=0;page=p;render()}function panel(title,body,sub=''){return `<section class="panel"><div class="eyebrow">${esc(sub)}</div><h2>${esc(title)}</h2>${body}</section>`}function btn(text,action,cls=''){return `<button class="${cls}" onclick="${action}">${esc(text)}</button>`}function render(){ $('nav').innerHTML=sections.map(([id,t])=>`<button class="${page===id?'active':''}" onclick="go('${id}')">${t}</button>`).join('');$('stage').innerHTML=views[page]();status() }
+const levels=['Alphabet & first words','Sounds & spelling patterns','High-utility words','Word families & collocations','Grammar: basic sentence','Grammar: time & tense','Sentence building','Paragraphs & cohesion','Clear ideas','Argument & evidence','Business correspondence','Meetings & action items','Executive summaries','Presentation writing','Data & charts','Analytical reports','Technical instructions','Requirements & specifications','Research methods & citations','Capstone & professional portfolio'];
+const views={home:()=>panel('Your learning route',`<p>Начинайте с диагностики. Затем изучайте правило, пишите, проверяйте и объясняйте своими словами.</p><div class="grid"><div class="tile"><div class="big">${done()}/20</div>уроков зачтено<div class="bar"><div style="width:${done()*5}%"></div></div></div><div class="tile"><div class="big">${due().length}</div>повторений сегодня</div><div class="tile"><div class="big">${Object.keys(S.errors).length}</div>трудных заданий</div></div><p class="muted">Готов только Level 01. Остальные 19 уровней — дорожная карта.</p><div class="row">${btn('Начать диагностику',"go('diagnostic')")}${btn('Продолжить обучение',`li=${Math.min(done(),19)};phase=0;go('lesson')`,'secondary')}</div>`,'START / FOUNDATION')+panel('Today’s practice','<div class="grid"><div class="tile">10 мин · слова и правило</div><div class="tile">10 мин · правописание</div><div class="tile">5 мин · письмо каждой рукой</div><div class="tile">10 мин · печать и текст</div></div>'),
+diagnostic:()=>panel('Placement assessment',`<p>18 независимых вопросов. Результат — профиль навыков, не сертифицированный CEFR. Не пользуйтесь образцами.</p>${S.diagnostic?`<div class="tile"><b>Последний результат</b>${Object.entries(S.diagnostic.profile).map(([k,v])=>`<div>${esc(k)}: ${esc(v.correct)}/${esc(v.total)}</div>`).join('')}<p>Начните с: ${esc(S.diagnostic.recommendation)}</p></div>`:''}<form id="diagnosticForm">${D.map((q,i)=>`<div class="tile" style="margin:8px 0"><b>${i+1}. ${esc(q.q)}</b>${q.options.map((o,j)=>`<label class="opt"><input type="radio" name="${q.id}" value="${j}" ${diagAnswers[q.id]===j?'checked':''} onchange="diagAnswers['${q.id}']=${j}"> ${esc(o)}</label>`).join('')}</div>`).join('')}</form>${btn('Рассчитать профиль','gradeDiagnostic()')}<div id="feedback" role="status"></div>`),
+lesson:()=>{let l=L[li],s=state();let controls=`<div class="row"><button class="secondary" onclick="chooseLesson(-1)" ${li===0?'disabled':''}>←</button><select style="flex:1" onchange="li=Number(this.value);phase=0;render()">${L.map((x,i)=>`<option value="${i}" ${i===li?'selected':''}>${i+1}. ${esc(x.title)}${S.lessons[x.id]?.passed?' ✓':''}</option>`).join('')}</select><button class="secondary" onclick="chooseLesson(1)" ${li===19?'disabled':''}>→</button></div><p class="muted">${l.id} · PDF стр. ${l.pages[0]}–${l.pages[4]} · ${unlocked(li)?'зачёт доступен':'просмотр доступен; зачёт после предыдущей темы'}</p><div class="steps">${['Теория','Практика','Текст','Фейнман','Зачёт'].map((x,i)=>`<button class="${phase===i?'selected':''}" onclick="phase=${i};render()">${i+1}. ${x}</button>`).join('')}</div>`;let content='';if(phase===0)content=`<p>${esc(l.rule)}</p><div class="sample">${esc(l.model)}</div><h3>Vocabulary</h3>${l.words.map(w=>`<div class="word"><b>${esc(w.en)}</b><span>${esc(w.ru)}</span></div>`).join('')}<p>${btn('Перейти к практике','phase=1;render()')}</p>`;if(phase===1)content=`<p>Не смотрите правило, впишите ответы.</p>${l.items.map((q,i)=>`<label>${esc(q.q)}<input id="ans${i}" autocomplete="off"></label>`).join('')}${btn('Проверить','checkPractice()')}<div id="feedback" role="status"></div>`;if(phase===2)content=`<div class="sample">${esc(l.model)}</div><label>${esc(l.reading.q)}<input id="read" autocomplete="off"></label>${btn('Проверить вопрос','checkReading()','secondary')}<div id="feedback"></div><p>${esc(l.transfer)}</p><label>Первый вариант<textarea oninput="storeField('draft',this.value)">${esc(s.draft||'')}</textarea></label><label>Улучшенный вариант<textarea oninput="storeField('revision',this.value)">${esc(s.revision||'')}</textarea></label><p class="muted">Свободный текст оценивается самостоятельно. Сравните смысл, правило, написание и пунктуацию.</p>`;if(phase===3)content=`<p>Объясните правило своими словами, как для начинающего. Придумайте собственный пример и запишите, что осталось непонятным.</p><label>Моё объяснение<textarea oninput="storeField('explain',this.value)">${esc(s.explain||'')}</textarea></label><details><summary>Подсказка</summary><p>${esc(l.rule)}</p></details>`;if(phase===4)content=`<p>Автоматически проверяются 3 коротких ответа. Письменную работу и объяснение проверяете по рубрике.</p><div class="tile">Практика: ${s.practice?'✓':'не зачтена'}<br>Чтение: ${s.reading?'✓':'не зачтено'}<br>Черновик и редактура: ${s.draft?.trim()&&s.revision?.trim()&&s.draft.trim()!==s.revision.trim()?'✓':'нужны два разных варианта'}<br>Объяснение: ${s.explain?.trim()?'✓':'не заполнено'}</div><label><input type="checkbox" id="rubric"> Я проверил(а) смысл, применение правила, орфографию, пунктуацию и объяснение.</label>${btn(s.passed?'Зачтено · обновить':'Зачесть урок','passLesson()')}<div id="feedback"></div>`;return panel(l.title,controls+'<div style="margin-top:18px">'+content+'</div>','LEVEL 01 / LEARNING CYCLE')},
+typing:()=>panel('Typing laboratory',`<p>Указательные пальцы: F и J. Печатайте без взгляда на клавиатуру, сначала точно.</p><div class="no-print">${['QWERTYUIOP','ASDFGHJKL','ZXCVBNM'].map(r=>`<div>${[...r].map(k=>`<span class="key" style="${k==='F'||k==='J'?'background:#d8e9e0':''}">${k}</span>`).join('')}</div>`).join('')}</div><label>Тема<select onchange="li=Number(this.value);tStart=0;render()">${L.map((l,i)=>`<option value="${i}" ${i===li?'selected':''}>${esc(l.title)}</option>`).join('')}</select></label><div class="sample" id="target">${esc(L[li].model)}</div><textarea id="typed" placeholder="Начните печатать…" oninput="if(!tStart)tStart=performance.now()"></textarea><div class="row">${btn('Результат','scoreTyping()')}${btn('Заново','tStart=0;render()','secondary')}</div><div id="feedback"></div><p class="muted">Последние результаты: ${S.typing.slice(-5).map(x=>`${x.cpm} зн/мин · ${x.accuracy}%`).join(' | ')||'нет'}</p>`),
+hand:()=>panel('Handwriting laboratory',`<p>Выберите тему, перепишите на бумаге обеими руками. Оценивайте разборчивость, а не интеллект. Не пишите через боль.</p><label>Тема<select onchange="li=Number(this.value);tStart=0;render()">${L.map((l,i)=>`<option value="${i}" ${i===li?'selected':''}>${esc(l.title)}</option>`).join('')}</select></label><div class="hand">${L[li].words.map(w=>esc(w.en)).join(' · ')}</div><label>Рука<select id="hand"><option value="right">Правая</option><option value="left">Левая</option></select></label><label>Самооценка разборчивости (1–5)<select id="handScore">${[1,2,3,4,5].map(x=>`<option>${x}</option>`).join('')}</select></label>${btn('Сохранить запись','logHand()')}<div id="feedback"></div><p class="muted">Правая: ${S.hands.filter(x=>x.hand==='right').length} · Левая: ${S.hands.filter(x=>x.hand==='left').length} тренировок</p>`),
+dictation:()=>panel('Audio dictation',`<p>Озвучка использует английский голос браузера/ОС. Если он недоступен, используйте самодиктант.</p><div class="row">${btn('Произнести слово','speakWord()')}${btn('Следующее слово','wordIndex=(wordIndex+1)%6;render()','secondary')}</div><label>Напишите услышанное<input id="dict" autocomplete="off"></label>${btn('Проверить','checkDict()')}<div id="feedback"></div><details><summary>Режим без звука: русская подсказка</summary>${esc(L[li].words[wordIndex].ru)}</details><p class="muted">Тема: ${esc(L[li].title)}</p>`),
+review:()=>{let v=due()[0];reviewId=v?.[0]||null;return panel('Memory & error journal',`<p>Повторение: интервалы 1, 3, 7, 14 и 30 дней. Ошибка возвращает задание в очередь.</p>${v?`<div class="sample">${esc(v[1].q)}</div><input id="recall" placeholder="Ответ без подсказки">${btn('Проверить','checkReview()')}<div id="feedback"></div>`:'<div class="tile">Нет заданий к повторению сегодня.</div>'}<h3>Личные ошибки</h3>${Object.values(S.errors).map(v=>`<div class="word"><span>${esc(v.q)}<br><small>${esc(v.user)} → ${esc(v.a)}</small></span><span>×${esc(v.count)}</span></div>`).join('')||'Пока нет ошибок.'}`)},
+writing:()=>{let l=L[li],s=state();return panel('Writing Lab',`<p>Тема: ${esc(l.title)}. Выберите другой урок в академии.</p><div class="sample">${esc(l.model)}</div><p>${esc(l.transfer)}</p><label>Черновик<textarea oninput="storeField('draft',this.value)">${esc(s.draft||'')}</textarea></label><label>Редакция<textarea oninput="storeField('revision',this.value)">${esc(s.revision||'')}</textarea></label>${btn('Скачать текст','downloadText()')}<p class="muted">Внешняя редакторская оценка необходима для подтверждения качества свободного текста.</p>`,'DRAFT / REVISE')},
+roadmap:()=>panel('20-level curriculum',`<div class="grid">${levels.map((t,i)=>`<div class="tile"><div class="tag">Level ${i+1} · ${i===0?'доступен':'план'}</div><b>${esc(t)}</b>${i===0?`<p>${btn('Открыть','go(\'lesson\')')}</p>`:''}</div>`).join('')}</div>`),
+settings:()=>panel('Print & backup',`<p>Файлы старых версий не изменяются. Новый профиль EN имеет отдельный ключ хранения. Экспортируйте данные регулярно.</p><div class="row">${btn('Экспорт JSON','downloadBackup()')}${btn('Печать текущего листа','printWorksheet()','secondary')}</div><label>Импорт резервной копии EN<input type="file" id="backupFile" accept="application/json,.json" onchange="restore(this.files[0])"></label><div id="feedback"></div><p><a href="English-Level-01-100p.pdf">Тетрадь PDF · 100 страниц (рядом с HTML в комплекте)</a></p><p class="muted">Импорт заменяет профиль EN только после подтверждения. Автоматический перенос прежних профилей пока не предусмотрен.</p>`)};
+function gradeDiagnostic(){let f=$('feedback');if(D.some(q=>diagAnswers[q.id]===undefined)){f.textContent='Ответьте на все вопросы.';return;}let profile={};for(let q of D){let v=profile[q.skill]??(profile[q.skill]={correct:0,total:0});v.total++;v.correct+=Number(q.options[diagAnswers[q.id]]===q.a)}let weakest=Object.entries(profile).sort((a,b)=>a[1].correct/a[1].total-b[1].correct/b[1].total)[0][0];let suggestion={alphabet:'EN01-01 · Letters',spelling:'EN01-03 · Short vowel patterns',vocabulary:'EN01-11 · Numbers and time',grammar:'EN01-05 · I am / You are',writing:'EN01-17 · Requests'}[weakest];S.diagnostic={profile,recommendation:suggestion,at:today()};save();render()}
+function chooseLesson(delta){li=Math.max(0,Math.min(19,li+delta));phase=0;tStart=0;render()}function storeField(k,v){state()[k]=v;save()}
+function checkPractice(){let l=L[li],good=0,lines=[];l.items.forEach((q,i)=>{let u=$('ans'+i).value;let caseSensitive=/uppercase|lowercase/i.test(q.q);if((caseSensitive?u.trim()===q.a:norm(u)===norm(q.a))){good++;schedule(l.id+'-P'+i,q.q,q.a)}else recordError(l.id+'-P'+i,q.q,q.a,u);lines.push(`<p>${esc(q.q)} → <b>${esc(q.a)}</b></p>`)});state().practice=good===l.items.length;save();$('feedback').innerHTML=`<p class="${good===3?'ok':'bad'}">${good}/3</p>`+lines.join('')}
+function checkReading(){let q=L[li].reading,u=$('read').value;let good=norm(u).replace(/[.!?]$/,'')===norm(q.a);state().reading=good; if(!good)recordError(L[li].id+'-R',q.q,q.a,u);else schedule(L[li].id+'-R',q.q,q.a);save();$('feedback').textContent=good?'Верно.':'Образец ответа: '+q.a+' (другие корректные формулировки возможны; для автоматического зачёта используйте этот образец после понимания).'}
+function passLesson(){let s=state(),ok=unlocked(li)&&s.practice&&s.reading&&s.draft?.trim()&&s.revision?.trim()&&s.draft.trim()!==s.revision.trim()&&s.explain?.trim()&&$('rubric').checked;if(!ok){$('feedback').textContent='Нужны предыдущий зачёт, практика, чтение, два разных текста, объяснение и самооценка.';return;}s.passed=true;s.at=today();save();render();$('feedback').textContent='Урок зачтён по учебным критериям. Это не экспертная оценка.'}
+function distance(a,b){a=[...a];b=[...b];let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,p[j]+1,p[j-1]+Number(a[i-1]!==b[j-1]));p=n}return p[b.length]}
+function scoreTyping(){let a=L[li].model,b=$('typed').value;if(!tStart||!b){$('feedback').textContent='Введите текст.';return;}let sec=Math.max(1,(performance.now()-tStart)/1000),err=distance(a,b),accuracy=Math.round(100*(1-err/Math.max(a.length,b.length,1))),cpm=Math.round(b.length*60/sec);S.typing.push({id:L[li].id,cpm,accuracy,at:today()});save();tStart=0;$('feedback').textContent=`${cpm} зн/мин · точность ${accuracy}% · расстояние редактирования ${err}. ${accuracy>=95?'Хорошая точность.':'Сначала повышайте точность.'}`}
+function logHand(){S.hands.push({id:L[li].id,hand:$('hand').value,score:Number($('handScore').value),at:today()});save();render();$('feedback').textContent='Самооценка сохранена.'}let wordIndex=0;function speakWord(){if(!('speechSynthesis'in window)){ $('feedback').textContent='Озвучка недоступна.';return}let v=speechSynthesis.getVoices().find(v=>v.lang.startsWith('en'));if(!v){$('feedback').textContent='Английский голос не найден. Используйте русскую подсказку.';return}let u=new SpeechSynthesisUtterance(L[li].words[wordIndex].en);u.voice=v;u.lang=v.lang;u.rate=.8;speechSynthesis.speak(u)}function checkDict(){let w=L[li].words[wordIndex],u=$('dict').value,id=L[li].id+'-V'+wordIndex,good=norm(u)===norm(w.en);if(good)schedule(id,w.ru,w.en);else recordError(id,w.ru,w.en,u);save();$('feedback').textContent=good?'Верно!':'Правильно: '+w.en}
+function checkReview(){let v=S.review[reviewId],u=$('recall').value; if(!v)return;let cs=/uppercase|lowercase/i.test(v.q);let ok=cs?u.trim()===v.a:norm(u)===norm(v.a);if(ok){schedule(reviewId,v.q,v.a);save();render()}else{recordError(reviewId,v.q,v.a,u);save();$('feedback').textContent='Правильно: '+v.a+' · попробуйте снова.'}}
+function dl(name,data,type){let u=URL.createObjectURL(new Blob([data],{type}));let a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}function downloadBackup(){dl('lingua-en-backup.json',JSON.stringify(S,null,2),'application/json')}function downloadText(){let s=state();dl(L[li].id+'.txt',`Draft\n${s.draft||''}\n\nRevision\n${s.revision||''}\n\nExplanation\n${s.explain||''}`,'text/plain;charset=utf-8')}
+async function restore(f){if(!f)return;try{if(f.size>5e6)throw Error('Слишком большой файл');let x=JSON.parse(await f.text());if(!valid(x))throw Error('Неверная схема EN');if(!confirm('Заменить профиль EN? Сначала сохраните старую копию.'))return;S=x;save();render();$('feedback').textContent='Импортировано.'}catch(e){$('feedback').textContent=e.message}}
+function printWorksheet(){let l=L[li];$('stage').innerHTML=panel(l.title,`<p>${esc(l.rule)}</p><div class="sample">${esc(l.model)}</div>${l.words.map(w=>`<div class="word">${esc(w.en)} · ${esc(w.ru)}</div>`).join('')}<h3>Right hand</h3><div style="height:100px;border-bottom:1px solid #aaa"></div><h3>Left hand</h3><div style="height:100px;border-bottom:1px solid #aaa"></div><h3>Practice</h3>${l.items.map(q=>`<p>${esc(q.q)} ______________________</p>`).join('')}<p>${esc(l.transfer)}</p><div style="height:100px;border-bottom:1px solid #aaa"></div>${btn('Распечатать','window.print()')}${btn('Назад',"go('settings')",'secondary')}`)}render();
+</script></body></html>

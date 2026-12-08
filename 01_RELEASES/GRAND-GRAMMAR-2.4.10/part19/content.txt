@@ -1,0 +1,230 @@
+# Direct and reported statements|Прямая и косвенная речь
+R|Прямая речь цитирует слова, косвенная передаёт содержание. После say можно использовать that-clause; tell обычно требует указания адресата. При прошедшем глаголе сообщения часто происходит backshift (is → was). Если факт по-прежнему верен, сохранение настоящего тоже может быть допустимо; задания уточняют требуемую модель.
+F|Nora said [that/to] she was ready.|Say + that-clause.
+F|Nora told [me/to me] that she was ready.|Tell + person.
+F|He [said/told] that the office was closed.|Без адресата: said.
+F|She [told/said] us that the report was ready.|Tell + person + that.
+F|He said that he [was/is] busy then. (use backshift)|Is → was.
+X|The manager [said/told] that the plan was approved.|Say без адресата.
+X|She told [him/he] that the files were ready.|Object pronoun him.
+X|Mia said that she [was/am] tired.|Согласование с she.
+READ|A short message|Nora said that the meeting was ready to begin.|What was ready to begin?|the meeting
+R2|She told Ben that the guests had arrived.|Who had arrived?|the guests
+R2|Ben said that the room was open.|What was open?|the room
+R4|They went to reception together.
+L|Leo said that the printer was working.|What was working?|the printer
+L2|He told Mia that the report was ready.|What was ready?|the report
+L2|Mia said that she needed five minutes.|How much time did Mia need?|five minutes
+T|Передайте слова с backshift: Nora said, 'I am ready.' Начните Nora said that.|Nora said that she was ready.|I → she; am → was.
+T|Передайте слова: Leo said to me, 'I am busy.' Используйте told me that и backshift.|Leo told me that he was busy.|Tell + me; I → he.
+T|Замените told me на said без адресата: She told me that the door was open.|She said that the door was open.|Say + that.
+T|Исправьте: He told that the files were ready. Используйте said.|He said that the files were ready.|Say без прямого адресата.
+S|Передайте три коротких сообщения коллег, используя said и told.|Nora said that she was ready. Ben told me that he was busy. Mia said that the printer was working.
+W|Напишите краткую сводку трёх сообщений, назовите источники.|The manager said that the meeting was ready. The assistant told me that the guests had arrived. The technician said that the printer was working.
+# Backshift of present forms|Согласование настоящих форм
+R|При передаче речи о прошлом Present Simple часто становится Past Simple, Present Continuous — Past Continuous, Present Perfect — Past Perfect. Backshift показывает отношение ко времени сообщения, но не обязателен во всех контекстах. Здесь тренируем явно заданное согласование после said/told в прошедшем.
+F|He said that he [worked/works] nearby. (backshift from works)|Present Simple → Past Simple.
+F|She said that she [was writing/is writing] a report then. (backshift)|Present Continuous → Past Continuous.
+F|They said that they [had finished/have finished] the task. (backshift)|Present Perfect → Past Perfect.
+F|He told us that he [needed/need] help then.|Past Simple; subject he.
+F|She said that she had [sent/send] the file.|Past Perfect + V3.
+X|Mia said that she [was waiting/is waiting] then. (backshift)|Present Continuous → Past Continuous.
+X|Leo said that he [had seen/has seen] the message. (backshift)|Present Perfect → Past Perfect.
+X|They said that they [lived/live] nearby at that time. (backshift)|Present Simple → Past Simple.
+READ|End of day update|Nora said that she had checked the invoices.|What had Nora checked?|the invoices
+R2|Ben said that he was preparing the slides.|What was Ben preparing?|the slides
+R2|Mia said that she needed a copy.|What did Mia need?|a copy
+R4|The assistant recorded their updates.
+L|Sam said that he worked in the finance department.|Where did Sam work?|in the finance department
+L2|He said that he was reviewing the budget.|What was he reviewing?|the budget
+L2|He told us that he had sent the figures.|What had he sent?|the figures
+T|Backshift: Alex said, 'I work here.' Начните Alex said that; he, there.|Alex said that he worked there.|Present Simple → Past Simple; here → there.
+T|Backshift: Mia said, 'I am preparing the report.' Начните Mia said that.|Mia said that she was preparing the report.|Continuous → Past Continuous.
+T|Backshift: Leo said, 'I have sent the letter.' Начните Leo said that.|Leo said that he had sent the letter.|Perfect → Past Perfect.
+T|Исправьте: She said that she had wrote the report.|She said that she had written the report.|Written — V3.
+S|Передайте три рабочих статуса: обычная работа, процесс, результат.|Mia said that she worked in finance. She said that she was reviewing the figures. She said that she had checked the invoices.
+W|Подготовьте пересказ статусов команды в прошедшем времени.|Nora said that she was preparing the slides. Leo said that he had checked the data. Ben said that he needed more time.
+# Backshift of past and future forms|Прошедшие и будущие формы в пересказе
+R|Past Simple часто сдвигается к Past Perfect; Past Continuous — к Past Perfect Continuous. Past Perfect обычно не меняется. Will часто становится would; going to → was/were going to. Контекст может позволять сохранение исходного времени. Выполняйте указанный в задании backshift.
+F|He said that he [had arrived/has arrived] earlier. (backshift from arrived)|Past Simple → Past Perfect.
+F|She said that she [would send/will send] the file the next day. (backshift)|Will → would.
+F|They said that they [were going to/are going to] move. (backshift)|Are going to → were going to.
+F|He said that he [had been working/has been working] at noon. (backshift from was working)|Past Continuous → Past Perfect Continuous.
+F|She said that she had already [left/leave] before the call.|Had + V3; Past Perfect сохраняется.
+X|Mia said that she [would call/will call] the next morning. (backshift)|Would — future in the past.
+X|Leo said that he [had bought/has bought] a laptop the day before. (backshift)|Past Simple → Past Perfect.
+X|They said that they [were going to/was going to] start.|They + were.
+READ|A delayed shipment|The supplier said that the goods had left the warehouse.|What had left the warehouse?|the goods
+R2|The driver said that he would arrive the next morning.|When would the driver arrive?|the next morning
+R2|The assistant said that she was going to notify the client.|Who would the assistant notify?|the client
+R4|The team updated the delivery schedule.
+L|Nora said that she had missed the bus.|What had Nora missed?|the bus
+L2|She said that she would take a taxi.|What would she take?|a taxi
+L2|She said that she was going to arrive at ten.|When was she going to arrive?|at ten
+T|Backshift: Leo said, 'I bought a laptop.' Начните Leo said that.|Leo said that he had bought a laptop.|Past Simple → Past Perfect.
+T|Backshift: Nora said, 'I will call tomorrow.' Используйте the next day.|Nora said that she would call the next day.|Will → would; tomorrow → the next day.
+T|Backshift: Mia said, 'I am going to leave.' Начните Mia said that.|Mia said that she was going to leave.|Am → was.
+T|Backshift: Ben said, 'I had finished the work.' Начните Ben said that.|Ben said that he had finished the work.|Past Perfect остаётся без изменения.
+S|Перескажите прошлое событие и два обещания коллег.|Ben said that he had sent the file. Mia said that she would review it. Nora said that she was going to call the client.
+W|Составьте запись о встрече: прошедшее событие, будущее обещание, намерение.|The supplier said that the goods had left. He said that he would send the tracking number. The assistant said that she was going to update the client.
+# Pronouns and time reference|Местоимения, время и место
+R|В пересказе меняются указатели на участников, место и время, только если меняется точка отсчёта: I → he/she, my → his/her, here → there, today → that day, tomorrow → the next day, yesterday → the day before. Если место или день остаются теми же, исходная форма может быть естественной.
+F|Leo said that [his/my] laptop was broken. (Leo spoke about his own laptop)|His относится к Leo.
+F|Mia said that she would return [the next day/yesterday]. (report tomorrow from an earlier day)|Tomorrow → the next day.
+F|He said that he had arrived [the day before/tomorrow]. (report yesterday)|Yesterday → the day before.
+F|Nora said that she lived [there/here]. (report from a different place)|Here → there при смене места.
+F|The director told us that [our/her] tasks were ready. (he spoke about our tasks)|Your → our при обращении к нам.
+X|Mia said that [her/my] phone was missing. (Mia's phone)|Her refers to Mia.
+X|He said that he would leave [that evening/yesterday evening]. (report this evening from a later date)|This evening → that evening.
+X|Nora told Ben that [his/my] badge was ready. (Ben's badge)|His refers to Ben.
+READ|A travel message|Leo said that his train had left the day before.|Whose train had left?|Leo's
+R2|He said that he would arrive the next day.|When would he arrive?|the next day
+R2|He told Mia that her ticket was ready.|Whose ticket was ready?|Mia's
+R4|Mia saved the message.
+L|Nora said that her meeting was that afternoon.|Whose meeting was it?|Nora's
+L2|She told me that my badge was ready.|Whose badge was ready?|mine
+L2|She said that she would call the next morning.|When would she call?|the next morning
+T|Перескажите на следующий день: Nora said, 'I will call tomorrow.' Используйте the next day и backshift.|Nora said that she would call the next day.|Меняем временной ориентир.
+T|Из другого места: Leo said, 'I live here.' Используйте there и backshift.|Leo said that he lived there.|Here → there.
+T|Перескажите слова Мии: Mia said, 'My phone is broken.' Используйте her и backshift.|Mia said that her phone was broken.|My → her.
+T|Передайте слова Бена, обращённые к вам: Ben said to me, 'Your key is ready.' Используйте told me that и backshift.|Ben told me that my key was ready.|Your → my.
+S|Передайте три сообщения с уточнённой точкой отсчёта.|Leo said that his train had left the day before. Mia said that she would arrive the next day. Nora told me that my ticket was ready.
+W|Напишите краткий пересказ сообщения о поездке с ясными местоимениями и датами.|Leo said that his train had left the day before. He said that he would arrive the following morning. He told Mia that her ticket was ready.
+# Reported yes-no questions|Косвенные общие вопросы
+R|Общий вопрос передаётся через asked + if/whether + прямой порядок слов: Did she leave? → He asked if she had left. Do/does/did исчезают, если не являются смысловым глаголом. В косвенном вопросе, который является утверждением о вопросе, в конце обычно точка.
+F|He asked [if/that] she was ready. (yes-no question)|If вводит общий вопрос.
+F|She asked whether [he was/was he] busy.|Прямой порядок слов.
+F|Mia asked if they [had sent/did sent] the file. (backshift)|Did send → had sent.
+F|Leo asked [whether/what] the door was open. (yes-no)|Whether вводит общий вопрос.
+F|The manager asked if [we could/could we] attend.|Subject + modal.
+X|He asked if [I needed/did I need] help.|Косвенный вопрос без инверсии.
+X|She asked whether the forms [were ready/were they ready].|Прямой порядок слов.
+X|They asked if the payment [had arrived/had arrive].|Had + V3.
+READ|A visitor enquiry|The visitor asked if the office was open.|What did the visitor ask about?|whether the office was open
+R2|He asked whether the fee could be paid online.|How did he want to pay?|online
+R2|The receptionist said that the office closed at six.|When did the office close?|at six
+R4|The visitor thanked the receptionist.
+L|Nora asked if the room was available.|What did Nora ask about?|whether the room was available
+L2|She asked whether we could move the meeting.|What did she want to move?|the meeting
+L2|The manager said that the room was free.|Was the room free?|yes
+T|Передайте вопрос: Ben asked me, 'Are you ready?' Используйте if и backshift.|Ben asked me if I was ready.|You → I; am → was.
+T|Передайте вопрос: Mia asked, 'Did Leo send the file?' Используйте whether и Past Perfect.|Mia asked whether Leo had sent the file.|Did исчезает.
+T|Передайте вопрос: Leo asked us, 'Can you help?' Используйте if и backshift.|Leo asked us if we could help.|Can → could.
+T|Исправьте: She asked whether was the room open.|She asked whether the room was open.|Прямой порядок.
+S|Перескажите три общих вопроса, заданных на встрече.|The manager asked if the report was ready. Nora asked whether we could start. Ben asked if the client had arrived.
+W|Составьте запись вопросов посетителя и ответов сотрудника.|The visitor asked if the office was open. He asked whether he could pay online. The receptionist said that both options were available.
+# Reported wh-questions|Косвенные специальные вопросы
+R|Сохраняйте вопросительное слово и используйте прямой порядок: Where is the office? → She asked where the office was. Вопрос к подлежащему сохраняет порядок who + verb. Не добавляйте if/whether перед wh-словом и не используйте лишнее do. Если весь текст является прямым вопросом, знак вопроса зависит от главной части.
+F|She asked where [the office was/was the office].|Wh + subject + verb.
+F|He asked why she [had left/did leave]. (backshift from did leave)|Past Perfect после why.
+F|Nora asked [who/if who] had called.|Who без if.
+F|They asked when [we would/would we] arrive.|Прямой порядок после when.
+F|He asked what the fee [was/did].|Be вместо do.
+X|She asked how much [the ticket cost/did the ticket cost].|Косвенный порядок.
+X|He asked [who/that who] had signed the form.|Wh сохраняется.
+X|They asked where the guests [were/were they] waiting.|Subject + were.
+READ|Information at reception|The visitor asked where the meeting room was.|What location did the visitor ask about?|the meeting room
+R2|He asked when the meeting would begin.|What event did he ask about?|the meeting
+R2|The receptionist said that it would begin at nine.|When would it begin?|at nine
+R4|The visitor took a seat.
+L|Mia asked where the forms were kept.|What did Mia ask about?|the location of the forms
+L2|She asked who had signed the contract.|What document had been signed?|the contract
+L2|Ben said that the director had signed it.|Who had signed it?|the director
+T|Передайте вопрос: Nora asked, 'Where is the office?' Используйте backshift.|Nora asked where the office was.|Прямой порядок.
+T|Передайте вопрос: Leo asked me, 'When will you arrive?' Используйте backshift.|Leo asked me when I would arrive.|Will → would; you → I.
+T|Передайте вопрос: Mia asked, 'Who called?' Используйте Past Perfect.|Mia asked who had called.|Who — подлежащее.
+T|Исправьте: He asked why did she leave. Используйте Past Perfect.|He asked why she had left.|Did исчезает.
+S|Перескажите четыре специальных вопроса с совещания.|Nora asked where the office was. Ben asked when the meeting would begin. Mia asked who had signed the report. Leo asked why the date had changed.
+W|Напишите сводку уточняющих вопросов для руководителя.|The director asked when the work would finish. She asked who was responsible. She also asked why the schedule had changed.
+# Commands and requests|Поручения, просьбы и инструкции
+R|Для передачи приказов и просьб часто используются tell/ask + object + to-infinitive: 'Close the door' → She told me to close the door. Отрицательное поручение: not to + V1. Advise, warn, remind тоже могут вводить такую модель. Отличайте поручение от вопроса о факте.
+F|The manager told me [to send/send] the report.|Tell + object + to V1.
+F|She asked us [to wait/waiting] outside.|Ask + object + to V1.
+F|He told me [not to open/to not opened] the file.|Отрицательный инфинитив not to.
+F|Nora reminded Ben [to call/calling] the client.|Remind + object + to V1.
+F|The guard warned us [not to enter/not enter] the room.|Warn + object + not to.
+X|They asked Leo [to bring/bring] the forms.|Ask + object + to V1.
+X|She told me [not to forget/not forgetting] the key.|Not to + V1.
+X|He advised Mia [to check/checks] the figures.|Advise + object + to V1.
+READ|Instructions for a meeting|The manager asked Nora to prepare the agenda.|What should Nora prepare?|the agenda
+R2|He told Ben to book the room.|What should Ben book?|the room
+R2|He reminded Mia not to share the draft.|What should Mia not share?|the draft
+R4|The assistant recorded the tasks.
+L|Nora asked me to send the invitations.|What should I send?|the invitations
+L2|She told Leo to check the projector.|What should Leo check?|the projector
+L2|She warned us not to open the sealed box.|What should we not open?|the sealed box
+T|Передайте поручение: The manager said to me, 'Send the report.' Используйте told.|The manager told me to send the report.|Tell + object + to.
+T|Передайте просьбу: Nora said to us, 'Please wait here.' Используйте asked и there.|Nora asked us to wait there.|Ask + object + to.
+T|Передайте запрет: The guard said to me, 'Do not enter.' Используйте told.|The guard told me not to enter.|Not to + V1.
+T|Передайте напоминание: Leo said to Ben, 'Remember to call the client.' Используйте reminded.|Leo reminded Ben to call the client.|Remind + object + to.
+S|Передайте три поручения руководителя с указанием ответственных.|The director told Nora to send the report. She asked Ben to check the numbers. She reminded Mia not to miss the deadline.
+W|Оформите три поручения после встречи в косвенной речи.|The manager asked Nora to update the agenda. He told Ben to book the room by Friday. He reminded Mia not to distribute the draft.
+# Reporting verbs and patterns|Глаголы сообщения и управление
+R|Выбирайте модель по глаголу: admit/deny + -ing или that-clause; agree/promise/offer + to-infinitive; suggest + -ing или that-clause; explain + that-clause или explain something to someone. Tell и inform требуют адресата в типичной модели передачи сообщения. Глагол сообщения может менять оттенок: admit — признать, claim — утверждать без подтверждения.
+F|He admitted [making/to make] a mistake.|Admit + -ing.
+F|She promised [to send/sending] the report.|Promise + to-infinitive.
+F|They suggested [meeting/to meet] online.|Suggest + -ing.
+F|Nora explained [to me/me] that the system was slow.|Explain to someone.
+F|Leo denied [taking/to take] the key.|Deny + -ing.
+X|Mia offered [to help/helping] with the task.|Offer + to-infinitive.
+X|The team agreed [to start/starting] early.|Agree + to.
+X|He suggested [checking/to check] the figures again.|Suggest + -ing.
+READ|A review meeting|Nora admitted making an error.|What did Nora admit?|making an error
+R2|Ben suggested checking the figures again.|What did Ben suggest?|checking the figures again
+R2|Mia offered to help with the review.|What did Mia offer?|to help with the review
+R4|The team agreed to meet on Friday.
+L|Leo denied deleting the file.|What did Leo deny?|deleting the file
+L2|Nora promised to restore the backup.|What did Nora promise?|to restore the backup
+L2|Ben suggested calling the technician.|Whom did Ben suggest calling?|the technician
+T|Используйте admitted + -ing: Nora said, 'I made a mistake.'|Nora admitted making a mistake.|Admit + -ing.
+T|Используйте promised: Leo said, 'I will send the report.'|Leo promised to send the report.|Promise + to.
+T|Используйте suggested + -ing: Mia said, 'Let's meet online.'|Mia suggested meeting online.|Suggest + -ing.
+T|Исправьте: She explained me that the system was slow.|She explained to me that the system was slow.|Explain to + person.
+S|Перескажите обсуждение: признание, предложение и обещание.|Nora admitted making an error. Ben suggested checking the figures. Mia promised to help.
+W|Составьте протокол обсуждения с четырьмя reporting verbs.|The analyst admitted using an old file. The manager suggested checking the source. The assistant offered to help. The team agreed to meet again.
+# Modals and unchanged facts|Модальные глаголы и сохраняемые факты
+R|Can → could, will → would, may → might при типичном backshift. Must в значении прошлой обязанности часто передаётся had to; must может сохраняться для действующего требования или вывода. Could, would, might, should обычно не меняются. Если утверждение остаётся истинным, backshift не всегда необходим; для научных фактов обычно подходит настоящее время.
+F|He said that he [could/can] help then. (backshift from can)|Can → could.
+F|She said that the delivery [might/may] be late. (backshift from may)|May → might.
+F|He said that he [had to/has to] leave at that time. (past obligation)|Must → had to для прошлой обязанности.
+F|Nora said that we [should/shoulded] check the report.|Should не меняет форму.
+F|The teacher said that water [freezes/freeze] at zero degrees Celsius under standard conditions.|Общий факт: Present Simple, water + freezes.
+X|Mia said that she [could/cans] speak English.|Could + V1.
+X|He said that he [would/woulded] help.|Would не имеет окончания -ed.
+X|The manager said that the team [had to/had] finish that day. (past obligation)|Had to + V1.
+READ|A safety briefing|The trainer said that all staff must wear badges.|What must the staff wear?|badges
+R2|He said that visitors could ask for help.|What could visitors ask for?|help
+R2|He said that the office might be busy.|What might be busy?|the office
+R4|The rules remain in force.
+L|Nora said that she could finish the task.|What could Nora finish?|the task
+L2|She said that she had to leave at six.|When did she have to leave?|at six
+L2|She said that the client might call later.|Who might call?|the client
+T|Backshift: Leo said, 'I can help.' Начните Leo said that.|Leo said that he could help.|Can → could.
+T|Прошлая обязанность: Mia said, 'I must leave now.' Используйте had to и then.|Mia said that she had to leave then.|Must → had to; now → then.
+T|Передайте действующий общий факт без backshift: The teacher said, 'The Earth orbits the Sun.'|The teacher said that the Earth orbits the Sun.|Общий факт сохраняет Present Simple.
+T|Передайте совет: Ben said, 'You should check the file.' Он обращался к вам. Начните Ben said that.|Ben said that I should check the file.|Should сохраняется; you → I.
+S|Передайте способность, прошлую обязанность, рекомендацию и действующее правило.|Leo said that he could help. Mia said that she had to leave. Ben said that we should check the figures. The trainer said that staff must wear badges.
+W|Напишите сообщение о правилах и возможностях, различая действующие и прошлые требования.|The trainer said that all staff must wear badges. The assistant said that she had to leave at six. The manager said that the client might call later.
+# Minutes and professional reporting|Протоколы, поручения и профессиональная речь
+R|В протоколе различайте слова участников, подтверждённые факты, решения, обязательства и открытые вопросы. Reported speech помогает указать источник: The supplier said that..., The board agreed to..., The manager asked Nora to... Не превращайте мнение или прогноз в факт. Сроки лучше указывать календарными датами, если они известны.
+F|The supplier [said/told] that delivery might be late.|Say + that; прогноз источника.
+F|The board agreed [to approve/approving] the proposal.|Agree + to.
+F|The chair asked Nora [to circulate/circulate] the minutes.|Ask + object + to.
+F|The director asked when [the report would/would the report] be ready.|Косвенный вопрос: прямой порядок.
+F|The analyst claimed [that/to] the figures were accurate.|Claim + that; атрибуция утверждения.
+X|The manager told Ben [to verify/verify] the figures.|Tell + object + to.
+X|Mia suggested [reviewing/to review] the draft.|Suggest + -ing.
+X|The chair asked whether [the team had/had the team] checked the data.|Косвенный общий вопрос.
+READ|Meeting minutes|The supplier said that delivery might be late.|What might be late?|delivery
+R2|The director asked Nora to update the schedule.|What should Nora update?|the schedule
+R2|The analyst agreed to verify the figures by Friday.|When will the analyst verify the figures?|by Friday
+R4|The chair requested a further review next week.
+L|The chair asked whether the report was ready.|What did the chair ask about?|whether the report was ready
+L2|The analyst said that two figures needed checking.|How many figures needed checking?|two
+L2|The manager asked Ben to send the revised draft.|What should Ben send?|the revised draft
+T|Передайте прогноз поставщика: The supplier said, 'The goods may arrive late.' Используйте backshift.|The supplier said that the goods might arrive late.|May → might, сохраняем источник.
+T|Передайте поручение: The chair said to Nora, 'Update the schedule.' Используйте told.|The chair told Nora to update the schedule.|Ответственный указан.
+T|Передайте вопрос: The director asked, 'When will the report be ready?' Используйте backshift.|The director asked when the report would be ready.|Wh + subject + would.
+T|Передайте обещание: The analyst said, 'I will verify the figures by Friday.' Используйте promised.|The analyst promised to verify the figures by Friday.|Promise + to, срок сохранён.
+S|Доложите итоги совещания: сообщение, поручение, открытый вопрос и обещание.|The supplier said that delivery might be late. The chair told Nora to update the schedule. The director asked when the report would be ready. The analyst promised to verify the figures.
+W|Составьте мини-протокол: источники, решения, ответственные и сроки.|The supplier said that delivery might be late. The board agreed to review the schedule. The chair asked Nora to update it. The analyst promised to verify the figures by Friday.

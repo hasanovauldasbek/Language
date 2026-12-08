@@ -1,0 +1,60 @@
+1|1|Choose the correct introduction.|I is a student.|I am a student.|I are a student.|1|Use am with I.
+1|2|This is Sara. ___ bag is blue.|Her|His|Their|0|Her refers to Sara.
+1|3|Choose the plural.|two chair|two chair's|two chairs|2|Regular plurals usually take -s.
+1|4|It is 7:30. What time is it?|Half past seven.|Half past eight.|Seven past three.|0|Half past seven means 7:30.
+1|5|My mother's daughter can be my ___.|brother|sister|father|1|A daughter of your mother can be your sister.
+1|6|I want ___ apple.|a|the one|an|2|Use an before a vowel sound.
+1|7|He ___ English every day.|study|studies|studying|1|Third person singular: studies.
+1|8|The book is below the desk. It is ___ the desk.|under|on|in|0|Under means below.
+1|9|Choose a polite request.|You help now.|Can you helping me?|Can you help me, please?|2|Can + base form.
+1|10|Choose a complete sentence.|I study English every day.|Every day English.|Study I every.|0|Subject + verb + object + time.
+2|1|She ___ brushes her teeth before breakfast.|usually|usual|usuals|0|Usually is an adverb of frequency.
+2|2|The appointment is ___ Friday ___ nine.|at / on|on / at|in / on|1|On for day; at for exact time.
+2|3|A receipt shows that you ___.|are sleeping|are cooking|paid|2|A receipt is evidence of payment.
+2|4|We don't have ___ cheese.|any|some|a|0|Use any in a normal negative statement.
+2|5|She travels to work ___ train.|on foot|by|at|1|By train is a transport expression.
+2|6|It is raining. What do you need?|a towel rail|a fork|an umbrella|2|An umbrella protects from rain.
+2|7|I need ___ the report before five.|send|to send|sending|1|Need to + base form.
+2|8|My head hurts. Which sentence reports the problem?|I have a headache.|I am a head.|I hurt a doctor.|0|A headache is pain in the head.
+2|9|Would you like ___ with us?|coming|come|to come|2|Would like to + verb.
+2|10|I forgot the word, ___ I looked it up.|so|because|or|0|So introduces the resulting action.
+3|1|Choose a direction instruction.|Crossing the square.|Cross the square.|Crosses the square.|1|The imperative uses the base form.
+3|1|Which is a place used to cross a road safely?|a crossing|a blanket|a deposit|0|A crossing is a designated place to cross.
+3|2|There ___ two lifts in the building.|is|be|are|2|There are introduces plural nouns.
+3|2|What does admission free mean?|No entrance fee.|No opening hours.|No toilets.|0|Free admission means no entry charge.
+3|3|Does the tram ___ here?|stops|stop|stopping|1|After does use the base form.
+3|3|The tram arrives at 10:20. The next service leaves at 10:35. How much transfer time is there?|5 minutes|25 minutes|15 minutes|2|The difference between 10:35 and 10:20 is 15 minutes.
+3|4|You must ___ your passport.|bring|bringing|brings|0|Must + base form.
+3|4|A boarding announcement says Gate Nine. Where should you go?|Belt Nine|Gate Nine|Counter Seven|1|The gate is the boarding location.
+3|5|Could you ___ my reservation?|confirms|confirmed|confirm|2|Could you + base form.
+3|5|The room costs 60 pounds and breakfast is included. What does included mean here?|Breakfast is part of the price.|Breakfast is closed.|Breakfast costs another 60 pounds.|0|Included means part of the stated offer.
+3|6|First write the label, ___ hand over the parcel.|because|then|although|1|Then indicates the next step.
+3|6|Which item helps you follow the delivery progress?|a blanket|a boarding gate|a tracking number|2|Tracking numbers identify a shipment.
+3|7|How ___ is the transaction fee?|much|many|few|0|How much asks for an amount.
+3|7|The payment is 30 pounds and the fee is 2 pounds. What is the total?|28 pounds|32 pounds|60 pounds|1|Add the payment and the fee.
+3|8|The suitcase ___ blue yesterday.|were|are|was|2|Was agrees with the singular suitcase.
+3|8|Choose a useful description of a lost bag.|A black backpack with a green label.|The bag is nice, I think.|It is something.|0|Specific details help identify an item.
+3|9|Could you tell me where the office ___?|is it|is|does|1|Indirect questions use statement word order.
+3|9|Which document tells you that an application has been received in this fictional service?|A hotel blanket.|A weather report.|An acknowledgement with a reference number.|2|An acknowledgement records receipt.
+3|10|I ___ the damaged parcel yesterday.|received|receive|receiving|0|Use Past Simple for a completed past event.
+3|10|Choose the most useful polite complaint.|This is bad. Fix everything.|The item arrived damaged. Could you arrange a replacement?|Your team is certainly dishonest.|1|State the known fact and a specific request without unsupported accusations.
+4|1|Look! My cousins ___ in the garden.|play every day|are playing|is playing|1|For an action happening now, use are + -ing.
+4|1|She usually ___ her aunt on Sundays.|visits|is visit|visit|0|A regular habit uses Present Simple.
+4|2|Choose the natural description.|He has tall.|He is glasses.|He has curly hair.|2|Has describes hair; is describes a quality.
+4|2|The new colleague looks ___.|friendly|friend|friendship|0|Look can be followed by an adjective.
+4|3|___ you discussing the agenda now?|Do|Are|Is|1|Present Continuous questions use am/is/are before the subject.
+4|3|Choose a polite disagreement.|You wrong.|No, stop talking.|I see your point, but I have a different opinion.|2|Acknowledge the point, then express a different view.
+4|4|Would you like ___ us for dinner?|join|joining|to join|2|Would like to + base verb.
+4|4|We have agreed on a date. We ___ on Friday.|are meeting|meeting|is meeting|0|Present Continuous with future time describes an arrangement.
+4|5|Tuesday is difficult. Could we ___ the meeting?|interrupt|reschedule|introduce|1|Reschedule means arrange a different time.
+4|5|She is going to ___ a reminder.|sets|setting|set|2|Going to is followed by the base form.
+4|6|The film is ___. I want to watch it.|interesting|interested|interest|0|Interesting describes what causes interest.
+4|6|He is proud ___ his progress.|at|of|on|1|Proud of is the natural combination.
+4|7|You should ___ both proposals.|compares|comparing|compare|2|Should + base form.
+4|7|The evening class is ___ than the morning one.|more convenient|most convenient|conveniently|0|More + longer adjective + than.
+4|8|We cannot hear you. Please check your ___.|attachment|microphone|agenda|1|A microphone captures your voice.
+4|8|Could you ___ the document to your email?|attaching|attaches|attach|2|Could you + base form.
+4|9|I have decided: I ___ practise every morning.|am going to|going|am go to|0|Going to expresses a prior intention.
+4|9|I think the course ___ be useful.|is going|will|are|1|Will can express a prediction or opinion about the future.
+4|10|Who is responsible ___ the summary?|to|of|for|2|Responsible for + noun or -ing form.
+4|10|Which action item is the clearest?|Anna will send the report by Friday.|Send it soon.|Somebody should do it.|0|A clear action item has an owner, action and deadline.

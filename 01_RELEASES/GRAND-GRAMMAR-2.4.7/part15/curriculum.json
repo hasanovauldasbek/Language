@@ -1,0 +1,2942 @@
+[
+  {
+    "en": "Can and could: ability",
+    "ru": "Способность и возможность",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "She can ___ English. (speak/to speak)",
+        "a": "speak",
+        "why": "Can + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "He ___ swim when he was six. (can/could)",
+        "a": "could",
+        "why": "Общая способность в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "They can ___ the room today. (use/uses)",
+        "a": "use",
+        "why": "После can — V1.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "I ___ open the locked door yesterday. (could to/managed to)",
+        "a": "managed to",
+        "why": "Единичное успешное действие: managed to.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "Can she ___ a car? (drive/drives)",
+        "a": "drive",
+        "why": "Can + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Lina can type quickly.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "can",
+          "Lina",
+          "quickly.",
+          "type"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She could read English at age ten.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "read",
+          "could",
+          "at",
+          "ten.",
+          "She",
+          "English",
+          "age"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Yesterday she managed to repair a printer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Yesterday",
+          "managed",
+          "printer.",
+          "to",
+          "a",
+          "repair",
+          "she"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She will be able to teach beginners next month.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "next",
+          "to",
+          "She",
+          "beginners",
+          "month.",
+          "able",
+          "teach",
+          "will",
+          "be"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She can drive.",
+        "a": "Can she drive?",
+        "why": "Can перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Сделайте отрицание через cannot: They can enter.",
+        "a": "They cannot enter.",
+        "why": "Cannot пишется слитно.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Выразите способность в прошлом: I can swim. (at age six)",
+        "a": "I could swim at age six.",
+        "why": "Could — общая прошлая способность.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Выразите будущую способность: He can travel. (next year)",
+        "a": "He will be able to travel next year.",
+        "why": "Will be able to.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "She can [to speak] English. — замените только форму в скобках.",
+        "a": "speak",
+        "why": "Can + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "He [can] swim when he was six. — замените только форму в скобках.",
+        "a": "could",
+        "why": "Общая способность в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "They can [uses] the room today. — замените только форму в скобках.",
+        "a": "use",
+        "why": "После can — V1.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What can Lina do quickly?",
+        "a": "type",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "At what age could she read English?",
+        "a": "ten",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "What did she manage to repair?",
+        "a": "a printer",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "How many languages can the speaker speak?",
+        "a": "two",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "What can the colleague fix?",
+        "a": "computers",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "When did we finish?",
+        "a": "before noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "We will ___ travel next week. (be able to/can to)",
+        "a": "be able to",
+        "why": "Will be able to — будущая способность.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "He could ___ at age five. (reading/read)",
+        "a": "read",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "She ___ access the file. (cannot/cans not)",
+        "a": "cannot",
+        "why": "Отрицание cannot.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I can speak two languages.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She can",
+        "speak English.",
+        "Can + V1."
+      ],
+      [
+        "He could swim",
+        "when he was six.",
+        "Общая способность в прошлом."
+      ],
+      [
+        "They can use",
+        "the room today.",
+        "После can — V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "She can speak English.",
+        "She can to speak English.",
+        "Can + V1."
+      ],
+      [
+        "He could swim when he was six.",
+        "He can swim when he was six.",
+        "Общая способность в прошлом."
+      ],
+      [
+        "They can use the room today.",
+        "They can uses the room today.",
+        "После can — V1."
+      ]
+    ],
+    "rule": "Can + V1 обозначает способность или доступную возможность. Could часто описывает общую способность в прошлом, а также условную возможность. Для успешного единичного действия в прошлом в утверждении часто используют managed to или was able to. После can/could нет to и окончания -s.",
+    "reading": [
+      "A practical course",
+      "Lina can type quickly. She could read English at age ten. Yesterday she managed to repair a printer. She will be able to teach beginners next month."
+    ],
+    "listening": "I can speak two languages. My colleague can fix computers. We managed to finish before noon.",
+    "S": [
+      "Опишите нынешние навыки, прошлые навыки и будущую цель.",
+      "I can write emails. I could read at age six. I will be able to give a presentation next year."
+    ],
+    "W": [
+      "Составьте описание навыков кандидата с can, could и be able to.",
+      "She can manage schedules. She could use spreadsheets at school. After training she will be able to analyse data."
+    ]
+  },
+  {
+    "en": "Permission and polite requests",
+    "ru": "Разрешение и вежливые просьбы",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "Could you ___ the document, please? (send/to send)",
+        "a": "send",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "___ I enter the room? (May to/May)",
+        "a": "May",
+        "why": "May I + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "Can we ___ this desk? (use/using)",
+        "a": "use",
+        "why": "Can + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "Could I ___ your pen? (borrowed/borrow)",
+        "a": "borrow",
+        "why": "Could I + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "You may ___ now. (leave/leaves)",
+        "a": "leave",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A visitor asks to use the waiting room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "asks",
+          "use",
+          "visitor",
+          "room.",
+          "A",
+          "the",
+          "to",
+          "waiting"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist gives permission.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "gives",
+          "receptionist",
+          "permission.",
+          "The"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor asks for a glass of water.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "water.",
+          "of",
+          "a",
+          "asks",
+          "The",
+          "visitor",
+          "glass",
+          "for"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist offers a seat near the door.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "near",
+          "a",
+          "offers",
+          "The",
+          "receptionist",
+          "door.",
+          "seat"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Преобразуйте в вежливую просьбу с could: Send me the link.",
+        "a": "Could you send me the link?",
+        "why": "Could you + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Спросите формальное разрешение с may: I enter the room.",
+        "a": "May I enter the room?",
+        "why": "May I + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Спросите разрешение с can: We use the printer.",
+        "a": "Can we use the printer?",
+        "why": "Can we + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Исправьте форму: Could you to wait here?",
+        "a": "Could you wait here?",
+        "why": "После could нет to.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "Could you [to send] the document, please? — замените только форму в скобках.",
+        "a": "send",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "[May to] I enter the room? — замените только форму в скобках.",
+        "a": "May",
+        "why": "May I + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "Can we [using] this desk? — замените только форму в скобках.",
+        "a": "use",
+        "why": "Can + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What does the visitor ask to use?",
+        "a": "the waiting room",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "Does the receptionist give permission?",
+        "a": "yes",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "What does the visitor ask for?",
+        "a": "a glass of water",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What does the speaker ask to use?",
+        "a": "your phone",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "What should be printed?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When should it be sent?",
+        "a": "before noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "Could you ___ the question? (repeat/repeated)",
+        "a": "repeat",
+        "why": "Вежливая просьба: V1.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "May I ___ a question? (asking/ask)",
+        "a": "ask",
+        "why": "May I + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "___ I sit here? (Can/Does can)",
+        "a": "Can",
+        "why": "Can самостоятельно образует вопрос.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "May I use your phone?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Could you send",
+        "the document, please?",
+        "Could + V1."
+      ],
+      [
+        "May I",
+        "enter the room?",
+        "May I + V1."
+      ],
+      [
+        "Can we",
+        "use this desk?",
+        "Can + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "Could you send the document, please?",
+        "Could you to send the document, please?",
+        "Could + V1."
+      ],
+      [
+        "May I enter the room?",
+        "May to I enter the room?",
+        "May I + V1."
+      ],
+      [
+        "Can we use this desk?",
+        "Can we using this desk?",
+        "Can + V1."
+      ]
+    ],
+    "rule": "Can I...? — обычная просьба о разрешении; May I...? звучит формальнее; Could I...? — вежливая просьба. Could you...? — просьба к собеседнику, не обязательно прошлое. Ответ Yes, you can/may зависит от регистра. Не ставим to после модального глагола.",
+    "reading": [
+      "At the reception desk",
+      "A visitor asks to use the waiting room. The receptionist gives permission. The visitor asks for a glass of water. The receptionist offers a seat near the door."
+    ],
+    "listening": "May I use your phone? Could you print the agenda? Please send it before noon.",
+    "S": [
+      "Разыграйте диалог на ресепшене: разрешение и две просьбы.",
+      "May I come in? Could you show me the room? Could you send the link, please?"
+    ],
+    "W": [
+      "Напишите вежливый запрос коллеге с could you и may I.",
+      "Could you send me the latest agenda? May I share it with the participants? Thank you for your help."
+    ]
+  },
+  {
+    "en": "Must and have to",
+    "ru": "Обязанность и необходимость",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "Visitors must ___ a badge. (wear/to wear)",
+        "a": "wear",
+        "why": "Must + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "She ___ attend the briefing. (have to/has to)",
+        "a": "has to",
+        "why": "She + has to.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "We ___ wait yesterday. (had to/must to)",
+        "a": "had to",
+        "why": "Had to — прошедшая необходимость.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "They will ___ renew the permit next year. (must to/have to)",
+        "a": "have to",
+        "why": "Will have to.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Does he ___ sign the form? (have to/has to)",
+        "a": "have to",
+        "why": "Does + have to.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Visitors have to show identification.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Visitors",
+          "identification.",
+          "to",
+          "show",
+          "have"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Staff must lock the archive at night.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "Staff",
+          "night.",
+          "lock",
+          "must",
+          "archive",
+          "the"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supervisor has to sign the register.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "supervisor",
+          "to",
+          "register.",
+          "has",
+          "sign",
+          "the"
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Tomorrow the team will have to renew the access cards.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "the",
+          "Tomorrow",
+          "to",
+          "have",
+          "the",
+          "access",
+          "renew",
+          "cards.",
+          "team"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Поставьте в прошлое с had to: We must leave early.",
+        "a": "We had to leave early.",
+        "why": "Had to — прошлое.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Поставьте в будущее с will have to: He has to renew the badge.",
+        "a": "He will have to renew the badge.",
+        "why": "Will have to.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She has to sign the form.",
+        "a": "Does she have to sign the form?",
+        "why": "Does + have to.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Исправьте форму: Visitors must to show identification.",
+        "a": "Visitors must show identification.",
+        "why": "Must + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "Visitors must [to wear] a badge. — замените только форму в скобках.",
+        "a": "wear",
+        "why": "Must + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "She [have to] attend the briefing. — замените только форму в скобках.",
+        "a": "has to",
+        "why": "She + has to.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "We [must to] wait yesterday. — замените только форму в скобках.",
+        "a": "had to",
+        "why": "Had to — прошедшая необходимость.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What do visitors have to show?",
+        "a": "identification",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What must staff lock?",
+        "a": "the archive",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Who has to sign the register?",
+        "a": "the supervisor",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "What must you wear?",
+        "a": "a helmet",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What did we have to wait for?",
+        "a": "approval",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "When does she have to submit the form?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "He must ___ the report. (submit/submits)",
+        "a": "submit",
+        "why": "Must + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "I ___ leave early last night. (must to/had to)",
+        "a": "had to",
+        "why": "Had to + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "Do we ___ pay today? (have to/has to)",
+        "a": "have to",
+        "why": "Do + have to.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "You must wear a helmet.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Visitors must",
+        "wear a badge.",
+        "Must + V1."
+      ],
+      [
+        "She has to",
+        "attend the briefing.",
+        "She + has to."
+      ],
+      [
+        "We had",
+        "to wait yesterday.",
+        "Had to — прошедшая необходимость."
+      ]
+    ],
+    "contrast": [
+      [
+        "Visitors must wear a badge.",
+        "Visitors must to wear a badge.",
+        "Must + V1."
+      ],
+      [
+        "She has to attend the briefing.",
+        "She have to attend the briefing.",
+        "She + has to."
+      ],
+      [
+        "We had to wait yesterday.",
+        "We must to wait yesterday.",
+        "Had to — прошедшая необходимость."
+      ]
+    ],
+    "rule": "Must выражает сильную обязанность, требование или настойчивое указание. Have to часто описывает необходимость, в том числе внешние правила; различие не абсолютно. В прошлом используем had to, в будущем will have to. Must не принимает -s; have to меняется по лицу и времени.",
+    "reading": [
+      "Office procedures",
+      "Visitors have to show identification. Staff must lock the archive at night. The supervisor has to sign the register. Tomorrow the team will have to renew the access cards."
+    ],
+    "listening": "You must wear a helmet. We had to wait for approval. She has to submit the form on Monday.",
+    "S": [
+      "Объясните три обязательных правила вашей работы.",
+      "We must protect data. Visitors have to show identification. I have to submit reports on time."
+    ],
+    "W": [
+      "Напишите короткую инструкцию для посетителей с must и have to.",
+      "Visitors must wear a badge. They have to sign the register and follow safety instructions."
+    ]
+  },
+  {
+    "en": "Prohibition and no obligation",
+    "ru": "Запрет и отсутствие обязанности",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The door is locked for safety. You ___ enter. (must not/do not have to)",
+        "a": "must not",
+        "why": "Запрет входить.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "Attendance is optional. You ___ come. (must not/do not have to)",
+        "a": "do not have to",
+        "why": "Нет обязанности.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "You ___ share the confidential code. It is forbidden. (must not/do not have to)",
+        "a": "must not",
+        "why": "Запрещено раскрывать код.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "She ___ print a copy. A digital copy is sufficient. (must not/does not have to)",
+        "a": "does not have to",
+        "why": "Печатать необязательно.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "You ___ wait for me. (need not/need not to)",
+        "a": "need not",
+        "why": "Модальное need not + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Guests must not enter the archive.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "not",
+          "archive.",
+          "enter",
+          "must",
+          "Guests"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They do not have to print the invitation.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "do",
+          "They",
+          "print",
+          "not",
+          "to",
+          "invitation.",
+          "have",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They may leave their bags at reception.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reception.",
+          "bags",
+          "may",
+          "their",
+          "leave",
+          "They",
+          "at"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They must not use the emergency exit except in an emergency.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "emergency",
+          "must",
+          "not",
+          "emergency.",
+          "They",
+          "exit",
+          "an",
+          "use",
+          "in",
+          "the",
+          "except"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Выразите запрет с must not: Do not enter the archive.",
+        "a": "You must not enter the archive.",
+        "why": "Must not — запрет.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Выразите отсутствие обязанности: Printing is optional. (you, print)",
+        "a": "You do not have to print.",
+        "why": "Do not have to — необязательно.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Замените need not на do not have to: You need not wait.",
+        "a": "You do not have to wait.",
+        "why": "Смысл сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Исправьте форму: She does not has to attend.",
+        "a": "She does not have to attend.",
+        "why": "Does + have to.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The door is locked for safety. You [do not have to] enter. — замените только форму в скобках.",
+        "a": "must not",
+        "why": "Запрет входить.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "Attendance is optional. You [must not] come. — замените только форму в скобках.",
+        "a": "do not have to",
+        "why": "Нет обязанности.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "You [do not have to] share the confidential code. It is forbidden. — замените только форму в скобках.",
+        "a": "must not",
+        "why": "Запрещено раскрывать код.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Where must guests not enter?",
+        "a": "the archive",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What do guests not have to print?",
+        "a": "the invitation",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "Where may they leave their bags?",
+        "a": "at reception",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What must you not touch?",
+        "a": "the equipment",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "What is optional?",
+        "a": "a tie",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "What need you not bring?",
+        "a": "a laptop",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The meeting is optional. We ___ attend. (need not/must not)",
+        "a": "need not",
+        "why": "Отсутствие необходимости.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "Photography is prohibited. Visitors ___ take photos. (do not have to/must not)",
+        "a": "must not",
+        "why": "Запрет.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "We ___ pay yesterday because it was free. (did not have to/must not to)",
+        "a": "did not have to",
+        "why": "Отсутствие обязанности в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "You must not touch the equipment.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The door is locked for",
+        "safety. You must not enter.",
+        "Запрет входить."
+      ],
+      [
+        "Attendance is optional. You",
+        "do not have to come.",
+        "Нет обязанности."
+      ],
+      [
+        "You must not share the",
+        "confidential code. It is forbidden.",
+        "Запрещено раскрывать код."
+      ]
+    ],
+    "contrast": [
+      [
+        "The door is locked for safety. You must not enter.",
+        "The door is locked for safety. You do not have to enter.",
+        "Запрет входить."
+      ],
+      [
+        "Attendance is optional. You do not have to come.",
+        "Attendance is optional. You must not come.",
+        "Нет обязанности."
+      ],
+      [
+        "You must not share the confidential code. It is forbidden.",
+        "You do not have to share the confidential code. It is forbidden.",
+        "Запрещено раскрывать код."
+      ]
+    ],
+    "rule": "Must not/mustn't означает запрет; do not have to и need not означают отсутствие необходимости. Не заменяйте одно другим. Can't также может выражать запрет в контексте правил. Для прошедшей ненужной обязанности употребляется didn't have to; needn't have done означает, что действие всё-таки сделали, но зря.",
+    "reading": [
+      "A visitor notice",
+      "Guests must not enter the archive. They do not have to print the invitation. They may leave their bags at reception. They must not use the emergency exit except in an emergency."
+    ],
+    "listening": "You must not touch the equipment. You do not have to wear a tie. You need not bring a laptop.",
+    "S": [
+      "Объясните посетителю два запрета и две необязательные вещи.",
+      "You must not enter the archive. You must not take photos. You do not have to print a ticket or wear a tie."
+    ],
+    "W": [
+      "Напишите правила мероприятия, различая запреты и необязательные действия.",
+      "Guests must not block exits. They do not have to bring printed invitations. They need not bring a laptop."
+    ]
+  },
+  {
+    "en": "Should and ought to",
+    "ru": "Советы и рекомендации",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "You should ___ the figures. (check/to check)",
+        "a": "check",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "We ought ___ today. (reply/to reply)",
+        "a": "to reply",
+        "why": "Ought to + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "He should not ___ the training. (skip/skips)",
+        "a": "skip",
+        "why": "Should not + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "You had better ___ now. (to leave/leave)",
+        "a": "leave",
+        "why": "Had better + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "___ I call the client? (Should/Do should)",
+        "a": "Should",
+        "why": "Should перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The mentor recommends daily practice.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "daily",
+          "practice.",
+          "recommends",
+          "mentor"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The student should review new words.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "student",
+          "new",
+          "words.",
+          "should",
+          "review"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She ought to ask questions.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "She",
+          "questions.",
+          "ought",
+          "ask"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She should not copy every answer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "should",
+          "not",
+          "She",
+          "answer.",
+          "copy",
+          "every"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Дайте совет с should: Check the address.",
+        "a": "You should check the address.",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Замените should на ought to: You should rest.",
+        "a": "You ought to rest.",
+        "why": "Ought to + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: You should ignore the warning.",
+        "a": "You should not ignore the warning.",
+        "why": "Should not + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Сделайте вопрос: I should call the client.",
+        "a": "Should I call the client?",
+        "why": "Should перед I.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "You should [to check] the figures. — замените только форму в скобках.",
+        "a": "check",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "We ought [reply] today. — замените только форму в скобках.",
+        "a": "to reply",
+        "why": "Ought to + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "He should not [skips] the training. — замените только форму в скобках.",
+        "a": "skip",
+        "why": "Should not + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What does the mentor recommend?",
+        "a": "daily practice",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What should the student review?",
+        "a": "new words",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "What ought she to ask?",
+        "a": "questions",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What should be checked?",
+        "a": "the address",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What ought you to take?",
+        "a": "a short break",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "When should you leave?",
+        "a": "before six",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "She should ___ after work. (rest/rests)",
+        "a": "rest",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "They ought ___ the plan. (reviewing/to review)",
+        "a": "to review",
+        "why": "Ought to + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "You had better ___ the keys. (not forget/not to forget)",
+        "a": "not forget",
+        "why": "Had better not + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "You should check the address.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "You should",
+        "check the figures.",
+        "Should + V1."
+      ],
+      [
+        "We ought",
+        "to reply today.",
+        "Ought to + V1."
+      ],
+      [
+        "He should not",
+        "skip the training.",
+        "Should not + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "You should check the figures.",
+        "You should to check the figures.",
+        "Should + V1."
+      ],
+      [
+        "We ought to reply today.",
+        "We ought reply today.",
+        "Ought to + V1."
+      ],
+      [
+        "He should not skip the training.",
+        "He should not skips the training.",
+        "Should not + V1."
+      ]
+    ],
+    "rule": "Should + V1 и ought to + V1 выражают совет, ожидание или умеренную обязанность. Should not — отрицательная рекомендация, не обязательно запрет. Had better + V1 — настоятельный совет с возможным негативным последствием. В вопросах обычно Should I...?; ought to менее частотно.",
+    "reading": [
+      "A mentor's advice",
+      "The mentor recommends daily practice. The student should review new words. She ought to ask questions. She should not copy every answer."
+    ],
+    "listening": "You should check the address. You ought to take a short break. You had better leave before six.",
+    "S": [
+      "Дайте пять рекомендаций новому сотруднику с should и ought to.",
+      "You should arrive on time. You ought to check the calendar. You should ask questions and save files. You should not ignore deadlines."
+    ],
+    "W": [
+      "Напишите рекомендации по улучшению процесса с тремя should.",
+      "We should verify the figures, document changes and review the results weekly."
+    ]
+  },
+  {
+    "en": "May, might and could",
+    "ru": "Вероятность и неопределённость",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "The sky is dark. It might ___ later. (rain/to rain)",
+        "a": "rain",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "She may ___ late today. (is/be)",
+        "a": "be",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "The update could ___ delays. (cause/causes)",
+        "a": "cause",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "The supplier might not ___ today. (replies/reply)",
+        "a": "reply",
+        "why": "Might not + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "We may ___ extra time tomorrow. (need/needed)",
+        "a": "need",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supplier may deliver the parts on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "supplier",
+          "Friday.",
+          "The",
+          "parts",
+          "on",
+          "deliver",
+          "the",
+          "may"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Bad weather might delay transport.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "transport.",
+          "weather",
+          "delay",
+          "might",
+          "Bad"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team could use a local supplier.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "could",
+          "a",
+          "use",
+          "team",
+          "supplier.",
+          "The",
+          "local"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager will review the risks tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "the",
+          "will",
+          "review",
+          "tomorrow.",
+          "risks",
+          "manager"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Выразите возможность с might: It will rain tomorrow.",
+        "a": "It might rain tomorrow.",
+        "why": "Might не утверждает неизбежность.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Выразите неопределённость с may: She is late.",
+        "a": "She may be late.",
+        "why": "May + be.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Сделайте отрицание с might not: They might arrive today.",
+        "a": "They might not arrive today.",
+        "why": "Возможность отсутствия события.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Исправьте форму: It could takes an hour.",
+        "a": "It could take an hour.",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "The sky is dark. It might [to rain] later. — замените только форму в скобках.",
+        "a": "rain",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "She may [is] late today. — замените только форму в скобках.",
+        "a": "be",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "The update could [causes] delays. — замените только форму в скобках.",
+        "a": "cause",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "When may the supplier deliver the parts?",
+        "a": "on Friday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What might delay transport?",
+        "a": "bad weather",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "What alternative could the team use?",
+        "a": "a local supplier",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What might be late?",
+        "a": "the flight",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What may be available instead?",
+        "a": "the train",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "Who could we call?",
+        "a": "the travel desk",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "It could ___ an hour. (take/takes)",
+        "a": "take",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "They might ___ after lunch. (arriving/arrive)",
+        "a": "arrive",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "The plan may not ___ as expected. (work/works)",
+        "a": "work",
+        "why": "May not + V1.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The flight might be late.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The sky is dark.",
+        "It might rain later.",
+        "Might + V1."
+      ],
+      [
+        "She may",
+        "be late today.",
+        "May + V1."
+      ],
+      [
+        "The update",
+        "could cause delays.",
+        "Could + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "The sky is dark. It might rain later.",
+        "The sky is dark. It might to rain later.",
+        "Might + V1."
+      ],
+      [
+        "She may be late today.",
+        "She may is late today.",
+        "May + V1."
+      ],
+      [
+        "The update could cause delays.",
+        "The update could causes delays.",
+        "Could + V1."
+      ]
+    ],
+    "rule": "May, might и could + V1 выражают возможность: It might rain. Они не задают фиксированных процентов вероятности. May not/might not могут означать, что событие возможно не произойдёт. Could также выражает способность или условную возможность; контекст различает значения. Must в выводе означает сильную уверенность, не обязанность.",
+    "reading": [
+      "A risk review",
+      "The supplier may deliver the parts on Friday. Bad weather might delay transport. The team could use a local supplier. The manager will review the risks tomorrow."
+    ],
+    "listening": "The flight might be late. The train may be available instead. We could call the travel desk.",
+    "S": [
+      "Назовите три риска проекта и одну возможную альтернативу.",
+      "The delivery may be late. Costs might rise. The system could fail. We could use a backup system."
+    ],
+    "W": [
+      "Напишите осторожный прогноз, избегая категорических утверждений.",
+      "Demand may increase next month. Transport costs might rise. The team could review the budget if necessary."
+    ]
+  },
+  {
+    "en": "Deduction: must, can't, might",
+    "ru": "Логические выводы",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "Her light is on and I hear her voice. She must ___ home. (be/is)",
+        "a": "be",
+        "why": "Must + be для сильного вывода.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The box is empty. It cannot ___ the files. (contains/contain)",
+        "a": "contain",
+        "why": "Cannot + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "I am not sure. He might ___ in a meeting. (be/is)",
+        "a": "be",
+        "why": "Might выражает неопределённость.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "The printer is unplugged. It can't ___ now. (works/work)",
+        "a": "work",
+        "why": "Can't + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "The keys are missing. They could ___ in the car. (be/are)",
+        "a": "be",
+        "why": "Could + be — возможное объяснение.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The folder is empty.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "empty.",
+          "folder",
+          "The",
+          "is"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant thinks the file might be on the server.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "thinks",
+          "assistant",
+          "be",
+          "the",
+          "might",
+          "the",
+          "The",
+          "on",
+          "file",
+          "server."
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The server is offline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "offline.",
+          "server",
+          "is",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team checks the paper copies instead.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "team",
+          "instead.",
+          "paper",
+          "checks",
+          "copies",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Выразите сильный вывод с must: She is probably at work.",
+        "a": "She must be at work.",
+        "why": "Must + be, более сильный вывод.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Выразите сильный отрицательный вывод: It is impossible that he is here. (can't)",
+        "a": "He can't be here.",
+        "why": "Can't + be.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Выразите возможность: Perhaps the key is in the drawer. (might)",
+        "a": "The key might be in the drawer.",
+        "why": "Might + be.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Исправьте форму: They must are busy.",
+        "a": "They must be busy.",
+        "why": "Must + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "Her light is on and I hear her voice. She must [is] home. — замените только форму в скобках.",
+        "a": "be",
+        "why": "Must + be для сильного вывода.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "The box is empty. It cannot [contains] the files. — замените только форму в скобках.",
+        "a": "contain",
+        "why": "Cannot + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "I am not sure. He might [is] in a meeting. — замените только форму в скобках.",
+        "a": "be",
+        "why": "Might выражает неопределённость.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What is empty?",
+        "a": "the folder",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Where might the file be?",
+        "a": "on the server",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Is the server online?",
+        "a": "no",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What is locked?",
+        "a": "the meeting room",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Where might the visitors be?",
+        "a": "at reception",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "Who can confirm their location?",
+        "a": "the receptionist",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "The shop is closed and dark. It must ___ closed for the day. (be/is)",
+        "a": "be",
+        "why": "Must + be, вывод.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "He is in Paris now. He can't ___ in London at the same time. (is/be)",
+        "a": "be",
+        "why": "Can't + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "The email is delayed. There might ___ a network issue. (be/is)",
+        "a": "be",
+        "why": "Might + be.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The meeting room is locked.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Her light is on and I",
+        "hear her voice. She must be home.",
+        "Must + be для сильного вывода."
+      ],
+      [
+        "The box is empty.",
+        "It cannot contain the files.",
+        "Cannot + V1."
+      ],
+      [
+        "I am not sure. He",
+        "might be in a meeting.",
+        "Might выражает неопределённость."
+      ]
+    ],
+    "contrast": [
+      [
+        "Her light is on and I hear her voice. She must be home.",
+        "Her light is on and I hear her voice. She must is home.",
+        "Must + be для сильного вывода."
+      ],
+      [
+        "The box is empty. It cannot contain the files.",
+        "The box is empty. It cannot contains the files.",
+        "Cannot + V1."
+      ],
+      [
+        "I am not sure. He might be in a meeting.",
+        "I am not sure. He might is in a meeting.",
+        "Might выражает неопределённость."
+      ]
+    ],
+    "rule": "Must + V1 выражает сильный вывод на основе признаков: The lights are on; she must be home. Can't + V1 — сильный отрицательный вывод. Might/may/could — возможное объяснение. Must not чаще обозначает запрет; отрицательный вывод обычно can't. Вывод — не доказанный факт.",
+    "reading": [
+      "A missing document",
+      "The folder is empty. The assistant thinks the file might be on the server. The server is offline. The team checks the paper copies instead."
+    ],
+    "listening": "The meeting room is locked. The visitors might be at reception. The receptionist can confirm their location.",
+    "S": [
+      "Предложите три объяснения отсутствующего документа, различая уверенность.",
+      "It might be in the archive. It could be on the server. It cannot be in this empty folder."
+    ],
+    "W": [
+      "Напишите короткую записку о проблеме, отделяя наблюдения от предположений.",
+      "The server is offline. The issue might be a network fault. The technician must check the connection before we draw a conclusion."
+    ]
+  },
+  {
+    "en": "Modal perfect",
+    "ru": "Модальные конструкции о прошлом",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "She might have ___ the bus. (missed/miss)",
+        "a": "missed",
+        "why": "Modal + have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "He must have ___ the password. (forgot/forgotten)",
+        "a": "forgotten",
+        "why": "Forget → forgotten.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "We should have ___ the figures. (checked/check)",
+        "a": "checked",
+        "why": "Should have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "They can't have ___ the file. (saw/seen)",
+        "a": "seen",
+        "why": "See → seen.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "I could have ___ you yesterday. (helped/help)",
+        "a": "helped",
+        "why": "Could have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team missed the deadline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "missed",
+          "deadline.",
+          "The",
+          "team",
+          "the"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager thinks the email might have gone to spam.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "manager",
+          "to",
+          "might",
+          "have",
+          "thinks",
+          "spam.",
+          "email",
+          "The",
+          "gone"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant should have checked the inbox.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "inbox.",
+          "have",
+          "checked",
+          "assistant",
+          "The",
+          "the",
+          "should"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team agrees to review the procedure.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "review",
+          "The",
+          "the",
+          "team",
+          "procedure.",
+          "to",
+          "agrees"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Выразите возможное прошлое с might have: Perhaps she lost the key.",
+        "a": "She might have lost the key.",
+        "why": "Might have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Выразите сожаление с should have: We did not check the figures.",
+        "a": "We should have checked the figures.",
+        "why": "Should have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Исправьте форму: He must have went home.",
+        "a": "He must have gone home.",
+        "why": "Go → gone.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Исправьте форму: They could have took a taxi.",
+        "a": "They could have taken a taxi.",
+        "why": "Take → taken.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "She might have [miss] the bus. — замените только форму в скобках.",
+        "a": "missed",
+        "why": "Modal + have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "He must have [forgot] the password. — замените только форму в скобках.",
+        "a": "forgotten",
+        "why": "Forget → forgotten.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "We should have [check] the figures. — замените только форму в скобках.",
+        "a": "checked",
+        "why": "Should have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What did the team miss?",
+        "a": "the deadline",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "Where might the email have gone?",
+        "a": "to spam",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What should the assistant have checked?",
+        "a": "the inbox",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "Where might the key be?",
+        "a": "at home",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "When should we have called?",
+        "a": "earlier",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What must the driver have taken?",
+        "a": "a different route",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "She may have ___ the email. (sent/send)",
+        "a": "sent",
+        "why": "May have + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "He should have ___ a note. (wrote/written)",
+        "a": "written",
+        "why": "Write → written.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "They must have ___ early. (left/leave)",
+        "a": "left",
+        "why": "Leave → left.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I might have left the key at home.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She might have",
+        "missed the bus.",
+        "Modal + have + V3."
+      ],
+      [
+        "He must have",
+        "forgotten the password.",
+        "Forget → forgotten."
+      ],
+      [
+        "We should have",
+        "checked the figures.",
+        "Should have + V3."
+      ]
+    ],
+    "contrast": [
+      [
+        "She might have missed the bus.",
+        "She might have miss the bus.",
+        "Modal + have + V3."
+      ],
+      [
+        "He must have forgotten the password.",
+        "He must have forgot the password.",
+        "Forget → forgotten."
+      ],
+      [
+        "We should have checked the figures.",
+        "We should have check the figures.",
+        "Should have + V3."
+      ]
+    ],
+    "rule": "Modal + have + V3 относится к прошлому: might have lost — возможное прошлое; must have left — сильный вывод; can't have left — отрицательный вывод; should have checked — сожаление или критика; could have helped — возможная или неиспользованная возможность. Контекст определяет смысл.",
+    "reading": [
+      "A missed deadline",
+      "The team missed the deadline. The manager thinks the email might have gone to spam. The assistant should have checked the inbox. The team agrees to review the procedure."
+    ],
+    "listening": "I might have left the key at home. We should have called earlier. The driver must have taken a different route.",
+    "S": [
+      "Расскажите о вчерашней проблеме: предположение, сожаление и альтернативное действие.",
+      "The file might have been lost. We should have made a backup. We could have asked for help."
+    ],
+    "W": [
+      "Напишите ретроспективу задачи, различая факт и предположение.",
+      "We missed the deadline. The message may have gone to spam. We should have confirmed receipt. Next time we will check earlier."
+    ]
+  },
+  {
+    "en": "Would and hypothetical politeness",
+    "ru": "Would: вежливость и условность",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "I would like ___ a room. (to book/book)",
+        "a": "to book",
+        "why": "Would like + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "Would you ___ me, please? (to help/help)",
+        "a": "help",
+        "why": "Would + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "I'd rather ___ here. (wait/to wait)",
+        "a": "wait",
+        "why": "Would rather + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "If I had time, I would ___ you. (joined/join)",
+        "a": "join",
+        "why": "Would + V1 в главной части.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "When we were children, we would ___ outside. (play/played)",
+        "a": "play",
+        "why": "Would + V1 — повторявшееся действие.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora would like to book a larger room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "larger",
+          "would",
+          "room.",
+          "Nora",
+          "to",
+          "book",
+          "like",
+          "a"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her colleague would rather meet online.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "rather",
+          "colleague",
+          "online.",
+          "meet",
+          "would",
+          "Her"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager would invite more staff if space allowed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "allowed.",
+          "more",
+          "space",
+          "invite",
+          "staff",
+          "would",
+          "manager",
+          "The",
+          "if"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They discuss both options.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "both",
+          "options.",
+          "discuss",
+          "They"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Сделайте вежливую просьбу с would: Help me with the form.",
+        "a": "Would you help me with the form?",
+        "why": "Would you + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Выразите желание с would like: I want to book a room.",
+        "a": "I would like to book a room.",
+        "why": "Would like + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Выразите предпочтение с would rather: I prefer to wait.",
+        "a": "I would rather wait.",
+        "why": "Would rather + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Исправьте форму: We would to invite more guests.",
+        "a": "We would invite more guests.",
+        "why": "Would + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "I would like [book] a room. — замените только форму в скобках.",
+        "a": "to book",
+        "why": "Would like + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "Would you [to help] me, please? — замените только форму в скобках.",
+        "a": "help",
+        "why": "Would + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "I'd rather [to wait] here. — замените только форму в скобках.",
+        "a": "wait",
+        "why": "Would rather + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What would Nora like to book?",
+        "a": "a larger room",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "How would her colleague rather meet?",
+        "a": "online",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "Who would the manager invite?",
+        "a": "more staff",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What would the speaker like?",
+        "a": "a cup of tea",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "What should be sent?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "When would the speaker rather meet?",
+        "a": "after lunch",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "Would you like ___ us? (to join/joining)",
+        "a": "to join",
+        "why": "Would like + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "She would rather ___ at home. (staying/stay)",
+        "a": "stay",
+        "why": "Would rather + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "If we had a larger room, we would ___ more guests. (invite/invited)",
+        "a": "invite",
+        "why": "Would + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I would like a cup of tea.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I would like",
+        "to book a room.",
+        "Would like + to-infinitive."
+      ],
+      [
+        "Would you",
+        "help me, please?",
+        "Would + V1."
+      ],
+      [
+        "I'd rather",
+        "wait here.",
+        "Would rather + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "I would like to book a room.",
+        "I would like book a room.",
+        "Would like + to-infinitive."
+      ],
+      [
+        "Would you help me, please?",
+        "Would you to help me, please?",
+        "Would + V1."
+      ],
+      [
+        "I'd rather wait here.",
+        "I'd rather to wait here.",
+        "Would rather + V1."
+      ]
+    ],
+    "rule": "Would + V1 используется в вежливых просьбах, гипотетических ситуациях и некоторых описаниях привычек в прошлом. Would like + noun/to-infinitive выражает желание. Would rather + V1 выражает предпочтение. В условном предложении второго типа would обычно в главной части, не в if-придаточном.",
+    "reading": [
+      "A meeting proposal",
+      "Nora would like to book a larger room. Her colleague would rather meet online. The manager would invite more staff if space allowed. They discuss both options."
+    ],
+    "listening": "I would like a cup of tea. Would you send me the agenda? I would rather meet after lunch.",
+    "S": [
+      "Разыграйте вежливый выбор формата встречи и времени.",
+      "I would like to meet in person. I would rather meet after lunch. Would you confirm the room?"
+    ],
+    "W": [
+      "Напишите деловое приглашение с would like и would you.",
+      "We would like to invite you to a short meeting. Would you confirm your availability by Friday?"
+    ]
+  },
+  {
+    "en": "Modal choices in professional communication",
+    "ru": "Модальные конструкции в деловой коммуникации",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "All staff must ___ safety rules. (follow/to follow)",
+        "a": "follow",
+        "why": "Обязательное требование + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "Could you ___ the time? (confirms/confirm)",
+        "a": "confirm",
+        "why": "Вежливая просьба.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The delivery may ___ delayed. (be/is)",
+        "a": "be",
+        "why": "May + be — возможность.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "We should ___ the procedure. (reviewed/review)",
+        "a": "review",
+        "why": "Should + V1 — рекомендация.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "Visitors may ___ the waiting room. (use/to use)",
+        "a": "use",
+        "why": "May + V1 — разрешение.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "All users must update their passwords.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "All",
+          "users",
+          "must",
+          "their",
+          "passwords.",
+          "update"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The support team may extend the deadline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "extend",
+          "deadline.",
+          "the",
+          "may",
+          "support",
+          "The",
+          "team"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Managers should review the feedback.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "review",
+          "feedback.",
+          "the",
+          "should",
+          "Managers"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The project could reduce processing time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "project",
+          "time.",
+          "The",
+          "could",
+          "reduce",
+          "processing"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Сделайте вежливую просьбу с could: Confirm the meeting time.",
+        "a": "Could you confirm the meeting time?",
+        "why": "Could you + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Выразите обязательное требование с must: It is required that staff sign the register.",
+        "a": "Staff must sign the register.",
+        "why": "Must + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Выразите рекомендацию с should: It is advisable to review the plan. (we)",
+        "a": "We should review the plan.",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Выразите риск с might: Perhaps costs will rise.",
+        "a": "Costs might rise.",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "All staff must [to follow] safety rules. — замените только форму в скобках.",
+        "a": "follow",
+        "why": "Обязательное требование + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "Could you [confirms] the time? — замените только форму в скобках.",
+        "a": "confirm",
+        "why": "Вежливая просьба.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The delivery may [is] delayed. — замените только форму в скобках.",
+        "a": "be",
+        "why": "May + be — возможность.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "What must all users update?",
+        "a": "their passwords",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What may the team extend?",
+        "a": "the deadline",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What should managers review?",
+        "a": "the feedback",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What should be confirmed?",
+        "a": "the budget",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "What might the supplier request?",
+        "a": "more time",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "What must be recorded?",
+        "a": "all expenses",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The team must not ___ passwords. (share/shares)",
+        "a": "share",
+        "why": "Must not + V1 — запрет.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "Would you ___ the draft? (approval/approve)",
+        "a": "approve",
+        "why": "Would you + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The change might ___ costs. (reduce/reduces)",
+        "a": "reduce",
+        "why": "Might + V1 — возможный эффект.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Could you confirm the budget?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "All staff must",
+        "follow safety rules.",
+        "Обязательное требование + V1."
+      ],
+      [
+        "Could you",
+        "confirm the time?",
+        "Вежливая просьба."
+      ],
+      [
+        "The delivery",
+        "may be delayed.",
+        "May + be — возможность."
+      ]
+    ],
+    "contrast": [
+      [
+        "All staff must follow safety rules.",
+        "All staff must to follow safety rules.",
+        "Обязательное требование + V1."
+      ],
+      [
+        "Could you confirm the time?",
+        "Could you confirms the time?",
+        "Вежливая просьба."
+      ],
+      [
+        "The delivery may be delayed.",
+        "The delivery may is delayed.",
+        "May + be — возможность."
+      ]
+    ],
+    "rule": "Выбор модальной формы влияет на тон: must — обязательное требование; should — рекомендация; may — разрешение или возможность; could/would — вежливая просьба; might — неопределённость. В документах отличайте обязательные требования от пожеланий и рисков; не используйте must для каждой просьбы.",
+    "reading": [
+      "An implementation memo",
+      "All users must update their passwords. The support team may extend the deadline. Managers should review the feedback. The project could reduce processing time."
+    ],
+    "listening": "Could you confirm the budget? The supplier might request more time. All expenses must be recorded.",
+    "S": [
+      "Доложите правило, рекомендацию, риск и вежливый запрос.",
+      "Staff must save records. We should review the data. Costs might rise. Could you confirm the budget?"
+    ],
+    "W": [
+      "Составьте служебное сообщение из четырёх пунктов с must, should, may и could.",
+      "Staff must protect confidential data. Managers should check records weekly. The deadline may change. Could you confirm receipt?"
+    ]
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "title": "My first day",
+    "ru": "Мой первый день",
+    "goal": "Представиться и рассказать, чем занимаешься.",
+    "grammar": "I + base verb",
+    "rule": "После I, you, we, they в простом настоящем времени употребляйте базовую форму глагола: I work, I study.",
+    "reading": "My name is Sam. I live in Tashkent. I work in an office. I study English every day. My friend helps me read and write. Today we meet at nine.",
+    "listen": "Hello, I am Lena. I study English at home. Today I meet my friend at ten.",
+    "rq": [
+      [
+        "Where does Sam work?",
+        "in an office"
+      ],
+      [
+        "When does he meet his friend?",
+        "at nine"
+      ]
+    ],
+    "lq": [
+      [
+        "Where does Lena study?",
+        "at home"
+      ],
+      [
+        "When do they meet?",
+        "at ten"
+      ]
+    ],
+    "gq": [
+      [
+        "I ___ English. (study/studies)",
+        "study"
+      ],
+      [
+        "We ___ a question. (ask/asks)",
+        "ask"
+      ],
+      [
+        "I ___ in an office. (work/works)",
+        "work"
+      ]
+    ],
+    "speak": "Say your name, city and what you study.",
+    "write": "Write 4 sentences about yourself: name, city, work or study, and a friend.",
+    "model": "My name is Ali. I live in Tashkent. I work in an office. I study English with my friend.",
+    "feyn": "Почему после I пишем work, а не works?",
+    "words": [
+      {
+        "id": "u01w01",
+        "en": "name",
+        "ru": "имя",
+        "example": "My name is Ali."
+      },
+      {
+        "id": "u01w02",
+        "en": "live",
+        "ru": "жить",
+        "example": "I live in Tashkent."
+      },
+      {
+        "id": "u01w03",
+        "en": "work",
+        "ru": "работать",
+        "example": "I work in an office."
+      },
+      {
+        "id": "u01w04",
+        "en": "study",
+        "ru": "учиться",
+        "example": "I study English."
+      },
+      {
+        "id": "u01w05",
+        "en": "meet",
+        "ru": "встречать",
+        "example": "I meet my friend."
+      },
+      {
+        "id": "u01w06",
+        "en": "ask",
+        "ru": "спрашивать",
+        "example": "I ask a question."
+      },
+      {
+        "id": "u01w07",
+        "en": "answer",
+        "ru": "отвечать",
+        "example": "Please answer me."
+      },
+      {
+        "id": "u01w08",
+        "en": "need",
+        "ru": "нуждаться",
+        "example": "I need a pen."
+      },
+      {
+        "id": "u01w09",
+        "en": "help",
+        "ru": "помогать",
+        "example": "Can you help me?"
+      },
+      {
+        "id": "u01w10",
+        "en": "speak",
+        "ru": "говорить",
+        "example": "I speak Uzbek."
+      },
+      {
+        "id": "u01w11",
+        "en": "read",
+        "ru": "читать",
+        "example": "I read a book."
+      },
+      {
+        "id": "u01w12",
+        "en": "write",
+        "ru": "писать",
+        "example": "I write my name."
+      },
+      {
+        "id": "u01w13",
+        "en": "listen",
+        "ru": "слушать",
+        "example": "Listen to me."
+      },
+      {
+        "id": "u01w14",
+        "en": "learn",
+        "ru": "изучать",
+        "example": "I learn new words."
+      },
+      {
+        "id": "u01w15",
+        "en": "time",
+        "ru": "время",
+        "example": "What time is it?"
+      },
+      {
+        "id": "u01w16",
+        "en": "day",
+        "ru": "день",
+        "example": "I study every day."
+      },
+      {
+        "id": "u01w17",
+        "en": "friend",
+        "ru": "друг",
+        "example": "My friend is here."
+      },
+      {
+        "id": "u01w18",
+        "en": "office",
+        "ru": "офис",
+        "example": "The office is open."
+      },
+      {
+        "id": "u01w19",
+        "en": "question",
+        "ru": "вопрос",
+        "example": "I have a question."
+      },
+      {
+        "id": "u01w20",
+        "en": "today",
+        "ru": "сегодня",
+        "example": "We meet today."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "People and names",
+    "ru": "Люди и имена",
+    "goal": "Назвать людей, страны и профессии.",
+    "grammar": "am / is / are",
+    "rule": "I am; he, she, it is; you, we, they are. Местоимение my обозначает принадлежность, а I — человека, который говорит.",
+    "reading": "I am Anna. I am from Uzbekistan. My friend is Tom. He is a student. Our teacher is Sara. She is from England. We are in the same class.",
+    "listen": "My name is Ben. I am from Canada. My sister is a teacher. We are in London now.",
+    "rq": [
+      [
+        "Who is the student?",
+        "Tom"
+      ],
+      [
+        "Who is their teacher?",
+        "Sara"
+      ]
+    ],
+    "lq": [
+      [
+        "Where is Ben from?",
+        "Canada"
+      ],
+      [
+        "What is his sister?",
+        "a teacher"
+      ]
+    ],
+    "gq": [
+      [
+        "I ___ a student. (am/is)",
+        "am"
+      ],
+      [
+        "She ___ a teacher. (is/are)",
+        "is"
+      ],
+      [
+        "They ___ here. (am/are)",
+        "are"
+      ]
+    ],
+    "speak": "Introduce yourself and two people you know.",
+    "write": "Write 4 sentences about two people and their country or job.",
+    "model": "I am Lola. My brother is a student. He is from Uzbekistan. We are in Tashkent.",
+    "feyn": "Объясните ребёнку, как выбрать am, is или are.",
+    "words": [
+      {
+        "id": "u02w01",
+        "en": "I",
+        "ru": "я",
+        "example": "I am a student."
+      },
+      {
+        "id": "u02w02",
+        "en": "you",
+        "ru": "ты; вы",
+        "example": "You are my friend."
+      },
+      {
+        "id": "u02w03",
+        "en": "he",
+        "ru": "он",
+        "example": "He is here."
+      },
+      {
+        "id": "u02w04",
+        "en": "she",
+        "ru": "она",
+        "example": "She is a teacher."
+      },
+      {
+        "id": "u02w05",
+        "en": "we",
+        "ru": "мы",
+        "example": "We are ready."
+      },
+      {
+        "id": "u02w06",
+        "en": "they",
+        "ru": "они",
+        "example": "They are students."
+      },
+      {
+        "id": "u02w07",
+        "en": "it",
+        "ru": "это; оно",
+        "example": "It is a book."
+      },
+      {
+        "id": "u02w08",
+        "en": "be",
+        "ru": "быть",
+        "example": "I want to be a teacher."
+      },
+      {
+        "id": "u02w09",
+        "en": "my",
+        "ru": "мой",
+        "example": "My bag is here."
+      },
+      {
+        "id": "u02w10",
+        "en": "your",
+        "ru": "твой; ваш",
+        "example": "Your name is on the list."
+      },
+      {
+        "id": "u02w11",
+        "en": "his",
+        "ru": "его",
+        "example": "His name is Tom."
+      },
+      {
+        "id": "u02w12",
+        "en": "her",
+        "ru": "её",
+        "example": "Her bag is blue."
+      },
+      {
+        "id": "u02w13",
+        "en": "our",
+        "ru": "наш",
+        "example": "Our class is small."
+      },
+      {
+        "id": "u02w14",
+        "en": "their",
+        "ru": "их",
+        "example": "Their teacher is here."
+      },
+      {
+        "id": "u02w15",
+        "en": "student",
+        "ru": "учащийся",
+        "example": "I am a student."
+      },
+      {
+        "id": "u02w16",
+        "en": "teacher",
+        "ru": "учитель",
+        "example": "Our teacher is kind."
+      },
+      {
+        "id": "u02w17",
+        "en": "country",
+        "ru": "страна",
+        "example": "Uzbekistan is my country."
+      },
+      {
+        "id": "u02w18",
+        "en": "city",
+        "ru": "город",
+        "example": "Tashkent is a city."
+      },
+      {
+        "id": "u02w19",
+        "en": "from",
+        "ru": "из",
+        "example": "I am from Uzbekistan."
+      },
+      {
+        "id": "u02w20",
+        "en": "hello",
+        "ru": "привет",
+        "example": "Hello, my name is Anna."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Things around me",
+    "ru": "Предметы вокруг меня",
+    "goal": "Назвать предметы и спросить, кому они принадлежат.",
+    "grammar": "this / that / these / those; a/an",
+    "rule": "This и that — один предмет, these и those — несколько. A перед согласным звуком, an перед гласным звуком.",
+    "reading": "This is my desk. On the desk there is a book and a pen. That is my bag. These are my notebooks. Those are your keys. The window is open.",
+    "listen": "This is my phone. That is an old computer. These are my cards. The door is closed.",
+    "rq": [
+      [
+        "What is on the desk?",
+        "a book and a pen"
+      ],
+      [
+        "Whose keys are those?",
+        "your keys"
+      ]
+    ],
+    "lq": [
+      [
+        "What is old?",
+        "a computer"
+      ],
+      [
+        "What are these?",
+        "cards"
+      ]
+    ],
+    "gq": [
+      [
+        "This is ___ apple. (a/an)",
+        "an"
+      ],
+      [
+        "___ are my books. (This/These)",
+        "These"
+      ],
+      [
+        "That ___ my chair. (is/are)",
+        "is"
+      ]
+    ],
+    "speak": "Point to five objects and name them in English.",
+    "write": "Describe four objects in your room using this, that, these and those.",
+    "model": "This is my desk. That is my chair. These are my pens. Those are my books.",
+    "feyn": "Почему these нельзя употребить с одним предметом?",
+    "words": [
+      {
+        "id": "u03w01",
+        "en": "book",
+        "ru": "книга",
+        "example": "This is a book."
+      },
+      {
+        "id": "u03w02",
+        "en": "pen",
+        "ru": "ручка",
+        "example": "This is a pen."
+      },
+      {
+        "id": "u03w03",
+        "en": "pencil",
+        "ru": "карандаш",
+        "example": "I have a pencil."
+      },
+      {
+        "id": "u03w04",
+        "en": "paper",
+        "ru": "бумага",
+        "example": "I need some paper."
+      },
+      {
+        "id": "u03w05",
+        "en": "bag",
+        "ru": "сумка",
+        "example": "My bag is black."
+      },
+      {
+        "id": "u03w06",
+        "en": "desk",
+        "ru": "парта; стол",
+        "example": "The book is on my desk."
+      },
+      {
+        "id": "u03w07",
+        "en": "chair",
+        "ru": "стул",
+        "example": "This chair is small."
+      },
+      {
+        "id": "u03w08",
+        "en": "phone",
+        "ru": "телефон",
+        "example": "My phone is here."
+      },
+      {
+        "id": "u03w09",
+        "en": "computer",
+        "ru": "компьютер",
+        "example": "That is a computer."
+      },
+      {
+        "id": "u03w10",
+        "en": "notebook",
+        "ru": "тетрадь",
+        "example": "Open your notebook."
+      },
+      {
+        "id": "u03w11",
+        "en": "key",
+        "ru": "ключ",
+        "example": "I have a key."
+      },
+      {
+        "id": "u03w12",
+        "en": "card",
+        "ru": "карточка",
+        "example": "This is my card."
+      },
+      {
+        "id": "u03w13",
+        "en": "room",
+        "ru": "комната",
+        "example": "The room is small."
+      },
+      {
+        "id": "u03w14",
+        "en": "door",
+        "ru": "дверь",
+        "example": "Close the door."
+      },
+      {
+        "id": "u03w15",
+        "en": "window",
+        "ru": "окно",
+        "example": "Open the window."
+      },
+      {
+        "id": "u03w16",
+        "en": "this",
+        "ru": "это; этот",
+        "example": "This is my pen."
+      },
+      {
+        "id": "u03w17",
+        "en": "that",
+        "ru": "то; тот",
+        "example": "That is your bag."
+      },
+      {
+        "id": "u03w18",
+        "en": "these",
+        "ru": "эти",
+        "example": "These are my books."
+      },
+      {
+        "id": "u03w19",
+        "en": "those",
+        "ru": "те",
+        "example": "Those are your pens."
+      },
+      {
+        "id": "u03w20",
+        "en": "thing",
+        "ru": "вещь",
+        "example": "What is this thing?"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Numbers and time",
+    "ru": "Числа и время",
+    "goal": "Назвать время занятия и договориться о встрече.",
+    "grammar": "at + time; in + part of day",
+    "rule": "Перед конкретным временем употребляем at: at nine. Перед morning, afternoon, evening — in the; но at night.",
+    "reading": "Our class starts at nine in the morning. We read for one hour. At ten we have a break. In the afternoon I work. I finish at five. In the evening I study at home.",
+    "listen": "The lesson starts at eight. It lasts one hour. We meet again at two in the afternoon.",
+    "rq": [
+      [
+        "When does the class start?",
+        "at nine"
+      ],
+      [
+        "When does the speaker finish work?",
+        "at five"
+      ]
+    ],
+    "lq": [
+      [
+        "When does the lesson start?",
+        "at eight"
+      ],
+      [
+        "When do they meet again?",
+        "at two"
+      ]
+    ],
+    "gq": [
+      [
+        "We meet ___ nine. (at/in)",
+        "at"
+      ],
+      [
+        "I read ___ the evening. (at/in)",
+        "in"
+      ],
+      [
+        "I sleep ___ night. (at/in)",
+        "at"
+      ]
+    ],
+    "speak": "Say three times and describe your morning.",
+    "write": "Write your schedule in 5 sentences, using at and in.",
+    "model": "I start work at nine. I read in the afternoon. I finish at five. I study in the evening.",
+    "feyn": "Чем at nine отличается от in the morning?",
+    "words": [
+      {
+        "id": "u04w01",
+        "en": "one",
+        "ru": "один",
+        "example": "I have one book."
+      },
+      {
+        "id": "u04w02",
+        "en": "two",
+        "ru": "два",
+        "example": "I have two pens."
+      },
+      {
+        "id": "u04w03",
+        "en": "three",
+        "ru": "три",
+        "example": "Three students are here."
+      },
+      {
+        "id": "u04w04",
+        "en": "four",
+        "ru": "четыре",
+        "example": "There are four chairs."
+      },
+      {
+        "id": "u04w05",
+        "en": "five",
+        "ru": "пять",
+        "example": "We have five books."
+      },
+      {
+        "id": "u04w06",
+        "en": "six",
+        "ru": "шесть",
+        "example": "I need six cards."
+      },
+      {
+        "id": "u04w07",
+        "en": "seven",
+        "ru": "семь",
+        "example": "There are seven days in a week."
+      },
+      {
+        "id": "u04w08",
+        "en": "eight",
+        "ru": "восемь",
+        "example": "The class starts at eight."
+      },
+      {
+        "id": "u04w09",
+        "en": "nine",
+        "ru": "девять",
+        "example": "We meet at nine."
+      },
+      {
+        "id": "u04w10",
+        "en": "ten",
+        "ru": "десять",
+        "example": "I have ten pencils."
+      },
+      {
+        "id": "u04w11",
+        "en": "number",
+        "ru": "число; номер",
+        "example": "Write your phone number."
+      },
+      {
+        "id": "u04w12",
+        "en": "minute",
+        "ru": "минута",
+        "example": "Wait one minute."
+      },
+      {
+        "id": "u04w13",
+        "en": "hour",
+        "ru": "час",
+        "example": "The class lasts one hour."
+      },
+      {
+        "id": "u04w14",
+        "en": "week",
+        "ru": "неделя",
+        "example": "I work five days a week."
+      },
+      {
+        "id": "u04w15",
+        "en": "morning",
+        "ru": "утро",
+        "example": "Good morning!"
+      },
+      {
+        "id": "u04w16",
+        "en": "afternoon",
+        "ru": "день после полудня",
+        "example": "We meet in the afternoon."
+      },
+      {
+        "id": "u04w17",
+        "en": "evening",
+        "ru": "вечер",
+        "example": "I read in the evening."
+      },
+      {
+        "id": "u04w18",
+        "en": "night",
+        "ru": "ночь",
+        "example": "Good night!"
+      },
+      {
+        "id": "u04w19",
+        "en": "start",
+        "ru": "начинать",
+        "example": "We start at nine."
+      },
+      {
+        "id": "u04w20",
+        "en": "finish",
+        "ru": "заканчивать",
+        "example": "I finish at five."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Family and home",
+    "ru": "Семья и дом",
+    "goal": "Кратко описать семью и место проживания.",
+    "grammar": "Possessives; he/she + verb-s",
+    "rule": "My, your, his, her, our, their ставятся перед существительным. В Present Simple после he/she обычно добавляем -s к глаголу.",
+    "reading": "I live with my family. My mother is a teacher. My father works in a bank. My sister studies English. Our house is small, but we are happy.",
+    "listen": "This is my brother Max. He is ten. My mother works at a school. Our home is near the park.",
+    "rq": [
+      [
+        "Where does the father work?",
+        "in a bank"
+      ],
+      [
+        "What does the sister study?",
+        "English"
+      ]
+    ],
+    "lq": [
+      [
+        "How old is Max?",
+        "ten"
+      ],
+      [
+        "Where does the mother work?",
+        "at a school"
+      ]
+    ],
+    "gq": [
+      [
+        "She ___ English. (study/studies)",
+        "studies"
+      ],
+      [
+        "My father ___ here. (work/works)",
+        "works"
+      ],
+      [
+        "This is ___ house. (we/our)",
+        "our"
+      ]
+    ],
+    "speak": "Describe two family members or imaginary people.",
+    "write": "Write 5 sentences about a real or imaginary family.",
+    "model": "My family is small. My mother works at a school. My brother studies English. Our house is near a park. We are happy.",
+    "feyn": "Почему studies, но I study?",
+    "words": [
+      {
+        "id": "u05w01",
+        "en": "family",
+        "ru": "семья",
+        "example": "This is my family."
+      },
+      {
+        "id": "u05w02",
+        "en": "mother",
+        "ru": "мать",
+        "example": "My mother is a teacher."
+      },
+      {
+        "id": "u05w03",
+        "en": "father",
+        "ru": "отец",
+        "example": "My father works here."
+      },
+      {
+        "id": "u05w04",
+        "en": "sister",
+        "ru": "сестра",
+        "example": "My sister is a student."
+      },
+      {
+        "id": "u05w05",
+        "en": "brother",
+        "ru": "брат",
+        "example": "My brother is ten."
+      },
+      {
+        "id": "u05w06",
+        "en": "child",
+        "ru": "ребёнок",
+        "example": "The child has a book."
+      },
+      {
+        "id": "u05w07",
+        "en": "parent",
+        "ru": "родитель",
+        "example": "A parent is here."
+      },
+      {
+        "id": "u05w08",
+        "en": "son",
+        "ru": "сын",
+        "example": "Her son is seven."
+      },
+      {
+        "id": "u05w09",
+        "en": "daughter",
+        "ru": "дочь",
+        "example": "His daughter is at school."
+      },
+      {
+        "id": "u05w10",
+        "en": "home",
+        "ru": "дом",
+        "example": "I am at home."
+      },
+      {
+        "id": "u05w11",
+        "en": "house",
+        "ru": "дом (здание)",
+        "example": "This is our house."
+      },
+      {
+        "id": "u05w12",
+        "en": "people",
+        "ru": "люди",
+        "example": "Three people are in the room."
+      },
+      {
+        "id": "u05w13",
+        "en": "man",
+        "ru": "мужчина",
+        "example": "The man is my father."
+      },
+      {
+        "id": "u05w14",
+        "en": "woman",
+        "ru": "женщина",
+        "example": "The woman is my teacher."
+      },
+      {
+        "id": "u05w15",
+        "en": "old",
+        "ru": "старый; лет",
+        "example": "I am twenty years old."
+      },
+      {
+        "id": "u05w16",
+        "en": "young",
+        "ru": "молодой",
+        "example": "He is young."
+      },
+      {
+        "id": "u05w17",
+        "en": "kind",
+        "ru": "добрый",
+        "example": "My teacher is kind."
+      },
+      {
+        "id": "u05w18",
+        "en": "happy",
+        "ru": "счастливый",
+        "example": "We are happy."
+      },
+      {
+        "id": "u05w19",
+        "en": "small",
+        "ru": "маленький",
+        "example": "Our house is small."
+      },
+      {
+        "id": "u05w20",
+        "en": "big",
+        "ru": "большой",
+        "example": "Their house is big."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Food and drinks",
+    "ru": "Еда и напитки",
+    "goal": "Рассказать о предпочтениях и попросить еду или напиток.",
+    "grammar": "a/an and some",
+    "rule": "A/an употребляется с одним исчисляемым предметом: an egg. Some — с множественным числом или неисчисляемым: some water, some apples.",
+    "reading": "I eat breakfast at seven. I have an egg and some bread. I drink tea. At lunch I eat rice. In the evening I eat dinner with my family. I like fruit.",
+    "listen": "Can I have some water and an apple, please? I do not want coffee. Thank you.",
+    "rq": [
+      [
+        "What does the speaker drink?",
+        "tea"
+      ],
+      [
+        "What does the speaker eat at lunch?",
+        "rice"
+      ]
+    ],
+    "lq": [
+      [
+        "What fruit does the speaker want?",
+        "an apple"
+      ],
+      [
+        "What drink does the speaker not want?",
+        "coffee"
+      ]
+    ],
+    "gq": [
+      [
+        "I want ___ water. (a/some)",
+        "some"
+      ],
+      [
+        "She eats ___ egg. (a/an)",
+        "an"
+      ],
+      [
+        "I have ___ banana. (a/some)",
+        "a"
+      ]
+    ],
+    "speak": "Order a drink and a snack politely.",
+    "write": "Write a short menu and a 4-line cafe dialogue.",
+    "model": "A: Can I have some tea, please? B: Yes. A: And an apple, please. B: Here you are.",
+    "feyn": "Почему some water, а не a water в обычном значении?",
+    "words": [
+      {
+        "id": "u06w01",
+        "en": "water",
+        "ru": "вода",
+        "example": "I drink water."
+      },
+      {
+        "id": "u06w02",
+        "en": "tea",
+        "ru": "чай",
+        "example": "I like tea."
+      },
+      {
+        "id": "u06w03",
+        "en": "coffee",
+        "ru": "кофе",
+        "example": "She drinks coffee."
+      },
+      {
+        "id": "u06w04",
+        "en": "milk",
+        "ru": "молоко",
+        "example": "He likes milk."
+      },
+      {
+        "id": "u06w05",
+        "en": "bread",
+        "ru": "хлеб",
+        "example": "We need bread."
+      },
+      {
+        "id": "u06w06",
+        "en": "rice",
+        "ru": "рис",
+        "example": "I eat rice."
+      },
+      {
+        "id": "u06w07",
+        "en": "fruit",
+        "ru": "фрукты",
+        "example": "I like fruit."
+      },
+      {
+        "id": "u06w08",
+        "en": "apple",
+        "ru": "яблоко",
+        "example": "This is an apple."
+      },
+      {
+        "id": "u06w09",
+        "en": "banana",
+        "ru": "банан",
+        "example": "I have a banana."
+      },
+      {
+        "id": "u06w10",
+        "en": "egg",
+        "ru": "яйцо",
+        "example": "She eats an egg."
+      },
+      {
+        "id": "u06w11",
+        "en": "food",
+        "ru": "еда",
+        "example": "The food is good."
+      },
+      {
+        "id": "u06w12",
+        "en": "breakfast",
+        "ru": "завтрак",
+        "example": "I eat breakfast at seven."
+      },
+      {
+        "id": "u06w13",
+        "en": "lunch",
+        "ru": "обед",
+        "example": "We have lunch at one."
+      },
+      {
+        "id": "u06w14",
+        "en": "dinner",
+        "ru": "ужин",
+        "example": "They eat dinner at home."
+      },
+      {
+        "id": "u06w15",
+        "en": "eat",
+        "ru": "есть",
+        "example": "I eat an apple."
+      },
+      {
+        "id": "u06w16",
+        "en": "drink",
+        "ru": "пить",
+        "example": "We drink tea."
+      },
+      {
+        "id": "u06w17",
+        "en": "like",
+        "ru": "нравиться",
+        "example": "I like coffee."
+      },
+      {
+        "id": "u06w18",
+        "en": "want",
+        "ru": "хотеть",
+        "example": "I want some water."
+      },
+      {
+        "id": "u06w19",
+        "en": "have",
+        "ru": "иметь",
+        "example": "I have a cup of tea."
+      },
+      {
+        "id": "u06w20",
+        "en": "cup",
+        "ru": "чашка",
+        "example": "This is my cup."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Everyday actions",
+    "ru": "Повседневные действия",
+    "goal": "Давать простые инструкции и описывать действия.",
+    "grammar": "Imperatives and can",
+    "rule": "Инструкция начинается с базовой формы: Open the book. После can также употребляется базовая форма: I can read.",
+    "reading": "In class we open our books. We read a text and write a sentence. The teacher says, \"Look at the picture.\" After class we walk to the park. I can find my way home.",
+    "listen": "Please take your bag. Put the key in your bag. Close the door and come here.",
+    "rq": [
+      [
+        "What do they open?",
+        "books"
+      ],
+      [
+        "Where do they walk after class?",
+        "to the park"
+      ]
+    ],
+    "lq": [
+      [
+        "Where should the key go?",
+        "in the bag"
+      ],
+      [
+        "What should you close?",
+        "the door"
+      ]
+    ],
+    "gq": [
+      [
+        "Please ___ the book. (opens/open)",
+        "open"
+      ],
+      [
+        "I can ___ English. (read/reads)",
+        "read"
+      ],
+      [
+        "___ the pen on the desk. (Put/Puts)",
+        "Put"
+      ]
+    ],
+    "speak": "Give five simple instructions to a partner.",
+    "write": "Write five instructions for a new student.",
+    "model": "Open your book. Read the text. Take your pen. Write your name. Check your answer.",
+    "feyn": "Почему после can нет окончания -s?",
+    "words": [
+      {
+        "id": "u07w01",
+        "en": "go",
+        "ru": "идти; ехать",
+        "example": "I go to school."
+      },
+      {
+        "id": "u07w02",
+        "en": "come",
+        "ru": "приходить",
+        "example": "Please come here."
+      },
+      {
+        "id": "u07w03",
+        "en": "get",
+        "ru": "получать",
+        "example": "I get a message."
+      },
+      {
+        "id": "u07w04",
+        "en": "make",
+        "ru": "делать; создавать",
+        "example": "I make tea."
+      },
+      {
+        "id": "u07w05",
+        "en": "take",
+        "ru": "брать",
+        "example": "I take my bag."
+      },
+      {
+        "id": "u07w06",
+        "en": "give",
+        "ru": "давать",
+        "example": "Give me the pen, please."
+      },
+      {
+        "id": "u07w07",
+        "en": "open",
+        "ru": "открывать",
+        "example": "Open the book."
+      },
+      {
+        "id": "u07w08",
+        "en": "close",
+        "ru": "закрывать",
+        "example": "Close the window."
+      },
+      {
+        "id": "u07w09",
+        "en": "sit",
+        "ru": "сидеть",
+        "example": "Please sit here."
+      },
+      {
+        "id": "u07w10",
+        "en": "stand",
+        "ru": "стоять",
+        "example": "Stand near the door."
+      },
+      {
+        "id": "u07w11",
+        "en": "walk",
+        "ru": "идти пешком",
+        "example": "I walk to work."
+      },
+      {
+        "id": "u07w12",
+        "en": "run",
+        "ru": "бежать",
+        "example": "The children run."
+      },
+      {
+        "id": "u07w13",
+        "en": "play",
+        "ru": "играть",
+        "example": "We play a game."
+      },
+      {
+        "id": "u07w14",
+        "en": "watch",
+        "ru": "смотреть",
+        "example": "I watch TV."
+      },
+      {
+        "id": "u07w15",
+        "en": "look",
+        "ru": "смотреть",
+        "example": "Look at the picture."
+      },
+      {
+        "id": "u07w16",
+        "en": "see",
+        "ru": "видеть",
+        "example": "I see a bus."
+      },
+      {
+        "id": "u07w17",
+        "en": "hear",
+        "ru": "слышать",
+        "example": "I hear your voice."
+      },
+      {
+        "id": "u07w18",
+        "en": "use",
+        "ru": "использовать",
+        "example": "I use a computer."
+      },
+      {
+        "id": "u07w19",
+        "en": "put",
+        "ru": "класть",
+        "example": "Put the pen on the desk."
+      },
+      {
+        "id": "u07w20",
+        "en": "find",
+        "ru": "находить",
+        "example": "I can find my key."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Places and directions",
+    "ru": "Места и направления",
+    "goal": "Спросить дорогу и описать расположение предметов.",
+    "grammar": "Where; in/on/under/near",
+    "rule": "Where — где. In — внутри, on — на поверхности, under — под, near — рядом. Для направления: turn left/right.",
+    "reading": "There is a bank near my school. The shop is on the same street. To get to the park, turn left at the shop. The bus station is near the park.",
+    "listen": "The station is near the market. Turn right at the bank. The station is on the left.",
+    "rq": [
+      [
+        "What is near the school?",
+        "a bank"
+      ],
+      [
+        "Where should you turn left?",
+        "at the shop"
+      ]
+    ],
+    "lq": [
+      [
+        "Where should you turn right?",
+        "at the bank"
+      ],
+      [
+        "Which side is the station on?",
+        "the left"
+      ]
+    ],
+    "gq": [
+      [
+        "The pen is ___ the bag. (in/at)",
+        "in"
+      ],
+      [
+        "The book is ___ the desk. (on/to)",
+        "on"
+      ],
+      [
+        "___ is the bank? (Where/Who)",
+        "Where"
+      ]
+    ],
+    "speak": "Describe the way to a nearby place, or an imaginary place.",
+    "write": "Write a 4-line dialogue asking for directions.",
+    "model": "A: Where is the bank? B: It is near the shop. A: Is it on the left? B: Yes, turn left here.",
+    "feyn": "Объясните разницу между in, on и under на предметах.",
+    "words": [
+      {
+        "id": "u08w01",
+        "en": "school",
+        "ru": "школа",
+        "example": "My school is near my home."
+      },
+      {
+        "id": "u08w02",
+        "en": "shop",
+        "ru": "магазин",
+        "example": "The shop is open."
+      },
+      {
+        "id": "u08w03",
+        "en": "market",
+        "ru": "рынок",
+        "example": "We go to the market."
+      },
+      {
+        "id": "u08w04",
+        "en": "bank",
+        "ru": "банк",
+        "example": "The bank is near the shop."
+      },
+      {
+        "id": "u08w05",
+        "en": "park",
+        "ru": "парк",
+        "example": "I walk in the park."
+      },
+      {
+        "id": "u08w06",
+        "en": "street",
+        "ru": "улица",
+        "example": "This street is long."
+      },
+      {
+        "id": "u08w07",
+        "en": "bus",
+        "ru": "автобус",
+        "example": "I go by bus."
+      },
+      {
+        "id": "u08w08",
+        "en": "car",
+        "ru": "машина",
+        "example": "That is my car."
+      },
+      {
+        "id": "u08w09",
+        "en": "station",
+        "ru": "станция",
+        "example": "The station is near here."
+      },
+      {
+        "id": "u08w10",
+        "en": "place",
+        "ru": "место",
+        "example": "This is a nice place."
+      },
+      {
+        "id": "u08w11",
+        "en": "map",
+        "ru": "карта",
+        "example": "I have a map."
+      },
+      {
+        "id": "u08w12",
+        "en": "left",
+        "ru": "налево; левый",
+        "example": "Turn left."
+      },
+      {
+        "id": "u08w13",
+        "en": "right",
+        "ru": "направо; правый",
+        "example": "Turn right."
+      },
+      {
+        "id": "u08w14",
+        "en": "near",
+        "ru": "рядом с",
+        "example": "The shop is near the bank."
+      },
+      {
+        "id": "u08w15",
+        "en": "in",
+        "ru": "в",
+        "example": "The pen is in the bag."
+      },
+      {
+        "id": "u08w16",
+        "en": "on",
+        "ru": "на",
+        "example": "The book is on the desk."
+      },
+      {
+        "id": "u08w17",
+        "en": "under",
+        "ru": "под",
+        "example": "The bag is under the chair."
+      },
+      {
+        "id": "u08w18",
+        "en": "here",
+        "ru": "здесь",
+        "example": "Please sit here."
+      },
+      {
+        "id": "u08w19",
+        "en": "there",
+        "ru": "там",
+        "example": "The bus is over there."
+      },
+      {
+        "id": "u08w20",
+        "en": "where",
+        "ru": "где",
+        "example": "Where is the bank?"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Questions and requests",
+    "ru": "Вопросы и просьбы",
+    "goal": "Задавать вопросы и вежливо просить помощь.",
+    "grammar": "Question words; can + subject",
+    "rule": "Вопросительное слово обычно идёт первым: Where are you? Для просьбы: Can you help me, please?",
+    "reading": "A new student is late. She asks, \"Where is the class?\" A teacher says, \"It is in room two.\" The student says, \"Thank you. Can you help me find it?\" The teacher says yes.",
+    "listen": "Excuse me, what time is the lesson? It starts at nine. Can you open the door, please?",
+    "rq": [
+      [
+        "Why does the student need help?",
+        "to find the class"
+      ],
+      [
+        "Which room is the class in?",
+        "room two"
+      ]
+    ],
+    "lq": [
+      [
+        "When does the lesson start?",
+        "at nine"
+      ],
+      [
+        "What does the speaker ask to open?",
+        "the door"
+      ]
+    ],
+    "gq": [
+      [
+        "___ is your name? (What/When)",
+        "What"
+      ],
+      [
+        "___ you help me? (Can/Are)",
+        "Can"
+      ],
+      [
+        "___ is your teacher: Sara or Tom? (Who/Where)",
+        "Who"
+      ]
+    ],
+    "speak": "Ask five different questions using what, who, when, where and how.",
+    "write": "Write a polite dialogue between a student and a teacher.",
+    "model": "A: Excuse me, can you help me? B: Yes. A: When is the lesson? B: At nine. A: Thank you.",
+    "feyn": "Как построить вежливую просьбу с Can you?",
+    "words": [
+      {
+        "id": "u09w01",
+        "en": "can",
+        "ru": "мочь",
+        "example": "I can read English."
+      },
+      {
+        "id": "u09w02",
+        "en": "please",
+        "ru": "пожалуйста",
+        "example": "Please open the door."
+      },
+      {
+        "id": "u09w03",
+        "en": "thanks",
+        "ru": "спасибо",
+        "example": "Thanks for your help."
+      },
+      {
+        "id": "u09w04",
+        "en": "sorry",
+        "ru": "извините",
+        "example": "Sorry, I am late."
+      },
+      {
+        "id": "u09w05",
+        "en": "yes",
+        "ru": "да",
+        "example": "Yes, I can help."
+      },
+      {
+        "id": "u09w06",
+        "en": "no",
+        "ru": "нет",
+        "example": "No, I am not ready."
+      },
+      {
+        "id": "u09w07",
+        "en": "good",
+        "ru": "хороший",
+        "example": "This is a good book."
+      },
+      {
+        "id": "u09w08",
+        "en": "bad",
+        "ru": "плохой",
+        "example": "The weather is bad."
+      },
+      {
+        "id": "u09w09",
+        "en": "new",
+        "ru": "новый",
+        "example": "I have a new phone."
+      },
+      {
+        "id": "u09w10",
+        "en": "easy",
+        "ru": "лёгкий",
+        "example": "This question is easy."
+      },
+      {
+        "id": "u09w11",
+        "en": "hard",
+        "ru": "трудный",
+        "example": "This word is hard."
+      },
+      {
+        "id": "u09w12",
+        "en": "ready",
+        "ru": "готовый",
+        "example": "We are ready."
+      },
+      {
+        "id": "u09w13",
+        "en": "late",
+        "ru": "поздно; опоздавший",
+        "example": "I am late for class."
+      },
+      {
+        "id": "u09w14",
+        "en": "early",
+        "ru": "рано",
+        "example": "I get up early."
+      },
+      {
+        "id": "u09w15",
+        "en": "what",
+        "ru": "что; какой",
+        "example": "What is your name?"
+      },
+      {
+        "id": "u09w16",
+        "en": "who",
+        "ru": "кто",
+        "example": "Who is your teacher?"
+      },
+      {
+        "id": "u09w17",
+        "en": "when",
+        "ru": "когда",
+        "example": "When is the class?"
+      },
+      {
+        "id": "u09w18",
+        "en": "how",
+        "ru": "как",
+        "example": "How are you?"
+      },
+      {
+        "id": "u09w19",
+        "en": "why",
+        "ru": "почему",
+        "example": "Why are you here?"
+      },
+      {
+        "id": "u09w20",
+        "en": "which",
+        "ru": "который",
+        "example": "Which book is yours?"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "My learning plan",
+    "ru": "Мой учебный план",
+    "goal": "Заполнить анкету и написать короткое сообщение.",
+    "grammar": "Simple sentences and punctuation",
+    "rule": "Английское предложение обычно имеет подлежащее и глагол. Начинайте с заглавной буквы, заканчивайте точкой или вопросительным знаком.",
+    "reading": "I have a plan for English. I learn new words every day. I read a short text and write a message. I check my answers. When an answer is wrong, I repeat the lesson.",
+    "listen": "Please write your name and address on the form. Then send a short email to your teacher.",
+    "rq": [
+      [
+        "What does the speaker read?",
+        "a short text"
+      ],
+      [
+        "What does the speaker do when an answer is wrong?",
+        "repeat the lesson"
+      ]
+    ],
+    "lq": [
+      [
+        "What should you write on the form?",
+        "name and address"
+      ],
+      [
+        "Who should receive the email?",
+        "your teacher"
+      ]
+    ],
+    "gq": [
+      [
+        "___ study English. (i/I)",
+        "I"
+      ],
+      [
+        "What is your name___ (?/.)",
+        "?"
+      ],
+      [
+        "She ___ a short email. (writes/write)",
+        "writes"
+      ]
+    ],
+    "speak": "Explain your daily learning plan in 30 seconds.",
+    "write": "Write a short email to a teacher: introduce yourself and ask about the next lesson.",
+    "model": "Hello, my name is Ali. I study English every day. When is our next lesson? Thank you for your help. Best wishes, Ali.",
+    "feyn": "Объясните, зачем нужны заглавные буквы и знаки препинания.",
+    "words": [
+      {
+        "id": "u10w01",
+        "en": "class",
+        "ru": "занятие; класс",
+        "example": "Our class starts at nine."
+      },
+      {
+        "id": "u10w02",
+        "en": "lesson",
+        "ru": "урок",
+        "example": "This lesson is easy."
+      },
+      {
+        "id": "u10w03",
+        "en": "word",
+        "ru": "слово",
+        "example": "Write the new word."
+      },
+      {
+        "id": "u10w04",
+        "en": "letter",
+        "ru": "буква; письмо",
+        "example": "This letter is A."
+      },
+      {
+        "id": "u10w05",
+        "en": "sentence",
+        "ru": "предложение",
+        "example": "Read this sentence."
+      },
+      {
+        "id": "u10w06",
+        "en": "text",
+        "ru": "текст",
+        "example": "The text is short."
+      },
+      {
+        "id": "u10w07",
+        "en": "English",
+        "ru": "английский язык",
+        "example": "I study English."
+      },
+      {
+        "id": "u10w08",
+        "en": "language",
+        "ru": "язык",
+        "example": "English is a language."
+      },
+      {
+        "id": "u10w09",
+        "en": "practice",
+        "ru": "практика",
+        "example": "I need more practice."
+      },
+      {
+        "id": "u10w10",
+        "en": "repeat",
+        "ru": "повторять",
+        "example": "Repeat the word, please."
+      },
+      {
+        "id": "u10w11",
+        "en": "check",
+        "ru": "проверять",
+        "example": "Check your answer."
+      },
+      {
+        "id": "u10w12",
+        "en": "correct",
+        "ru": "правильный",
+        "example": "Your answer is correct."
+      },
+      {
+        "id": "u10w13",
+        "en": "wrong",
+        "ru": "неправильный",
+        "example": "This answer is wrong."
+      },
+      {
+        "id": "u10w14",
+        "en": "message",
+        "ru": "сообщение",
+        "example": "I have a new message."
+      },
+      {
+        "id": "u10w15",
+        "en": "email",
+        "ru": "электронное письмо",
+        "example": "I write an email."
+      },
+      {
+        "id": "u10w16",
+        "en": "form",
+        "ru": "анкета; форма",
+        "example": "Fill in this form."
+      },
+      {
+        "id": "u10w17",
+        "en": "address",
+        "ru": "адрес",
+        "example": "Write your address."
+      },
+      {
+        "id": "u10w18",
+        "en": "plan",
+        "ru": "план",
+        "example": "We have a plan."
+      },
+      {
+        "id": "u10w19",
+        "en": "short",
+        "ru": "короткий",
+        "example": "Write a short text."
+      },
+      {
+        "id": "u10w20",
+        "en": "long",
+        "ru": "длинный",
+        "example": "This sentence is long."
+      }
+    ]
+  }
+]

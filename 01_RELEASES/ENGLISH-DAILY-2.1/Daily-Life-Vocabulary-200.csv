@@ -1,0 +1,201 @@
+﻿unit,id,word,meaning_ru,example
+1,l02u01w01,wake,просыпаться,I wake at six.
+1,l02u01w02,wash,мыть,I wash my hands.
+1,l02u01w03,brush,чистить щёткой,I brush my teeth.
+1,l02u01w04,dress,одеваться,I dress before breakfast.
+1,l02u01w05,shower,душ,I have a shower.
+1,l02u01w06,soap,мыло,The soap is on the shelf.
+1,l02u01w07,towel,полотенце,I need a clean towel.
+1,l02u01w08,teeth,зубы,My teeth are clean.
+1,l02u01w09,face,лицо,Wash your face.
+1,l02u01w10,hair,волосы,Her hair is wet.
+1,l02u01w11,clean,чистый,My shirt is clean.
+1,l02u01w12,routine,распорядок,My morning routine is simple.
+1,l02u01w13,leave,уходить,I leave at eight.
+1,l02u01w14,arrive,прибывать,I arrive at nine.
+1,l02u01w15,return,возвращаться,I return home at six.
+1,l02u01w16,rest,отдыхать,I rest after work.
+1,l02u01w17,sleep,спать,I sleep for eight hours.
+1,l02u01w18,always,всегда,I always eat breakfast.
+1,l02u01w19,usually,обычно,I usually walk to work.
+1,l02u01w20,sometimes,иногда,I sometimes take a bus.
+2,l02u02w01,Monday,понедельник,We meet on Monday.
+2,l02u02w02,Tuesday,вторник,I work on Tuesday.
+2,l02u02w03,Wednesday,среда,The class is on Wednesday.
+2,l02u02w04,Thursday,четверг,Come on Thursday.
+2,l02u02w05,Friday,пятница,The shop closes early on Friday.
+2,l02u02w06,Saturday,суббота,I rest on Saturday.
+2,l02u02w07,Sunday,воскресенье,We visit our parents on Sunday.
+2,l02u02w08,weekend,выходные,I read at the weekend.
+2,l02u02w09,month,месяц,It is the first month of the year.
+2,l02u02w10,year,год,I study all year.
+2,l02u02w11,calendar,календарь,Check the calendar.
+2,l02u02w12,date,дата,Write the date here.
+2,l02u02w13,appointment,назначенная встреча,I have an appointment at ten.
+2,l02u02w14,meeting,совещание,The meeting starts at nine.
+2,l02u02w15,free,свободный,I am free on Tuesday.
+2,l02u02w16,busy,занятой,She is busy today.
+2,l02u02w17,next,следующий,See you next week.
+2,l02u02w18,last,прошлый,I was here last week.
+2,l02u02w19,tomorrow,завтра,We meet tomorrow.
+2,l02u02w20,yesterday,вчера,I was at home yesterday.
+3,l02u03w01,buy,покупать,I buy fruit at the market.
+3,l02u03w02,sell,продавать,They sell shoes.
+3,l02u03w03,pay,платить,I pay by card.
+3,l02u03w04,price,цена,What is the price?
+3,l02u03w05,cost,стоить,How much does it cost?
+3,l02u03w06,money,деньги,I have some money.
+3,l02u03w07,cash,наличные,Can I pay in cash?
+3,l02u03w08,change,сдача,Here is your change.
+3,l02u03w09,cheap,дешёвый,This bag is cheap.
+3,l02u03w10,expensive,дорогой,That coat is expensive.
+3,l02u03w11,size,размер,What size do you need?
+3,l02u03w12,colour,цвет,What colour do you like?
+3,l02u03w13,shirt,рубашка,The shirt is white.
+3,l02u03w14,trousers,брюки,These trousers are black.
+3,l02u03w15,shoe,туфля,This shoe is too small.
+3,l02u03w16,coat,пальто,I need a warm coat.
+3,l02u03w17,try,примерять; пробовать,Can I try this on?
+3,l02u03w18,choose,выбирать,Choose a colour.
+3,l02u03w19,receipt,чек,Keep the receipt.
+3,l02u03w20,customer,покупатель,The customer pays in cash.
+4,l02u04w01,cook,готовить еду,I cook dinner.
+4,l02u04w02,kitchen,кухня,The kitchen is small.
+4,l02u04w03,meal,приём пищи,We have a hot meal.
+4,l02u04w04,vegetable,овощ,A carrot is a vegetable.
+4,l02u04w05,potato,картофель,I cook a potato.
+4,l02u04w06,tomato,помидор,Put a tomato on the plate.
+4,l02u04w07,onion,лук,I cut an onion.
+4,l02u04w08,carrot,морковь,She eats a carrot.
+4,l02u04w09,chicken,курица; курятина,We have chicken for lunch.
+4,l02u04w10,fish,рыба,I like fish.
+4,l02u04w11,meat,мясо,He does not eat meat.
+4,l02u04w12,soup,суп,The soup is hot.
+4,l02u04w13,salad,салат,I make a salad.
+4,l02u04w14,cheese,сыр,I buy some cheese.
+4,l02u04w15,sugar,сахар,Do you want sugar?
+4,l02u04w16,salt,соль,Add a little salt.
+4,l02u04w17,bottle,бутылка,"A bottle of water, please."
+4,l02u04w18,plate,тарелка,The apple is on the plate.
+4,l02u04w19,knife,нож,Use a knife to cut the bread.
+4,l02u04w20,menu,меню,Can I see the menu?
+5,l02u05w01,train,поезд,The train leaves at ten.
+5,l02u05w02,ticket,билет,I buy a train ticket.
+5,l02u05w03,travel,путешествовать,We travel by train.
+5,l02u05w04,journey,поездка,The journey takes an hour.
+5,l02u05w05,stop,остановка,The bus stop is near the school.
+5,l02u05w06,road,дорога,The road is busy.
+5,l02u05w07,turn,поворачивать,Turn right at the shop.
+5,l02u05w08,straight,прямо,Go straight for two minutes.
+5,l02u05w09,far,далеко,The station is not far.
+5,l02u05w10,behind,позади,The park is behind the bank.
+5,l02u05w11,between,между,The shop is between two banks.
+5,l02u05w12,opposite,напротив,The cafe is opposite the station.
+5,l02u05w13,across,через; на другой стороне,Walk across the street.
+5,l02u05w14,corner,угол,The bus stops at the corner.
+5,l02u05w15,centre,центр,The office is in the city centre.
+5,l02u05w16,driver,водитель,Ask the driver.
+5,l02u05w17,passenger,пассажир,The passenger has a ticket.
+5,l02u05w18,platform,платформа,The train is at platform two.
+5,l02u05w19,airport,аэропорт,We go to the airport.
+5,l02u05w20,flight,авиарейс,The flight leaves at noon.
+6,l02u06w01,weather,погода,The weather is good today.
+6,l02u06w02,rain,дождь,There is rain in the morning.
+6,l02u06w03,snow,снег,There is snow on the road.
+6,l02u06w04,wind,ветер,The wind is cold.
+6,l02u06w05,sun,солнце,The sun is in the sky.
+6,l02u06w06,cloud,облако,There is a dark cloud.
+6,l02u06w07,hot,жаркий; горячий,It is hot today.
+6,l02u06w08,cold,холодный,The water is cold.
+6,l02u06w09,warm,тёплый,The room is warm.
+6,l02u06w10,cool,прохладный,The evening is cool.
+6,l02u06w11,wet,мокрый,My coat is wet.
+6,l02u06w12,dry,сухой,My shoes are dry.
+6,l02u06w13,spring,весна,It is warm in spring.
+6,l02u06w14,summer,лето,Summer is hot here.
+6,l02u06w15,autumn,осень,It rains in autumn.
+6,l02u06w16,winter,зима,Winter is cold.
+6,l02u06w17,umbrella,зонт,Take an umbrella.
+6,l02u06w18,jacket,куртка,Wear a jacket.
+6,l02u06w19,wear,носить одежду,I wear a coat in winter.
+6,l02u06w20,outside,снаружи,It is cold outside.
+7,l02u07w01,job,работа; должность,I have a new job.
+7,l02u07w02,company,компания,She works for a company.
+7,l02u07w03,team,команда,Our team is small.
+7,l02u07w04,manager,руководитель,The manager is in the office.
+7,l02u07w05,colleague,коллега,I help my colleague.
+7,l02u07w06,task,задача,This task is easy.
+7,l02u07w07,list,список,Make a list of tasks.
+7,l02u07w08,file,файл,Send me the file.
+7,l02u07w09,document,документ,Read the document.
+7,l02u07w10,report,отчёт,I write a short report.
+7,l02u07w11,send,отправлять,Send the email today.
+7,l02u07w12,receive,получать,I receive a message.
+7,l02u07w13,call,звонить,Call me at ten.
+7,l02u07w14,reply,отвечать,Please reply to the email.
+7,l02u07w15,copy,копировать,Copy the text.
+7,l02u07w16,print,печатать на принтере,Print the document.
+7,l02u07w17,prepare,подготавливать,Prepare the report.
+7,l02u07w18,complete,завершать,Complete the task today.
+7,l02u07w19,important,важный,This meeting is important.
+7,l02u07w20,urgent,срочный,The task is urgent.
+8,l02u08w01,body,тело,Move your body every day.
+8,l02u08w02,head,голова,My head hurts.
+8,l02u08w03,hand,кисть руки,Wash your hands.
+8,l02u08w04,arm,рука,Raise your arm.
+8,l02u08w05,leg,нога,My leg hurts.
+8,l02u08w06,foot,ступня,My foot hurts.
+8,l02u08w07,eye,глаз,Close one eye.
+8,l02u08w08,ear,ухо,My ear hurts.
+8,l02u08w09,mouth,рот,Open your mouth.
+8,l02u08w10,doctor,врач,I need a doctor.
+8,l02u08w11,nurse,медсестра; медбрат,The nurse is kind.
+8,l02u08w12,hospital,больница,The hospital is near the park.
+8,l02u08w13,pharmacy,аптека,Where is the pharmacy?
+8,l02u08w14,medicine,лекарство,Ask the doctor about the medicine.
+8,l02u08w15,health,здоровье,Sleep is important for health.
+8,l02u08w16,ill,больной,He is ill today.
+8,l02u08w17,well,здоровый; хорошо,I feel well today.
+8,l02u08w18,hurt,болеть,Does your arm hurt?
+8,l02u08w19,feel,чувствовать,I feel tired.
+8,l02u08w20,tired,уставший,I am tired after work.
+9,l02u09w01,visit,посещать,I visit my friend on Sunday.
+9,l02u09w02,invite,приглашать,We invite our neighbours.
+9,l02u09w03,party,вечеринка,The party starts at six.
+9,l02u09w04,birthday,день рождения,Today is her birthday.
+9,l02u09w05,gift,подарок,This is a gift for you.
+9,l02u09w06,music,музыка,I listen to music.
+9,l02u09w07,song,песня,I like this song.
+9,l02u09w08,film,фильм,We watch a film.
+9,l02u09w09,cinema,кинотеатр,Let's go to the cinema.
+9,l02u09w10,football,футбол,They play football.
+9,l02u09w11,sport,спорт,Sport is fun.
+9,l02u09w12,swim,плавать,I can swim.
+9,l02u09w13,dance,танцевать,She can dance.
+9,l02u09w14,draw,рисовать,I draw a picture.
+9,l02u09w15,picture,изображение,Look at this picture.
+9,l02u09w16,photo,фотография,Take a photo.
+9,l02u09w17,fun,веселье,We have fun together.
+9,l02u09w18,enjoy,получать удовольствие,I enjoy reading.
+9,l02u09w19,prefer,предпочитать,I prefer tea to coffee.
+9,l02u09w20,together,вместе,We study together.
+10,l02u10w01,think,думать,I think this is good.
+10,l02u10w02,know,знать,I know the answer.
+10,l02u10w03,understand,понимать,I understand the question.
+10,l02u10w04,remember,помнить,Remember the new word.
+10,l02u10w05,forget,забывать,Do not forget your bag.
+10,l02u10w06,mean,значить,What does this word mean?
+10,l02u10w07,explain,объяснять,Can you explain the rule?
+10,l02u10w08,show,показывать,Show me the answer.
+10,l02u10w09,example,пример,Give me an example.
+10,l02u10w10,rule,правило,Read the rule.
+10,l02u10w11,problem,проблема,We have a small problem.
+10,l02u10w12,idea,идея,I have an idea.
+10,l02u10w13,reason,причина,What is the reason?
+10,l02u10w14,because,потому что,I study because I like English.
+10,l02u10w15,but,но,"It is hard, but I try."
+10,l02u10w16,and,и,I read and write.
+10,l02u10w17,or,или,Tea or coffee?
+10,l02u10w18,so,поэтому,"It is cold, so I wear a coat."
+10,l02u10w19,better,лучше,I feel better today.
+10,l02u10w20,goal,цель,My goal is to speak English.

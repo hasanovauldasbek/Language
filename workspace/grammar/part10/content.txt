@@ -1,0 +1,190 @@
+# Past Simple: be|Прошедшее состояние
+R|Was употребляется с I/he/she/it, were — с you/we/they. В вопросе was/were ставится перед подлежащим; отрицание was not/were not. There was/there were вводят наличие в прошлом. Условное were рассматривается позднее.
+F|I [was/were] at work yesterday.|I + was.
+F|They [were/was] at the meeting.|They + were.
+F|[Was/Did] the office open yesterday? (open — прилагательное)|Be без do.
+F|There [were/was] three visitors.|Множественное число.
+F|The printer [wasn't/weren't] ready.|Printer + was.
+X|Where [were/was] you last night?|You + were.
+X|There [was/were] one empty seat.|Единственное число.
+X|The instructions [were/was] clear.|Множественное число.
+READ|Yesterday's meeting|The meeting was in Room Two.|Where was the meeting?|in Room Two
+R2|There were six participants.|How many participants were there?|six
+R2|The screen was ready.|Was the screen ready?|yes
+R4|The discussion was useful.
+L|The office was closed yesterday.|Was the office open?|no
+L2|Two guards were at the entrance.|How many guards were there?|two
+L2|The visitors were outside.|Where were the visitors?|outside
+S|Опишите вчерашнее состояние офиса и людей.|The room was ready. The visitors were early. I was busy.
+W|Составьте заметку о готовности помещения вчера.|The main room was available. There were ten chairs. The microphone was not ready.
+# Regular past verbs|Правильные глаголы
+R|Past Simple с -ed описывает завершённые действия в прошлом. После e добавляется d, после согласной + y — ied; у некоторых коротких глаголов удваивается согласная. Окончание произносится /t/, /d/ или /ɪd/ в зависимости от последнего звука основы.
+F|She [checked/check] the report yesterday.|Завершённое действие.
+F|We [planned/planed] the visit last week.|Plan → planned.
+F|He [studied/studyed] English last night.|Study → studied.
+F|They [closed/closeed] the shop at six.|После e добавляем d.
+F|I [visited/visit] the office on Monday.|Past Simple.
+X|The bus [stopped/stoped] at the gate.|Удвоение p.
+X|We [agreed/agreeed] yesterday.|Agree → agreed.
+X|She [carried/carryed] the box.|Carry → carried.
+READ|A completed task|Sara checked the figures on Monday.|When did Sara check the figures?|on Monday
+R2|She printed two copies.|How many copies did she print?|two
+R2|Her manager approved the report.|Who approved the report?|her manager
+R4|Sara emailed the final version.
+L|We booked a room yesterday.|What did they book?|a room
+L2|We invited twelve guests.|How many guests did they invite?|twelve
+L2|They arrived at ten.|When did they arrive?|at ten
+S|Расскажите о пяти завершённых делах вчера.|I checked messages. I planned a visit. I called a client.
+W|Напишите краткий отчёт о выполненных действиях с правильными глаголами.|We checked the application, printed a copy and emailed the result. The client replied.
+# Irregular past verbs|Неправильные глаголы
+R|Неправильные глаголы требуют запоминания второй формы: go–went, take–took, write–wrote, send–sent, buy–bought. Форма Past Simple одинакова для всех лиц, кроме be. Не смешивайте V2 и V3: went, а не gone после подлежащего без вспомогательного.
+F|I [went/gone] to the bank yesterday.|Go → went.
+F|She [wrote/written] a letter last night.|Write → wrote.
+F|They [took/taken] the train.|Take → took.
+F|We [sent/sended] the invitation.|Send → sent.
+F|He [bought/buyed] a ticket.|Buy → bought.
+X|I [saw/seen] the message yesterday.|See → saw.
+X|She [found/finded] the key.|Find → found.
+X|We [made/maked] a decision.|Make → made.
+READ|A trip to the office|Ben took the bus yesterday.|How did Ben travel?|by bus
+R2|He met his colleague at the entrance.|Who did he meet?|his colleague
+R2|They wrote a new plan.|What did they write?|a new plan
+R4|He sent it before lunch.
+L|I bought two tickets.|How many tickets did the speaker buy?|two
+L2|We went to the museum.|Where did they go?|to the museum
+L2|We saw a new exhibition.|What did they see?|a new exhibition
+S|Расскажите о поездке, используя пять неправильных глаголов.|I went to town. I took a bus. I met a friend. We saw a museum.
+W|Опишите выполненные действия: went, met, wrote, sent, made.|I went to the office and met the team. We made a plan, wrote a summary and sent it.
+# Past questions and negatives|Вопросы и отрицания в прошлом
+R|Did + подлежащее + V1 образует вопрос; did not + V1 — отрицание. Did уже выражает прошлое, поэтому did went неверно. В вопросе к подлежащему Who sent it? did обычно не требуется. Be образует вопросы без did.
+F|Did she [send/sent] the email?|Did + V1.
+F|They [didn't go/didn't went] to the meeting.|После didn't V1.
+F|Where did you [buy/bought] the ticket?|Did + buy.
+F|Who [called/did called] you yesterday?|Who — подлежащее.
+F|[Was/Did] the office closed? (состояние)|Be + adjective.
+X|Did he [see/saw] the report?|Did + see.
+X|We [didn't receive/didn't received] the parcel.|V1.
+X|When [did/do] you leave yesterday?|Past Simple.
+READ|A missing document|The assistant did not receive the file.|Did the assistant receive the file?|no
+R2|She called the sender at noon.|When did she call?|at noon
+R2|He sent another copy.|What did he send?|another copy
+R4|The assistant received it later.
+L|Did you check the inbox?|What does the speaker ask about checking?|the inbox
+L2|I did not find your message.|Did the speaker find the message?|no
+L2|I called the office instead.|What did the speaker call?|the office
+S|Проведите короткое интервью о вчерашних событиях.|Did you send the report? Where did you go? I didn't see the message.
+W|Напишите запрос о пропавшем документе с тремя вопросами в прошлом.|Did you send the file yesterday? When did you send it? Which address did you use?
+# Past Continuous|Действие в процессе в прошлом
+R|Was/were + V-ing описывает процесс около определённого момента в прошлом. Он не обязательно завершился. Вопрос: Was she working? Отрицание: She wasn't working. Past Simple обычно показывает событие как целое.
+F|At eight I [was reading/were reading] the report.|I + was.
+F|They [were waiting/was waiting] outside.|They + were.
+F|[Was/Did] she working at noon?|Was + V-ing.
+F|He was [writing/write] when I arrived.|V-ing.
+F|We [weren't sleeping/weren't sleep] at ten.|Were not + V-ing.
+X|At six the team [was discussing/discussing] the plan.|Was + V-ing.
+X|You [were driving/was driving] at noon.|You + were.
+X|What [were/did] they doing at eight?|Were + doing.
+READ|At nine yesterday|At nine, I was reviewing the schedule.|What was the speaker reviewing?|the schedule
+R2|My colleague was calling a client.|Who was the colleague calling?|a client
+R2|Two visitors were waiting at reception.|Where were they waiting?|at reception
+R4|The manager was reading a report.
+L|At seven I was cooking dinner.|What was the speaker doing?|cooking dinner
+L2|My sister was reading a book.|What was the sister reading?|a book
+L2|The children were playing outside.|Where were the children playing?|outside
+S|Опишите, что происходило вчера в определённое время.|At eight I was travelling. My colleague was checking messages.
+W|Напишите краткую сцену: что делали три человека в 10 утра.|At ten, I was reading the agenda. Lina was answering calls. Two visitors were waiting.
+# Interrupted actions|Фон и прерывающее событие
+R|Past Continuous задаёт фон, Past Simple — отдельное событие внутри процесса: I was reading when the phone rang. While часто вводит длительный процесс, when — событие, но союзы не жёстко привязаны ко времени. Определяйте отношение событий.
+F|I was reading when the phone [rang/ringed].|Короткое событие.
+F|While she [was driving/was drive], it started to rain.|Фоновый процесс.
+F|They were talking when the manager [arrived/arrive].|Событие в прошлом.
+F|At the moment the lights went out, we [were working/were work].|Действие в процессе.
+F|He [dropped/drop] the cup while he was walking.|Отдельное событие.
+X|The bell [rang/ringed] while we were eating.|Ring → rang.
+X|I was [checking/check] the figures when she called.|V-ing.
+X|While they were waiting, the bus [came/come].|Come → came.
+READ|An interrupted meeting|We were discussing the schedule when the lights went out.|What were they discussing?|the schedule
+R2|The technician arrived a minute later.|When did the technician arrive?|a minute later
+R2|The visitors were waiting in the corridor.|Where were the visitors waiting?|in the corridor
+R4|The meeting resumed at noon.
+L|I was writing an email when my phone rang.|What was the speaker writing?|an email
+L2|My manager asked for a file.|What did the manager ask for?|a file
+L2|I sent it immediately.|When did the speaker send it?|immediately
+S|Опишите прерванное действие с when и while.|I was reading when the phone rang. While I was talking, the bus arrived.
+W|Напишите учебный отчёт об инциденте: фон, событие, реакция.|We were testing the system when the screen froze. The technician arrived and restarted it.
+# Parallel actions and sequences|Параллельность и последовательность
+R|Два Continuous могут описывать одновременно идущие процессы. Несколько Past Simple обычно выражают последовательность завершённых событий. While помогает показать одновременность; then/after that — последовательность. Выбирайте форму по тому, как автор рассматривает события.
+F|While I was writing, she [was checking/was check] the data.|Два процесса.
+F|He opened the door and [sat/sitted] down.|Последовательность.
+F|The team [finished/finish] the task and then left.|Завершённые события.
+F|At noon, we were eating while they [were travelling/was travelling].|Параллельные процессы.
+F|She read the message and [replied/replyed] immediately.|Reply → replied.
+X|We packed the boxes and [carried/carryed] them out.|Past Simple.
+X|While he was speaking, I [was taking/was take] notes.|Параллельность.
+X|They [signed/sign] the contract and went home.|Последовательность.
+READ|An afternoon at work|Mina checked the file and printed it.|What did Mina print?|the file
+R2|While she was printing, Ali was calling a client.|Who was Ali calling?|a client
+R2|They met at two and discussed the plan.|When did they meet?|at two
+R4|After that, they wrote a summary.
+L|I opened the email and downloaded the attachment.|What did the speaker download?|the attachment
+L2|While I was reading, my colleague was preparing slides.|What was the colleague preparing?|slides
+L2|We sent the final version at five.|When did they send it?|at five
+S|Расскажите последовательность трёх событий и два параллельных процесса.|I arrived, opened the file and checked it. While I was reading, she was taking notes.
+W|Опишите рабочий эпизод с then и while.|We opened the report and checked the figures. While I was editing it, my colleague was preparing slides. Then we sent it.
+# Used to and past habits|Привычки в прошлом
+R|Used to + V1 описывает прежнюю привычку или состояние, часто уже изменившееся. В нейтральной письменной норме did not use to / did you use to. Would может описывать повторявшиеся действия в установленном прошлом контексте, но не обычно состояния. Be used to + noun/-ing означает привыкнуть к чему-либо.
+F|I [used to/use to] walk to school. (раньше)|Used to в утверждении.
+F|Did you [use to/used to] live here?|После did use to.
+F|She didn't [use to/used to] drive.|После didn't use to.
+F|I am used to [working/work] early. (привык)|Be used to + -ing.
+F|He [used to know/would know] everyone here. (прежнее состояние)|Used to для состояния.
+X|We [used to play/used to played] outside.|Used to + V1.
+X|Did they [use to visit/used to visit] us?|Did + use to.
+X|She is used to [the noise/hear the noise].|Be used to + noun.
+READ|An old routine|We used to work in a small office.|Where did they use to work?|in a small office
+R2|Our manager used to write notes by hand.|How did the manager write notes?|by hand
+R2|Now we use a digital system.|What do they use now?|a digital system
+R4|We are used to working online.
+L|I used to travel by bus.|How did the speaker use to travel?|by bus
+L2|Now I walk to work.|How does the speaker travel now?|on foot
+L2|I am used to the new route.|What is the speaker used to?|the new route
+S|Сравните старые и новые привычки с used to и now.|I used to study at night. Now I study in the morning.
+W|Напишите сравнение старого и нового рабочего процесса.|We used to print every form. Now we use digital forms. We are used to working online.
+# Narrative time markers|Временные маркеры рассказа
+R|Yesterday, last week, ago и in 2022 обычно задают завершённое прошлое. Ago отсчитывает время назад от момента речи. Before/after/then помогают упорядочить события. Не смешивайте ago с since; finished past time естественно сочетается с Past Simple.
+F|I called her two days [ago/since].|Ago — назад.
+F|We [visited/visit] the office last week.|Завершённый период.
+F|She sent the email [before/while] lunch. (до обеда)|Before.
+F|He arrived [after/since] the meeting ended. (после)|After.
+F|They [opened/have opened] the shop in 2022.|Завершённый прошлый период.
+X|I [received/receive] the message yesterday.|Yesterday.
+X|We met three years [ago/for].|Ago.
+X|She [left/leave] at noon last Friday.|Past Simple.
+READ|A brief timeline|The team met on Monday.|When did the team meet?|on Monday
+R2|They reviewed the contract two days later.|When did they review it?|two days later
+R2|They signed it on Friday.|When did they sign it?|on Friday
+R4|After that, they informed the client.
+L|The office opened in 2020.|When did the office open?|in 2020
+L2|It moved to a new building last year.|When did it move?|last year
+L2|The team celebrated last Friday.|When did the team celebrate?|last Friday
+S|Расскажите историю с тремя временными маркерами.|I arrived yesterday. Two hours later I met the team. After that I sent a report.
+W|Составьте хронологию трёх выполненных действий с датами.|We received the request on Monday. We checked it on Tuesday. We sent the reply on Friday.
+# Past integration and reporting|Отчёт о прошлом
+R|В отчёте Past Simple сообщает завершённые действия и результаты; Past Continuous описывает обстоятельства на момент события; used to — прежний регулярный процесс. Уточняйте даты и порядок событий. Не добавляйте непроверенные причины или показатели.
+F|We [completed/complete] the review last Friday.|Завершённое действие.
+F|At the time of the call, I [was checking/was check] the figures.|Фоновый процесс.
+F|The manager [did not approve/did not approved] the draft yesterday.|Did + V1.
+F|Our team [used to rely/used to relied] on paper forms.|Used to + V1.
+F|The technician [found/finded] the fault.|Find → found.
+X|The meeting [was/were] productive.|Meeting + was.
+X|Did they [finish/finished] the audit?|Did + V1.
+X|While we were testing, the system [stopped/stoped].|Past Simple.
+READ|A completed review|The team reviewed the process last week.|When did the team review the process?|last week
+R2|They found two errors.|How many errors did they find?|two
+R2|The technician corrected both errors on Friday.|Who corrected the errors?|the technician
+R4|The team sent a summary to the manager.
+L|We checked the application yesterday.|What did they check?|the application
+L2|One page was missing.|What was missing?|one page
+L2|The applicant sent it at noon.|When did the applicant send it?|at noon
+S|Доложите о завершённом поручении и обстоятельствах одного события.|We checked the form. A page was missing. The client sent it while we were reviewing the file.
+W|Напишите отчёт о выполненной работе из пяти предложений.|We reviewed the process on Monday. We found two errors. The technician fixed them. We tested the system. We sent a summary.

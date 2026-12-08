@@ -1,0 +1,85 @@
+LEVEL 04 — Diagnostic keys / 40 items
+Use after attempting the questions.
+
+D4-01: The board reached a __ yesterday. — decision
+D4-02: We need to __ the delivery process. — improve
+D4-03: The __ interviewed ten participants. — researcher
+D4-04: Please __ the survey responses. (British spelling) — analyse
+D4-05: The presentation was __ and easy to follow. — clear
+D4-06: Check the address __ before sending it. — carefully
+D4-07: The password is wrong. It is __. — incorrect
+D4-08: The draft lacks an appendix. It is __. — incomplete
+D4-09: The machine works consistently. It is __. — reliable
+D4-10: The report measures service __. — availability
+D4-11: Choose the usual pairing: __ a mistake. — make
+D4-12: Choose the usual pairing: __ research. — do
+D4-13: Choose the usual pairing: __ notes during a lecture. — take
+D4-14: Choose the usual pairing: __ feedback on a draft. — give
+D4-15: Choose the usual pairing: __ traffic on the motorway. — heavy
+D4-16: Choose the usual pairing: __ deadline with little time left. — tight
+D4-17: Choose the usual pairing: __ concerned about safety. — deeply
+D4-18: Choose the usual pairing: __ available throughout the country. — widely
+D4-19: The outcome depends __ the evidence. — on
+D4-20: Please respond __ my email. — to
+D4-21: She is responsible __ the budget. — for
+D4-22: He is interested __ robotics. — in
+D4-23: The room is dark. Please turn __ the light. — on
+D4-24: I lost my pen. I need to look __ it. — for
+D4-25: Choose the expression meaning conduct: __ a survey. — carry out
+D4-26: Choose the expression meaning postpone: __ the launch. — put off
+D4-27: The fan is noisy. Please __. (switch it off) — turn it off
+D4-28: We received a complaint. We will __. (investigate it) — look into it
+D4-29: Would you mind __ the attachment? — opening
+D4-30: Could you __ the agenda? — send
+D4-31: The event was cancelled __ the storm. — because of
+D4-32: The first option is cheaper. __, it is slower. — However
+D4-33: Choose the usual pairing: __ conclusions from evidence. — draw
+D4-34: Choose the usual pairing: __ data from surveys. — collect
+D4-35: Choose the usual pairing: __ tasks to team members. — assign
+D4-36: Choose the usual pairing: __ a deadline. — meet
+D4-37: In this specification, an obligation is written using shall: The system __ store the ID. — shall
+D4-38: Choose the plural noun: The acceptance __ are defined. — criteria
+D4-39: Choose the uncertainty phrase: __ why the error occurred. — It remains unclear
+D4-40: We recommend __ the pilot before expansion. — evaluating
+
+ERROR CLINIC — 20 target repairs
+C4-01: We must decide today.
+После модального must необходим глагол в базовой форме, а decision — существительное.
+C4-02: An analyst prepared the chart.
+Для обозначения специалиста нужен analyst; analyse — глагол.
+C4-03: Please check the figures carefully.
+Действие check характеризуется наречием carefully.
+C4-04: The report is incomplete.
+Нормативная форма с отрицательным значением — incomplete.
+C4-05: We need to measure the reliability of the tool.
+После the здесь требуется существительное reliability.
+C4-06: We need to make a decision.
+Устойчивое сочетание make a decision.
+C4-07: Please give me some advice.
+Advice — неисчисляемое; an advice не используется в стандартной речи.
+C4-08: We have a tight deadline.
+В значении «сжатый срок» используется tight deadline.
+C4-09: We are fully aware of the problem.
+Управление aware of.
+C4-10: The result depends on the data.
+Глагол depend в этом значении требует on.
+C4-11: She is responsible for the report.
+Управление responsible for.
+C4-12: Please turn the lights on.
+Для включения света используется turn on.
+C4-13: We will look into the complaint.
+Look into в значении «изучать» не разделяется дополнением.
+C4-14: Please write it down.
+Местоимение it ставится между глаголом и частицей.
+C4-15: Would you mind checking the figures?
+После mind используется -ing форма.
+C4-16: The meeting was delayed because of the traffic.
+Перед именной группой the traffic употребляется because of.
+C4-17: We cannot draw conclusions from this case.
+В целевом сочетании draw conclusions используется draw; make conclusions менее идиоматично.
+C4-18: We must allocate the resources.
+Allocate resources означает распределять ресурсы; meet сочетается с deadline в этом контексте.
+C4-19: The system shall display the status.
+После shall нужна базовая форма display.
+C4-20: We recommend reviewing the process.
+Recommend допускает -ing форму или that-clause; to review здесь не подходит.

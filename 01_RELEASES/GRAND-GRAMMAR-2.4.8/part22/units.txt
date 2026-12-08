@@ -1,0 +1,370 @@
+# Coordination and punctuation|Сочинение и пунктуация
+R|And, but, or, so соединяют равноправные элементы или самостоятельные части. Между двумя полными предложениями перед союзом обычно ставится запятая. Без союза одной запятой недостаточно: используйте точку или точку с запятой. В коротких частях пунктуация зависит от ясности и стиля.
+C|The room was full, so we waited outside.|The room was full, because of we waited outside.|So соединяет причину и результат.
+C|The task was difficult, but we finished it.|The task was difficult, despite we finished it.|But соединяет самостоятельные части.
+C|Choose a date, or we will choose one for you.|Choose a date, despite we will choose one for you.|Or — альтернатива.
+V|The room was full,|so we waited outside.|So соединяет причину и результат.
+V|The task was difficult,|but we finished it.|But соединяет самостоятельные части.
+V|Choose a date, or we|will choose one for you.|Or — альтернатива.
+F|The room was full, ___ we waited outside. (so/because of)|so|So соединяет причину и результат.
+F|The task was difficult, ___ we finished it. (despite/but)|but|But соединяет самостоятельные части.
+F|Choose a date, ___ we will choose one for you. (or/despite)|or|Or — альтернатива.
+F|The report was ready___ the manager approved it. (,/;)|;|Точка с запятой между самостоятельными частями.
+F|We checked the figures and ___ the file. (sent/to sent)|sent|Параллельные глаголы.
+B|The team reviewed the plan, but two questions remained.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Nora called the client, and Ben checked the budget.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The figures were incomplete, so we postponed the decision.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We can meet on Monday, or we can arrange a call.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Соедините с but: The plan is simple. It is expensive.|The plan is simple, but it is expensive.|Контраст.
+T|Соедините с so: The room was locked. We waited.|The room was locked, so we waited.|Следствие.
+T|Исправьте только пунктуацию точкой с запятой: The meeting ended, everyone left.|The meeting ended; everyone left.|Две самостоятельные части.
+T|Соедините с and без повтора подлежащего: She checked the file. She sent it.|She checked the file and sent it.|Общее подлежащее.
+E|The room was full, [because of] we waited outside. — замените только форму в скобках.|so|So соединяет причину и результат.
+E|The task was difficult, [despite] we finished it. — замените только форму в скобках.|but|But соединяет самостоятельные части.
+E|Choose a date, [despite] we will choose one for you. — замените только форму в скобках.|or|Or — альтернатива.
+READ|A short decision|The team reviewed the plan, but two questions remained. Nora called the client, and Ben checked the budget. The figures were incomplete, so we postponed the decision. We can meet on Monday, or we can arrange a call.
+RQ|How many questions remained?|two|Ответ по первому предложению текста.
+RQ|Who checked the budget?|Ben|Ответ по предложению 2 текста.
+RQ|Why did we postpone the decision?|the figures were incomplete|Ответ по предложению 3 текста.
+L|The printer failed, so I called the technician. The technician arrived, but the spare part was missing. We used another printer, and the work continued.
+LQ|Who did I call?|the technician|Ответ по предложению 1 аудио.
+LQ|What was missing?|the spare part|Ответ по предложению 2 аудио.
+LQ|What did we use?|another printer|Ответ по предложению 3 аудио.
+S|Опишите решение с and, but, so, or.|The plan is useful, but it costs too much. We can revise it, or we can choose another option. We need a decision, so we will meet tomorrow.
+W|Напишите краткий отчёт, используя два разных союза и точку с запятой.|The team checked the documents, but two were missing. We contacted the supplier, so we expect a reply. The meeting is tomorrow; the agenda is ready.
+X|The device failed, ___ we called IT. (so/despite)|so|So — следствие.
+X|We can wait ___ we can leave. (although of/or)|or|Or — выбор.
+X|The meeting ended___ everyone left. (;/,)|;|Точка с запятой.
+# Subordination and sentence balance|Подчинение и баланс предложения
+R|Главная часть выражает основную мысль, придаточная — фон, условие или ограничение. Начальное придаточное обычно отделяется запятой. Слишком длинное вложение затрудняет понимание: разделяйте предложения, когда меняется главный тезис. Не допускайте фрагментов без главной части.
+C|Although the review took longer, we finished.|Despite the review took longer, we finished.|Although + clause.
+C|When the meeting ended, we left.|When the meeting ended, we was left.|We — подлежащее.
+C|We postponed the launch because testing was incomplete.|We postponed the launch because of testing was incomplete.|Because + clause.
+V|Although the review|took longer, we finished.|Although + clause.
+V|When the meeting|ended, we left.|We — подлежащее.
+V|We postponed the launch|because testing was incomplete.|Because + clause.
+F|___ the review took longer, we finished. (Although/Despite)|Although|Although + clause.
+F|When the meeting ended, ___ left. (we was/we)|we|We — подлежащее.
+F|We postponed the launch ___ testing was incomplete. (because/because of)|because|Because + clause.
+F|___ the supplier agrees, we can proceed. (In case of/If)|If|If + clause.
+F|The team continued ___ the task was difficult. (even though/despite of)|even though|Even though + clause.
+B|Although the original schedule was ambitious, the team accepted it.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|When the supplier requested extra time, we revised the plan.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We contacted the client because the delivery date had changed.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|If the client agrees, we will publish the new schedule.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Соедините фрагмент с главной: Because the server failed. We delayed the test.|We delayed the test because the server failed.|Завершённое предложение.
+T|Начните с although: We finished although the task was difficult.|Although the task was difficult, we finished.|Запятая.
+T|Начните с if: We will proceed if the director agrees.|If the director agrees, we will proceed.|Условие перед главной.
+T|Уберите лишний союз: Although it was late, but we stayed.|Although it was late, we stayed.|Не дублируйте связь.
+E|[Despite] the review took longer, we finished. — замените только форму в скобках.|Although|Although + clause.
+E|When the meeting ended, [we was] left. — замените только форму в скобках.|we|We — подлежащее.
+E|We postponed the launch [because of] testing was incomplete. — замените только форму в скобках.|because|Because + clause.
+READ|A revised schedule|Although the original schedule was ambitious, the team accepted it. When the supplier requested extra time, we revised the plan. We contacted the client because the delivery date had changed. If the client agrees, we will publish the new schedule.
+RQ|What did the team accept?|the original schedule|Ответ по первому предложению текста.
+RQ|What did we revise?|the plan|Ответ по предложению 2 текста.
+RQ|Why did we contact the client?|because the delivery date had changed|Ответ по предложению 3 текста.
+L|Although the road was busy, we arrived on time. We waited because the room was occupied. When the room became free, we entered.
+LQ|When did we arrive?|on time|Ответ по предложению 1 аудио.
+LQ|Why did we wait?|because the room was occupied|Ответ по предложению 2 аудио.
+LQ|When did we enter?|when the room became free|Ответ по предложению 3 аудио.
+S|Расскажите о сложной задаче, выделяя главное действие и фон.|Although the task was difficult, I finished it. I asked for help because I needed more information. When the review ended, I sent the file.
+W|Напишите абзац о корректировке плана: одно условие, одна причина, одна уступка.|Although the project is progressing, the schedule needs revision. We will update it because two deliveries are late. If the suppliers confirm new dates, we can inform the client.
+X|___ the file was missing, we called IT. (Since/Because of)|Since|Since + clause.
+X|We will respond when the review ___. (will end/ends)|ends|Time clause.
+X|___ we were busy, we helped them. (Although/Despite)|Although|Although + clause.
+# Parallel structures|Параллельные конструкции
+R|Однородные элементы должны иметь сопоставимую грамматическую структуру: checking, reviewing and reporting; to check and to report. Neither...nor, either...or, both...and, not only...but also связывают элементы одинакового типа. Параллельность улучшает ясность, особенно в списках требований.
+C|We need to check, revise and send the file.|We need to check, revise and sending the file.|Параллельные инфинитивы.
+C|Her duties include reading, writing and editing reports.|Her duties include reading, writing and to edit reports.|Параллельные -ing forms.
+C|The tool is both simple and reliable.|The tool is both simple or reliable.|Both...and.
+V|We need to check,|revise and send the file.|Параллельные инфинитивы.
+V|Her duties include reading,|writing and editing reports.|Параллельные -ing forms.
+V|The tool is|both simple and reliable.|Both...and.
+F|We need to check, revise and ___ the file. (send/sending)|send|Параллельные инфинитивы.
+F|Her duties include reading, writing and ___ reports. (to edit/editing)|editing|Параллельные -ing forms.
+F|The tool is both simple ___ reliable. (and/or)|and|Both...and.
+F|Either call the client ___ send an email. (nor/or)|or|Either...or.
+F|Neither the printer ___ the scanner works. (nor/or)|nor|Neither...nor.
+B|The assistant is responsible for organising meetings, preparing reports and tracking tasks.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The role requires both accuracy and patience.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The assistant can either call the manager or send an email.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The goal is to improve communication and reduce delays.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Исправьте параллельность: We aim to check the data and improving the report.|We aim to check the data and improve the report.|Два инфинитива.
+T|Исправьте: Her duties include writing, editing and to translate.|Her duties include writing, editing and translating.|Три -ing формы.
+T|Соедините с both...and: The tool is fast. It is reliable.|The tool is both fast and reliable.|Параллельные признаки.
+T|Соедините с either...or: You can call. You can email. Начните You can either.|You can either call or email.|Два базовых глагола.
+E|We need to check, revise and [sending] the file. — замените только форму в скобках.|send|Параллельные инфинитивы.
+E|Her duties include reading, writing and [to edit] reports. — замените только форму в скобках.|editing|Параллельные -ing forms.
+E|The tool is both simple [or] reliable. — замените только форму в скобках.|and|Both...and.
+READ|A job description|The assistant is responsible for organising meetings, preparing reports and tracking tasks. The role requires both accuracy and patience. The assistant can either call the manager or send an email. The goal is to improve communication and reduce delays.
+RQ|Name the first duty.|organising meetings|Ответ по первому предложению текста.
+RQ|What two qualities does the role require?|accuracy and patience|Ответ по предложению 2 текста.
+RQ|What is the second option?|send an email|Ответ по предложению 3 текста.
+L|The course includes reading, listening and speaking. The tutor is both patient and clear. Students can either work alone or practise in pairs.
+LQ|Name the final skill.|speaking|Ответ по предложению 1 аудио.
+LQ|What two qualities does the tutor have?|patient and clear|Ответ по предложению 2 аудио.
+LQ|What is the second option?|practise in pairs|Ответ по предложению 3 аудио.
+S|Опишите три обязанности и два качества специалиста.|My duties include checking documents, organising meetings and tracking deadlines. I need both accuracy and patience.
+W|Составьте список требований к проекту в четырёх параллельных конструкциях.|The system must collect data, store records and generate reports. Users need both speed and accuracy. They can either enter tasks manually or import them. The goal is to reduce errors and improve efficiency.
+X|The policy aims to reduce costs and ___ quality. (improve/improving)|improve|Два инфинитива.
+X|The course covers planning, writing and ___. (to speak/speaking)|speaking|Параллельные -ing.
+X|The method is not only fast but ___ accurate. (also/too to)|also|Not only...but also.
+# Logical connectors|Логические связки
+R|However выражает контраст, therefore — вывод, moreover — добавление, for example — иллюстрацию. Эти связки не являются сочинительными союзами: между самостоятельными частями используйте точку или точку с запятой, затем связку с запятой. Выбирайте отношение по смыслу, а не ради формальности.
+C|The plan is cheap. However, it is slow.|The plan is cheap. Therefore, it is slow.|Контраст.
+C|The data were incomplete. Therefore, we repeated the test.|The data were incomplete. For example, we repeated the test.|Следствие.
+C|The tool is fast. Moreover, it is easy to use. (addition)|The tool is fast. However, it is easy to use. (addition)|Добавление.
+V|The plan is cheap.|However, it is slow.|Контраст.
+V|The data were incomplete.|Therefore, we repeated the test.|Следствие.
+V|The tool is fast. Moreover,|it is easy to use.|Добавление.
+F|The plan is cheap. ___, it is slow. (However/Therefore)|However|Контраст.
+F|The data were incomplete. ___, we repeated the test. (For example/Therefore)|Therefore|Следствие.
+F|The tool is fast. ___, it is easy to use. (addition) (Moreover/However)|Moreover|Добавление.
+F|Some costs rose. ___, transport became more expensive. (Therefore/For example)|For example|Пример.
+F|The first option is slow___ however, it is reliable. (;/,)|;|Точка с запятой перед conjunctive adverb.
+B|The first system is inexpensive.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|However, it requires manual updates.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The second system updates automatically; therefore, it may save time.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Moreover, it offers a clear dashboard.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Соедините точкой с запятой и however: The plan is cheap. It is slow.|The plan is cheap; however, it is slow.|Пунктуация связки.
+T|Соедините отдельными предложениями с Therefore: The file was missing. We requested a copy.|The file was missing. Therefore, we requested a copy.|Причина и вывод.
+T|Исправьте запятую перед however точкой: The test was useful, however, the sample was small.|The test was useful. However, the sample was small.|Не comma splice.
+T|Добавьте связку For example к второму предложению: Costs rose. Transport became more expensive.|Costs rose. For example, transport became more expensive.|Иллюстрация.
+E|The plan is cheap. [Therefore], it is slow. — замените только форму в скобках.|However|Контраст.
+E|The data were incomplete. [For example], we repeated the test. — замените только форму в скобках.|Therefore|Следствие.
+E|The tool is fast. [However], it is easy to use. (addition) — замените только форму в скобках.|Moreover|Добавление.
+READ|Choosing a tool|The first system is inexpensive. However, it requires manual updates. The second system updates automatically; therefore, it may save time. Moreover, it offers a clear dashboard.
+RQ|Which system is inexpensive?|the first system|Ответ по первому предложению текста.
+RQ|What does it require?|manual updates|Ответ по предложению 2 текста.
+RQ|What may the second system save?|time|Ответ по предложению 3 текста.
+L|The old printer is cheap to maintain. However, it prints slowly. Therefore, we use another printer for large jobs.
+LQ|What is cheap to maintain?|the old printer|Ответ по предложению 1 аудио.
+LQ|How does it print?|slowly|Ответ по предложению 2 аудио.
+LQ|What do we use for large jobs?|another printer|Ответ по предложению 3 аудио.
+S|Сравните два варианта, применив however, therefore, moreover.|The first is cheaper. However, it is slow. The second is faster. Moreover, it is reliable. Therefore, I prefer the second.
+W|Напишите сравнительную записку из пяти предложений с логическими связками.|The first option costs less. However, it requires manual work. The second option saves time. Moreover, it reduces repeated data entry. Therefore, we recommend testing it.
+X|The room was unavailable. ___, we booked another one. (Therefore/For example)|Therefore|Следствие.
+X|The method is simple. ___, it needs more time. (contrast) (Moreover/However)|However|Контраст.
+X|Several costs fell. ___, rent decreased. (For example/Nevertheless)|For example|Пример.
+# Reference and cohesion|Референция и связность
+R|Местоимения и определённые именные группы связывают предложения. It/they должны иметь ясный референт, this + noun уточняет, к какому событию относится вывод. Повтор ключевого термина предпочтительнее неясного синонима. Former/latter обозначают первый и второй из двух ранее названных объектов.
+C|The report is ready. It is on the desk.|The report is ready. They is on the desk.|It — singular report.
+C|The figures are missing. We need them.|The figures are missing. We need it.|Them — plural figures.
+C|The delivery was late. This delay caused problems.|The delivery was late. This delays caused problems.|This + singular noun.
+V|The report is ready.|It is on the desk.|It — singular report.
+V|The figures are|missing. We need them.|Them — plural figures.
+V|The delivery was late.|This delay caused problems.|This + singular noun.
+F|The report is ready. ___ is on the desk. (It/They)|It|It — singular report.
+F|The figures are missing. We need ___. (it/them)|them|Them — plural figures.
+F|The delivery was late. This ___ caused problems. (delay/delays)|delay|This + singular noun.
+F|We compared Plan A and Plan B. The ___ is Plan B. (former/latter)|latter|Latter — второй из двух.
+F|The server and the printer failed. ___ need repairs. (Both/It)|Both|Both — два объекта.
+B|The supplier missed the deadline.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|This delay affected the installation schedule.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team revised the schedule and sent it to the client.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The client approved the new dates.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Замените повтор местоимением: The report is ready. The report is on the desk.|The report is ready. It is on the desk.|It — singular.
+T|Уточните this словом delay: The shipment was late. This affected the schedule.|The shipment was late. This delay affected the schedule.|Ясный референт.
+T|Замените повтор местоимением: The forms arrived. We checked the forms.|The forms arrived. We checked them.|Them — object.
+T|Исправьте: The figures are ready. It are accurate.|The figures are ready. They are accurate.|Plural they.
+E|The report is ready. [They] is on the desk. — замените только форму в скобках.|It|It — singular report.
+E|The figures are missing. We need [it]. — замените только форму в скобках.|them|Them — plural figures.
+E|The delivery was late. This [delays] caused problems. — замените только форму в скобках.|delay|This + singular noun.
+READ|A change in the plan|The supplier missed the deadline. This delay affected the installation schedule. The team revised the schedule and sent it to the client. The client approved the new dates.
+RQ|Who missed the deadline?|the supplier|Ответ по первому предложению текста.
+RQ|What did the delay affect?|the installation schedule|Ответ по предложению 2 текста.
+RQ|Who received the revised schedule?|the client|Ответ по предложению 3 текста.
+L|We received three invoices. They contained incorrect figures. This error delayed the payment.
+LQ|How many invoices did we receive?|three|Ответ по предложению 1 аудио.
+LQ|What was incorrect?|the figures|Ответ по предложению 2 аудио.
+LQ|What did the error delay?|the payment|Ответ по предложению 3 аудио.
+S|Перескажите изменение рабочего плана, связывая предложения.|The delivery was late. This delay affected the schedule. We revised it and informed the client.
+W|Напишите связный абзац о проблеме и результате. Используйте this + noun и ясные местоимения.|The system failed during testing. This failure delayed the review. The technicians repaired the system and tested it again. The new results were satisfactory.
+X|The invoices arrived. ___ are complete. (They/It)|They|Plural referent.
+X|The meeting was cancelled. This ___ affected the schedule. (decisions/decision)|decision|Уточнение события.
+X|We compared tea and coffee. The ___ is tea. (former/latter)|former|Former — первый.
+# Information structure|Тема, акцент и новая информация
+R|В нейтральном тексте знакомая информация часто стоит ближе к началу, новая — ближе к концу. There is/are вводит новый объект; it-cleft выделяет элемент: It was Nora who called. Начальное обстоятельство задаёт рамку. Не превращайте эти тенденции в абсолютное правило.
+C|There is a problem with the server.|There are a problem with the server.|Singular a problem.
+C|There are two issues in the report.|There is two issues in the report.|Plural two issues.
+C|It was Nora who called the client.|It was Nora which called the client.|Cleft с человеком.
+V|There is a|problem with the server.|Singular a problem.
+V|There are two|issues in the report.|Plural two issues.
+V|It was Nora|who called the client.|Cleft с человеком.
+F|There ___ a problem with the server. (is/are)|is|Singular a problem.
+F|There ___ two issues in the report. (is/are)|are|Plural two issues.
+F|It was Nora ___ called the client. (who/which)|who|Cleft с человеком.
+F|It was the budget ___ we reviewed. (what/that)|that|Cleft: that.
+F|___ noon, the meeting began. (At/In)|At|At + time point.
+B|There is a problem with the new printer.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|It was Nora who first noticed the fault.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|At noon, the technician arrived.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The fault was fixed by the end of the day.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Ввод нового объекта: A problem exists in the system. Начните There is.|There is a problem in the system.|Existential there.
+T|Выделите Nora: Nora sent the report. Начните It was Nora who.|It was Nora who sent the report.|Cleft.
+T|Выделите время: We met on Friday. Начните It was on Friday that.|It was on Friday that we met.|Cleft time.
+T|Вынесите обстоятельство в начало: We will meet at noon.|At noon, we will meet.|Рамка времени.
+E|There [are] a problem with the server. — замените только форму в скобках.|is|Singular a problem.
+E|There [is] two issues in the report. — замените только форму в скобках.|are|Plural two issues.
+E|It was Nora [which] called the client. — замените только форму в скобках.|who|Cleft с человеком.
+READ|A problem report|There is a problem with the new printer. It was Nora who first noticed the fault. At noon, the technician arrived. The fault was fixed by the end of the day.
+RQ|What has a problem?|the new printer|Ответ по первому предложению текста.
+RQ|Who first noticed the fault?|Nora|Ответ по предложению 2 текста.
+RQ|When did the technician arrive?|at noon|Ответ по предложению 3 текста.
+L|There are two changes to the schedule. It was the director who approved them. On Monday, we will send an updated agenda.
+LQ|How many changes are there?|two|Ответ по предложению 1 аудио.
+LQ|Who approved the changes?|the director|Ответ по предложению 2 аудио.
+LQ|When will we send the agenda?|on Monday|Ответ по предложению 3 аудио.
+S|Сообщите о новой проблеме и выделите ответственного.|There is a problem with the printer. It was Nora who noticed it. At noon, the technician will arrive.
+W|Подготовьте краткий доклад, вводя новую информацию и выделяя ключевой факт.|There are two issues with the schedule. It was the supplier who requested an extension. On Friday, we will review the revised dates.
+X|There ___ three options available. (are/is)|are|Plural.
+X|It was Ben ___ sent the file. (which/who)|who|Cleft subject.
+X|It was yesterday ___ we received the letter. (that/what)|that|Cleft time.
+# Reduced clauses and clarity|Сокращение и ясность
+R|Причастные и инфинитивные обороты помогают сокращать текст, если субъект и связь ясны. Избегайте dangling participles: оборот не должен приписывать действие предмету, который его не выполняет. Сохраняйте полные придаточные, если сокращение делает связь неоднозначной.
+C|The documents sent yesterday are ready.|The documents sending yesterday are ready.|Пассивное сокращение.
+C|The staff working upstairs need help.|The staff worked upstairs need help.|Активное сокращение.
+C|Having checked the figures, Nora sent the report.|Having check the figures, Nora sent the report.|Предшествующее действие.
+V|The documents sent|yesterday are ready.|Пассивное сокращение.
+V|The staff working|upstairs need help.|Активное сокращение.
+V|Having checked the figures,|Nora sent the report.|Предшествующее действие.
+F|The documents ___ yesterday are ready. (sent/sending)|sent|Пассивное сокращение.
+F|The staff ___ upstairs need help. (worked/working)|working|Активное сокращение.
+F|___ the figures, Nora sent the report. (Having checked/Having check)|Having checked|Предшествующее действие.
+F|To avoid delays, ___ booked a room early. (the rain/we)|we|Субъект должен выполнять цель.
+F|___ the file, we sent it. (After checking/After checked)|After checking|After + -ing.
+B|The data collected last week contained two errors.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Having checked the records, the analyst corrected the table.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|To avoid confusion, she labelled the new version.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The revised report was sent to the manager.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сократите: The forms that were printed today are ready.|The forms printed today are ready.|Past participle.
+T|Сократите: The staff who are working upstairs need help.|The staff working upstairs need help.|Present participle.
+T|Соедините с Having: She reviewed the file. Then she sent it.|Having reviewed the file, she sent it.|Общий субъект.
+T|Исправьте: Walking home, the rain started. Начните While I.|While I was walking home, the rain started.|Явный субъект.
+E|The documents [sending] yesterday are ready. — замените только форму в скобках.|sent|Пассивное сокращение.
+E|The staff [worked] upstairs need help. — замените только форму в скобках.|working|Активное сокращение.
+E|[Having check] the figures, Nora sent the report. — замените только форму в скобках.|Having checked|Предшествующее действие.
+READ|A revised report|The data collected last week contained two errors. Having checked the records, the analyst corrected the table. To avoid confusion, she labelled the new version. The revised report was sent to the manager.
+RQ|How many errors were there?|two|Ответ по первому предложению текста.
+RQ|Who corrected the table?|the analyst|Ответ по предложению 2 текста.
+RQ|Why did she label the new version?|to avoid confusion|Ответ по предложению 3 текста.
+L|The forms printed this morning are on the table. Having signed the forms, Ben left the office. To save time, he took a taxi.
+LQ|Where are the forms?|on the table|Ответ по предложению 1 аудио.
+LQ|Who left the office?|Ben|Ответ по предложению 2 аудио.
+LQ|Why did he take a taxi?|to save time|Ответ по предложению 3 аудио.
+S|Опишите три этапа работы, используя полные и сокращённые конструкции.|Having checked the data, I updated the table. The figures collected yesterday were useful. To avoid errors, I reviewed the file again.
+W|Перепишите рабочую сводку компактно, используя два оборота с ясными субъектами.|The documents received on Monday were incomplete. Having reviewed them, the team requested additional details. To prevent delays, we assigned a coordinator.
+X|The data ___ last week are incomplete. (collected/collecting)|collected|Пассивная характеристика.
+X|___ the review, we called the client. (Having finish/Having finished)|Having finished|Having + V3.
+X|While ___ home, I saw a friend. (walking/walked)|walking|Общий субъект I.
+# Claims, evidence and hedging|Тезис, доказательство и осторожная оценка
+R|В аналитическом письме различайте наблюдение и вывод. Show/indicate/suggest + that передают разную степень уверенности в зависимости от доказательств. May, might, appears to и seems to обозначают неопределённость. Although вводит ограничение, therefore — вывод. Не превращайте корреляцию в установленную причинность без данных.
+C|The results suggest that the method may help.|The results suggest to the method may help.|Suggest + content clause.
+C|The increase may reflect seasonal demand.|The increase may to reflect seasonal demand.|Modal + V1.
+C|The pattern appears to be temporary.|The pattern appears be temporary.|Appear + to.
+V|The results suggest that|the method may help.|Suggest + content clause.
+V|The increase may|reflect seasonal demand.|Modal + V1.
+V|The pattern appears|to be temporary.|Appear + to.
+F|The results suggest ___ the method may help. (that/to)|that|Suggest + content clause.
+F|The increase ___ reflect seasonal demand. (may to/may)|may|Modal + V1.
+F|The pattern appears ___ temporary. (to be/be)|to be|Appear + to.
+F|___ the sample is small, the result is useful. (Despite/Although)|Although|Уступка.
+F|The evidence is limited. ___, further testing is needed. (Therefore/For example)|Therefore|Логический вывод.
+B|The pilot suggests that waiting time may have fallen.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|However, the sample includes only twenty cases.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The pattern appears to be encouraging.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Further testing is needed before making a final claim.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте вывод осторожнее с may: The change reflects seasonal demand.|The change may reflect seasonal demand.|Modal hedge.
+T|Используйте suggests that: The evidence suggests this. The tool is useful.|The evidence suggests that the tool is useful.|Content clause.
+T|Соедините с although: The sample is small. The results are useful.|Although the sample is small, the results are useful.|Ограничение.
+T|Исправьте: The results appears to be reliable.|The results appear to be reliable.|Plural subject.
+E|The results suggest [to] the method may help. — замените только форму в скобках.|that|Suggest + content clause.
+E|The increase [may to] reflect seasonal demand. — замените только форму в скобках.|may|Modal + V1.
+E|The pattern appears [be] temporary. — замените только форму в скобках.|to be|Appear + to.
+READ|A pilot evaluation|The pilot suggests that waiting time may have fallen. However, the sample includes only twenty cases. The pattern appears to be encouraging. Further testing is needed before making a final claim.
+RQ|What may have fallen?|waiting time|Ответ по первому предложению текста.
+RQ|How many cases are in the sample?|twenty|Ответ по предложению 2 текста.
+RQ|How does the pattern appear?|encouraging|Ответ по предложению 3 текста.
+L|The figures indicate that demand increased in May. The increase may reflect seasonal changes. The analyst recommended collecting more data.
+LQ|When did demand increase?|in May|Ответ по предложению 1 аудио.
+LQ|What may the increase reflect?|seasonal changes|Ответ по предложению 2 аудио.
+LQ|What did the analyst recommend?|collecting more data|Ответ по предложению 3 аудио.
+S|Объясните наблюдение, возможную причину и ограничение.|The figures show a rise in demand. The rise may reflect seasonal factors. Although the data are limited, they are worth reviewing.
+W|Напишите аналитический абзац с наблюдением, осторожным выводом и планом проверки.|The trial indicates that waiting time fell. The change may reflect improved scheduling, but the data are limited. Therefore, we recommend a longer trial before making a final decision.
+X|The findings indicate ___ waiting time fell. (that/to)|that|Indicate + that-clause.
+X|The change ___ be temporary. (might to/might)|might|Modal + V1.
+X|___ the limited data, the finding is useful. (Despite/Although)|Despite|Despite + noun phrase.
+# Paragraph architecture|Архитектура абзаца
+R|У абзаца должна быть одна ведущая мысль, поддержанная деталями, примером и выводом или переходом. Связки выбираются по смыслу. Сначала сформулируйте тезис, затем приведите конкретную опору и объясните её значение. Не используйте лишние вводные конструкции вместо фактов.
+C|The tool saves time. For example, it imports records automatically.|The tool saves time. However, it imports records automatically.|Пример поддержки.
+C|The process is faster. Moreover, it is more accurate. (addition)|The process is faster. Nevertheless, it is more accurate. (addition)|Добавление.
+C|The test was short. Therefore, further review is needed.|The test was short. For example, further review is needed.|Вывод.
+V|The tool saves time. For|example, it imports records automatically.|Пример поддержки.
+V|The process is faster.|Moreover, it is more accurate.|Добавление.
+V|The test was short.|Therefore, further review is needed.|Вывод.
+F|The tool saves time. ___, it imports records automatically. (For example/However)|For example|Пример поддержки.
+F|The process is faster. ___, it is more accurate. (addition) (Nevertheless/Moreover)|Moreover|Добавление.
+F|The test was short. ___, further review is needed. (Therefore/For example)|Therefore|Вывод.
+F|The system is useful, ___ it needs training. (despite/although)|although|Уступка.
+F|The changes were approved___ implementation begins tomorrow. (;/,)|;|Связанные самостоятельные части.
+B|The new checklist improves the quality of reports.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|For example, it reminds staff to verify names and dates.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|However, it cannot replace a detailed review.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Therefore, staff should use it as part of the review process.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Добавьте For example: The tool saves time. It generates reminders automatically.|The tool saves time. For example, it generates reminders automatically.|Конкретизация.
+T|Добавьте However: The method is useful. It requires training.|The method is useful. However, it requires training.|Контраст.
+T|Добавьте Therefore: The sample is small. We need more data.|The sample is small. Therefore, we need more data.|Вывод.
+T|Соедините с although: The tool is fast. It is costly.|Although the tool is fast, it is costly.|Уступка.
+E|The tool saves time. [However], it imports records automatically. — замените только форму в скобках.|For example|Пример поддержки.
+E|The process is faster. [Nevertheless], it is more accurate. (addition) — замените только форму в скобках.|Moreover|Добавление.
+E|The test was short. [For example], further review is needed. — замените только форму в скобках.|Therefore|Вывод.
+READ|A useful process|The new checklist improves the quality of reports. For example, it reminds staff to verify names and dates. However, it cannot replace a detailed review. Therefore, staff should use it as part of the review process.
+RQ|What does the checklist improve?|the quality of reports|Ответ по первому предложению текста.
+RQ|What does it remind staff to verify?|names and dates|Ответ по предложению 2 текста.
+RQ|What can it not replace?|a detailed review|Ответ по предложению 3 текста.
+L|Daily practice helps learners remember grammar. For example, short exercises reinforce word order. However, learners also need to write their own sentences.
+LQ|What does daily practice help learners remember?|grammar|Ответ по предложению 1 аудио.
+LQ|What do short exercises reinforce?|word order|Ответ по предложению 2 аудио.
+LQ|What do learners need to write?|their own sentences|Ответ по предложению 3 аудио.
+S|Сформулируйте тезис, пример и вывод о полезном инструменте.|The calendar saves time. For example, it sends reminders. However, it needs accurate dates. Therefore, we should update it daily.
+W|Напишите абзац из 5 предложений о способе улучшить рабочий процесс. Тезис, пример, ограничение, вывод.|A shared calendar improves coordination. For example, staff can see deadlines in one place. It also reduces repeated messages. However, it requires regular updates. Therefore, each team member should confirm changes promptly.
+X|The records are incomplete. ___, we cannot draw a conclusion. (Therefore/For example)|Therefore|Следствие.
+X|Several features save time. ___, automatic reminders reduce manual work. (However/For example)|For example|Пример.
+X|The system works well. ___, it is expensive. (contrast) (However/Moreover)|However|Контраст.
+# Integrated editing and analytical writing|Комплексная редактура и аналитика
+R|Редактируйте в три прохода: сначала смысл и логические отношения, затем грамматические связи и референты, затем пунктуация и стиль. Проверяйте параллельность, согласование, незавершённые фрагменты, чрезмерно длинные предложения. Уточняйте выводы и не добавляйте неподтверждённые факты.
+C|The team plans to test, revise and publish the guide.|The team plans to test, revise and publishing the guide.|Параллельные глаголы.
+C|The report is ready; however, two figures need checking.|The report is ready, however, two figures need checking.|Связка после точки с запятой.
+C|Although the trial was short, the results are useful.|Despite the trial was short, the results are useful.|Although + clause.
+V|The team plans to test,|revise and publish the guide.|Параллельные глаголы.
+V|The report is ready;|however, two figures need checking.|Связка после точки с запятой.
+V|Although the trial was|short, the results are useful.|Although + clause.
+F|The team plans to test, revise and ___ the guide. (publish/publishing)|publish|Параллельные глаголы.
+F|The report is ready___ however, two figures need checking. (,/;)|;|Связка после точки с запятой.
+F|___ the trial was short, the results are useful. (Although/Despite)|Although|Although + clause.
+F|The data suggest ___ demand may rise. (to/that)|that|Content clause + hedge.
+F|The forms arrived. We checked ___. (them/it)|them|Ясный plural referent.
+B|The team reviewed the trial, which lasted four weeks.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The findings suggest that the new process may reduce delays.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|However, the sample was small, so further testing is needed.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team plans to collect more data and revise the report.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Исправьте: We aim to collect data and improving quality.|We aim to collect data and improve quality.|Параллельность.
+T|Исправьте comma splice точкой: The test was useful, however, the sample was small.|The test was useful. However, the sample was small.|Пунктуация.
+T|Уточните this словом delay: The delivery was late. This affected the project.|The delivery was late. This delay affected the project.|Ясный референт.
+T|Сделайте утверждение осторожнее с may: The process reduces costs.|The process may reduce costs.|Неопределённость.
+E|The team plans to test, revise and [publishing] the guide. — замените только форму в скобках.|publish|Параллельные глаголы.
+E|The report is ready[,] however, two figures need checking. — замените только форму в скобках.|;|Связка после точки с запятой.
+E|[Despite] the trial was short, the results are useful. — замените только форму в скобках.|Although|Although + clause.
+READ|A final briefing|The team reviewed the trial, which lasted four weeks. The findings suggest that the new process may reduce delays. However, the sample was small, so further testing is needed. The team plans to collect more data and revise the report.
+RQ|How long did the trial last?|four weeks|Ответ по первому предложению текста.
+RQ|What may the new process reduce?|delays|Ответ по предложению 2 текста.
+RQ|Why is further testing needed?|the sample was small|Ответ по предложению 3 текста.
+L|The report contains three recommendations. Although the first is inexpensive, it requires training. The manager asked us to compare the options and prepare a summary.
+LQ|How many recommendations does the report contain?|three|Ответ по предложению 1 аудио.
+LQ|What does the first require?|training|Ответ по предложению 2 аудио.
+LQ|What did the manager ask us to prepare?|a summary|Ответ по предложению 3 аудио.
+S|Дайте устный доклад: результат, ограничение, рекомендация и следующий шаг.|The trial suggests that the process may save time. However, the sample is small. We recommend collecting more data. We will revise the report when the review ends.
+W|Напишите краткую аналитическую записку из 5–6 предложений: тезис, данные, ограничение, вывод и рекомендация. Используйте учебные данные или проверенные факты.|The trial lasted four weeks. The results indicate that waiting time fell. However, the sample was limited. The change may reflect improved scheduling. Therefore, we recommend extending the trial and collecting more data.
+X|The plan aims to reduce delays and ___ quality. (improve/improving)|improve|Параллельность.
+X|The system failed. ___, we repeated the test. (For example/Therefore)|Therefore|Следствие.
+X|The documents ___ yesterday are complete. (received/receiving)|received|Пассивный оборот.

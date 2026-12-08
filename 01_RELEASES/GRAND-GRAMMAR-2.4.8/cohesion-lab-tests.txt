@@ -1,0 +1,77 @@
+75 checks passed
+PASS initial item
+PASS empty blocked
+PASS wrong feedback
+PASS retry selects incorrect item
+PASS retry success
+PASS 10 items P
+PASS P 1 prompt
+PASS P 1 grade
+PASS P 2 prompt
+PASS P 2 grade
+PASS P 3 prompt
+PASS P 3 grade
+PASS P 4 prompt
+PASS P 4 grade
+PASS P 5 prompt
+PASS P 5 grade
+PASS P 6 prompt
+PASS P 6 grade
+PASS P 7 prompt
+PASS P 7 grade
+PASS P 8 prompt
+PASS P 8 grade
+PASS P 9 prompt
+PASS P 9 grade
+PASS P 10 prompt
+PASS P 10 grade
+PASS 10 items C
+PASS C 1 prompt
+PASS C 1 grade
+PASS C 2 prompt
+PASS C 2 grade
+PASS C 3 prompt
+PASS C 3 grade
+PASS C 4 prompt
+PASS C 4 grade
+PASS C 5 prompt
+PASS C 5 grade
+PASS C 6 prompt
+PASS C 6 grade
+PASS C 7 prompt
+PASS C 7 grade
+PASS C 8 prompt
+PASS C 8 grade
+PASS C 9 prompt
+PASS C 9 grade
+PASS C 10 prompt
+PASS C 10 grade
+PASS 10 items R
+PASS R 1 prompt
+PASS R 1 grade
+PASS R 2 prompt
+PASS R 2 grade
+PASS R 3 prompt
+PASS R 3 grade
+PASS R 4 prompt
+PASS R 4 grade
+PASS R 5 prompt
+PASS R 5 grade
+PASS R 6 prompt
+PASS R 6 grade
+PASS R 7 prompt
+PASS R 7 grade
+PASS R 8 prompt
+PASS R 8 grade
+PASS R 9 prompt
+PASS R 9 grade
+PASS R 10 prompt
+PASS R 10 grade
+PASS all records persisted
+PASS first attempt immutable
+PASS export matches records
+PASS invalid import rejected
+PASS valid import accepted
+PASS mobile no overflow
+PASS no browser JS errors
+Chromium set_content; storage and export simulated.

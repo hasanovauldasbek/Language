@@ -1,0 +1,201 @@
+﻿lesson,word,ru,example,corpus_rank,corpus_count
+L03-01,get,получать,I get an email every morning.,239,468
+L03-01,make,"делать, создавать",We make a plan before we start.,222,504
+L03-01,take,брать,I take my notebook to work.,188,616
+L03-01,go,"идти, ехать",They go to the office by bus.,126,905
+L03-01,come,приходить,Please come to my office at nine.,121,934
+L03-01,use,использовать,I use a computer every day.,355,320
+L03-01,find,находить,Can you find my keys?,386,294
+L03-01,keep,хранить,We keep the files in this folder.,851,142
+L03-01,bring,приносить,Please bring your passport.,734,165
+L03-01,do,выполнять,I do my homework after dinner.,74,1503
+L03-02,person,человек,One person is waiting outside.,633,185
+L03-02,people,люди,Many people work here.,128,899
+L03-02,friend,друг,My friend lives near the park.,410,283
+L03-02,family,семья,Her family lives in London.,562,210
+L03-02,team,команда,Our team has five members.,9264,8
+L03-02,group,группа,A group of students entered the room.,863,139
+L03-02,place,место,This is a quiet place to read.,172,673
+L03-02,room,комната,The meeting is in this room.,117,960
+L03-02,office,офис,I work in a small office.,924,131
+L03-02,city,город,Tashkent is a large city.,654,180
+L03-03,time,время,What time is the meeting?,72,1529
+L03-03,day,день,I study English every day.,138,819
+L03-03,week,неделя,We meet once a week.,1263,95
+L03-03,month,месяц,The course lasts one month.,1869,64
+L03-03,morning,утро,I read in the morning.,331,337
+L03-03,night,ночь,It is cold at night.,294,385
+L03-03,before,"до, перед",Wash your hands before lunch.,78,1363
+L03-03,after,после,We talk after the meeting ends.,73,1504
+L03-03,next,следующий,The next lesson starts at ten.,422,277
+L03-03,early,рано,I arrive early to prepare the room.,433,270
+L03-04,think,думать,I think this idea is useful.,205,557
+L03-04,know,знать,Do you know the answer?,107,1048
+L03-04,learn,"учиться, узнавать",We learn new words in class.,2983,38
+L03-04,understand,понимать,I understand the main idea now.,277,412
+L03-04,remember,помнить,Please remember the meeting time.,747,161
+L03-04,forget,забывать,Do not forget your notebook.,1413,84
+L03-04,read,читать,I read a page every day.,532,219
+L03-04,write,писать,Please write your name here.,1399,86
+L03-04,explain,объяснять,Can you explain this rule to me?,972,123
+L03-04,practise,практиковаться (брит.),We practise speaking every morning.,19197,2
+L03-05,need,нуждаться,We need more time to finish.,751,160
+L03-05,want,хотеть,I want to learn English.,348,323
+L03-05,like,нравиться,I like this book very much.,103,1080
+L03-05,help,помогать,Can you help me with this task?,495,230
+L03-05,choose,выбирать,Please choose one answer.,2156,54
+L03-05,decide,решать,We must decide what to do next.,3326,33
+L03-05,try,пытаться,I will try to arrive early.,1377,87
+L03-05,change,менять,Can we change the meeting time?,794,150
+L03-05,start,начинать,We start work at nine.,1797,67
+L03-05,finish,заканчивать,I must finish this report today.,2376,49
+L03-06,good,хороший,That is a good idea.,155,744
+L03-06,bad,плохой,This is a bad example.,771,155
+L03-06,new,новый,We have a new computer.,87,1211
+L03-06,old,старый,The old building needs repairs.,92,1180
+L03-06,large,большой,They live in a large house.,238,483
+L03-06,small,маленький,We need a small table.,217,527
+L03-06,important,важный,This is an important question.,407,285
+L03-06,different,"другой, различный",We need a different approach.,425,274
+L03-06,simple,простой,The rule is very simple.,870,139
+L03-06,useful,полезный,This guide is useful for beginners.,1653,73
+L03-07,ask,спрашивать,Can I ask a question?,459,251
+L03-07,answer,отвечать,Please answer the question in English.,574,205
+L03-07,say,говорить,What did he say?,151,755
+L03-07,tell,"рассказывать, сообщать",Please tell me the truth.,230,492
+L03-07,speak,говорить,Do you speak English?,456,255
+L03-07,listen,слушать,Please listen to the recording.,1185,100
+L03-07,hear,слышать,I can hear your voice clearly.,642,183
+L03-07,talk,разговаривать,Can we talk after lunch?,403,287
+L03-07,question,вопрос,I have one more question.,322,348
+L03-07,message,сообщение,I sent a short message to my friend.,2521,46
+L03-08,work,работа,I have a lot of work to do today.,298,382
+L03-08,job,"должность, работа",She has a new job at a bank.,7405,11
+L03-08,task,задание,Please complete this task today.,2397,49
+L03-08,project,проект,Our project starts in June.,398,288
+L03-08,manager,руководитель,The manager leads the team.,5096,19
+L03-08,employee,сотрудник,Every employee needs an ID card.,8873,8
+L03-08,company,компания,The company makes computers.,607,192
+L03-08,department,отдел,She works in the finance department.,3252,34
+L03-08,meeting,совещание,We have a meeting at ten.,1012,118
+L03-08,service,"услуга, сервис",The library offers a free service.,519,223
+L03-09,information,информация,Please provide more information about the course.,1642,73
+L03-09,document,документ,Read the document before you sign it.,4868,20
+L03-09,report,отчёт,We need a weekly report on progress.,1374,87
+L03-09,letter,письмо,She wrote a formal letter to the director.,396,290
+L03-09,file,файл,Save the file on your computer.,4541,22
+L03-09,form,"форма, бланк",Please fill in this form.,220,507
+L03-09,record,запись,Keep a record of every payment.,2781,41
+L03-09,list,список,Make a list of the items you need.,2425,48
+L03-09,detail,подробность,One important detail is missing.,2968,38
+L03-09,data,данные,We collected data from 100 users.,5469,17
+L03-10,plan,план,We need a clear plan for next week.,756,159
+L03-10,goal,цель,Our goal is to reduce waiting time.,3802,28
+L03-10,step,шаг,The first step is to collect the data.,871,139
+L03-10,prepare,подготавливать,Please prepare the documents for the meeting.,2524,46
+L03-10,complete,завершать,We must complete the task by Friday.,828,145
+L03-10,check,проверять,Please check the figures again.,2959,38
+L03-10,follow,следовать,Always follow the instructions.,1017,117
+L03-10,progress,прогресс,We check our progress every week.,1154,103
+L03-10,result,результат,The final result was better than expected.,293,386
+L03-10,deadline,крайний срок,The deadline for the report is Friday.,22373,1
+L03-11,number,число,The number of requests increased.,374,301
+L03-11,amount,количество (неисч.),We need a small amount of water.,1289,92
+L03-11,more,больше,We need more chairs for the meeting.,55,1997
+L03-11,less,меньше,This machine uses less energy.,305,367
+L03-11,most,"большинство, самый",Most of the students passed.,125,908
+L03-11,few,"немногие, мало",Very few people attended the event.,248,458
+L03-11,many,много,How many pages did you read?,190,609
+L03-11,rate,"показатель, темп",The completion rate is 90 per cent.,1794,67
+L03-11,average,среднее,The average score was 80.,5207,18
+L03-11,total,"итого, общий",The total cost is 500 dollars.,3225,35
+L03-12,problem,проблема,We need to solve this problem.,1579,76
+L03-12,issue,"вопрос, проблема",There is a technical issue with the system.,1169,101
+L03-12,cause,причина,We do not know the cause of the delay.,300,376
+L03-12,reason,"причина, основание",What is the reason for this decision?,613,191
+L03-12,solution,решение,We need a practical solution to the problem.,1103,109
+L03-12,error,ошибка,There is an error in the report.,5260,18
+L03-12,risk,риск,The project has a high risk of delay.,1602,75
+L03-12,delay,задержка,The train arrived after a long delay.,2459,47
+L03-12,improve,улучшать,We want to improve the quality of service.,4902,20
+L03-12,reduce,сокращать,This change may reduce the cost.,4778,21
+L03-13,collect,собирать,We collect data from different sources.,4235,24
+L03-13,compare,сравнивать,Please compare the two reports.,3665,29
+L03-13,measure,измерять,We measure waiting time in minutes.,1282,93
+L03-13,identify,выявлять,We must identify the main problem.,8356,9
+L03-13,describe,описывать,Please describe the current situation.,2275,51
+L03-13,analyse,анализировать (брит.),We need to analyse the survey results.,20763,1
+L03-13,review,"рассматривать, проверять",Please review the draft before Friday.,2484,47
+L03-13,consider,"рассматривать, учитывать",We should consider both options.,1206,98
+L03-13,evaluate,оценивать,We will evaluate the pilot project.,23200,1
+L03-13,show,показывать,The charts show changes over time.,555,213
+L03-14,fact,факт,It is a fact that the meeting began at nine.,394,291
+L03-14,evidence,доказательства,There is no evidence to support that claim.,1495,79
+L03-14,source,источник,Please name the source of the data.,1222,97
+L03-14,example,пример,Give one example of a useful rule.,404,286
+L03-14,claim,утверждение,We need to check this claim.,2637,43
+L03-14,opinion,мнение,"In my opinion, the plan is too expensive.",538,218
+L03-14,proof,доказательство,We need proof of payment.,3613,30
+L03-14,research,исследование,She conducts research on language learning.,3141,36
+L03-14,study,"исследование, изучение",The study included 100 participants.,840,144
+L03-14,conclusion,вывод,The final conclusion must follow from the evidence.,2016,58
+L03-15,and,и,We need paper and pens.,3,38313
+L03-15,but,но,"The task is difficult, but we can finish it.",24,5653
+L03-15,because,потому что,I study English because I need it for work.,185,630
+L03-15,so,поэтому,"It was late, so we went home.",42,3017
+L03-15,however,однако,"The plan is clear. however, the budget is limited.",269,430
+L03-15,therefore,следовательно,"The file is missing. therefore, we cannot check it yet.",629,186
+L03-15,although,хотя,"Although it was raining, we went out.",716,168
+L03-15,instead,вместо этого,"The office was closed, so we called instead.",881,137
+L03-15,also,также,She speaks Russian and also English.,143,778
+L03-15,finally,наконец,"First check the data. finally, write the conclusion.",767,156
+L03-16,request,запрос,We received a formal request for information.,2854,40
+L03-16,provide,предоставлять,Please provide the necessary documents.,2480,47
+L03-16,send,отправлять,Could you send the file today?,1197,99
+L03-16,receive,получать,Did you receive my message?,1259,95
+L03-16,confirm,подтверждать,Please confirm the meeting time.,5685,16
+L03-16,reply,отвечать,Could you reply by Friday?,730,166
+L03-16,attach,прикреплять,Please attach the report to your email.,9401,7
+L03-16,include,включать,Please include the date in the report.,3271,34
+L03-16,submit,"представлять, подавать",You must submit the form by Monday.,3541,31
+L03-16,require,требовать,Some tasks require special training.,3739,29
+L03-17,system,система,The system stores all task records.,473,241
+L03-17,user,пользователь,Each user needs a unique account.,9309,8
+L03-17,access,доступ,Only managers have access to this report.,2074,56
+L03-17,process,процесс,We need to improve the registration process.,530,219
+L03-17,function,функция,This function allows users to search files.,2052,57
+L03-17,feature,"возможность, функция",The new feature sends reminders.,1945,61
+L03-17,requirement,требование,Every requirement must be testable.,15906,3
+L03-17,test,"тест, проверка",We ran a test on the new system.,2219,53
+L03-17,design,"проектировать, дизайн",The team will design a new interface.,5699,16
+L03-17,control,контроль,The system gives managers more control over tasks.,978,122
+L03-18,cost,стоимость,What is the total cost of the project?,1832,65
+L03-18,price,цена,The price of this book is ten dollars.,2570,45
+L03-18,budget,бюджет,Our annual budget is limited.,12630,4
+L03-18,money,деньги,We need more money to buy equipment.,341,326
+L03-18,resource,ресурс,Time is an important resource.,7514,11
+L03-18,support,поддержка,The team needs technical support.,1141,104
+L03-18,value,ценность,The service offers good value for money.,1130,106
+L03-18,benefit,польза,One benefit of the tool is faster reporting.,2493,46
+L03-18,pay,платить,We must pay the invoice today.,947,128
+L03-18,save,"экономить, сохранять",This tool can save time.,1095,110
+L03-19,organisation,организация (брит.),The organisation provides public services.,9804,7
+L03-19,government,правительство,The government published a new report.,163,698
+L03-19,public,"общественный, государственный",The library is open to the public.,399,288
+L03-19,policy,"политика, принципы",The company has a clear safety policy.,1034,116
+L03-19,rule,правило,Everyone must follow this rule.,989,121
+L03-19,responsibility,ответственность,Each manager has a clear responsibility.,2783,41
+L03-19,decision,решение,The director made a final decision.,1942,61
+L03-19,action,действие,We need to take action now.,319,357
+L03-19,manage,управлять,They manage several projects.,3924,27
+L03-19,lead,руководить,She will lead the new team.,882,137
+L03-20,purpose,"цель, назначение",The purpose of the report is to inform the director.,988,121
+L03-20,summary,краткое изложение,Write a short summary of the findings.,5868,16
+L03-20,main,главный,What is the main point of the report?,1100,109
+L03-20,finding,результат исследования,The main finding was a reduction in waiting time.,1968,60
+L03-20,recommend,рекомендовать,We recommend a small pilot project.,8524,9
+L03-20,option,вариант,The second option costs less.,18946,2
+L03-20,priority,приоритет,Safety is our highest priority.,19238,2
+L03-20,limit,"ограничение, предел",There is a limit on the total cost.,3190,35
+L03-20,impact,воздействие,We need to measure the impact of the change.,13167,4
+L03-20,outcome,"итог, результат",The expected outcome is a shorter waiting time.,3197,35

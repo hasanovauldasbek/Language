@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "title": "Articles in context",
+    "ru": "Артикли",
+    "goal": "Выбирать артикль по смыслу и звучанию.",
+    "grammar": "A / an / the / zero",
+    "rule": "A или an вводит один неспецифический исчисляемый предмет. An выбирают перед гласным звуком, не буквой: an hour, a university. The указывает на известный или однозначно определённый предмет. Множественные и неисчисляемые существительные в общем смысле обычно без артикля. My и this уже определяют предмет.",
+    "reading": "An engineer visits a university. She carries a device in a case. The device measures temperature. At the entrance, an assistant shows her a room. Students in the room are preparing a demonstration. The engineer explains how the device works.",
+    "listen": "A visitor enters an exhibition. He sees an instrument on a table. The instrument belongs to an artist. The artist explains its history. At the end, the visitor buys a postcard.",
+    "rq": [
+      [
+        "Who visits the university?",
+        "an engineer"
+      ],
+      [
+        "What does the device measure?",
+        "temperature"
+      ]
+    ],
+    "lq": [
+      [
+        "What does the visitor see?",
+        "an instrument"
+      ],
+      [
+        "Who owns the instrument?",
+        "an artist"
+      ]
+    ],
+    "gq": [
+      [
+        "She is ___ architect. (a/an)",
+        "an"
+      ],
+      [
+        "He works at ___ university. (a/an)",
+        "a"
+      ],
+      [
+        "I saw a device. ___ device was new. (A/The)",
+        "The"
+      ]
+    ],
+    "speak": "Describe a room to a friend. Introduce three objects, then refer to two of them again.",
+    "write": "Write a short description of a visitor centre. Introduce three objects and refer back to one.",
+    "model": "There is a map and an instrument in the visitor centre. The map shows the region. The instrument is very old. Visitors can ask questions about it.",
+    "feyn": "Почему an hour, но a university? Почему при повторном упоминании часто появляется the?",
+    "words": [
+      {
+        "id": "l05u01w01",
+        "en": "article",
+        "ru": "артикль",
+        "example": "An article can change the meaning."
+      },
+      {
+        "id": "l05u01w02",
+        "en": "object",
+        "ru": "предмет",
+        "example": "I found an object on the desk."
+      },
+      {
+        "id": "l05u01w03",
+        "en": "item",
+        "ru": "единица, предмет",
+        "example": "The item is on sale."
+      },
+      {
+        "id": "l05u01w04",
+        "en": "umbrella stand",
+        "ru": "подставка для зонтов",
+        "example": "There is an umbrella stand by the door."
+      },
+      {
+        "id": "l05u01w05",
+        "en": "engineer",
+        "ru": "инженер",
+        "example": "She is an engineer."
+      },
+      {
+        "id": "l05u01w06",
+        "en": "artist",
+        "ru": "художник",
+        "example": "An artist lives here."
+      },
+      {
+        "id": "l05u01w07",
+        "en": "architect",
+        "ru": "архитектор",
+        "example": "We met an architect."
+      },
+      {
+        "id": "l05u01w08",
+        "en": "mechanic",
+        "ru": "механик",
+        "example": "The mechanic fixed the car."
+      },
+      {
+        "id": "l05u01w09",
+        "en": "university",
+        "ru": "университет",
+        "example": "He works at a university."
+      },
+      {
+        "id": "l05u01w10",
+        "en": "European",
+        "ru": "европейский",
+        "example": "It is a European company."
+      },
+      {
+        "id": "l05u01w11",
+        "en": "honour",
+        "ru": "честь",
+        "example": "It is an honour to be here."
+      },
+      {
+        "id": "l05u01w12",
+        "en": "honest person",
+        "ru": "честный человек",
+        "example": "An honest person tells the truth."
+      },
+      {
+        "id": "l05u01w13",
+        "en": "instrument",
+        "ru": "инструмент",
+        "example": "This is a musical instrument."
+      },
+      {
+        "id": "l05u01w14",
+        "en": "appliance",
+        "ru": "бытовой прибор",
+        "example": "The appliance is switched off."
+      },
+      {
+        "id": "l05u01w15",
+        "en": "container",
+        "ru": "контейнер",
+        "example": "I need a container for the parts."
+      },
+      {
+        "id": "l05u01w16",
+        "en": "device",
+        "ru": "устройство",
+        "example": "The device is under the table."
+      },
+      {
+        "id": "l05u01w17",
+        "en": "visitor centre",
+        "ru": "центр для посетителей",
+        "example": "There is a visitor centre near the lake."
+      },
+      {
+        "id": "l05u01w18",
+        "en": "entrance hall",
+        "ru": "вестибюль",
+        "example": "We met in the entrance hall."
+      },
+      {
+        "id": "l05u01w19",
+        "en": "region",
+        "ru": "регион",
+        "example": "The region is growing."
+      },
+      {
+        "id": "l05u01w20",
+        "en": "capital",
+        "ru": "столица",
+        "example": "The capital has a large airport."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Materials and resources",
+    "ru": "Исчисляемость",
+    "goal": "Различать предметы и вещества, использовать единицы измерения.",
+    "grammar": "Countable and uncountable",
+    "rule": "Исчисляемые: a chair, two chairs. Неисчисляемые в данном значении: information, equipment, furniture, research. Не добавляйте -s и a/an. Для подсчёта используйте a piece of equipment, a loaf of bread. Смысл может меняться: paper — материал, a paper — статья.",
+    "reading": "The workshop needs equipment and furniture. The manager buys two metal shelves, a packet of screws and some wood. She asks for information about the delivery. The supplier sends a list of items. Everything arrives on Monday.",
+    "listen": "We are preparing a small kitchen for a class. We need flour, butter and three containers. There are two loaves of bread on the table. We also need some information about food safety.",
+    "rq": [
+      [
+        "What material does the manager buy?",
+        "wood"
+      ],
+      [
+        "When does everything arrive?",
+        "on Monday"
+      ]
+    ],
+    "lq": [
+      [
+        "How many containers are needed?",
+        "three"
+      ],
+      [
+        "What is on the table?",
+        "two loaves of bread"
+      ]
+    ],
+    "gq": [
+      [
+        "We need some ___. (information/informations)",
+        "information"
+      ],
+      [
+        "There ___ some equipment here. (is/are)",
+        "is"
+      ],
+      [
+        "I bought two ___ of bread. (loaves/breads)",
+        "loaves"
+      ]
+    ],
+    "speak": "Explain what materials and equipment a small study room needs. Use three countable and three uncountable nouns.",
+    "write": "Write a supply request for a workshop with four specific quantities.",
+    "model": "We need two shelves, three containers and a packet of screws. We also need some wood and information about the delivery. Please confirm the quantities.",
+    "feyn": "Почему information нельзя обычно посчитать напрямую? Как выразить одну единицу информации?",
+    "words": [
+      {
+        "id": "l05u02w01",
+        "en": "information",
+        "ru": "информация",
+        "example": "We need some information."
+      },
+      {
+        "id": "l05u02w02",
+        "en": "equipment",
+        "ru": "оборудование",
+        "example": "The equipment is new."
+      },
+      {
+        "id": "l05u02w03",
+        "en": "furniture",
+        "ru": "мебель",
+        "example": "There is some furniture in the room."
+      },
+      {
+        "id": "l05u02w04",
+        "en": "transportation",
+        "ru": "транспортные перевозки",
+        "example": "Transportation costs money."
+      },
+      {
+        "id": "l05u02w05",
+        "en": "research",
+        "ru": "исследовательская деятельность",
+        "example": "Research takes time."
+      },
+      {
+        "id": "l05u02w06",
+        "en": "knowledge",
+        "ru": "знания",
+        "example": "Knowledge grows with practice."
+      },
+      {
+        "id": "l05u02w07",
+        "en": "literature",
+        "ru": "литература",
+        "example": "She studies English literature."
+      },
+      {
+        "id": "l05u02w08",
+        "en": "luggage tag",
+        "ru": "багажная бирка",
+        "example": "I need a luggage tag."
+      },
+      {
+        "id": "l05u02w09",
+        "en": "material",
+        "ru": "материал",
+        "example": "This material is strong."
+      },
+      {
+        "id": "l05u02w10",
+        "en": "resource",
+        "ru": "ресурс",
+        "example": "Water is a valuable resource."
+      },
+      {
+        "id": "l05u02w11",
+        "en": "wood",
+        "ru": "древесина",
+        "example": "The table is made of wood."
+      },
+      {
+        "id": "l05u02w12",
+        "en": "metal",
+        "ru": "металл",
+        "example": "The frame is made of metal."
+      },
+      {
+        "id": "l05u02w13",
+        "en": "plastic",
+        "ru": "пластик",
+        "example": "We recycle plastic."
+      },
+      {
+        "id": "l05u02w14",
+        "en": "fabric",
+        "ru": "ткань",
+        "example": "This fabric is soft."
+      },
+      {
+        "id": "l05u02w15",
+        "en": "cloth",
+        "ru": "ткань, тряпка",
+        "example": "Use a clean cloth."
+      },
+      {
+        "id": "l05u02w16",
+        "en": "flour",
+        "ru": "мука",
+        "example": "We need some flour."
+      },
+      {
+        "id": "l05u02w17",
+        "en": "butter",
+        "ru": "сливочное масло",
+        "example": "There is some butter in the fridge."
+      },
+      {
+        "id": "l05u02w18",
+        "en": "chewing gum",
+        "ru": "жевательная резинка",
+        "example": "There is some chewing gum in the packet."
+      },
+      {
+        "id": "l05u02w19",
+        "en": "loaf",
+        "ru": "буханка",
+        "example": "I bought a loaf of bread."
+      },
+      {
+        "id": "l05u02w20",
+        "en": "packet",
+        "ru": "пакет",
+        "example": "She opened a packet of flour."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Quantities and needs",
+    "ru": "Количество",
+    "goal": "Указывать достаточное и недостаточное количество.",
+    "grammar": "Quantifiers",
+    "rule": "Many и a few относятся к исчисляемым во множественном числе; much и a little — к неисчисляемым. A few и a little означают некоторое количество, few и little подчёркивают нехватку. Enough ставится перед существительным, но после прилагательного. Some в просьбах и предложениях часто естественно.",
+    "reading": "A club is planning a meeting for twelve people. There are a few chairs in the hall, but not enough. The organiser orders six extra chairs. There is plenty of water and a little juice. She checks the capacity before confirming the room.",
+    "listen": "Our class needs supplies. We have enough paper but very little glue. There are several spare pens. We need fewer plastic cups and more reusable bottles. Please bring a litre of water for the group.",
+    "rq": [
+      [
+        "How many extra chairs does she order?",
+        "six"
+      ],
+      [
+        "What drink is there plenty of?",
+        "water"
+      ]
+    ],
+    "lq": [
+      [
+        "What is in short supply?",
+        "glue"
+      ],
+      [
+        "How much water should people bring?",
+        "a litre"
+      ]
+    ],
+    "gq": [
+      [
+        "How ___ chairs do we need? (much/many)",
+        "many"
+      ],
+      [
+        "We have very ___ time. (few/little)",
+        "little"
+      ],
+      [
+        "The room is large ___. (enough/enough large)",
+        "enough"
+      ]
+    ],
+    "speak": "Discuss supplies for a class of ten. Say what is sufficient and what is missing.",
+    "write": "Write an inventory note with two quantities, one shortage and one proposed solution.",
+    "model": "We have enough paper and several pens. There is very little glue. We need two extra bottles of glue before the lesson.",
+    "feyn": "Объясните разницу между few и a few. Почему enough меняет позицию?",
+    "words": [
+      {
+        "id": "l05u03w01",
+        "en": "quantity",
+        "ru": "количество",
+        "example": "We need a larger quantity."
+      },
+      {
+        "id": "l05u03w02",
+        "en": "portion",
+        "ru": "порция",
+        "example": "I would like a small portion."
+      },
+      {
+        "id": "l05u03w03",
+        "en": "litre",
+        "ru": "литр",
+        "example": "We need a litre of milk."
+      },
+      {
+        "id": "l05u03w04",
+        "en": "gram",
+        "ru": "грамм",
+        "example": "Add one gram of salt."
+      },
+      {
+        "id": "l05u03w05",
+        "en": "kilogram",
+        "ru": "килограмм",
+        "example": "The bag weighs a kilogram."
+      },
+      {
+        "id": "l05u03w06",
+        "en": "percent",
+        "ru": "процент",
+        "example": "Ten percent of the budget is reserved."
+      },
+      {
+        "id": "l05u03w07",
+        "en": "half",
+        "ru": "половина",
+        "example": "Half of the seats are empty."
+      },
+      {
+        "id": "l05u03w08",
+        "en": "quarter",
+        "ru": "четверть",
+        "example": "A quarter of the room is free."
+      },
+      {
+        "id": "l05u03w09",
+        "en": "several",
+        "ru": "несколько",
+        "example": "Several people are waiting."
+      },
+      {
+        "id": "l05u03w10",
+        "en": "fewer",
+        "ru": "меньше (исчисляемые)",
+        "example": "We need fewer chairs."
+      },
+      {
+        "id": "l05u03w11",
+        "en": "less",
+        "ru": "меньше (неисчисляемые)",
+        "example": "We need less sugar."
+      },
+      {
+        "id": "l05u03w12",
+        "en": "plenty",
+        "ru": "много, в достатке",
+        "example": "There is plenty of space."
+      },
+      {
+        "id": "l05u03w13",
+        "en": "enough",
+        "ru": "достаточно",
+        "example": "We have enough food."
+      },
+      {
+        "id": "l05u03w14",
+        "en": "extra",
+        "ru": "дополнительный",
+        "example": "We need an extra table."
+      },
+      {
+        "id": "l05u03w15",
+        "en": "supply",
+        "ru": "запас, снабжение",
+        "example": "The supply of water is limited."
+      },
+      {
+        "id": "l05u03w16",
+        "en": "stock",
+        "ru": "запас товара",
+        "example": "The shop has enough stock."
+      },
+      {
+        "id": "l05u03w17",
+        "en": "shortage",
+        "ru": "нехватка",
+        "example": "There is a shortage of staff."
+      },
+      {
+        "id": "l05u03w18",
+        "en": "surplus",
+        "ru": "излишек",
+        "example": "We have a surplus of paper."
+      },
+      {
+        "id": "l05u03w19",
+        "en": "measure",
+        "ru": "измерять",
+        "example": "Measure the length first."
+      },
+      {
+        "id": "l05u03w20",
+        "en": "capacity",
+        "ru": "вместимость",
+        "example": "The hall has a capacity of fifty."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Ownership and sharing",
+    "ru": "Местоимения",
+    "goal": "Указывать владельца и различать объект, принадлежность и самостоятельность.",
+    "grammar": "Pronouns / possessives / reflexives",
+    "rule": "My, your, his, her, our, their стоят перед существительным. Mine, yours, his, hers, ours, theirs заменяют всю именную группу. Me, him, her, us, them — объект. Myself, yourself и другие возвратные формы нужны при совпадении субъекта и объекта или для усиления: I did it myself.",
+    "reading": "Two teams share a room. The red folders are ours, and the blue ones are theirs. Each team has its own cabinet. A visitor leaves a pen on the desk. The manager asks whether it is mine. I tell her it belongs to another student.",
+    "listen": "The shared office has two printers. One is ours and the other is theirs. My colleague fixed our printer herself. The owner of the other printer will collect it tomorrow.",
+    "rq": [
+      [
+        "Which folders belong to the speaker's team?",
+        "red"
+      ],
+      [
+        "Where does the visitor leave a pen?",
+        "on the desk"
+      ]
+    ],
+    "lq": [
+      [
+        "Who fixed the printer?",
+        "my colleague"
+      ],
+      [
+        "When will the owner collect the printer?",
+        "tomorrow"
+      ]
+    ],
+    "gq": [
+      [
+        "This folder is ___. (my/mine)",
+        "mine"
+      ],
+      [
+        "Please give the form to ___. (I/me)",
+        "me"
+      ],
+      [
+        "She prepared the list ___. (herself/her)",
+        "herself"
+      ]
+    ],
+    "speak": "Explain who owns four objects in a shared office and who prepared them.",
+    "write": "Write a message resolving a mix-up between two teams' materials.",
+    "model": "The red folders are ours. The blue folders belong to your team. I prepared our list myself. Please give the blue folders to your manager.",
+    "feyn": "Почему нельзя сказать mine folder? Когда употребляется myself?",
+    "words": [
+      {
+        "id": "l05u04w01",
+        "en": "mine",
+        "ru": "мой, моя вещь",
+        "example": "The red folder is mine."
+      },
+      {
+        "id": "l05u04w02",
+        "en": "yours",
+        "ru": "твой, ваш",
+        "example": "Is this pencil yours?"
+      },
+      {
+        "id": "l05u04w03",
+        "en": "hers",
+        "ru": "её (принадлежность)",
+        "example": "The blue bag is hers."
+      },
+      {
+        "id": "l05u04w04",
+        "en": "ours",
+        "ru": "наш",
+        "example": "The larger room is ours."
+      },
+      {
+        "id": "l05u04w05",
+        "en": "theirs",
+        "ru": "их",
+        "example": "The tickets are theirs."
+      },
+      {
+        "id": "l05u04w06",
+        "en": "myself",
+        "ru": "сам, себя",
+        "example": "I made it myself."
+      },
+      {
+        "id": "l05u04w07",
+        "en": "yourself",
+        "ru": "сам, себя",
+        "example": "Please introduce yourself."
+      },
+      {
+        "id": "l05u04w08",
+        "en": "himself",
+        "ru": "сам, себя",
+        "example": "He hurt himself."
+      },
+      {
+        "id": "l05u04w09",
+        "en": "herself",
+        "ru": "сама, себя",
+        "example": "She wrote it herself."
+      },
+      {
+        "id": "l05u04w10",
+        "en": "ourselves",
+        "ru": "сами, себя",
+        "example": "We prepared it ourselves."
+      },
+      {
+        "id": "l05u04w11",
+        "en": "themselves",
+        "ru": "сами, себя",
+        "example": "They introduced themselves."
+      },
+      {
+        "id": "l05u04w12",
+        "en": "owner",
+        "ru": "владелец",
+        "example": "The owner is waiting outside."
+      },
+      {
+        "id": "l05u04w13",
+        "en": "belong",
+        "ru": "принадлежать",
+        "example": "These keys belong to me."
+      },
+      {
+        "id": "l05u04w14",
+        "en": "property",
+        "ru": "имущество",
+        "example": "This is private property."
+      },
+      {
+        "id": "l05u04w15",
+        "en": "possess",
+        "ru": "владеть",
+        "example": "They possess useful skills."
+      },
+      {
+        "id": "l05u04w16",
+        "en": "shared",
+        "ru": "общий",
+        "example": "This is a shared space."
+      },
+      {
+        "id": "l05u04w17",
+        "en": "private",
+        "ru": "частный",
+        "example": "The garden is private."
+      },
+      {
+        "id": "l05u04w18",
+        "en": "individual",
+        "ru": "отдельный человек",
+        "example": "Each individual has a task."
+      },
+      {
+        "id": "l05u04w19",
+        "en": "each",
+        "ru": "каждый",
+        "example": "Each student has a pen."
+      },
+      {
+        "id": "l05u04w20",
+        "en": "mutual",
+        "ru": "взаимный",
+        "example": "We have mutual respect."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Quality and actions",
+    "ru": "Качество и способ действия",
+    "goal": "Описывать качество предмета и способ выполнения действия.",
+    "grammar": "Adjectives / adverbs",
+    "rule": "Прилагательное описывает предмет или состояние после be, look, seem: a clear answer, the answer is clear. Наречие описывает действие: speak clearly. Не все наречия заканчиваются на -ly: fast, hard, well. Friendly — прилагательное. Hardly значит едва, а не усердно.",
+    "reading": "The engineer gives clear instructions. Her colleague reads them carefully and measures the material accurately. The first result is incorrect, so they check it again. They work efficiently and produce a reliable result. The manager is pleased with the quality.",
+    "listen": "A speaker is practising a presentation. She speaks slowly at first and then more fluently. Her friend listens carefully. The final explanation is clear and the audience understands it.",
+    "rq": [
+      [
+        "How does the colleague measure the material?",
+        "accurately"
+      ],
+      [
+        "What do they do after the incorrect result?",
+        "check it again"
+      ]
+    ],
+    "lq": [
+      [
+        "How does her friend listen?",
+        "carefully"
+      ],
+      [
+        "What is clear at the end?",
+        "the explanation"
+      ]
+    ],
+    "gq": [
+      [
+        "The instructions are ___. (clear/clearly)",
+        "clear"
+      ],
+      [
+        "Please answer ___. (accurate/accurately)",
+        "accurately"
+      ],
+      [
+        "He works very ___. (hard/hardly) (усердно)",
+        "hard"
+      ]
+    ],
+    "speak": "Describe a good worker and explain how that person performs three tasks.",
+    "write": "Write a short evaluation of a fictional presentation, with two adjectives and two adverbs.",
+    "model": "The presentation was clear and useful. The speaker explained the figures accurately and answered questions calmly. The final slide was practical.",
+    "feyn": "Как отличить clear от clearly? Почему friendly не обычное наречие?",
+    "words": [
+      {
+        "id": "l05u05w01",
+        "en": "accurate",
+        "ru": "точный",
+        "example": "The figures are accurate."
+      },
+      {
+        "id": "l05u05w02",
+        "en": "accurately",
+        "ru": "точно",
+        "example": "She measured the table accurately."
+      },
+      {
+        "id": "l05u05w03",
+        "en": "precise",
+        "ru": "точный, чёткий",
+        "example": "Give a precise answer."
+      },
+      {
+        "id": "l05u05w04",
+        "en": "precisely",
+        "ru": "точно",
+        "example": "He explained the rule precisely."
+      },
+      {
+        "id": "l05u05w05",
+        "en": "rapid",
+        "ru": "быстрый",
+        "example": "The city has seen rapid growth."
+      },
+      {
+        "id": "l05u05w06",
+        "en": "rapidly",
+        "ru": "быстро",
+        "example": "The city is growing rapidly."
+      },
+      {
+        "id": "l05u05w07",
+        "en": "slow",
+        "ru": "медленный",
+        "example": "The service is slow today."
+      },
+      {
+        "id": "l05u05w08",
+        "en": "slowly",
+        "ru": "медленно",
+        "example": "Please speak slowly."
+      },
+      {
+        "id": "l05u05w09",
+        "en": "soft",
+        "ru": "мягкий",
+        "example": "The blanket is soft."
+      },
+      {
+        "id": "l05u05w10",
+        "en": "softly",
+        "ru": "тихо, мягко",
+        "example": "She spoke softly."
+      },
+      {
+        "id": "l05u05w11",
+        "en": "clear",
+        "ru": "ясный",
+        "example": "The instructions are clear."
+      },
+      {
+        "id": "l05u05w12",
+        "en": "clearly",
+        "ru": "ясно",
+        "example": "Please speak clearly."
+      },
+      {
+        "id": "l05u05w13",
+        "en": "correctly",
+        "ru": "правильно",
+        "example": "He answered correctly."
+      },
+      {
+        "id": "l05u05w14",
+        "en": "carefully",
+        "ru": "внимательно",
+        "example": "Read the label carefully."
+      },
+      {
+        "id": "l05u05w15",
+        "en": "fluently",
+        "ru": "бегло",
+        "example": "She speaks English fluently."
+      },
+      {
+        "id": "l05u05w16",
+        "en": "fluent",
+        "ru": "беглый",
+        "example": "He is fluent in English."
+      },
+      {
+        "id": "l05u05w17",
+        "en": "quality",
+        "ru": "качество",
+        "example": "The quality is good."
+      },
+      {
+        "id": "l05u05w18",
+        "en": "performance",
+        "ru": "результативность",
+        "example": "We reviewed the team's performance."
+      },
+      {
+        "id": "l05u05w19",
+        "en": "efficient",
+        "ru": "эффективный",
+        "example": "This method is efficient."
+      },
+      {
+        "id": "l05u05w20",
+        "en": "efficiently",
+        "ru": "эффективно",
+        "example": "The team works efficiently."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Comparing options",
+    "ru": "Сравнение",
+    "goal": "Обосновывать выбор, используя сравнительные формы.",
+    "grammar": "Comparatives and superlatives",
+    "rule": "Короткие прилагательные обычно получают -er/-est: wide, wider, widest; heavy, heavier, heaviest. Длинные обычно с more/most. Good — better — best, bad — worse — worst. Than вводит объект сравнения; as ... as выражает равенство. Не соединяйте more и -er.",
+    "reading": "A team compares two rooms. Room A is wider and cheaper, but Room B is quieter and more comfortable. Both rooms have enough chairs. The team chooses Room B because clear communication is more important than a low price.",
+    "listen": "We have three models. Model A is the lightest. Model B is more reliable than A. Model C is the most expensive. We choose B because reliability matters more than weight.",
+    "rq": [
+      [
+        "Which room is cheaper?",
+        "Room A"
+      ],
+      [
+        "Which room does the team choose?",
+        "Room B"
+      ]
+    ],
+    "lq": [
+      [
+        "Which model is the lightest?",
+        "Model A"
+      ],
+      [
+        "Why is B chosen?",
+        "reliability matters more than weight"
+      ]
+    ],
+    "gq": [
+      [
+        "This route is ___ than that one. (shorter/more shorter)",
+        "shorter"
+      ],
+      [
+        "This model is ___ reliable. (more/reliabler)",
+        "more"
+      ],
+      [
+        "Of all three, this is the ___ choice. (better/best)",
+        "best"
+      ]
+    ],
+    "speak": "Compare two imaginary devices using price, weight and reliability. Recommend one.",
+    "write": "Write a recommendation comparing two training rooms with three criteria.",
+    "model": "Room A is cheaper, but Room B is quieter and more accessible. Both rooms are large enough. I recommend Room B because it is more suitable for our class.",
+    "feyn": "Когда нужны more и -er? Что не так в more cheaper?",
+    "words": [
+      {
+        "id": "l05u06w01",
+        "en": "wide",
+        "ru": "широкий",
+        "example": "The street is wide."
+      },
+      {
+        "id": "l05u06w02",
+        "en": "narrow",
+        "ru": "узкий",
+        "example": "This path is narrow."
+      },
+      {
+        "id": "l05u06w03",
+        "en": "deep",
+        "ru": "глубокий",
+        "example": "The river is deep."
+      },
+      {
+        "id": "l05u06w04",
+        "en": "shallow",
+        "ru": "мелкий",
+        "example": "The pool is shallow."
+      },
+      {
+        "id": "l05u06w05",
+        "en": "heavy",
+        "ru": "тяжёлый",
+        "example": "The box is heavy."
+      },
+      {
+        "id": "l05u06w06",
+        "en": "lightweight",
+        "ru": "лёгкий по весу",
+        "example": "This bag is lightweight."
+      },
+      {
+        "id": "l05u06w07",
+        "en": "strong",
+        "ru": "сильный, прочный",
+        "example": "The shelf is strong."
+      },
+      {
+        "id": "l05u06w08",
+        "en": "weak",
+        "ru": "слабый",
+        "example": "The signal is weak."
+      },
+      {
+        "id": "l05u06w09",
+        "en": "reliable",
+        "ru": "надёжный",
+        "example": "This machine is reliable."
+      },
+      {
+        "id": "l05u06w10",
+        "en": "practical",
+        "ru": "практичный",
+        "example": "The smaller car is practical."
+      },
+      {
+        "id": "l05u06w11",
+        "en": "useful",
+        "ru": "полезный",
+        "example": "This chart is useful."
+      },
+      {
+        "id": "l05u06w12",
+        "en": "useless",
+        "ru": "бесполезный",
+        "example": "The broken tool is useless."
+      },
+      {
+        "id": "l05u06w13",
+        "en": "modern",
+        "ru": "современный",
+        "example": "The building is modern."
+      },
+      {
+        "id": "l05u06w14",
+        "en": "traditional",
+        "ru": "традиционный",
+        "example": "They make traditional bread."
+      },
+      {
+        "id": "l05u06w15",
+        "en": "simple",
+        "ru": "простой",
+        "example": "The design is simple."
+      },
+      {
+        "id": "l05u06w16",
+        "en": "complex",
+        "ru": "сложный",
+        "example": "The process is complex."
+      },
+      {
+        "id": "l05u06w17",
+        "en": "cheaply",
+        "ru": "дёшево",
+        "example": "We can travel cheaply by bus."
+      },
+      {
+        "id": "l05u06w18",
+        "en": "value",
+        "ru": "ценность",
+        "example": "The second option offers good value."
+      },
+      {
+        "id": "l05u06w19",
+        "en": "feature",
+        "ru": "характеристика",
+        "example": "Safety is an important feature."
+      },
+      {
+        "id": "l05u06w20",
+        "en": "criteria",
+        "ru": "критерии",
+        "example": "We have three criteria for the decision."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Rules and responsibilities",
+    "ru": "Правила и обязанности",
+    "goal": "Различать запрет, обязанность, совет и возможность.",
+    "grammar": "Must / have to / should / can",
+    "rule": "Must и have to выражают необходимость, часто взаимозаменяемы. Must not — запрет; do not have to — отсутствие обязанности. Should — совет; can — возможность или разрешение. После модальных глаголов базовая форма без to. В прошлом для обязанности обычно had to.",
+    "reading": "A workshop has safety rules. Visitors must wear a helmet. They must not touch the equipment. Gloves are optional for observers. Everyone has to register before entering. The guide advises visitors to read the instructions carefully.",
+    "listen": "The training centre opens at nine. All participants have to show their identification. They must not use phones during the assessment. They do not have to bring a laptop. The centre provides equipment.",
+    "rq": [
+      [
+        "What must visitors wear?",
+        "a helmet"
+      ],
+      [
+        "What is optional for observers?",
+        "gloves"
+      ]
+    ],
+    "lq": [
+      [
+        "What must participants show?",
+        "their identification"
+      ],
+      [
+        "What do they not have to bring?",
+        "a laptop"
+      ]
+    ],
+    "gq": [
+      [
+        "You ___ touch the hot machine. It is forbidden. (mustn't/don't have to)",
+        "mustn't"
+      ],
+      [
+        "The course is optional. You ___ attend. (mustn't/don't have to)",
+        "don't have to"
+      ],
+      [
+        "You should ___ the instructions. (read/to read)",
+        "read"
+      ]
+    ],
+    "speak": "Explain four rules for a fictional library: one obligation, one prohibition, one optional action and one recommendation.",
+    "write": "Write a short set of visitor instructions with must, must not, do not have to and should.",
+    "model": "Visitors must register at reception. They must not enter private rooms. They do not have to bring their own equipment. They should arrive ten minutes early.",
+    "feyn": "Почему mustn't и don't have to не взаимозаменяемы?",
+    "words": [
+      {
+        "id": "l05u07w01",
+        "en": "obligation",
+        "ru": "обязанность",
+        "example": "We have an obligation to help."
+      },
+      {
+        "id": "l05u07w02",
+        "en": "permission",
+        "ru": "разрешение",
+        "example": "You need permission to enter."
+      },
+      {
+        "id": "l05u07w03",
+        "en": "prohibition",
+        "ru": "запрет",
+        "example": "The sign shows a prohibition."
+      },
+      {
+        "id": "l05u07w04",
+        "en": "mandatory",
+        "ru": "обязательный",
+        "example": "The safety course is mandatory."
+      },
+      {
+        "id": "l05u07w05",
+        "en": "optional",
+        "ru": "необязательный",
+        "example": "The second activity is optional."
+      },
+      {
+        "id": "l05u07w06",
+        "en": "necessary",
+        "ru": "необходимый",
+        "example": "A helmet is necessary here."
+      },
+      {
+        "id": "l05u07w07",
+        "en": "unnecessary",
+        "ru": "ненужный",
+        "example": "This step is unnecessary."
+      },
+      {
+        "id": "l05u07w08",
+        "en": "allowed",
+        "ru": "разрешённый",
+        "example": "Visitors are allowed inside."
+      },
+      {
+        "id": "l05u07w09",
+        "en": "forbidden",
+        "ru": "запрещённый",
+        "example": "Smoking is forbidden here."
+      },
+      {
+        "id": "l05u07w10",
+        "en": "protect",
+        "ru": "защищать",
+        "example": "Wear gloves to protect your hands."
+      },
+      {
+        "id": "l05u07w11",
+        "en": "helmet",
+        "ru": "шлем",
+        "example": "You must wear a helmet."
+      },
+      {
+        "id": "l05u07w12",
+        "en": "gloves",
+        "ru": "перчатки",
+        "example": "You should wear gloves."
+      },
+      {
+        "id": "l05u07w13",
+        "en": "mask",
+        "ru": "маска",
+        "example": "You need a mask for this task."
+      },
+      {
+        "id": "l05u07w14",
+        "en": "warning",
+        "ru": "предупреждение",
+        "example": "Read the warning carefully."
+      },
+      {
+        "id": "l05u07w15",
+        "en": "instruction",
+        "ru": "инструкция",
+        "example": "Follow the instruction."
+      },
+      {
+        "id": "l05u07w16",
+        "en": "procedure",
+        "ru": "процедура",
+        "example": "The procedure is simple."
+      },
+      {
+        "id": "l05u07w17",
+        "en": "regulation",
+        "ru": "нормативное правило",
+        "example": "We must follow the regulation."
+      },
+      {
+        "id": "l05u07w18",
+        "en": "policy",
+        "ru": "политика, правило",
+        "example": "Read the company policy."
+      },
+      {
+        "id": "l05u07w19",
+        "en": "compulsory",
+        "ru": "обязательный",
+        "example": "Attendance is compulsory."
+      },
+      {
+        "id": "l05u07w20",
+        "en": "permission slip",
+        "ru": "письменное разрешение",
+        "example": "Bring a permission slip."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Questions and negatives",
+    "ru": "Вопросы и отрицания",
+    "goal": "Задавать точные вопросы и уточнять сведения.",
+    "grammar": "Do / does / did / be / modals",
+    "rule": "С be и модальными глаголами меняем порядок: Is she ready? Can he come? С обычным глаголом Present Simple используем do/does, Past Simple — did; затем базовая форма. Вопрос к подлежащему: Who called? Обычно без do. В косвенном вопросе порядок прямой: where the office is.",
+    "reading": "A clerk checks an application. She asks when the applicant submitted it and whether he has a reference number. He does not remember the exact date. She asks him to check his email. The email contains the confirmation, so they can verify the details.",
+    "listen": "A manager interviews a candidate. She asks where he works and what he does every day. He says he works in a library. He does not organise events, but he helps visitors find information.",
+    "rq": [
+      [
+        "What does the applicant not remember?",
+        "the exact date"
+      ],
+      [
+        "Where is the confirmation?",
+        "in the email"
+      ]
+    ],
+    "lq": [
+      [
+        "Where does he work?",
+        "in a library"
+      ],
+      [
+        "What does he not organise?",
+        "events"
+      ]
+    ],
+    "gq": [
+      [
+        "Where ___ she work? (do/does)",
+        "does"
+      ],
+      [
+        "Did he ___ the form? (send/sent)",
+        "send"
+      ],
+      [
+        "Could you tell me where the office ___? (is/is it)",
+        "is"
+      ]
+    ],
+    "speak": "Ask a partner five questions about a fictional job application. Confirm two details and correct one misunderstanding.",
+    "write": "Write an enquiry asking about a course date, fee and registration process.",
+    "model": "Could you tell me when the course starts? How much does it cost? Do I have to register online? Please confirm the deadline.",
+    "feyn": "Почему после did нельзя использовать sent? Чем отличается прямой вопрос от косвенного?",
+    "words": [
+      {
+        "id": "l05u08w01",
+        "en": "enquiry",
+        "ru": "запрос",
+        "example": "I have an enquiry about the course."
+      },
+      {
+        "id": "l05u08w02",
+        "en": "interview",
+        "ru": "собеседование",
+        "example": "The interview begins at noon."
+      },
+      {
+        "id": "l05u08w03",
+        "en": "respond",
+        "ru": "отвечать",
+        "example": "Please respond to the question."
+      },
+      {
+        "id": "l05u08w04",
+        "en": "verify",
+        "ru": "проверять, подтверждать",
+        "example": "We need to verify the details."
+      },
+      {
+        "id": "l05u08w05",
+        "en": "confirmation",
+        "ru": "подтверждение",
+        "example": "We need written confirmation."
+      },
+      {
+        "id": "l05u08w06",
+        "en": "exact",
+        "ru": "точный",
+        "example": "What is the exact date?"
+      },
+      {
+        "id": "l05u08w07",
+        "en": "specific",
+        "ru": "конкретный",
+        "example": "Ask a specific question."
+      },
+      {
+        "id": "l05u08w08",
+        "en": "general",
+        "ru": "общий",
+        "example": "This is a general question."
+      },
+      {
+        "id": "l05u08w09",
+        "en": "relevant",
+        "ru": "относящийся к делу",
+        "example": "Is this fact relevant?"
+      },
+      {
+        "id": "l05u08w10",
+        "en": "irrelevant",
+        "ru": "не относящийся к делу",
+        "example": "That detail is irrelevant."
+      },
+      {
+        "id": "l05u08w11",
+        "en": "missing detail",
+        "ru": "недостающая деталь",
+        "example": "We need the missing detail."
+      },
+      {
+        "id": "l05u08w12",
+        "en": "source",
+        "ru": "источник",
+        "example": "What is the source of this information?"
+      },
+      {
+        "id": "l05u08w13",
+        "en": "fact",
+        "ru": "факт",
+        "example": "Is that a fact?"
+      },
+      {
+        "id": "l05u08w14",
+        "en": "proof",
+        "ru": "доказательство",
+        "example": "Do you have proof?"
+      },
+      {
+        "id": "l05u08w15",
+        "en": "doubt",
+        "ru": "сомнение",
+        "example": "I have a doubt about the figures."
+      },
+      {
+        "id": "l05u08w16",
+        "en": "assume",
+        "ru": "предполагать",
+        "example": "Do not assume the answer."
+      },
+      {
+        "id": "l05u08w17",
+        "en": "assumption",
+        "ru": "предположение",
+        "example": "The plan rests on an assumption."
+      },
+      {
+        "id": "l05u08w18",
+        "en": "uncertain",
+        "ru": "неуверенный",
+        "example": "I am uncertain about the date."
+      },
+      {
+        "id": "l05u08w19",
+        "en": "certainty",
+        "ru": "уверенность",
+        "example": "We cannot answer with certainty."
+      },
+      {
+        "id": "l05u08w20",
+        "en": "inquiry form",
+        "ru": "форма запроса",
+        "example": "Please fill in the inquiry form."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Place, time and movement",
+    "ru": "Предлоги",
+    "goal": "Описывать маршрут, срок и продолжительность.",
+    "grammar": "Prepositions",
+    "rule": "At — точка или точное время, on — поверхность или день, in — внутри или месяц. Into/onto обозначают движение внутрь/на поверхность. During + событие, for + длительность, since + начальный момент, until + конечный момент, by + крайний срок. Сочетания учите в контексте.",
+    "reading": "The new office is above the bank and beside a small café. Visitors enter through the main door and walk along the hall. The office is open until five. Applications must arrive by Friday. During the meeting, phones should be silent.",
+    "listen": "A training session starts at ten on Monday. It lasts for two hours. Participants walk through the entrance hall and put their bags beneath the tables. They can ask questions during the session.",
+    "rq": [
+      [
+        "Where is the new office?",
+        "above the bank"
+      ],
+      [
+        "When must applications arrive?",
+        "by Friday"
+      ]
+    ],
+    "lq": [
+      [
+        "When does the session start?",
+        "at ten on Monday"
+      ],
+      [
+        "How long does it last?",
+        "two hours"
+      ]
+    ],
+    "gq": [
+      [
+        "Send the report ___ Friday. (by/during) (не позднее)",
+        "by"
+      ],
+      [
+        "The lesson lasts ___ two hours. (for/since)",
+        "for"
+      ],
+      [
+        "Put the file ___ the folder. (into/above) (внутрь)",
+        "into"
+      ]
+    ],
+    "speak": "Describe a route inside a building and give three time instructions.",
+    "write": "Write directions to a meeting room and specify the start time and deadline.",
+    "model": "Walk through the main entrance and along the hall. The room is beside the lift. The meeting starts at ten on Monday. Please send your notes by Friday.",
+    "feyn": "Объясните разницу между by Friday и until Friday. Почему during the meeting, но for two hours?",
+    "words": [
+      {
+        "id": "l05u09w01",
+        "en": "above",
+        "ru": "над",
+        "example": "The clock is above the door."
+      },
+      {
+        "id": "l05u09w02",
+        "en": "below",
+        "ru": "ниже",
+        "example": "The label is below the screen."
+      },
+      {
+        "id": "l05u09w03",
+        "en": "beneath",
+        "ru": "под",
+        "example": "The box is beneath the shelf."
+      },
+      {
+        "id": "l05u09w04",
+        "en": "beside",
+        "ru": "рядом",
+        "example": "The chair is beside the window."
+      },
+      {
+        "id": "l05u09w05",
+        "en": "within",
+        "ru": "в пределах",
+        "example": "Finish within an hour."
+      },
+      {
+        "id": "l05u09w06",
+        "en": "beyond",
+        "ru": "за пределами",
+        "example": "The park is beyond the bridge."
+      },
+      {
+        "id": "l05u09w07",
+        "en": "towards",
+        "ru": "по направлению к",
+        "example": "Walk towards the station."
+      },
+      {
+        "id": "l05u09w08",
+        "en": "through",
+        "ru": "через, сквозь",
+        "example": "Walk through the entrance."
+      },
+      {
+        "id": "l05u09w09",
+        "en": "along",
+        "ru": "вдоль",
+        "example": "Walk along the river."
+      },
+      {
+        "id": "l05u09w10",
+        "en": "against",
+        "ru": "прислонившись к, против",
+        "example": "The ladder is against the wall."
+      },
+      {
+        "id": "l05u09w11",
+        "en": "onto",
+        "ru": "на (движение)",
+        "example": "Put the box onto the shelf."
+      },
+      {
+        "id": "l05u09w12",
+        "en": "into",
+        "ru": "внутрь",
+        "example": "Put the documents into the folder."
+      },
+      {
+        "id": "l05u09w13",
+        "en": "out of",
+        "ru": "из",
+        "example": "Take the key out of the bag."
+      },
+      {
+        "id": "l05u09w14",
+        "en": "around",
+        "ru": "вокруг",
+        "example": "Walk around the building."
+      },
+      {
+        "id": "l05u09w15",
+        "en": "during",
+        "ru": "во время",
+        "example": "Do not talk during the test."
+      },
+      {
+        "id": "l05u09w16",
+        "en": "since",
+        "ru": "с (момента)",
+        "example": "The shop has been open since nine."
+      },
+      {
+        "id": "l05u09w17",
+        "en": "until",
+        "ru": "до",
+        "example": "Wait until noon."
+      },
+      {
+        "id": "l05u09w18",
+        "en": "throughout",
+        "ru": "на протяжении",
+        "example": "The office is open throughout the week."
+      },
+      {
+        "id": "l05u09w19",
+        "en": "via",
+        "ru": "через, посредством",
+        "example": "Send the document via email."
+      },
+      {
+        "id": "l05u09w20",
+        "en": "per",
+        "ru": "на, за единицу",
+        "example": "The price is ten dollars per person."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Verb patterns and integration",
+    "ru": "Модели глаголов",
+    "goal": "Выбирать инфинитив или -ing и строить связный текст.",
+    "grammar": "To-infinitive / -ing",
+    "rule": "Want, plan, decide, refuse, manage обычно требуют to + глагол. Enjoy, avoid, finish, consider требуют -ing. После предлога тоже -ing: capable of working. Stop doing — прекратить действие, stop to do — остановиться ради другого действия. У некоторых глаголов возможны обе модели.",
+    "reading": "A student wants to improve her English. She plans to study every morning and avoids checking her phone during lessons. She enjoys reading short stories. When she finishes writing, she checks her work. She manages to practise every day.",
+    "listen": "Our team intends to improve the service. We plan to review the process first. We will consider changing the form and encourage users to give feedback. We want to avoid making unnecessary changes.",
+    "rq": [
+      [
+        "What does she avoid?",
+        "checking her phone during lessons"
+      ],
+      [
+        "What does she enjoy?",
+        "reading short stories"
+      ]
+    ],
+    "lq": [
+      [
+        "What will the team review first?",
+        "the process"
+      ],
+      [
+        "What do they want to avoid?",
+        "making unnecessary changes"
+      ]
+    ],
+    "gq": [
+      [
+        "She decided ___ a course. (to join/joining)",
+        "to join"
+      ],
+      [
+        "Avoid ___ the same mistake. (make/making)",
+        "making"
+      ],
+      [
+        "We are capable of ___ the task. (finish/finishing)",
+        "finishing"
+      ]
+    ],
+    "speak": "Present a simple learning plan: two intentions, two habits and one action you want to avoid.",
+    "write": "Write a five-sentence learning or work plan using at least four different verb patterns.",
+    "model": "I plan to study every morning. I enjoy reading short articles. I avoid checking my phone during practice. I will consider joining a conversation club. I hope to improve my writing.",
+    "feyn": "Почему enjoy reading, но decide to read? Объясните stop talking и stop to talk.",
+    "words": [
+      {
+        "id": "l05u10w01",
+        "en": "avoid",
+        "ru": "избегать",
+        "example": "Avoid making the same mistake."
+      },
+      {
+        "id": "l05u10w02",
+        "en": "refuse",
+        "ru": "отказываться",
+        "example": "He refused to sign the form."
+      },
+      {
+        "id": "l05u10w03",
+        "en": "manage",
+        "ru": "суметь, управлять",
+        "example": "She managed to finish on time."
+      },
+      {
+        "id": "l05u10w04",
+        "en": "fail",
+        "ru": "не суметь",
+        "example": "He failed to answer the question."
+      },
+      {
+        "id": "l05u10w05",
+        "en": "offer assistance",
+        "ru": "предложить помощь",
+        "example": "We can offer assistance."
+      },
+      {
+        "id": "l05u10w06",
+        "en": "practise",
+        "ru": "практиковаться",
+        "example": "She practises speaking daily."
+      },
+      {
+        "id": "l05u10w07",
+        "en": "keep",
+        "ru": "продолжать, хранить",
+        "example": "Keep working on the task."
+      },
+      {
+        "id": "l05u10w08",
+        "en": "stop doing",
+        "ru": "прекратить действие",
+        "example": "Please stop doing that."
+      },
+      {
+        "id": "l05u10w09",
+        "en": "continue",
+        "ru": "продолжать",
+        "example": "We can continue working."
+      },
+      {
+        "id": "l05u10w10",
+        "en": "allow",
+        "ru": "разрешать",
+        "example": "They allow visitors to enter."
+      },
+      {
+        "id": "l05u10w11",
+        "en": "prevent",
+        "ru": "предотвращать",
+        "example": "The lock prevents people from entering."
+      },
+      {
+        "id": "l05u10w12",
+        "en": "encourage",
+        "ru": "поощрять",
+        "example": "We encourage students to read."
+      },
+      {
+        "id": "l05u10w13",
+        "en": "persuade",
+        "ru": "убеждать",
+        "example": "She persuaded him to join."
+      },
+      {
+        "id": "l05u10w14",
+        "en": "refuse permission",
+        "ru": "отказать в разрешении",
+        "example": "They may refuse permission."
+      },
+      {
+        "id": "l05u10w15",
+        "en": "intend to",
+        "ru": "намереваться",
+        "example": "I intend to apply next week."
+      },
+      {
+        "id": "l05u10w16",
+        "en": "consider doing",
+        "ru": "рассматривать возможность",
+        "example": "We will consider doing the work ourselves."
+      },
+      {
+        "id": "l05u10w17",
+        "en": "finish doing",
+        "ru": "закончить действие",
+        "example": "Finish doing your homework first."
+      },
+      {
+        "id": "l05u10w18",
+        "en": "worth",
+        "ru": "стоящий, достойный",
+        "example": "The book is worth reading."
+      },
+      {
+        "id": "l05u10w19",
+        "en": "capable",
+        "ru": "способный",
+        "example": "She is capable of leading the team."
+      },
+      {
+        "id": "l05u10w20",
+        "en": "independent",
+        "ru": "самостоятельный",
+        "example": "He is an independent learner."
+      }
+    ]
+  }
+]

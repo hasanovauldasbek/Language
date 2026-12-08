@@ -1,0 +1,201 @@
+﻿unit,id,word,meaning_ru,example
+1,l03u01w01,avenue,проспект,The museum is on this avenue.
+1,l03u01w02,square,площадь,We meet in the square.
+1,l03u01w03,bridge,мост,Cross the bridge.
+1,l03u01w04,river,река,The river is wide.
+1,l03u01w05,building,здание,That building is tall.
+1,l03u01w06,entrance,вход,The entrance is on the left.
+1,l03u01w07,exit,выход,Follow the exit sign.
+1,l03u01w08,pavement,тротуар,Walk on the pavement.
+1,l03u01w09,crossing,переход,Use the crossing.
+1,l03u01w10,traffic,дорожное движение,Traffic is heavy today.
+1,l03u01w11,light,светофор (traffic light),Wait at the traffic light.
+1,l03u01w12,block,квартал,Walk one block.
+1,l03u01w13,route,маршрут,This route is shorter.
+1,l03u01w14,distance,расстояние,The distance is two kilometres.
+1,l03u01w15,kilometre,километр,It is one kilometre away.
+1,l03u01w16,landmark,ориентир,The tower is a landmark.
+1,l03u01w17,tower,башня,You can see the tower.
+1,l03u01w18,roundabout,круговой перекрёсток,Turn at the roundabout.
+1,l03u01w19,path,тропинка,Follow the path.
+1,l03u01w20,location,местоположение,Send me the location.
+2,l03u02w01,museum,музей,The museum opens at ten.
+2,l03u02w02,library,библиотека,I borrow books from the library.
+2,l03u02w03,theatre,театр,The theatre is near the square.
+2,l03u02w04,gallery,галерея,The gallery is upstairs.
+2,l03u02w05,exhibition,выставка,The exhibition ends on Sunday.
+2,l03u02w06,visitor,посетитель,Every visitor needs a ticket.
+2,l03u02w07,guide,гид,The guide speaks English.
+2,l03u02w08,admission,входная плата,Admission is free today.
+2,l03u02w09,entrance fee,плата за вход,The entrance fee is five pounds.
+2,l03u02w10,opening,открытие,The opening is at nine.
+2,l03u02w11,closing,закрытие,Closing time is six.
+2,l03u02w12,floor,этаж,The café is on the first floor.
+2,l03u02w13,stairs,лестница,Take the stairs.
+2,l03u02w14,lift,лифт,The lift is over there.
+2,l03u02w15,upstairs,"наверх, наверху",Go upstairs.
+2,l03u02w16,downstairs,"вниз, внизу",The toilets are downstairs.
+2,l03u02w17,toilet,туалет,Where is the toilet?
+2,l03u02w18,accessible,доступный,The entrance is accessible.
+2,l03u02w19,quiet,тихий,Please be quiet in the library.
+2,l03u02w20,borrow,брать взаймы,Can I borrow this book?
+3,l03u03w01,underground,метро,We take the underground.
+3,l03u03w02,tram,трамвай,The tram is coming.
+3,l03u03w03,coach,междугородний автобус,The coach leaves at noon.
+3,l03u03w04,taxi,такси,Let's book a taxi.
+3,l03u03w05,fare,стоимость проезда,The fare is two pounds.
+3,l03u03w06,service,"рейс, обслуживание",The next service is at ten.
+3,l03u03w07,connection,"пересадка, соединение",We have a connection at Central.
+3,l03u03w08,transfer,пересадка,Allow time for the transfer.
+3,l03u03w09,single,билет в одну сторону,"A single, please."
+3,l03u03w10,return ticket,билет туда и обратно,I need a return ticket.
+3,l03u03w11,queue,очередь,Join the queue.
+3,l03u03w12,seat,сиденье,Is this seat free?
+3,l03u03w13,conductor,кондуктор,Ask the conductor.
+3,l03u03w14,timetable,расписание,Check the timetable.
+3,l03u03w15,delay,задержка,There is a ten-minute delay.
+3,l03u03w16,cancel,отменять,They may cancel the service.
+3,l03u03w17,departure,отправление,Departure is at eight.
+3,l03u03w18,arrival,прибытие,Arrival is at nine.
+3,l03u03w19,board,садиться в транспорт,Board the train now.
+3,l03u03w20,validate,валидировать билет,Validate your ticket before boarding.
+4,l03u04w01,luggage,багаж,Keep your luggage with you.
+4,l03u04w02,suitcase,чемодан,This suitcase is heavy.
+4,l03u04w03,backpack,рюкзак,My backpack is small.
+4,l03u04w04,passport,паспорт,Show your passport.
+4,l03u04w05,visa,виза,Check whether you need a visa.
+4,l03u04w06,terminal,терминал,We need Terminal Two.
+4,l03u04w07,gate,выход на посадку,Go to Gate Twelve.
+4,l03u04w08,boarding,посадка,Boarding begins at seven.
+4,l03u04w09,security,служба безопасности,We go through security.
+4,l03u04w10,customs,таможня,Follow the signs to customs.
+4,l03u04w11,check-in,регистрация,Check-in closes at six.
+4,l03u04w12,baggage,багаж,Where is baggage reclaim?
+4,l03u04w13,belt,"лента, ремень",The bags are on belt three.
+4,l03u04w14,domestic,внутренний,This is a domestic flight.
+4,l03u04w15,international,международный,It is an international flight.
+4,l03u04w16,destination,пункт назначения,What is your destination?
+4,l03u04w17,abroad,за границей,She works abroad.
+4,l03u04w18,land,приземляться,We land at noon.
+4,l03u04w19,depart,отправляться,We depart at eight.
+4,l03u04w20,miss,пропускать,Do not miss your flight.
+5,l03u05w01,hotel,гостиница,The hotel is near the station.
+5,l03u05w02,reception,стойка регистрации,Ask at reception.
+5,l03u05w03,reservation,бронирование,I have a reservation.
+5,l03u05w04,confirm,подтвердить,Please confirm the booking.
+5,l03u05w05,booking,бронирование,Your booking is for two nights.
+5,l03u05w06,guest,гость,The guest needs a key.
+5,l03u05w07,hostel,хостел,The hostel has a kitchen.
+5,l03u05w08,accommodation,жильё,We need accommodation.
+5,l03u05w09,double,двухместный,We booked a double room.
+5,l03u05w10,available,"доступный, свободный",Is a room available?
+5,l03u05w11,included,включённый,Is breakfast included?
+5,l03u05w12,deposit,залог,A deposit is required.
+5,l03u05w13,charge,плата,There is an extra charge.
+5,l03u05w14,bill,счёт,Could I have the bill?
+5,l03u05w15,checkout,выезд,Checkout is at eleven.
+5,l03u05w16,towel rail,держатель полотенца,The towel rail is broken.
+5,l03u05w17,blanket,одеяло,Could I have a blanket?
+5,l03u05w18,pillow,подушка,I need another pillow.
+5,l03u05w19,noisy,шумный,The room is noisy.
+5,l03u05w20,comfortable,удобный,The bed is comfortable.
+6,l03u06w01,post,почта,I send the letter by post.
+6,l03u06w02,parcel,посылка,I need to send a parcel.
+6,l03u06w03,envelope,конверт,Put the letter in the envelope.
+6,l03u06w04,stamp,марка,I need a stamp.
+6,l03u06w05,delivery,доставка,Delivery takes two days.
+6,l03u06w06,collect,забирать,Collect your parcel here.
+6,l03u06w07,counter,стойка,Go to counter four.
+6,l03u06w08,clerk,служащий,Ask the clerk for help.
+6,l03u06w09,weigh,взвешивать,Please weigh this parcel.
+6,l03u06w10,weight,вес,What is the weight?
+6,l03u06w11,package,"упаковка, посылка",The package is sealed.
+6,l03u06w12,tracking,отслеживание,Here is the tracking number.
+6,l03u06w13,signature,подпись,We need your signature.
+6,l03u06w14,sign,подписывать,"Sign here, please."
+6,l03u06w15,postcode,почтовый индекс,Write the postcode clearly.
+6,l03u06w16,sender,отправитель,The sender lives in London.
+6,l03u06w17,recipient,получатель,The recipient signs for the parcel.
+6,l03u06w18,label,этикетка,Put the label on the box.
+6,l03u06w19,fragile,хрупкий,The contents are fragile.
+6,l03u06w20,insured,застрахованный,Is the parcel insured?
+7,l03u07w01,account,счёт,I need to open an account.
+7,l03u07w02,balance,остаток,Check your balance.
+7,l03u07w03,withdraw,снимать деньги,I want to withdraw cash.
+7,l03u07w04,exchange,обменивать,Where can I exchange money?
+7,l03u07w05,currency,валюта,What currency do you use?
+7,l03u07w06,rate,курс,What is the exchange rate?
+7,l03u07w07,fee,комиссия,There is a small fee.
+7,l03u07w08,amount,сумма,Enter the amount.
+7,l03u07w09,payment,платёж,The payment is complete.
+7,l03u07w10,machine,автомат,Use the ticket machine.
+7,l03u07w11,PIN,ПИН-код,Never share your PIN.
+7,l03u07w12,transaction,операция,The transaction is complete.
+7,l03u07w13,statement,выписка,I need a bank statement.
+7,l03u07w14,branch,отделение,This branch opens at nine.
+7,l03u07w15,refund,возврат денег,Can I get a refund?
+7,l03u07w16,contactless,бесконтактный,Can I pay contactless?
+7,l03u07w17,total,итоговая сумма,The total is twelve pounds.
+7,l03u07w18,receipt number,номер квитанции,Keep the receipt number.
+7,l03u07w19,secure,безопасный,Use a secure connection.
+7,l03u07w20,limit,лимит,What is the daily limit?
+8,l03u08w01,clinic,клиника,The clinic opens at nine.
+8,l03u08w02,dentist,стоматолог,I need to see a dentist.
+8,l03u08w03,emergency,экстренная ситуация,Call for help in an emergency.
+8,l03u08w04,ambulance,скорая помощь,An ambulance is on its way.
+8,l03u08w05,police,полиция,Ask the police for help.
+8,l03u08w06,officer,"сотрудник, офицер",The officer asks for my name.
+8,l03u08w07,lost,потерянный,My bag is lost.
+8,l03u08w08,stolen,украденный,My bicycle was stolen.
+8,l03u08w09,describe,описывать,Can you describe the bag?
+8,l03u08w10,details,подробности,Write down the details.
+8,l03u08w11,contact,контакт,Give us a contact number.
+8,l03u08w12,safe,безопасный,Stay in a safe place.
+8,l03u08w13,danger,опасность,Keep away from danger.
+8,l03u08w14,injury,травма,Tell the nurse about the injury.
+8,l03u08w15,accident,несчастный случай,There was an accident.
+8,l03u08w16,assistance,помощь,I need assistance.
+8,l03u08w17,report number,номер заявления,Keep the report number.
+8,l03u08w18,witness,свидетель,A witness saw the accident.
+8,l03u08w19,identify,опознать,Can you identify the suitcase?
+8,l03u08w20,missing,пропавший,My wallet is missing.
+9,l03u09w01,institution,учреждение,This institution serves the public.
+9,l03u09w02,authority,орган власти,Contact the local authority.
+9,l03u09w03,council,муниципальный совет,The council provides local services.
+9,l03u09w04,department,отдел,Which department handles requests?
+9,l03u09w05,public,общественный,This is a public service.
+9,l03u09w06,citizen,гражданин,Every citizen can ask for information.
+9,l03u09w07,resident,житель,Residents can use this service.
+9,l03u09w08,application,заявление,Complete the application.
+9,l03u09w09,applicant,заявитель,The applicant needs identification.
+9,l03u09w10,request,запрос,Submit a request online.
+9,l03u09w11,submit,подавать,Submit the form by Friday.
+9,l03u09w12,required,необходимый,A signature is required.
+9,l03u09w13,copy of ID,копия удостоверения,Bring a copy of ID.
+9,l03u09w14,identification,удостоверение личности,Please bring identification.
+9,l03u09w15,certificate,"справка, сертификат",I need a certificate.
+9,l03u09w16,permit,разрешение,Apply for a parking permit.
+9,l03u09w17,deadline,крайний срок,The deadline is Friday.
+9,l03u09w18,process,"процесс, обрабатывать",The process takes five days.
+9,l03u09w19,status,статус,Check the application status.
+9,l03u09w20,outcome,результат,We will explain the outcome.
+10,l03u10w01,complaint,жалоба,I want to make a complaint.
+10,l03u10w02,issue,"вопрос, проблема",Please explain the issue.
+10,l03u10w03,fault,неисправность,There is a fault with the lift.
+10,l03u10w04,repair,ремонтировать,They will repair the lift.
+10,l03u10w05,replace,заменять,Can you replace this item?
+10,l03u10w06,damaged,повреждённый,The package is damaged.
+10,l03u10w07,incorrect,неверный,The address is incorrect.
+10,l03u10w08,solution,решение проблемы,We need a solution.
+10,l03u10w09,resolve,решать проблему,We will resolve the issue.
+10,l03u10w10,apologise,извиняться,We apologise for the delay.
+10,l03u10w11,inconvenience,неудобство,Sorry for the inconvenience.
+10,l03u10w12,arrange,организовать,We can arrange a repair.
+10,l03u10w13,follow-up,последующее обращение,Send a follow-up message.
+10,l03u10w14,reference,ссылочный номер,Quote your reference number.
+10,l03u10w15,evidence,доказательство,Keep the evidence of payment.
+10,l03u10w16,update,обновление,Please send an update.
+10,l03u10w17,expected,ожидаемый,What is the expected date?
+10,l03u10w18,response,ответ,We await your response.
+10,l03u10w19,escalate,передавать на более высокий уровень,Please escalate the issue if necessary.
+10,l03u10w20,satisfaction,удовлетворённость,We measure customer satisfaction.

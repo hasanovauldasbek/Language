@@ -1,0 +1,370 @@
+# Some and any|Some и any
+R|Some обычно употребляется в утверждениях, any — в нейтральных вопросах и отрицаниях. В предложениях и просьбах, предполагающих согласие, часто используется some: Would you like some tea? Any может означать любой в утвердительном предложении. Оба слова сочетаются с множественным числом и неисчисляемыми существительными; контекст определяет выбор.
+C|We have some milk.|We have any milk. (обычное утверждение)|Some выражает неопределённое положительное количество.
+C|We don't have any milk.|We don't have some milk. (нейтральное отрицание)|Any обычно следует за отрицанием.
+C|Would you like some tea?|Would you like any tea? (иной оттенок)|Some естественно в предложении угощения.
+F|There are ___ apples on the table. (some/any) (обычное утверждение)|some|Положительное количество.
+F|We don't have ___ sugar. (any/some) (нейтральное отрицание)|any|Отрицание.
+F|Would you like ___ coffee? (some/none) |some|Предложение угощения.
+F|You can choose ___ seat. (any/much)|any|Любое место.
+F|Are there ___ chairs left? (any/much)|any|Нейтральный вопрос.
+T|We have some paper. → negative with any|We don't have any paper.|Отрицание с any.
+T|There are some tickets. → neutral question with any|Are there any tickets?|Вопрос с any.
+T|They have some pens. → negative with any|They don't have any pens.|Don't + any.
+T|I have some milk. → neutral question addressed to you|Do you have any milk?|Do + you + any.
+READ|Preparing refreshments|We have some tea. There are some biscuits on a plate. We don't have any milk. You can choose any cup.
+RQ|What drink is available? (tea/juice)|tea|Первое предложение.
+RQ|What is missing? (milk/biscuits)|milk|Третье предложение.
+RQ|Can you choose any cup? (yes/no)|yes|Последнее предложение.
+L|We have some water. We don't have any juice. Would you like some tea?
+LQ|What is available? (water/juice)|water|Первое предложение.
+LQ|What is missing? (juice/water)|juice|Второе предложение.
+LQ|What is offered? (tea/milk)|tea|Последний вопрос.
+S|Предложите напитки гостю, спросите о наличии и сообщите, чего нет. Используйте some и any.|Would you like some tea? We have some water. We don't have any juice. Do you need any sugar?
+W|Напишите сообщение о наличии материалов и двух недостающих предметах; завершите вопросом.|We have some paper. We don't have any folders. We don't have any pens. Do you have any spare pens?
+X|There isn't ___ water left. (any/some) (нейтральное отрицание)|any|Отрицание.
+X|Please take ___ biscuits. (some/much)|some|Предложение.
+X|You may use ___ of these desks. (any/much)|any|Свободный выбор.
+V|We have|some milk.|Some выражает неопределённое положительное количество.
+V|We don't|have any milk.|Any обычно следует за отрицанием.
+V|Would you|like some tea?|Some естественно в предложении угощения.
+B|We have some tea.|Восстановите предложение 1 из текста урока по памяти.
+B|There are some biscuits on a plate.|Восстановите предложение 2 из текста урока по памяти.
+B|We don't have any milk.|Восстановите предложение 3 из текста урока по памяти.
+B|You can choose any cup.|Восстановите предложение 4 из текста урока по памяти.
+E|There are [any] apples on the table.  (обычное утверждение) — замените форму в квадратных скобках.|some|Положительное количество.
+E|We don't have [some] sugar.  (нейтральное отрицание) — замените форму в квадратных скобках.|any|Отрицание.
+E|Would you like [none] coffee? — замените форму в квадратных скобках.|some|Предложение угощения.
+# Much and many|Much и many
+R|Many употребляется с исчисляемыми существительными во множественном числе, much — с неисчисляемыми. How many спрашивает о числе, how much — о количестве или цене. Much и many особенно часты в вопросах и отрицаниях; в разговорных утверждениях естественнее a lot of. Much может также усиливать сравнительную степень: much better.
+C|many reports|much reports|Reports можно посчитать.
+C|much information|many information|Information неисчисляемое.
+C|How many chairs?|How much chairs?|Chairs — множественное число.
+F|How ___ people arrived? (many/much)|many|People — plural.
+F|We don't have ___ time. (much/many)|much|Time неисчисляемое.
+F|How ___ equipment do we need? (much/many)|much|Equipment неисчисляемое.
+F|There aren't ___ rooms. (many/much)|many|Rooms — plural.
+F|This is ___ better. (much/many)|much|Усиление сравнительной степени.
+T|We need ten chairs. → ask with How many|How many chairs do we need?|Вопрос о числе.
+T|We need some water. → ask with How much|How much water do we need?|Вопрос о количестве.
+T|There are twenty files. → ask with How many|How many files are there?|Files — plural.
+T|The ticket costs ten pounds. → ask with How much|How much does the ticket cost?|Вопрос о цене.
+READ|Planning a workshop|How many participants can attend? We do not have many chairs. How much space is available? We do not have much time to prepare.
+RQ|What is the first question about? (participants/prices)|participants|Первое предложение.
+RQ|What is limited besides time? (chairs/food)|chairs|Второе предложение.
+RQ|What does the third question ask about? (space/time)|space|Третье предложение.
+L|We don't have much time. How many people are coming? There aren't many empty seats.
+LQ|What is limited first? (time/money)|time|Первое предложение.
+LQ|What does the question concern? (people/tickets)|people|Второе предложение.
+LQ|Are many seats empty? (yes/no)|no|Последнее предложение.
+S|Спросите о числе участников и количестве времени, затем сообщите об ограничениях.|How many people are coming? How much time do we have? We don't have many chairs. We don't have much space.
+W|Составьте четыре вопроса для подготовки совещания, используя how many и how much.|How many people will attend? How much time is available? How many copies do we need? How much paper is left?
+X|How ___ money is left? (much/many)|much|Money неисчисляемое.
+X|How ___ documents are missing? (many/much)|many|Plural.
+X|We haven't received ___ feedback. (much/many)|much|Feedback неисчисляемое.
+V|many|reports|Reports можно посчитать.
+V|much|information|Information неисчисляемое.
+V|How|many chairs?|Chairs — множественное число.
+B|How many participants can attend?|Восстановите предложение 1 из текста урока по памяти.
+B|We do not have many chairs.|Восстановите предложение 2 из текста урока по памяти.
+B|How much space is available?|Восстановите предложение 3 из текста урока по памяти.
+B|We do not have much time to prepare.|Восстановите предложение 4 из текста урока по памяти.
+E|How [much] people arrived? — замените форму в квадратных скобках.|many|People — plural.
+E|We don't have [many] time. — замените форму в квадратных скобках.|much|Time неисчисляемое.
+E|How [many] equipment do we need? — замените форму в квадратных скобках.|much|Equipment неисчисляемое.
+# Few and little|Few, a few, little, a little
+R|Few и a few относятся к исчисляемому множественному числу, little и a little — к неисчисляемому. Few/little подчёркивают малое количество, часто недостаток; a few/a little обозначают некоторое количество, обычно с более положительной оценкой. Это не точные числа. A few of/a little of употребляются перед определённой группой или местоимением.
+C|We have a few minutes.|We have few minutes. (иной смысл)|A few означает некоторое время, few подчёркивает нехватку.
+C|There is a little milk.|There is little milk. (иной смысл)|A little — немного; little — мало.
+C|a few chairs|a little chairs|Chairs — исчисляемые во множественном числе.
+F|We have ___ time, so we must hurry. (little/few)|little|Time неисчисляемое, нехватка.
+F|There are ___ chairs; we can seat three more people. (a few/a little)|a few|Исчисляемые предметы.
+F|Add ___ salt. (a little/a few)|a little|Salt неисчисляемое.
+F|Very ___ people came, so we cancelled the event. (few/little)|few|People — plural.
+F|___ of the files are ready. (A few/A little)|A few|Files — plural.
+T|We have some minutes. → use a few|We have a few minutes.|Некоторое число минут.
+T|There is some water. → use a little|There is a little water.|Некоторое количество воды.
+T|We have almost no time. → use very little|We have very little time.|Подчёркиваем нехватку.
+T|Almost no people came. → use very few|Very few people came.|Подчёркиваем малое число.
+READ|Before the deadline|We have a few documents ready. There is little time left. A few colleagues can help. We have a little money for printing.
+RQ|What is ready? (documents/tickets)|documents|Первое предложение.
+RQ|What is scarce? (time/paper)|time|Второе предложение.
+RQ|What is the money for? (printing/travel)|printing|Последнее предложение.
+L|We have a few chairs. There is little space. We can add a little water.
+LQ|What do we have? (chairs/desks)|chairs|Первое предложение.
+LQ|Is space limited? (yes/no)|yes|Little выражает нехватку.
+LQ|What can we add? (water/salt)|water|Последнее предложение.
+S|Опишите ресурсы перед дедлайном: что есть в небольшом количестве и чего почти нет.|We have a few files. We have very little time. There is a little paper left. Few people can help.
+W|Составьте четыре предложения с few, a few, little, a little. Поясните, где выражается недостаток.|Few people came. A few colleagues stayed. There is little time. We have a little water.
+X|We have ___ hope of success; the problem is serious. (little/few)|little|Hope в этом смысле неисчисляемое.
+X|I bought ___ apples. (a few/a little)|a few|Plural.
+X|Add ___ oil. (a little/a few)|a little|Oil неисчисляемое.
+V|We have|a few minutes.|A few означает некоторое время, few подчёркивает нехватку.
+V|There is|a little milk.|A little — немного; little — мало.
+V|a|few chairs|Chairs — исчисляемые во множественном числе.
+B|We have a few documents ready.|Восстановите предложение 1 из текста урока по памяти.
+B|There is little time left.|Восстановите предложение 2 из текста урока по памяти.
+B|A few colleagues can help.|Восстановите предложение 3 из текста урока по памяти.
+B|We have a little money for printing.|Восстановите предложение 4 из текста урока по памяти.
+E|We have [few] time, so we must hurry. — замените форму в квадратных скобках.|little|Time неисчисляемое, нехватка.
+E|There are [a little] chairs; we can seat three more people. — замените форму в квадратных скобках.|a few|Исчисляемые предметы.
+E|Add [a few] salt. — замените форму в квадратных скобках.|a little|Salt неисчисляемое.
+# A lot of and plenty of|Большие количества
+R|A lot of и lots of сочетаются с исчисляемым множественным числом и неисчисляемыми существительными. Plenty of означает достаточно или больше, чем нужно, а не просто много. A lot без of употребляется самостоятельно или как наречие: We travel a lot. Согласование определяется существительным: a lot of work is, a lot of tasks are.
+C|a lot of work|a lot work|Перед существительным необходимо of.
+C|A lot of tasks are ready.|A lot of tasks is ready.|Tasks — plural.
+C|We have plenty of time.|We have plenty time.|Plenty of + noun.
+F|We have a lot ___ work. (of/—)|of|Перед work нужно of.
+F|A lot of people ___ waiting. (are/is)|are|People — plural.
+F|There ___ lots of space. (is/are)|is|Space неисчисляемое.
+F|Don't worry; we have plenty ___ time. (of/—)|of|Plenty of.
+F|She travels a ___. (lot/lot of)|lot|Самостоятельное наречие без of.
+T|We have many tasks. → use a lot of|We have a lot of tasks.|Подходит для plural.
+T|We have much work. → use a lot of|We have a lot of work.|Подходит для неисчисляемого.
+T|We have more than enough time. → use plenty of|We have plenty of time.|Избыток относительно потребности.
+T|Many visitors are here. → use lots of|Lots of visitors are here.|Plural agreement.
+READ|A busy centre|A lot of visitors are here. There is plenty of space in the hall. We have lots of forms. The staff work a lot.
+RQ|Who is here? (visitors/drivers)|visitors|Первое предложение.
+RQ|Where is there plenty of space? (in the hall/in the lift)|in the hall|Второе предложение.
+RQ|What do we have? (forms/food)|forms|Третье предложение.
+L|We have lots of chairs. There is plenty of water. A lot of people are waiting.
+LQ|What do we have? (chairs/tables)|chairs|Первое предложение.
+LQ|What is plentiful? (water/juice)|water|Второе предложение.
+LQ|Who is waiting? (people/drivers)|people|Последнее предложение.
+S|Опишите загруженность учреждения и доступные ресурсы, используя a lot of, lots of, plenty of.|A lot of people are here. We have lots of forms. There is plenty of time. We work a lot.
+W|Напишите четыре предложения о ресурсах: два с plural, одно с неисчисляемым, одно с a lot без of.|A lot of chairs are free. Lots of forms are ready. There is plenty of paper. We print a lot.
+X|There are lots ___ books. (of/—)|of|Lots of + noun.
+X|A lot of information ___ available. (is/are)|is|Information неисчисляемое.
+X|We have plenty ___ seats. (of/—)|of|Plenty of.
+V|a lot|of work|Перед существительным необходимо of.
+V|A lot of|tasks are ready.|Tasks — plural.
+V|We have|plenty of time.|Plenty of + noun.
+B|A lot of visitors are here.|Восстановите предложение 1 из текста урока по памяти.
+B|There is plenty of space in the hall.|Восстановите предложение 2 из текста урока по памяти.
+B|We have lots of forms.|Восстановите предложение 3 из текста урока по памяти.
+B|The staff work a lot.|Восстановите предложение 4 из текста урока по памяти.
+E|We have a lot [—] work. — замените форму в квадратных скобках.|of|Перед work нужно of.
+E|A lot of people [is] waiting. — замените форму в квадратных скобках.|are|People — plural.
+E|There [are] lots of space. — замените форму в квадратных скобках.|is|Space неисчисляемое.
+# Enough and too much|Enough, too much, too many
+R|Enough ставится перед существительным (enough time), но после прилагательного или наречия (fast enough). Too much/too many означают избыточное количество, которое создаёт проблему. Too + adjective выражает превышение нужного качества. Enough to + глагол описывает достаточность для цели. Не путайте too с very: very усиливает, too выражает превышение.
+C|enough space|space enough (нейтральный порядок)|Enough перед существительным.
+C|large enough|enough large|Enough после прилагательного.
+C|too many emails|too much emails|Emails — plural.
+F|We have ___ chairs. (enough/too much)|enough|Перед исчисляемым plural.
+F|The room is big ___. (enough/too)|enough|После прилагательного.
+F|There is too ___ noise. (much/many)|much|Noise неисчисляемое.
+F|There are too ___ requests. (many/much)|many|Requests — plural.
+F|It is ___ heavy to lift alone. (too/enough)|too|Too + adjective.
+T|The room is sufficiently large. → use enough|The room is large enough.|После adjective.
+T|We have sufficient time. → use enough|We have enough time.|Перед noun.
+T|There are more chairs than we need. → use too many|There are too many chairs.|Избыток исчисляемых.
+T|There is more noise than we can tolerate. → use too much|There is too much noise.|Избыток неисчисляемого.
+READ|Choosing a meeting room|The room is large enough. We have enough chairs. There is too much noise outside. There are too many cables on the floor.
+RQ|Is the room large enough? (yes/no)|yes|Первое предложение.
+RQ|What is sufficient? (chairs/cables)|chairs|Второе предложение.
+RQ|What is on the floor? (cables/paper)|cables|Последнее предложение.
+L|We have enough time. The screen is bright enough. There are too many people in the room.
+LQ|What is sufficient? (time/money)|time|Первое предложение.
+LQ|Is the screen bright enough? (yes/no)|yes|Второе предложение.
+LQ|What is excessive? (people/chairs)|people|Последнее предложение.
+S|Оцените комнату для встречи, используя enough, too much, too many и adjective + enough.|The room is big enough. We have enough seats. There is too much noise. There are too many bags on the floor.
+W|Напишите оценку ресурсов проекта: достаточность, недостаточность, избыток и рекомендацию.|We have enough paper. The room is not large enough. There are too many tasks. We should move the meeting.
+X|The text is clear ___. (enough/too)|enough|После adjective.
+X|We received too ___ messages. (many/much)|many|Plural.
+X|We don't have ___ information to decide. (enough/many)|enough|Enough перед noun.
+V|enough|space|Enough перед существительным.
+V|large|enough|Enough после прилагательного.
+V|too|many emails|Emails — plural.
+B|The room is large enough.|Восстановите предложение 1 из текста урока по памяти.
+B|We have enough chairs.|Восстановите предложение 2 из текста урока по памяти.
+B|There is too much noise outside.|Восстановите предложение 3 из текста урока по памяти.
+B|There are too many cables on the floor.|Восстановите предложение 4 из текста урока по памяти.
+E|We have [too much] chairs. — замените форму в квадратных скобках.|enough|Перед исчисляемым plural.
+E|The room is big [too]. — замените форму в квадратных скобках.|enough|После прилагательного.
+E|There is too [many] noise. — замените форму в квадратных скобках.|much|Noise неисчисляемое.
+# All and most|All, most, some of
+R|All, most, some обозначают долю группы. All students относится ко всем студентам в заданном общем контексте; all of the students — ко всей конкретной группе. Most students — большинство, most of our students — большинство конкретной группы. Перед личным местоимением используется of: all of them. All the students и all of the students оба возможны. Most of без определителя перед обычным существительным обычно неверно.
+C|most students|most of students|Перед общим plural noun — most без of.
+C|all of them|all them (нейтральная форма)|Перед личным местоимением используем of.
+C|some of our files|some of files|Of вводит определённую группу.
+F|___ people in this survey agreed. (Most/Most of) |Most|Перед noun без определителя.
+F|All ___ them arrived. (of/—)|of|Перед them нужен of.
+F|Most ___ our files are ready. (of/—)|of|Our определяет группу.
+F|___ the tickets are sold. (All/Every)|All|All перед the + plural.
+F|Some ___ these forms are incomplete. (of/—)|of|Of перед these.
+T|All the chairs are free. → add of|All of the chairs are free.|All of + определённая группа.
+T|Most of the visitors waited. → replace the visitors with them|Most of them waited.|Of перед them.
+T|Some of our files are ready. → replace our files with them|Some of them are ready.|Of перед them.
+T|All of the forms are signed. → omit of|All the forms are signed.|All + the без of допустимо.
+READ|Survey results|Most visitors liked the service. All of the staff attended training. Some of our forms need revision. All of them will be checked tomorrow.
+RQ|Who liked the service in the majority? (visitors/staff)|visitors|Первое предложение.
+RQ|Who attended training? (all of the staff/some of the visitors)|all of the staff|Второе предложение.
+RQ|When will forms be checked? (tomorrow/today)|tomorrow|Последнее предложение.
+L|All of our tickets are sold. Most visitors arrived early. Some of them are waiting outside.
+LQ|What is sold? (tickets/books)|tickets|Первое предложение.
+LQ|Did most visitors arrive early or late?|early|Второе предложение.
+LQ|Where are some waiting? (outside/inside)|outside|Последнее предложение.
+S|Устно представьте результаты условного опроса. Используйте all, most и some of.|All of our staff replied. Most visitors were happy. Some of them asked for more information.
+W|Напишите краткий отчёт о вымышленной группе из десяти участников. Укажите доли и согласуйте их со смыслом.|All ten participants replied. Most of them liked the training. Some of our participants asked for more practice.
+X|___ of us are ready. (All/Every)|All|All of + pronoun.
+X|Most ___ the reports are complete. (of/—)|of|Of перед the.
+X|___ students use the library. (Most/Most of)|Most|Общее существительное без определителя.
+V|most|students|Перед общим plural noun — most без of.
+V|all|of them|Перед личным местоимением используем of.
+V|some of|our files|Of вводит определённую группу.
+B|Most visitors liked the service.|Восстановите предложение 1 из текста урока по памяти.
+B|All of the staff attended training.|Восстановите предложение 2 из текста урока по памяти.
+B|Some of our forms need revision.|Восстановите предложение 3 из текста урока по памяти.
+B|All of them will be checked tomorrow.|Восстановите предложение 4 из текста урока по памяти.
+E|[Most of] people in this survey agreed. — замените форму в квадратных скобках.|Most|Перед noun без определителя.
+E|All [—] them arrived. — замените форму в квадратных скобках.|of|Перед them нужен of.
+E|Most [—] our files are ready. — замените форму в квадратных скобках.|of|Our определяет группу.
+# Each and every|Each, every, every one
+R|Each выделяет каждого участника отдельно; every охватывает всех участников группы по одному. Оба обычно стоят перед исчисляемым существительным единственного числа с singular verb. Each of + определённая группа или местоимение; every one of + группа. Every of неверно. Each может стоять после подлежащего во множественном числе: They each have a key.
+C|Every student has a card.|Every students have a card.|Every + singular noun + singular verb.
+C|each of the rooms|each of rooms|После of нужна определённая группа.
+C|every one of us|every of us|Нужна форма every one of.
+F|Each student ___ a card. (has/have)|has|Singular.
+F|Every ___ is checked. (file/files)|file|Every + singular.
+F|Each ___ us has a task. (of/—)|of|Each of + pronoun.
+F|Every ___ of the forms is signed. (one/ones)|one|Every one of.
+F|They each ___ a key. (have/has)|have|Подлежащее they.
+T|All the students have a card. → use Every student|Every student has a card.|Singular noun and verb.
+T|All of us have a task. → use Each of us|Each of us has a task.|Нейтральное формальное singular.
+T|Every form is signed. → use Every one of the forms|Every one of the forms is signed.|Every one of.
+T|Each visitor gets a badge. → use The visitors each|The visitors each get a badge.|Plural subject + each.
+READ|Allocating tasks|Each employee has a checklist. Every room is inspected. Each of the managers signs a form. Every one of the forms is stored online.
+RQ|Who has a checklist? (each employee/each visitor)|each employee|Первое предложение.
+RQ|What is inspected? (every room/every car)|every room|Второе предложение.
+RQ|Where are the forms stored? (online/on paper)|online|Последнее предложение.
+L|Every visitor gets a badge. Each of us has a key. They each have a task.
+LQ|What does every visitor get? (a badge/a book)|a badge|Первое предложение.
+LQ|What does each of us have? (a key/a pen)|a key|Второе предложение.
+LQ|What do they each have? (a task/a ticket)|a task|Последнее предложение.
+S|Распределите задачи между сотрудниками. Используйте each, every и each of us.|Each employee has a task. Every task has a deadline. Each of us has a checklist.
+W|Напишите четыре правила проверки документов с each, every, every one of, they each.|Each form has a number. Every page is checked. Every one of the files is saved. They each have a copy.
+X|Every ___ needs a signature. (form/forms)|form|Singular после every.
+X|Each of the students ___ a desk. (has/have) (формальная норма)|has|Each of + singular verb в формальном стиле.
+X|Every ___ of us has a role. (one/ones)|one|Every one of.
+V|Every student|has a card.|Every + singular noun + singular verb.
+V|each of|the rooms|После of нужна определённая группа.
+V|every one|of us|Нужна форма every one of.
+B|Each employee has a checklist.|Восстановите предложение 1 из текста урока по памяти.
+B|Every room is inspected.|Восстановите предложение 2 из текста урока по памяти.
+B|Each of the managers signs a form.|Восстановите предложение 3 из текста урока по памяти.
+B|Every one of the forms is stored online.|Восстановите предложение 4 из текста урока по памяти.
+E|Each student [have] a card. — замените форму в квадратных скобках.|has|Singular.
+E|Every [files] is checked. — замените форму в квадратных скобках.|file|Every + singular.
+E|Each [—] us has a task. — замените форму в квадратных скобках.|of|Each of + pronoun.
+# Both, either, neither|Оба, любой из двух, ни один из двух
+R|Both обозначает два элемента вместе и требует plural: both rooms are. Either означает любой из двух, neither — ни один из двух; перед singular noun обычно singular verb. Both of/either of/neither of сочетаются с определённой группой или местоимением. После either/neither of в разговоре возможен plural verb, в формальном учебном варианте предпочтителен singular. Either может употребляться в отрицании со значением тоже не.
+C|Both rooms are free.|Both room is free.|Both + plural.
+C|Either room is fine.|Either rooms are fine.|Either + singular noun.
+C|Neither option works.|Neither options work.|Neither + singular noun.
+F|___ rooms are free. (Both/Either)|Both|Два вместе, plural.
+F|Either ___ is fine. (room/rooms)|room|Singular.
+F|Neither option ___. (works/work)|works|Singular.
+F|Both ___ them are ready. (of/—)|of|Of перед them.
+F|Neither of the two files ___ correct. (is/are) (формальная норма)|is|Формальное singular.
+T|The two rooms are available. → use Both|Both rooms are available.|Both + plural.
+T|You can choose any one of the two rooms. → use Either room|You can choose either room.|Either = любой из двух.
+T|Neither of the two plans is useful. → use Neither plan|Neither plan is useful.|Neither + singular noun.
+T|Both of the tickets are valid. → omit of|Both the tickets are valid.|Both + the допустимо.
+READ|Two possible venues|Both venues are near the station. Either venue is suitable for a small group. Neither venue has a large hall. Both of them have a lift.
+RQ|Where are the venues? (near the station/near the airport)|near the station|Первое предложение.
+RQ|Are they suitable for a small group? (yes/no)|yes|Второе предложение.
+RQ|What do both have? (a lift/a large hall)|a lift|Последнее предложение.
+L|Both trains stop here. Either train is fine for us. Neither train goes to the airport.
+LQ|Do both trains stop here? (yes/no)|yes|Первое предложение.
+LQ|Is either train fine? (yes/no)|yes|Второе предложение.
+LQ|Do they go to the airport? (yes/no)|no|Последнее предложение.
+S|Сравните две переговорные: что есть в обеих, какая подходит и чего нет ни в одной.|Both rooms have a table. Either room is suitable. Neither room has a projector.
+W|Напишите сравнение двух предложений поставщиков с both, either, neither и both of them.|Both offers include delivery. Either offer is acceptable. Neither offer includes installation. Both of them are affordable.
+X|Both options ___ acceptable. (are/is)|are|Plural.
+X|Neither ___ is ready. (report/reports)|report|Singular.
+X|You may take either ___ the two routes. (of/—)|of|Either of + the group.
+V|Both rooms|are free.|Both + plural.
+V|Either room|is fine.|Either + singular noun.
+V|Neither|option works.|Neither + singular noun.
+B|Both venues are near the station.|Восстановите предложение 1 из текста урока по памяти.
+B|Either venue is suitable for a small group.|Восстановите предложение 2 из текста урока по памяти.
+B|Neither venue has a large hall.|Восстановите предложение 3 из текста урока по памяти.
+B|Both of them have a lift.|Восстановите предложение 4 из текста урока по памяти.
+E|[Either] rooms are free. — замените форму в квадратных скобках.|Both|Два вместе, plural.
+E|Either [rooms] is fine. — замените форму в квадратных скобках.|room|Singular.
+E|Neither option [work]. — замените форму в квадратных скобках.|works|Singular.
+# No, none and not any|No, none, none of
+R|No стоит перед существительным и выражает отсутствие: no money, no tickets. None заменяет целую группу, none of относится к определённой группе: none of the tickets. Not any выражает отрицание с any. None of с неисчисляемым существительным требует singular; с plural noun допустимы singular и plural по контексту и стилю. Для двух объектов обычно neither.
+C|no tickets|none tickets|No — определитель перед noun.
+C|None of the tickets is valid. (формально)|None of tickets is valid.|Of перед определённой группой.
+C|I don't have any cash.|I don't have no cash. (стандартный английский)|Не удваиваем отрицание.
+F|There is ___ milk left. (no/none)|no|No перед noun.
+F|___ of the water is clean. (None/No)|None|None of + определённая группа.
+F|We don't have ___ chairs. (any/no) (стандартный английский)|any|Одно отрицание.
+F|How many tickets remain? ___. (None/No)|None|Самостоятельное местоимение.
+F|There are ___ errors in the final version. (no/none)|no|No перед plural noun.
+T|There isn't any milk. → use no|There is no milk.|Отрицание через no.
+T|We don't have any tickets. → use no|We have no tickets.|No + noun.
+T|None of the water is left. → use no water|No water is left.|No перед noun.
+T|How many files are missing? Not any. → answer with one word|None.|None заменяет группу.
+READ|An empty stockroom|There are no boxes on the shelf. There is no paper in the cupboard. None of the ink is usable. We don't have any spare pens.
+RQ|Are there any boxes? (yes/no)|no|Первое предложение.
+RQ|What is missing from the cupboard? (paper/ink)|paper|Второе предложение.
+RQ|Is any ink usable? (yes/no)|no|Третье предложение.
+L|There is no cash in the drawer. None of the water is cold. We don't have any cups.
+LQ|What is missing from the drawer? (cash/keys)|cash|Первое предложение.
+LQ|Is any water cold? (yes/no)|no|Второе предложение.
+LQ|What else is missing? (cups/plates)|cups|Последнее предложение.
+S|Сообщите о трёх отсутствующих ресурсах, используя no, none of и not any.|There is no paper. None of the ink is usable. We don't have any spare pens.
+W|Напишите сообщение о недостающих материалах и предложите следующее действие.|We have no folders. None of the paper is usable. We don't have any spare pens. Please order supplies.
+X|There are ___ available seats. (no/none)|no|No перед noun.
+X|___ of the equipment is damaged. (None/No)|None|None of.
+X|I haven't received ___ feedback. (any/no) (стандартный английский)|any|Отрицание с any.
+V|no|tickets|No — определитель перед noun.
+V|None of the|tickets is valid. (формально)|Of перед определённой группой.
+V|I don't|have any cash.|Не удваиваем отрицание.
+B|There are no boxes on the shelf.|Восстановите предложение 1 из текста урока по памяти.
+B|There is no paper in the cupboard.|Восстановите предложение 2 из текста урока по памяти.
+B|None of the ink is usable.|Восстановите предложение 3 из текста урока по памяти.
+B|We don't have any spare pens.|Восстановите предложение 4 из текста урока по памяти.
+E|There is [none] milk left. — замените форму в квадратных скобках.|no|No перед noun.
+E|[No] of the water is clean. — замените форму в квадратных скобках.|None|None of + определённая группа.
+E|We don't have [no] chairs.  (стандартный английский) — замените форму в квадратных скобках.|any|Одно отрицание.
+# Quantities in reports|Количества, сравнение и отчёты
+R|Fewer обычно сравнивает число исчисляемых предметов, less — количество неисчисляемого; less также естественно с измерениями времени, денег и расстояния. More подходит обеим группам. At least задаёт нижнюю границу, at most — верхнюю. В отчёте уточняйте знаменатель, период и единицы измерения, не заменяйте точные данные неопределёнными словами.
+C|fewer errors|less errors (формальный отчёт)|Fewer предпочтительно с исчисляемым plural.
+C|less time|fewer time|Time неисчисляемое.
+C|at least ten participants|at most ten participants (иной смысл)|At least — не менее, at most — не более.
+F|We need ___ time than before. (less/fewer)|less|Time неисчисляемое.
+F|There are ___ mistakes today. (fewer/less) (формальный отчёт)|fewer|Mistakes можно посчитать.
+F|At ___ ten people must attend. (least/few) (не менее)|least|At least — нижняя граница.
+F|We can accept at ___ twenty applications. (most/many) (не более)|most|At most — верхняя граница.
+F|We need ___ information. (more/many)|more|More с неисчисляемым.
+T|The number of errors fell from ten to six. → start There are four fewer|There are four fewer errors.|Сравнение количества объектов.
+T|The meeting takes less time now. → start We spend|We spend less time on the meeting now.|Less time.
+T|The minimum is five copies. → use at least|We need at least five copies.|Нижняя граница.
+T|The maximum is twelve visitors. → use at most|We can accept at most twelve visitors.|Верхняя граница.
+READ|A monthly review|We received fewer complaints this month. The team spent less time on repairs. At least ten customers replied. At most two requests remain open.
+RQ|What decreased in number? (complaints/customers)|complaints|Первое предложение.
+RQ|What took less time? (repairs/travel)|repairs|Второе предложение.
+RQ|What is the maximum number of open requests? (two/ten)|two|At most two.
+L|We have fewer errors now. We spend less money on printing. At least five reports are ready.
+LQ|What decreased in number? (errors/reports)|errors|Первое предложение.
+LQ|What costs less money? (printing/travel)|printing|Второе предложение.
+LQ|What is the minimum number of ready reports? (five/ten)|five|At least five.
+S|Представьте вымышленные результаты месяца: число ошибок, время работы, минимум готовых отчётов.|We have fewer errors. We spend less time on repairs. At least five reports are ready. At most two tasks remain.
+W|Напишите отчёт по данным: раньше 12 ошибок, теперь 8; раньше 10 часов, теперь 7; минимум 5 готовых документов. Используйте fewer, less и at least.|There are four fewer errors. We spend three hours less on the task. At least five documents are ready.
+X|There are ___ delays this week. (fewer/less) (формальный отчёт)|fewer|Delays — plural.
+X|We use ___ energy now. (less/fewer)|less|Energy неисчисляемое.
+X|At ___ three copies are required. (least/most) (не менее)|least|Нижняя граница.
+V|fewer|errors|Fewer предпочтительно с исчисляемым plural.
+V|less|time|Time неисчисляемое.
+V|at least|ten participants|At least — не менее, at most — не более.
+B|We received fewer complaints this month.|Восстановите предложение 1 из текста урока по памяти.
+B|The team spent less time on repairs.|Восстановите предложение 2 из текста урока по памяти.
+B|At least ten customers replied.|Восстановите предложение 3 из текста урока по памяти.
+B|At most two requests remain open.|Восстановите предложение 4 из текста урока по памяти.
+E|We need [fewer] time than before. — замените форму в квадратных скобках.|less|Time неисчисляемое.
+E|There are [less] mistakes today.  (формальный отчёт) — замените форму в квадратных скобках.|fewer|Mistakes можно посчитать.
+E|At [few] ten people must attend.  (не менее) — замените форму в квадратных скобках.|least|At least — нижняя граница.

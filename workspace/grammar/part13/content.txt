@@ -1,0 +1,190 @@
+# Time and aspect map|Время и аспект
+R|Сначала определите временной ориентир: настоящее, прошлое или будущее. Затем выберите взгляд на действие: Simple — факт/событие, Continuous — процесс, Perfect — предшествование относительно ориентира, Perfect Continuous — длительность до ориентира. Это учебная карта, а не исчерпывающее описание всех употреблений. Английское будущее выражается несколькими конструкциями.
+F|Every Monday we [meet/are meeting] as a regular routine.|Привычка.
+F|At the moment we [are meeting/meet] with a client.|Процесс сейчас.
+F|Yesterday we [met/have met] at nine.|Завершённое прошлое.
+F|We [have met/have meet] the client, so we know the requirements now.|Результат.
+F|By tomorrow we [will have checked/will have check] the figures.|Результат к сроку.
+X|At eight yesterday I [was travelling/was travel].|Процесс в прошлом.
+X|By noon yesterday I [had finished/had finish] the report.|Предшествование.
+X|We have been [working/work] since nine.|Длительность.
+READ|Three views of a project|We meet every Monday.|When do they regularly meet?|every Monday
+R2|Today we are discussing a new project.|What are they discussing?|a new project
+R2|We have already agreed on a budget.|What have they agreed on?|a budget
+R4|By Friday we will have written a plan.
+L|I work in a small office.|Where does the speaker work?|in a small office
+L2|Today I am working from home.|Where is the speaker working today?|from home
+L2|I have finished two tasks.|How many tasks has the speaker finished?|two
+S|Опишите один проект как факт, процесс, результат и план.|We manage requests. We are improving the form. We have checked the data. We will send a report.
+W|Составьте четыре предложения с разными аспектами и объясните выбор.|Our team meets weekly. We are reviewing a new form. We have completed three tests. By Friday we will have prepared the report.
+# Present versus past|Настоящее и завершённое прошлое
+R|Present Simple характеризует актуальную привычку/факт; Past Simple помещает событие или состояние в завершённое прошлое. При сопоставлении прошлого и настоящего используйте явные ориентиры then, now, last year, today. Present Continuous применим для текущих изменений.
+F|Last year she [worked/works] in another office.|Прошлое.
+F|Now she [works/worked] here permanently.|Актуальный факт.
+F|Yesterday we [sent/send] the report.|Завершённое прошлое.
+F|Every day he [checks/checked] the mailbox. (текущая привычка)|Simple present.
+F|Today we [are testing/was testing] a new form right now.|Текущий процесс.
+X|Last Monday I [met/meet] the team.|Прошлое.
+X|She [lives/lived] here now. (сейчас живёт)|Настоящее состояние.
+X|The office [was/is] closed yesterday.|Прошлое состояние.
+READ|Then and now|Last year we used paper forms.|What did they use last year?|paper forms
+R2|Now we use an online system.|What do they use now?|an online system
+R2|This week we are testing a new feature.|What are they testing?|a new feature
+R4|Our team reviews feedback every day.
+L|I lived in Bukhara last year.|Where did the speaker live last year?|in Bukhara
+L2|Now I live in Tashkent.|Where does the speaker live now?|in Tashkent
+L2|I am learning English this month.|What is the speaker learning?|English
+S|Сравните свою прошлую и текущую работу.|Last year I worked in a small office. Now I work in a larger team.
+W|Напишите сравнение двух периодов деятельности отдела.|Last year we used paper forms. Now we use a digital service. We are improving it this week.
+# Past Simple versus Present Perfect|Прошедшее событие и актуальный результат
+R|Past Simple обычно используется с завершённым временем: yesterday, in 2023. Present Perfect связывает событие с настоящим без указания завершённого момента; период today/this week может ещё продолжаться. В американской речи Past Simple с just/already/yet распространён; здесь отрабатывается британская учебная норма.
+F|I [sent/have sent] the file yesterday.|Yesterday.
+F|I [have sent/have send] the file, so you can open it now.|Present Perfect.
+F|She [visited/has visited] Paris in 2019.|Завершённая дата.
+F|Have you ever [visited/visit] Paris?|Опыт.
+F|We [finished/have finished] the audit last month.|Завершённый период.
+X|He [called/has called] at noon yesterday.|Точное прошлое.
+X|We have [received/receive] your message.|Результат.
+X|They [moved/have moved] here in 2020.|Завершённая дата.
+READ|A task update|We received the request on Monday.|When did they receive the request?|on Monday
+R2|We have checked all the documents.|What have they checked?|all the documents
+R2|The manager approved the draft yesterday.|When did the manager approve the draft?|yesterday
+R4|We have sent the final version.
+L|I bought a ticket yesterday.|When did the speaker buy the ticket?|yesterday
+L2|I have packed my bag.|What has the speaker packed?|my bag
+L2|The train leaves at eight.|When does the train leave?|at eight
+S|Назовите событие с датой и его актуальный результат.|I bought a ticket yesterday. I have packed my bag, so I am ready.
+W|Напишите статус с датами прошлых действий и результатами к настоящему.|We received the request on Monday. We checked the documents yesterday. We have sent the reply.
+# Simple versus Continuous|Факт и процесс
+R|Simple рассматривает событие как целое, привычку или состояние. Continuous показывает процесс вокруг ориентира. Present: I read/I am reading. Past: I read/I was reading. Future: I will read/I will be reading. Continuous не доказывает завершённость, а Simple не обязательно обозначает короткое действие.
+F|At noon yesterday I [was reading/was read] the report.|Процесс.
+F|I [read/readed] the whole report yesterday.|Завершённое событие; read /red/.
+F|Right now she [is checking/is check] the data.|Процесс.
+F|She [checks/check] the data every week.|Привычка.
+F|At ten tomorrow I [will be working/will working].|Будущий процесс.
+X|When the phone rang, I [was writing/was write].|Фон.
+X|He [knows/is knowing] the answer.|Состояние.
+X|They [will be travelling/will travelling] at noon.|Будущий процесс.
+READ|One task, several views|I check the figures every Monday.|When does the speaker usually check the figures?|every Monday
+R2|Yesterday I checked the final figures.|What did the speaker check yesterday?|the final figures
+R2|At noon today I am checking a different table.|What is the speaker checking today?|a different table
+R4|Tomorrow at noon I will be reviewing the report.
+L|I was writing when the phone rang.|What was the speaker doing?|writing
+L2|I finished the letter at six.|When did the speaker finish the letter?|at six
+L2|I am printing it now.|What is the speaker doing now?|printing it
+S|Расскажите о привычке, завершённом деле и процессе в прошлом.|I check messages every morning. I checked them yesterday. I was checking them when Ali arrived.
+W|Опишите один процесс в разных временных контекстах.|I review reports every week. Yesterday I reviewed the budget report. At noon tomorrow I will be reviewing another report.
+# Perfect across reference points|Предшествование относительно ориентира
+R|Present Perfect связывает прошлое с настоящим, Past Perfect — с прошлым ориентиром, Future Perfect — с будущим. Структуры have/has, had, will have + V3. Сравнивайте не только время события, но и момент, к которому оно оценивается.
+F|The room is ready now. We [have prepared/have prepare] it.|Результат сейчас.
+F|When she arrived, we [had prepared/had prepare] the room.|До прошлого ориентира.
+F|By her arrival tomorrow, we [will have prepared/will have prepare] the room.|До будущего ориентира.
+F|I have [written/wrote] the summary.|V3.
+F|Before noon yesterday she had [sent/send] the file.|Had + V3.
+X|By Friday they will have [completed/complete] the task.|Future Perfect.
+X|He has [broken/broke] the printer.|Present Perfect.
+X|We had [taken/took] our seats before the meeting began.|Past Perfect.
+READ|Milestones|We have completed the first phase.|What have they completed?|the first phase
+R2|Before the review, we had collected the samples.|What had they collected?|the samples
+R2|By next Friday we will have completed the second phase.|When will they have completed the second phase?|by next Friday
+R4|The manager will review the results next week.
+L|I have read the report.|What has the speaker read?|the report
+L2|I had read the draft before the meeting.|What had the speaker read?|the draft
+L2|By tomorrow I will have checked the figures.|What will the speaker have checked?|the figures
+S|Объясните три результата с разными ориентирами.|I have finished the report. I had checked the figures before the meeting. By Friday I will have sent it.
+W|Составьте три контрольные точки одного проекта.|We have completed phase one. Before the meeting we had collected the data. By Friday we will have completed phase two.
+# Duration and time expressions|Длительность и временные выражения
+R|For обозначает период, since — начало периода, ago — расстояние назад от момента речи, by — крайний ориентир, until — продолжение до ориентира. Perfect Continuous часто подчёркивает длительность до настоящего, прошлого или будущего. Для состояний обычно используется Simple Perfect.
+F|I have worked here [since/for] 2020.|Точка начала.
+F|We have been waiting [for/since] two hours.|Период.
+F|She arrived two hours [ago/since].|Расстояние назад.
+F|Submit the report [by/until] Friday. (не позднее)|Крайний срок.
+F|We will stay [until/by] Friday. (продолжение)|Until.
+X|I have known her [for/since] three years.|Период.
+X|By noon we will have been [working/work] for four hours.|Длительность к сроку.
+X|He left an hour [ago/for].|Ago.
+READ|A deadline and a delay|We have been waiting since Monday.|Since when have they been waiting?|since Monday
+R2|The supplier promised delivery by Friday.|What is the delivery deadline?|by Friday
+R2|We will keep the office open until six.|Until when will the office remain open?|until six
+R4|We need to revise the plan if the delivery is late.
+L|I have lived here for five years.|How long has the speaker lived here?|five years
+L2|My colleague arrived two days ago.|When did the colleague arrive?|two days ago
+L2|We will work until noon.|Until when will they work?|until noon
+S|Опишите длительность, момент начала, прошлое событие и срок.|I have worked here since June. I arrived two hours ago. I will finish by Friday.
+W|Напишите записку о сроках проекта с since, for, by и until.|We have been testing since Monday. We will work until Thursday. By Friday we will have completed the review.
+# Narrative integration|Связный рассказ о прошлом
+R|В рассказе Past Simple двигает последовательность событий, Past Continuous показывает фон, Past Perfect объясняет более раннее событие, Past Perfect Continuous — длительность до прошлого ориентира. Не перегружайте текст Perfect, если хронология уже ясна. Сохраняйте ориентир.
+F|I was checking the screen when the power [failed/fail].|Основное событие.
+F|Before the meeting began, we had [printed/print] the agenda.|Более раннее действие.
+F|At noon they [were waiting/were wait] for a reply.|Фон.
+F|She was tired because she had been [working/work] for hours.|Длительность до момента.
+F|The technician arrived and [fixed/fix] the problem.|Последовательность.
+X|The team had [left/leave] before I arrived.|Предшествование.
+X|While we were working, the phone [rang/ringed].|Прерывание.
+X|After the call I [wrote/written] a summary.|Past Simple.
+READ|An unexpected delay|We had prepared the slides before the meeting.|What had they prepared?|the slides
+R2|While we were testing the projector, the screen froze.|What froze?|the screen
+R2|The technician arrived at ten.|When did the technician arrive?|at ten
+R4|He restarted the system and the meeting began.
+L|I had been travelling for three hours when the bus stopped.|How long had the speaker been travelling?|three hours
+L2|The driver called for help.|Who called for help?|the driver
+L2|We arrived at noon.|When did they arrive?|at noon
+S|Расскажите историю с фоном, ранним событием и реакцией.|We had prepared the room. While we were waiting, the lights went out. The technician fixed the problem.
+W|Напишите учебный рассказ об инциденте, ясно отделяя фон от событий.|We had checked the screen before the meeting. While we were presenting, it froze. The technician arrived and restarted it. The meeting continued.
+# Future choices in context|Выбор будущей конструкции
+R|Будущее не сводится к will. Сравнивайте намерение, договорённость, расписание, прогноз и срок. Future Continuous описывает процесс в будущем, Perfect — результат к ориентиру. В придаточном времени обычно present; в косвенном вопросе возможно will. Отмечайте неопределённость прогнозов.
+F|The timetable says the train [leaves/leave] at nine.|Расписание.
+F|I promise I [will call/will calls] you.|Обещание.
+F|We are going to [review/reviews] the proposal.|Намерение.
+F|At noon tomorrow we [will be meeting/will meeting] the supplier.|Процесс в будущем.
+F|By Friday we [will have signed/will have sign] the contract.|Результат.
+X|I'll reply when I [receive/will receive] the data.|Придаточное времени.
+X|We [are visiting/are visit] the client tomorrow at ten.|Договорённость.
+X|The delivery [may arrive/may arrives] late.|Вероятность.
+READ|A plan with alternatives|The workshop starts at nine.|When does the workshop start?|at nine
+R2|We are meeting the trainer at eight.|When are they meeting the trainer?|at eight
+R2|We may change the lunch break.|What may they change?|the lunch break
+R4|By five we will have completed the course.
+L|I am going to study tonight.|When is the speaker going to study?|tonight
+L2|Tomorrow at noon I will be attending a class.|What will the speaker be attending?|a class
+L2|By Friday I will have finished the unit.|What will the speaker have finished?|the unit
+S|Предложите план и объясните различие между намерением и договорённостью.|I am going to visit the office. I am meeting the manager at ten. By Friday I will have sent a report.
+W|Напишите расписание, договорённость, прогноз и контрольную точку.|The meeting starts at nine. We are meeting the client at ten. The delivery may be late. By Friday we will have checked the samples.
+# Reporting trends and evidence|Данные, тенденции и доказательства
+R|При описании данных Past Simple подходит для завершённого периода, Present Simple — содержания графика и общих закономерностей, Present Perfect — изменений до настоящего, Continuous — текущего тренда. Будущие значения маркируйте как прогнозы, не факты. Указывайте единицы и даты.
+F|The chart [shows/show] monthly totals.|Содержание графика.
+F|Sales [rose/have risen] in 2022. (завершённый год)|Past Simple.
+F|Costs [have fallen/have fell] since January.|Present Perfect.
+F|Demand [is growing/is grow] at the moment.|Тренд.
+F|We expect sales [will rise/will rises] next year.|Прогноз.
+X|The number of requests [has increased/have increased] since June.|Number + has.
+X|The team [recorded/record] 50 cases last month.|Завершённый период.
+X|The system [is improving/is improve] gradually.|Continuous.
+READ|A fictional performance review|The chart shows monthly requests.|What does the chart show?|monthly requests
+R2|Requests rose in March.|When did requests rise?|in March
+R2|Response times have fallen since April.|What has fallen?|response times
+R4|The team expects demand will rise next month.
+L|The table shows weekly sales.|What does the table show?|weekly sales
+L2|Sales fell in June.|When did sales fall?|in June
+L2|Demand is rising now.|What is rising?|demand
+S|Опишите вымышленные данные за завершённый период и текущий тренд.|In this example, sales rose last month. Demand is rising now. We expect costs will fall.
+W|Напишите аналитический абзац на учебных данных; отделите факт, тренд и прогноз.|The chart shows monthly requests. Requests rose in March. Response times have fallen since April. We expect demand will rise next month.
+# Professional tense mastery|Профессиональное владение временами
+R|В рабочем отчёте Present Simple описывает функции, Past Simple — датированные действия, Perfect — статус результата, Continuous — текущие процессы, будущие конструкции — следующие шаги. В каждом абзаце сохраняйте ясный временной ориентир. Перечитайте и проверьте согласование, вспомогательные и V3.
+F|Our department [handles/handle] requests every day.|Постоянная функция.
+F|We [received/have received] the request yesterday.|Датированное событие.
+F|We [have checked/have check] the documents; they are ready now.|Актуальный результат.
+F|We [are reviewing/are review] the draft now.|Текущий процесс.
+F|By Friday we [will have sent/will have send] the final reply.|Контрольная точка.
+X|Before the meeting we had [prepared/prepare] the agenda.|Предшествование.
+X|The team has been [working/work] since Monday.|Длительность.
+X|We will call when the client [replies/will reply].|Придаточное времени.
+READ|A management briefing|Our team manages incoming applications.|What does the team manage?|incoming applications
+R2|We received a request yesterday.|When did they receive the request?|yesterday
+R2|We have checked the documents.|What have they checked?|the documents
+R4|We are preparing a reply and will send it tomorrow.
+L|The team completed the review on Monday.|When did the team complete the review?|on Monday
+L2|We have identified two issues.|How many issues have they identified?|two
+L2|By Friday we will have prepared a plan.|What will they have prepared?|a plan
+S|Доложите руководителю: функция, сделанное, текущий статус, следующий шаг.|We manage requests. We received one yesterday. We have checked it. We are preparing a reply. We will send it tomorrow.
+W|Напишите профессиональный статус из пяти предложений с четырьмя временными формами и объясните выбор.|Our team manages applications. We received the request on Monday. We have checked the documents. We are preparing a reply. By Friday we will have sent the final version.

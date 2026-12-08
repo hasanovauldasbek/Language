@@ -1,0 +1,219 @@
+[
+  {
+    "id": "LINGUA-01",
+    "title": "LINGUA STUDIO 1.0",
+    "description": "Базовая академия трёх языков",
+    "entry": "01_RELEASES/LINGUA-01/release/index.html",
+    "archives": [
+      "01_RELEASES/LINGUA-01/original_archives/Lingua-Studio-1-source.zip"
+    ],
+    "pdfs": [],
+    "documentation": [
+      "01_RELEASES/LINGUA-01/release/README.md"
+    ]
+  },
+  {
+    "id": "LINGUA-02",
+    "title": "LINGUA STUDIO 2.0",
+    "description": "Диагностика и шкала 1–100",
+    "entry": "01_RELEASES/LINGUA-02/release/index.html",
+    "archives": [
+      "01_RELEASES/LINGUA-02/original_archives/Lingua-Studio-2-source.zip"
+    ],
+    "pdfs": [],
+    "documentation": [
+      "01_RELEASES/LINGUA-02/release/README.md"
+    ]
+  },
+  {
+    "id": "LINGUA-03",
+    "title": "LINGUA STUDIO 3.0",
+    "description": "Орфография, обе руки, набор текста",
+    "entry": "01_RELEASES/LINGUA-03/release/Lingua-Studio-3.html",
+    "archives": [],
+    "pdfs": [
+      "01_RELEASES/LINGUA-03/release/Lingua-Studio-3-Workbook-30p.pdf"
+    ],
+    "documentation": []
+  },
+  {
+    "id": "LINGUA-04",
+    "title": "LINGUA STUDIO 4.0",
+    "description": "Три письменных курса, пять ступеней",
+    "entry": "01_RELEASES/LINGUA-04/release/Lingua-Studio-4.html",
+    "archives": [
+      "01_RELEASES/LINGUA-04/original_archives/Lingua-Studio-4-complete.zip"
+    ],
+    "pdfs": [
+      "01_RELEASES/LINGUA-04/release/Lingua-4-Error-Log.pdf",
+      "01_RELEASES/LINGUA-04/release/Lingua-4-Guidelines.pdf",
+      "01_RELEASES/LINGUA-04/release/Lingua-4-ru-30p.pdf",
+      "01_RELEASES/LINGUA-04/release/Lingua-4-uz-30p.pdf",
+      "01_RELEASES/LINGUA-04/release/Lingua-4-uzc-30p.pdf"
+    ],
+    "documentation": [
+      "01_RELEASES/LINGUA-04/release/source/README.md"
+    ]
+  },
+  {
+    "id": "LINGUA-05-RU",
+    "title": "LINGUA STUDIO 5.0",
+    "description": "Русский: 12 × 100 страниц",
+    "entry": "01_RELEASES/LINGUA-05-RU/release/Lingua-Studio-5-Russian.html",
+    "archives": [
+      "01_RELEASES/LINGUA-05-RU/original_archives/Lingua-Studio-5-Russian-complete.zip"
+    ],
+    "pdfs": [
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-01-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-02-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-03-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-04-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-05-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-06-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-07-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-08-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-09-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-10-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-11-100p.pdf",
+      "01_RELEASES/LINGUA-05-RU/release/workbooks/RU-Level-12-100p.pdf"
+    ],
+    "documentation": [
+      "01_RELEASES/LINGUA-05-RU/release/README.md"
+    ]
+  },
+  {
+    "id": "LINGUA-06-UZ",
+    "title": "LINGUA STUDIO 6.0",
+    "description": "Узбекский: 20 × 100 страниц × 2 письменности",
+    "entry": "01_RELEASES/LINGUA-06-UZ/release/Lingua-Studio-6-Uzbek.html",
+    "archives": [
+      "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-complete.zip",
+      "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-Cyrillic.zip",
+      "01_RELEASES/LINGUA-06-UZ/original_archives/Lingua-Studio-6-Uzbek-Latin.zip"
+    ],
+    "pdfs": [
+      "01_RELEASES/LINGUA-06-UZ/release/UZ-CYR-Professional-Models-and-Keys.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/UZ-LOT-Professional-Models-and-Keys.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-01-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-02-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-03-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-04-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-05-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-06-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-07-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-08-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-09-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-10-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-11-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-12-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-13-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-14-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-15-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-16-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-17-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-18-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-19-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-CYR-Level-20-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-01-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-02-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-03-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-04-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-05-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-06-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-07-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-08-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-09-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-10-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-11-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-12-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-13-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-14-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-15-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-16-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-17-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-18-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-19-100p.pdf",
+      "01_RELEASES/LINGUA-06-UZ/release/workbooks/UZ-LOT-Level-20-100p.pdf"
+    ],
+    "documentation": [
+      "01_RELEASES/LINGUA-06-UZ/release/README.md"
+    ]
+  },
+  {
+    "id": "DAVLAT-01",
+    "title": "DAVLAT XIZMATI PRO 1.0",
+    "description": "Государственное делопроизводство",
+    "entry": "01_RELEASES/DAVLAT-01/release/Davlat-Xizmati-PRO.html",
+    "archives": [
+      "01_RELEASES/DAVLAT-01/original_archives/Davlat-Xizmati-PRO-complete.zip"
+    ],
+    "pdfs": [
+      "01_RELEASES/DAVLAT-01/release/Davlat-PRO-CYR-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-01/release/Davlat-PRO-CYR-Workbook-131p.pdf",
+      "01_RELEASES/DAVLAT-01/release/Davlat-PRO-LOT-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-01/release/Davlat-PRO-LOT-Workbook-131p.pdf"
+    ],
+    "documentation": [
+      "01_RELEASES/DAVLAT-01/release/README.md"
+    ]
+  },
+  {
+    "id": "DAVLAT-02",
+    "title": "DAVLAT XIZMATI PRO 2.0",
+    "description": "Три стандарта качества, документы",
+    "entry": "01_RELEASES/DAVLAT-02/release/Davlat-Xizmati-PRO-2.html",
+    "archives": [
+      "01_RELEASES/DAVLAT-02/original_archives/Davlat-Xizmati-PRO-2-complete.zip"
+    ],
+    "pdfs": [
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-CYR-Practice-120p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-2-LOT-Practice-120p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-CYR-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-CYR-Workbook-131p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-LOT-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-02/release/Davlat-PRO-LOT-Workbook-131p.pdf"
+    ],
+    "documentation": [
+      "01_RELEASES/DAVLAT-02/release/README-2.0.md",
+      "01_RELEASES/DAVLAT-02/release/source/README.md"
+    ]
+  },
+  {
+    "id": "DAVLAT-03",
+    "title": "DAVLAT XIZMATI PRO 3.0",
+    "description": "40 ступеней, Фейнман, исследование",
+    "entry": "01_RELEASES/DAVLAT-03/release/Davlat-Xizmati-PRO-3.html",
+    "archives": [
+      "01_RELEASES/DAVLAT-03/original_archives/Davlat-Xizmati-PRO-3-complete.zip"
+    ],
+    "pdfs": [
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-2-CYR-Practice-120p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-2-LOT-Practice-120p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-3-CYR-160p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-3-CYR-Research-20p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-3-LOT-160p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-3-LOT-Research-20p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-CYR-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-CYR-Workbook-131p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-LOT-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-03/release/Davlat-PRO-LOT-Workbook-131p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-2-CYR-Model-Documents-7p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-2-CYR-Practice-120p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-2-LOT-Model-Documents-7p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-2-LOT-Practice-120p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-CYR-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-CYR-Workbook-131p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-LOT-Capstone-20p.pdf",
+      "01_RELEASES/DAVLAT-03/release/previous/Davlat-PRO-LOT-Workbook-131p.pdf"
+    ],
+    "documentation": [
+      "01_RELEASES/DAVLAT-03/release/README-3.0.md",
+      "01_RELEASES/DAVLAT-03/release/previous/README-2.0.md",
+      "01_RELEASES/DAVLAT-03/release/previous/source/README.md"
+    ]
+  }
+]

@@ -1,0 +1,2973 @@
+[
+  {
+    "en": "Direct and reported statements",
+    "ru": "Прямая и косвенная речь",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "Nora said ___ she was ready. (that/to)",
+        "a": "that",
+        "why": "Say + that-clause.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "Nora told ___ that she was ready. (to me/me)",
+        "a": "me",
+        "why": "Tell + person.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "He ___ that the office was closed. (said/told)",
+        "a": "said",
+        "why": "Без адресата: said.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "She ___ us that the report was ready. (said/told)",
+        "a": "told",
+        "why": "Tell + person + that.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "He said that he ___ busy then. (use backshift) (was/is)",
+        "a": "was",
+        "why": "Is → was.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora said that the meeting was ready to begin.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "ready",
+          "to",
+          "begin.",
+          "meeting",
+          "that",
+          "Nora",
+          "said",
+          "was"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She told Ben that the guests had arrived.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Ben",
+          "told",
+          "had",
+          "that",
+          "guests",
+          "the",
+          "She",
+          "arrived."
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Ben said that the room was open.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Ben",
+          "that",
+          "open.",
+          "the",
+          "was",
+          "room",
+          "said"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They went to reception together.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reception",
+          "together.",
+          "to",
+          "They",
+          "went"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Передайте слова с backshift: Nora said, 'I am ready.' Начните Nora said that.",
+        "a": "Nora said that she was ready.",
+        "why": "I → she; am → was.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Передайте слова: Leo said to me, 'I am busy.' Используйте told me that и backshift.",
+        "a": "Leo told me that he was busy.",
+        "why": "Tell + me; I → he.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Замените told me на said без адресата: She told me that the door was open.",
+        "a": "She said that the door was open.",
+        "why": "Say + that.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Исправьте: He told that the files were ready. Используйте said.",
+        "a": "He said that the files were ready.",
+        "why": "Say без прямого адресата.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "Nora said [to] she was ready. — замените только форму в скобках.",
+        "a": "that",
+        "why": "Say + that-clause.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "Nora told [to me] that she was ready. — замените только форму в скобках.",
+        "a": "me",
+        "why": "Tell + person.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "He [told] that the office was closed. — замените только форму в скобках.",
+        "a": "said",
+        "why": "Без адресата: said.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What was ready to begin?",
+        "a": "the meeting",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Who had arrived?",
+        "a": "the guests",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "What was open?",
+        "a": "the room",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "What was working?",
+        "a": "the printer",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "What was ready?",
+        "a": "the report",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "How much time did Mia need?",
+        "a": "five minutes",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The manager ___ that the plan was approved. (said/told)",
+        "a": "said",
+        "why": "Say без адресата.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "She told ___ that the files were ready. (he/him)",
+        "a": "him",
+        "why": "Object pronoun him.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "Mia said that she ___ tired. (was/am)",
+        "a": "was",
+        "why": "Согласование с she.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Leo said that the printer was working.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Nora said that",
+        "she was ready.",
+        "Say + that-clause."
+      ],
+      [
+        "Nora told me",
+        "that she was ready.",
+        "Tell + person."
+      ],
+      [
+        "He said that",
+        "the office was closed.",
+        "Без адресата: said."
+      ]
+    ],
+    "contrast": [
+      [
+        "Nora said that she was ready.",
+        "Nora said to she was ready.",
+        "Say + that-clause."
+      ],
+      [
+        "Nora told me that she was ready.",
+        "Nora told to me that she was ready.",
+        "Tell + person."
+      ],
+      [
+        "He said that the office was closed.",
+        "He told that the office was closed.",
+        "Без адресата: said."
+      ]
+    ],
+    "rule": "Прямая речь цитирует слова, косвенная передаёт содержание. После say можно использовать that-clause; tell обычно требует указания адресата. При прошедшем глаголе сообщения часто происходит backshift (is → was). Если факт по-прежнему верен, сохранение настоящего тоже может быть допустимо; задания уточняют требуемую модель.",
+    "reading": [
+      "A short message",
+      "Nora said that the meeting was ready to begin. She told Ben that the guests had arrived. Ben said that the room was open. They went to reception together."
+    ],
+    "listening": "Leo said that the printer was working. He told Mia that the report was ready. Mia said that she needed five minutes.",
+    "S": [
+      "Передайте три коротких сообщения коллег, используя said и told.",
+      "Nora said that she was ready. Ben told me that he was busy. Mia said that the printer was working."
+    ],
+    "W": [
+      "Напишите краткую сводку трёх сообщений, назовите источники.",
+      "The manager said that the meeting was ready. The assistant told me that the guests had arrived. The technician said that the printer was working."
+    ]
+  },
+  {
+    "en": "Backshift of present forms",
+    "ru": "Согласование настоящих форм",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "He said that he ___ nearby. (backshift from works) (worked/works)",
+        "a": "worked",
+        "why": "Present Simple → Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "She said that she ___ a report then. (backshift) (is writing/was writing)",
+        "a": "was writing",
+        "why": "Present Continuous → Past Continuous.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "They said that they ___ the task. (backshift) (had finished/have finished)",
+        "a": "had finished",
+        "why": "Present Perfect → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "He told us that he ___ help then. (need/needed)",
+        "a": "needed",
+        "why": "Past Simple; subject he.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "She said that she had ___ the file. (sent/send)",
+        "a": "sent",
+        "why": "Past Perfect + V3.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora said that she had checked the invoices.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "that",
+          "had",
+          "said",
+          "invoices.",
+          "Nora",
+          "checked",
+          "she",
+          "the"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Ben said that he was preparing the slides.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "he",
+          "preparing",
+          "the",
+          "was",
+          "said",
+          "that",
+          "slides.",
+          "Ben"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Mia said that she needed a copy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "she",
+          "Mia",
+          "that",
+          "said",
+          "copy.",
+          "a",
+          "needed"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant recorded their updates.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "updates.",
+          "their",
+          "The",
+          "assistant",
+          "recorded"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Backshift: Alex said, 'I work here.' Начните Alex said that; he, there.",
+        "a": "Alex said that he worked there.",
+        "why": "Present Simple → Past Simple; here → there.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Backshift: Mia said, 'I am preparing the report.' Начните Mia said that.",
+        "a": "Mia said that she was preparing the report.",
+        "why": "Continuous → Past Continuous.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Backshift: Leo said, 'I have sent the letter.' Начните Leo said that.",
+        "a": "Leo said that he had sent the letter.",
+        "why": "Perfect → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Исправьте: She said that she had wrote the report.",
+        "a": "She said that she had written the report.",
+        "why": "Written — V3.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "He said that he [works] nearby. (backshift from works) — замените только форму в скобках.",
+        "a": "worked",
+        "why": "Present Simple → Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "She said that she [is writing] a report then. (backshift) — замените только форму в скобках.",
+        "a": "was writing",
+        "why": "Present Continuous → Past Continuous.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "They said that they [have finished] the task. (backshift) — замените только форму в скобках.",
+        "a": "had finished",
+        "why": "Present Perfect → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What had Nora checked?",
+        "a": "the invoices",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What was Ben preparing?",
+        "a": "the slides",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "What did Mia need?",
+        "a": "a copy",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "Where did Sam work?",
+        "a": "in the finance department",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "What was he reviewing?",
+        "a": "the budget",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "What had he sent?",
+        "a": "the figures",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "Mia said that she ___ then. (backshift) (was waiting/is waiting)",
+        "a": "was waiting",
+        "why": "Present Continuous → Past Continuous.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "Leo said that he ___ the message. (backshift) (has seen/had seen)",
+        "a": "had seen",
+        "why": "Present Perfect → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "They said that they ___ nearby at that time. (backshift) (lived/live)",
+        "a": "lived",
+        "why": "Present Simple → Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Sam said that he worked in the finance department.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "He said that",
+        "he worked nearby.",
+        "Present Simple → Past Simple."
+      ],
+      [
+        "She said that she",
+        "was writing a report then.",
+        "Present Continuous → Past Continuous."
+      ],
+      [
+        "They said that they",
+        "had finished the task.",
+        "Present Perfect → Past Perfect."
+      ]
+    ],
+    "contrast": [
+      [
+        "He said that he worked nearby. (backshift from works)",
+        "He said that he works nearby. (backshift from works)",
+        "Present Simple → Past Simple."
+      ],
+      [
+        "She said that she was writing a report then. (backshift)",
+        "She said that she is writing a report then. (backshift)",
+        "Present Continuous → Past Continuous."
+      ],
+      [
+        "They said that they had finished the task. (backshift)",
+        "They said that they have finished the task. (backshift)",
+        "Present Perfect → Past Perfect."
+      ]
+    ],
+    "rule": "При передаче речи о прошлом Present Simple часто становится Past Simple, Present Continuous — Past Continuous, Present Perfect — Past Perfect. Backshift показывает отношение ко времени сообщения, но не обязателен во всех контекстах. Здесь тренируем явно заданное согласование после said/told в прошедшем.",
+    "reading": [
+      "End of day update",
+      "Nora said that she had checked the invoices. Ben said that he was preparing the slides. Mia said that she needed a copy. The assistant recorded their updates."
+    ],
+    "listening": "Sam said that he worked in the finance department. He said that he was reviewing the budget. He told us that he had sent the figures.",
+    "S": [
+      "Передайте три рабочих статуса: обычная работа, процесс, результат.",
+      "Mia said that she worked in finance. She said that she was reviewing the figures. She said that she had checked the invoices."
+    ],
+    "W": [
+      "Подготовьте пересказ статусов команды в прошедшем времени.",
+      "Nora said that she was preparing the slides. Leo said that he had checked the data. Ben said that he needed more time."
+    ]
+  },
+  {
+    "en": "Backshift of past and future forms",
+    "ru": "Прошедшие и будущие формы в пересказе",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "He said that he ___ earlier. (backshift from arrived) (had arrived/has arrived)",
+        "a": "had arrived",
+        "why": "Past Simple → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "She said that she ___ the file the next day. (backshift) (will send/would send)",
+        "a": "would send",
+        "why": "Will → would.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "They said that they ___ move. (backshift) (were going to/are going to)",
+        "a": "were going to",
+        "why": "Are going to → were going to.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "He said that he ___ at noon. (backshift from was working) (has been working/had been working)",
+        "a": "had been working",
+        "why": "Past Continuous → Past Perfect Continuous.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "She said that she had already ___ before the call. (left/leave)",
+        "a": "left",
+        "why": "Had + V3; Past Perfect сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supplier said that the goods had left the warehouse.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "warehouse.",
+          "that",
+          "The",
+          "goods",
+          "the",
+          "supplier",
+          "left",
+          "the",
+          "had",
+          "said"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The driver said that he would arrive the next morning.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "would",
+          "morning.",
+          "the",
+          "driver",
+          "he",
+          "said",
+          "that",
+          "next",
+          "arrive"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant said that she was going to notify the client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "going",
+          "assistant",
+          "The",
+          "said",
+          "was",
+          "that",
+          "to",
+          "the",
+          "she",
+          "notify",
+          "client."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team updated the delivery schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "updated",
+          "delivery",
+          "the",
+          "schedule.",
+          "team"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Backshift: Leo said, 'I bought a laptop.' Начните Leo said that.",
+        "a": "Leo said that he had bought a laptop.",
+        "why": "Past Simple → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Backshift: Nora said, 'I will call tomorrow.' Используйте the next day.",
+        "a": "Nora said that she would call the next day.",
+        "why": "Will → would; tomorrow → the next day.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Backshift: Mia said, 'I am going to leave.' Начните Mia said that.",
+        "a": "Mia said that she was going to leave.",
+        "why": "Am → was.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Backshift: Ben said, 'I had finished the work.' Начните Ben said that.",
+        "a": "Ben said that he had finished the work.",
+        "why": "Past Perfect остаётся без изменения.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "He said that he [has arrived] earlier. (backshift from arrived) — замените только форму в скобках.",
+        "a": "had arrived",
+        "why": "Past Simple → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "She said that she [will send] the file the next day. (backshift) — замените только форму в скобках.",
+        "a": "would send",
+        "why": "Will → would.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "They said that they [are going to] move. (backshift) — замените только форму в скобках.",
+        "a": "were going to",
+        "why": "Are going to → were going to.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What had left the warehouse?",
+        "a": "the goods",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "When would the driver arrive?",
+        "a": "the next morning",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Who would the assistant notify?",
+        "a": "the client",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "What had Nora missed?",
+        "a": "the bus",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What would she take?",
+        "a": "a taxi",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "When was she going to arrive?",
+        "a": "at ten",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "Mia said that she ___ the next morning. (backshift) (would call/will call)",
+        "a": "would call",
+        "why": "Would — future in the past.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "Leo said that he ___ a laptop the day before. (backshift) (has bought/had bought)",
+        "a": "had bought",
+        "why": "Past Simple → Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "They said that they ___ start. (were going to/was going to)",
+        "a": "were going to",
+        "why": "They + were.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora said that she had missed the bus.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "He said that",
+        "he had arrived earlier.",
+        "Past Simple → Past Perfect."
+      ],
+      [
+        "She said that she would",
+        "send the file the next day.",
+        "Will → would."
+      ],
+      [
+        "They said that they",
+        "were going to move.",
+        "Are going to → were going to."
+      ]
+    ],
+    "contrast": [
+      [
+        "He said that he had arrived earlier. (backshift from arrived)",
+        "He said that he has arrived earlier. (backshift from arrived)",
+        "Past Simple → Past Perfect."
+      ],
+      [
+        "She said that she would send the file the next day. (backshift)",
+        "She said that she will send the file the next day. (backshift)",
+        "Will → would."
+      ],
+      [
+        "They said that they were going to move. (backshift)",
+        "They said that they are going to move. (backshift)",
+        "Are going to → were going to."
+      ]
+    ],
+    "rule": "Past Simple часто сдвигается к Past Perfect; Past Continuous — к Past Perfect Continuous. Past Perfect обычно не меняется. Will часто становится would; going to → was/were going to. Контекст может позволять сохранение исходного времени. Выполняйте указанный в задании backshift.",
+    "reading": [
+      "A delayed shipment",
+      "The supplier said that the goods had left the warehouse. The driver said that he would arrive the next morning. The assistant said that she was going to notify the client. The team updated the delivery schedule."
+    ],
+    "listening": "Nora said that she had missed the bus. She said that she would take a taxi. She said that she was going to arrive at ten.",
+    "S": [
+      "Перескажите прошлое событие и два обещания коллег.",
+      "Ben said that he had sent the file. Mia said that she would review it. Nora said that she was going to call the client."
+    ],
+    "W": [
+      "Составьте запись о встрече: прошедшее событие, будущее обещание, намерение.",
+      "The supplier said that the goods had left. He said that he would send the tracking number. The assistant said that she was going to update the client."
+    ]
+  },
+  {
+    "en": "Pronouns and time reference",
+    "ru": "Местоимения, время и место",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "Leo said that ___ laptop was broken. (Leo spoke about his own laptop) (his/my)",
+        "a": "his",
+        "why": "His относится к Leo.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "Mia said that she would return ___. (report tomorrow from an earlier day) (yesterday/the next day)",
+        "a": "the next day",
+        "why": "Tomorrow → the next day.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "He said that he had arrived ___. (report yesterday) (the day before/tomorrow)",
+        "a": "the day before",
+        "why": "Yesterday → the day before.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "Nora said that she lived ___. (report from a different place) (here/there)",
+        "a": "there",
+        "why": "Here → there при смене места.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The director told us that ___ tasks were ready. (he spoke about our tasks) (our/her)",
+        "a": "our",
+        "why": "Your → our при обращении к нам.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Leo said that his train had left the day before.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "his",
+          "said",
+          "day",
+          "had",
+          "train",
+          "before.",
+          "left",
+          "the",
+          "that",
+          "Leo"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He said that he would arrive the next day.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "said",
+          "He",
+          "arrive",
+          "that",
+          "would",
+          "he",
+          "next",
+          "day.",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He told Mia that her ticket was ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "He",
+          "ticket",
+          "ready.",
+          "that",
+          "her",
+          "Mia",
+          "was",
+          "told"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Mia saved the message.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Mia",
+          "saved",
+          "message."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Перескажите на следующий день: Nora said, 'I will call tomorrow.' Используйте the next day и backshift.",
+        "a": "Nora said that she would call the next day.",
+        "why": "Меняем временной ориентир.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Из другого места: Leo said, 'I live here.' Используйте there и backshift.",
+        "a": "Leo said that he lived there.",
+        "why": "Here → there.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Перескажите слова Мии: Mia said, 'My phone is broken.' Используйте her и backshift.",
+        "a": "Mia said that her phone was broken.",
+        "why": "My → her.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Передайте слова Бена, обращённые к вам: Ben said to me, 'Your key is ready.' Используйте told me that и backshift.",
+        "a": "Ben told me that my key was ready.",
+        "why": "Your → my.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "Leo said that [my] laptop was broken. (Leo spoke about his own laptop) — замените только форму в скобках.",
+        "a": "his",
+        "why": "His относится к Leo.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "Mia said that she would return [yesterday]. (report tomorrow from an earlier day) — замените только форму в скобках.",
+        "a": "the next day",
+        "why": "Tomorrow → the next day.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "He said that he had arrived [tomorrow]. (report yesterday) — замените только форму в скобках.",
+        "a": "the day before",
+        "why": "Yesterday → the day before.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Whose train had left?",
+        "a": "Leo's",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "When would he arrive?",
+        "a": "the next day",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "Whose ticket was ready?",
+        "a": "Mia's",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "Whose meeting was it?",
+        "a": "Nora's",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Whose badge was ready?",
+        "a": "mine",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "When would she call?",
+        "a": "the next morning",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "Mia said that ___ phone was missing. (Mia's phone) (her/my)",
+        "a": "her",
+        "why": "Her refers to Mia.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "He said that he would leave ___. (report this evening from a later date) (yesterday evening/that evening)",
+        "a": "that evening",
+        "why": "This evening → that evening.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "Nora told Ben that ___ badge was ready. (Ben's badge) (his/my)",
+        "a": "his",
+        "why": "His refers to Ben.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora said that her meeting was that afternoon.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Leo said that",
+        "his laptop was broken.",
+        "His относится к Leo."
+      ],
+      [
+        "Mia said that she",
+        "would return the next day.",
+        "Tomorrow → the next day."
+      ],
+      [
+        "He said that he",
+        "had arrived the day before.",
+        "Yesterday → the day before."
+      ]
+    ],
+    "contrast": [
+      [
+        "Leo said that his laptop was broken. (Leo spoke about his own laptop)",
+        "Leo said that my laptop was broken. (Leo spoke about his own laptop)",
+        "His относится к Leo."
+      ],
+      [
+        "Mia said that she would return the next day. (report tomorrow from an earlier day)",
+        "Mia said that she would return yesterday. (report tomorrow from an earlier day)",
+        "Tomorrow → the next day."
+      ],
+      [
+        "He said that he had arrived the day before. (report yesterday)",
+        "He said that he had arrived tomorrow. (report yesterday)",
+        "Yesterday → the day before."
+      ]
+    ],
+    "rule": "В пересказе меняются указатели на участников, место и время, только если меняется точка отсчёта: I → he/she, my → his/her, here → there, today → that day, tomorrow → the next day, yesterday → the day before. Если место или день остаются теми же, исходная форма может быть естественной.",
+    "reading": [
+      "A travel message",
+      "Leo said that his train had left the day before. He said that he would arrive the next day. He told Mia that her ticket was ready. Mia saved the message."
+    ],
+    "listening": "Nora said that her meeting was that afternoon. She told me that my badge was ready. She said that she would call the next morning.",
+    "S": [
+      "Передайте три сообщения с уточнённой точкой отсчёта.",
+      "Leo said that his train had left the day before. Mia said that she would arrive the next day. Nora told me that my ticket was ready."
+    ],
+    "W": [
+      "Напишите краткий пересказ сообщения о поездке с ясными местоимениями и датами.",
+      "Leo said that his train had left the day before. He said that he would arrive the following morning. He told Mia that her ticket was ready."
+    ]
+  },
+  {
+    "en": "Reported yes-no questions",
+    "ru": "Косвенные общие вопросы",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "He asked ___ she was ready. (yes-no question) (if/that)",
+        "a": "if",
+        "why": "If вводит общий вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "She asked whether ___ busy. (was he/he was)",
+        "a": "he was",
+        "why": "Прямой порядок слов.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "Mia asked if they ___ the file. (backshift) (had sent/did sent)",
+        "a": "had sent",
+        "why": "Did send → had sent.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "Leo asked ___ the door was open. (yes-no) (what/whether)",
+        "a": "whether",
+        "why": "Whether вводит общий вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "The manager asked if ___ attend. (we could/could we)",
+        "a": "we could",
+        "why": "Subject + modal.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor asked if the office was open.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "visitor",
+          "if",
+          "the",
+          "office",
+          "was",
+          "open.",
+          "asked"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He asked whether the fee could be paid online.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "asked",
+          "could",
+          "He",
+          "whether",
+          "be",
+          "online.",
+          "the",
+          "fee",
+          "paid"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist said that the office closed at six.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "six.",
+          "The",
+          "the",
+          "closed",
+          "receptionist",
+          "office",
+          "that",
+          "said",
+          "at"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor thanked the receptionist.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "thanked",
+          "The",
+          "visitor",
+          "the",
+          "receptionist."
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Передайте вопрос: Ben asked me, 'Are you ready?' Используйте if и backshift.",
+        "a": "Ben asked me if I was ready.",
+        "why": "You → I; am → was.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Передайте вопрос: Mia asked, 'Did Leo send the file?' Используйте whether и Past Perfect.",
+        "a": "Mia asked whether Leo had sent the file.",
+        "why": "Did исчезает.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Передайте вопрос: Leo asked us, 'Can you help?' Используйте if и backshift.",
+        "a": "Leo asked us if we could help.",
+        "why": "Can → could.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Исправьте: She asked whether was the room open.",
+        "a": "She asked whether the room was open.",
+        "why": "Прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "He asked [that] she was ready. (yes-no question) — замените только форму в скобках.",
+        "a": "if",
+        "why": "If вводит общий вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "She asked whether [was he] busy. — замените только форму в скобках.",
+        "a": "he was",
+        "why": "Прямой порядок слов.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "Mia asked if they [did sent] the file. (backshift) — замените только форму в скобках.",
+        "a": "had sent",
+        "why": "Did send → had sent.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What did the visitor ask about?",
+        "a": "whether the office was open",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "How did he want to pay?",
+        "a": "online",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "When did the office close?",
+        "a": "at six",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What did Nora ask about?",
+        "a": "whether the room was available",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What did she want to move?",
+        "a": "the meeting",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "Was the room free?",
+        "a": "yes",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "He asked if ___ help. (I needed/did I need)",
+        "a": "I needed",
+        "why": "Косвенный вопрос без инверсии.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "She asked whether the forms ___. (were they ready/were ready)",
+        "a": "were ready",
+        "why": "Прямой порядок слов.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "They asked if the payment ___. (had arrived/had arrive)",
+        "a": "had arrived",
+        "why": "Had + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora asked if the room was available.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "He asked if",
+        "she was ready.",
+        "If вводит общий вопрос."
+      ],
+      [
+        "She asked whether",
+        "he was busy.",
+        "Прямой порядок слов."
+      ],
+      [
+        "Mia asked if they",
+        "had sent the file.",
+        "Did send → had sent."
+      ]
+    ],
+    "contrast": [
+      [
+        "He asked if she was ready. (yes-no question)",
+        "He asked that she was ready. (yes-no question)",
+        "If вводит общий вопрос."
+      ],
+      [
+        "She asked whether he was busy.",
+        "She asked whether was he busy.",
+        "Прямой порядок слов."
+      ],
+      [
+        "Mia asked if they had sent the file. (backshift)",
+        "Mia asked if they did sent the file. (backshift)",
+        "Did send → had sent."
+      ]
+    ],
+    "rule": "Общий вопрос передаётся через asked + if/whether + прямой порядок слов: Did she leave? → He asked if she had left. Do/does/did исчезают, если не являются смысловым глаголом. В косвенном вопросе, который является утверждением о вопросе, в конце обычно точка.",
+    "reading": [
+      "A visitor enquiry",
+      "The visitor asked if the office was open. He asked whether the fee could be paid online. The receptionist said that the office closed at six. The visitor thanked the receptionist."
+    ],
+    "listening": "Nora asked if the room was available. She asked whether we could move the meeting. The manager said that the room was free.",
+    "S": [
+      "Перескажите три общих вопроса, заданных на встрече.",
+      "The manager asked if the report was ready. Nora asked whether we could start. Ben asked if the client had arrived."
+    ],
+    "W": [
+      "Составьте запись вопросов посетителя и ответов сотрудника.",
+      "The visitor asked if the office was open. He asked whether he could pay online. The receptionist said that both options were available."
+    ]
+  },
+  {
+    "en": "Reported wh-questions",
+    "ru": "Косвенные специальные вопросы",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "She asked where ___. (the office was/was the office)",
+        "a": "the office was",
+        "why": "Wh + subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "He asked why she ___. (backshift from did leave) (did leave/had left)",
+        "a": "had left",
+        "why": "Past Perfect после why.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "Nora asked ___ had called. (who/if who)",
+        "a": "who",
+        "why": "Who без if.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "They asked when ___ arrive. (would we/we would)",
+        "a": "we would",
+        "why": "Прямой порядок после when.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "He asked what the fee ___. (was/did)",
+        "a": "was",
+        "why": "Be вместо do.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor asked where the meeting room was.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "visitor",
+          "was.",
+          "The",
+          "meeting",
+          "room",
+          "where",
+          "the",
+          "asked"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He asked when the meeting would begin.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "begin.",
+          "asked",
+          "meeting",
+          "the",
+          "when",
+          "He",
+          "would"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist said that it would begin at nine.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "that",
+          "it",
+          "would",
+          "begin",
+          "The",
+          "said",
+          "at",
+          "nine.",
+          "receptionist"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor took a seat.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "a",
+          "took",
+          "seat.",
+          "visitor"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Передайте вопрос: Nora asked, 'Where is the office?' Используйте backshift.",
+        "a": "Nora asked where the office was.",
+        "why": "Прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Передайте вопрос: Leo asked me, 'When will you arrive?' Используйте backshift.",
+        "a": "Leo asked me when I would arrive.",
+        "why": "Will → would; you → I.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Передайте вопрос: Mia asked, 'Who called?' Используйте Past Perfect.",
+        "a": "Mia asked who had called.",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Исправьте: He asked why did she leave. Используйте Past Perfect.",
+        "a": "He asked why she had left.",
+        "why": "Did исчезает.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "She asked where [was the office]. — замените только форму в скобках.",
+        "a": "the office was",
+        "why": "Wh + subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "He asked why she [did leave]. (backshift from did leave) — замените только форму в скобках.",
+        "a": "had left",
+        "why": "Past Perfect после why.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "Nora asked [if who] had called. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Who без if.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What location did the visitor ask about?",
+        "a": "the meeting room",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What event did he ask about?",
+        "a": "the meeting",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "When would it begin?",
+        "a": "at nine",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What did Mia ask about?",
+        "a": "the location of the forms",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What document had been signed?",
+        "a": "the contract",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "Who had signed it?",
+        "a": "the director",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "She asked how much ___. (the ticket cost/did the ticket cost)",
+        "a": "the ticket cost",
+        "why": "Косвенный порядок.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "He asked ___ had signed the form. (that who/who)",
+        "a": "who",
+        "why": "Wh сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "They asked where the guests ___ waiting. (were/were they)",
+        "a": "were",
+        "why": "Subject + were.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Mia asked where the forms were kept.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She asked where",
+        "the office was.",
+        "Wh + subject + verb."
+      ],
+      [
+        "He asked why",
+        "she had left.",
+        "Past Perfect после why."
+      ],
+      [
+        "Nora asked",
+        "who had called.",
+        "Who без if."
+      ]
+    ],
+    "contrast": [
+      [
+        "She asked where the office was.",
+        "She asked where was the office.",
+        "Wh + subject + verb."
+      ],
+      [
+        "He asked why she had left. (backshift from did leave)",
+        "He asked why she did leave. (backshift from did leave)",
+        "Past Perfect после why."
+      ],
+      [
+        "Nora asked who had called.",
+        "Nora asked if who had called.",
+        "Who без if."
+      ]
+    ],
+    "rule": "Сохраняйте вопросительное слово и используйте прямой порядок: Where is the office? → She asked where the office was. Вопрос к подлежащему сохраняет порядок who + verb. Не добавляйте if/whether перед wh-словом и не используйте лишнее do. Если весь текст является прямым вопросом, знак вопроса зависит от главной части.",
+    "reading": [
+      "Information at reception",
+      "The visitor asked where the meeting room was. He asked when the meeting would begin. The receptionist said that it would begin at nine. The visitor took a seat."
+    ],
+    "listening": "Mia asked where the forms were kept. She asked who had signed the contract. Ben said that the director had signed it.",
+    "S": [
+      "Перескажите четыре специальных вопроса с совещания.",
+      "Nora asked where the office was. Ben asked when the meeting would begin. Mia asked who had signed the report. Leo asked why the date had changed."
+    ],
+    "W": [
+      "Напишите сводку уточняющих вопросов для руководителя.",
+      "The director asked when the work would finish. She asked who was responsible. She also asked why the schedule had changed."
+    ]
+  },
+  {
+    "en": "Commands and requests",
+    "ru": "Поручения, просьбы и инструкции",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "The manager told me ___ the report. (to send/send)",
+        "a": "to send",
+        "why": "Tell + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "She asked us ___ outside. (waiting/to wait)",
+        "a": "to wait",
+        "why": "Ask + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "He told me ___ the file. (not to open/to not opened)",
+        "a": "not to open",
+        "why": "Отрицательный инфинитив not to.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "Nora reminded Ben ___ the client. (calling/to call)",
+        "a": "to call",
+        "why": "Remind + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "The guard warned us ___ the room. (not to enter/not enter)",
+        "a": "not to enter",
+        "why": "Warn + object + not to.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager asked Nora to prepare the agenda.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "agenda.",
+          "manager",
+          "Nora",
+          "prepare",
+          "asked",
+          "The",
+          "to"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He told Ben to book the room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "told",
+          "He",
+          "to",
+          "room.",
+          "Ben",
+          "book"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He reminded Mia not to share the draft.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reminded",
+          "draft.",
+          "the",
+          "not",
+          "Mia",
+          "share",
+          "to",
+          "He"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant recorded the tasks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "tasks.",
+          "assistant",
+          "recorded",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Передайте поручение: The manager said to me, 'Send the report.' Используйте told.",
+        "a": "The manager told me to send the report.",
+        "why": "Tell + object + to.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Передайте просьбу: Nora said to us, 'Please wait here.' Используйте asked и there.",
+        "a": "Nora asked us to wait there.",
+        "why": "Ask + object + to.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Передайте запрет: The guard said to me, 'Do not enter.' Используйте told.",
+        "a": "The guard told me not to enter.",
+        "why": "Not to + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Передайте напоминание: Leo said to Ben, 'Remember to call the client.' Используйте reminded.",
+        "a": "Leo reminded Ben to call the client.",
+        "why": "Remind + object + to.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "The manager told me [send] the report. — замените только форму в скобках.",
+        "a": "to send",
+        "why": "Tell + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "She asked us [waiting] outside. — замените только форму в скобках.",
+        "a": "to wait",
+        "why": "Ask + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "He told me [to not opened] the file. — замените только форму в скобках.",
+        "a": "not to open",
+        "why": "Отрицательный инфинитив not to.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What should Nora prepare?",
+        "a": "the agenda",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "What should Ben book?",
+        "a": "the room",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "What should Mia not share?",
+        "a": "the draft",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What should I send?",
+        "a": "the invitations",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "What should Leo check?",
+        "a": "the projector",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What should we not open?",
+        "a": "the sealed box",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "They asked Leo ___ the forms. (to bring/bring)",
+        "a": "to bring",
+        "why": "Ask + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "She told me ___ the key. (not forgetting/not to forget)",
+        "a": "not to forget",
+        "why": "Not to + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "He advised Mia ___ the figures. (to check/checks)",
+        "a": "to check",
+        "why": "Advise + object + to V1.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora asked me to send the invitations.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The manager told me",
+        "to send the report.",
+        "Tell + object + to V1."
+      ],
+      [
+        "She asked us",
+        "to wait outside.",
+        "Ask + object + to V1."
+      ],
+      [
+        "He told me not",
+        "to open the file.",
+        "Отрицательный инфинитив not to."
+      ]
+    ],
+    "contrast": [
+      [
+        "The manager told me to send the report.",
+        "The manager told me send the report.",
+        "Tell + object + to V1."
+      ],
+      [
+        "She asked us to wait outside.",
+        "She asked us waiting outside.",
+        "Ask + object + to V1."
+      ],
+      [
+        "He told me not to open the file.",
+        "He told me to not opened the file.",
+        "Отрицательный инфинитив not to."
+      ]
+    ],
+    "rule": "Для передачи приказов и просьб часто используются tell/ask + object + to-infinitive: 'Close the door' → She told me to close the door. Отрицательное поручение: not to + V1. Advise, warn, remind тоже могут вводить такую модель. Отличайте поручение от вопроса о факте.",
+    "reading": [
+      "Instructions for a meeting",
+      "The manager asked Nora to prepare the agenda. He told Ben to book the room. He reminded Mia not to share the draft. The assistant recorded the tasks."
+    ],
+    "listening": "Nora asked me to send the invitations. She told Leo to check the projector. She warned us not to open the sealed box.",
+    "S": [
+      "Передайте три поручения руководителя с указанием ответственных.",
+      "The director told Nora to send the report. She asked Ben to check the numbers. She reminded Mia not to miss the deadline."
+    ],
+    "W": [
+      "Оформите три поручения после встречи в косвенной речи.",
+      "The manager asked Nora to update the agenda. He told Ben to book the room by Friday. He reminded Mia not to distribute the draft."
+    ]
+  },
+  {
+    "en": "Reporting verbs and patterns",
+    "ru": "Глаголы сообщения и управление",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "He admitted ___ a mistake. (making/to make)",
+        "a": "making",
+        "why": "Admit + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "She promised ___ the report. (sending/to send)",
+        "a": "to send",
+        "why": "Promise + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "They suggested ___ online. (meeting/to meet)",
+        "a": "meeting",
+        "why": "Suggest + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "Nora explained ___ that the system was slow. (me/to me)",
+        "a": "to me",
+        "why": "Explain to someone.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "Leo denied ___ the key. (taking/to take)",
+        "a": "taking",
+        "why": "Deny + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora admitted making an error.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "making",
+          "error.",
+          "Nora",
+          "admitted",
+          "an"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Ben suggested checking the figures again.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "figures",
+          "suggested",
+          "again.",
+          "checking",
+          "Ben",
+          "the"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Mia offered to help with the review.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "review.",
+          "help",
+          "with",
+          "offered",
+          "Mia",
+          "the",
+          "to"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team agreed to meet on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "meet",
+          "The",
+          "on",
+          "team",
+          "Friday.",
+          "to",
+          "agreed"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Используйте admitted + -ing: Nora said, 'I made a mistake.'",
+        "a": "Nora admitted making a mistake.",
+        "why": "Admit + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Используйте promised: Leo said, 'I will send the report.'",
+        "a": "Leo promised to send the report.",
+        "why": "Promise + to.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Используйте suggested + -ing: Mia said, 'Let's meet online.'",
+        "a": "Mia suggested meeting online.",
+        "why": "Suggest + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Исправьте: She explained me that the system was slow.",
+        "a": "She explained to me that the system was slow.",
+        "why": "Explain to + person.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "He admitted [to make] a mistake. — замените только форму в скобках.",
+        "a": "making",
+        "why": "Admit + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "She promised [sending] the report. — замените только форму в скобках.",
+        "a": "to send",
+        "why": "Promise + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "They suggested [to meet] online. — замените только форму в скобках.",
+        "a": "meeting",
+        "why": "Suggest + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What did Nora admit?",
+        "a": "making an error",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "What did Ben suggest?",
+        "a": "checking the figures again",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What did Mia offer?",
+        "a": "to help with the review",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "What did Leo deny?",
+        "a": "deleting the file",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What did Nora promise?",
+        "a": "to restore the backup",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "Whom did Ben suggest calling?",
+        "a": "the technician",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "Mia offered ___ with the task. (to help/helping)",
+        "a": "to help",
+        "why": "Offer + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "The team agreed ___ early. (starting/to start)",
+        "a": "to start",
+        "why": "Agree + to.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "He suggested ___ the figures again. (checking/to check)",
+        "a": "checking",
+        "why": "Suggest + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Leo denied deleting the file.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "He admitted",
+        "making a mistake.",
+        "Admit + -ing."
+      ],
+      [
+        "She promised to",
+        "send the report.",
+        "Promise + to-infinitive."
+      ],
+      [
+        "They suggested",
+        "meeting online.",
+        "Suggest + -ing."
+      ]
+    ],
+    "contrast": [
+      [
+        "He admitted making a mistake.",
+        "He admitted to make a mistake.",
+        "Admit + -ing."
+      ],
+      [
+        "She promised to send the report.",
+        "She promised sending the report.",
+        "Promise + to-infinitive."
+      ],
+      [
+        "They suggested meeting online.",
+        "They suggested to meet online.",
+        "Suggest + -ing."
+      ]
+    ],
+    "rule": "Выбирайте модель по глаголу: admit/deny + -ing или that-clause; agree/promise/offer + to-infinitive; suggest + -ing или that-clause; explain + that-clause или explain something to someone. Tell и inform требуют адресата в типичной модели передачи сообщения. Глагол сообщения может менять оттенок: admit — признать, claim — утверждать без подтверждения.",
+    "reading": [
+      "A review meeting",
+      "Nora admitted making an error. Ben suggested checking the figures again. Mia offered to help with the review. The team agreed to meet on Friday."
+    ],
+    "listening": "Leo denied deleting the file. Nora promised to restore the backup. Ben suggested calling the technician.",
+    "S": [
+      "Перескажите обсуждение: признание, предложение и обещание.",
+      "Nora admitted making an error. Ben suggested checking the figures. Mia promised to help."
+    ],
+    "W": [
+      "Составьте протокол обсуждения с четырьмя reporting verbs.",
+      "The analyst admitted using an old file. The manager suggested checking the source. The assistant offered to help. The team agreed to meet again."
+    ]
+  },
+  {
+    "en": "Modals and unchanged facts",
+    "ru": "Модальные глаголы и сохраняемые факты",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "He said that he ___ help then. (backshift from can) (could/can)",
+        "a": "could",
+        "why": "Can → could.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "She said that the delivery ___ be late. (backshift from may) (may/might)",
+        "a": "might",
+        "why": "May → might.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "He said that he ___ leave at that time. (past obligation) (had to/has to)",
+        "a": "had to",
+        "why": "Must → had to для прошлой обязанности.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "Nora said that we ___ check the report. (shoulded/should)",
+        "a": "should",
+        "why": "Should не меняет форму.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "The teacher said that water ___ at zero degrees Celsius under standard conditions. (freezes/freeze)",
+        "a": "freezes",
+        "why": "Общий факт: Present Simple, water + freezes.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The trainer said that all staff must wear badges.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "said",
+          "trainer",
+          "wear",
+          "The",
+          "that",
+          "all",
+          "must",
+          "badges.",
+          "staff"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He said that visitors could ask for help.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "visitors",
+          "said",
+          "ask",
+          "help.",
+          "for",
+          "could",
+          "that",
+          "He"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He said that the office might be busy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "busy.",
+          "might",
+          "office",
+          "that",
+          "said",
+          "He",
+          "be"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The rules remain in force.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "rules",
+          "remain",
+          "force.",
+          "in",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Backshift: Leo said, 'I can help.' Начните Leo said that.",
+        "a": "Leo said that he could help.",
+        "why": "Can → could.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Прошлая обязанность: Mia said, 'I must leave now.' Используйте had to и then.",
+        "a": "Mia said that she had to leave then.",
+        "why": "Must → had to; now → then.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Передайте действующий общий факт без backshift: The teacher said, 'The Earth orbits the Sun.'",
+        "a": "The teacher said that the Earth orbits the Sun.",
+        "why": "Общий факт сохраняет Present Simple.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Передайте совет: Ben said, 'You should check the file.' Он обращался к вам. Начните Ben said that.",
+        "a": "Ben said that I should check the file.",
+        "why": "Should сохраняется; you → I.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "He said that he [can] help then. (backshift from can) — замените только форму в скобках.",
+        "a": "could",
+        "why": "Can → could.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "She said that the delivery [may] be late. (backshift from may) — замените только форму в скобках.",
+        "a": "might",
+        "why": "May → might.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "He said that he [has to] leave at that time. (past obligation) — замените только форму в скобках.",
+        "a": "had to",
+        "why": "Must → had to для прошлой обязанности.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What must the staff wear?",
+        "a": "badges",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What could visitors ask for?",
+        "a": "help",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What might be busy?",
+        "a": "the office",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What could Nora finish?",
+        "a": "the task",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "When did she have to leave?",
+        "a": "at six",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "Who might call?",
+        "a": "the client",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "Mia said that she ___ speak English. (could/cans)",
+        "a": "could",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "He said that he ___ help. (woulded/would)",
+        "a": "would",
+        "why": "Would не имеет окончания -ed.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "The manager said that the team ___ finish that day. (past obligation) (had to/had)",
+        "a": "had to",
+        "why": "Had to + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora said that she could finish the task.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "He said that",
+        "he could help then.",
+        "Can → could."
+      ],
+      [
+        "She said that the",
+        "delivery might be late.",
+        "May → might."
+      ],
+      [
+        "He said that he had",
+        "to leave at that time.",
+        "Must → had to для прошлой обязанности."
+      ]
+    ],
+    "contrast": [
+      [
+        "He said that he could help then. (backshift from can)",
+        "He said that he can help then. (backshift from can)",
+        "Can → could."
+      ],
+      [
+        "She said that the delivery might be late. (backshift from may)",
+        "She said that the delivery may be late. (backshift from may)",
+        "May → might."
+      ],
+      [
+        "He said that he had to leave at that time. (past obligation)",
+        "He said that he has to leave at that time. (past obligation)",
+        "Must → had to для прошлой обязанности."
+      ]
+    ],
+    "rule": "Can → could, will → would, may → might при типичном backshift. Must в значении прошлой обязанности часто передаётся had to; must может сохраняться для действующего требования или вывода. Could, would, might, should обычно не меняются. Если утверждение остаётся истинным, backshift не всегда необходим; для научных фактов обычно подходит настоящее время.",
+    "reading": [
+      "A safety briefing",
+      "The trainer said that all staff must wear badges. He said that visitors could ask for help. He said that the office might be busy. The rules remain in force."
+    ],
+    "listening": "Nora said that she could finish the task. She said that she had to leave at six. She said that the client might call later.",
+    "S": [
+      "Передайте способность, прошлую обязанность, рекомендацию и действующее правило.",
+      "Leo said that he could help. Mia said that she had to leave. Ben said that we should check the figures. The trainer said that staff must wear badges."
+    ],
+    "W": [
+      "Напишите сообщение о правилах и возможностях, различая действующие и прошлые требования.",
+      "The trainer said that all staff must wear badges. The assistant said that she had to leave at six. The manager said that the client might call later."
+    ]
+  },
+  {
+    "en": "Minutes and professional reporting",
+    "ru": "Протоколы, поручения и профессиональная речь",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The supplier ___ that delivery might be late. (said/told)",
+        "a": "said",
+        "why": "Say + that; прогноз источника.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "The board agreed ___ the proposal. (approving/to approve)",
+        "a": "to approve",
+        "why": "Agree + to.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The chair asked Nora ___ the minutes. (to circulate/circulate)",
+        "a": "to circulate",
+        "why": "Ask + object + to.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The director asked when ___ be ready. (would the report/the report would)",
+        "a": "the report would",
+        "why": "Косвенный вопрос: прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The analyst claimed ___ the figures were accurate. (that/to)",
+        "a": "that",
+        "why": "Claim + that; атрибуция утверждения.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supplier said that delivery might be late.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "supplier",
+          "said",
+          "might",
+          "delivery",
+          "that",
+          "be",
+          "late."
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The director asked Nora to update the schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "asked",
+          "schedule.",
+          "to",
+          "the",
+          "Nora",
+          "director",
+          "The",
+          "update"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The analyst agreed to verify the figures by Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "Friday.",
+          "figures",
+          "verify",
+          "analyst",
+          "the",
+          "by",
+          "agreed",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The chair requested a further review next week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "chair",
+          "a",
+          "next",
+          "further",
+          "review",
+          "The",
+          "requested",
+          "week."
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Передайте прогноз поставщика: The supplier said, 'The goods may arrive late.' Используйте backshift.",
+        "a": "The supplier said that the goods might arrive late.",
+        "why": "May → might, сохраняем источник.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Передайте поручение: The chair said to Nora, 'Update the schedule.' Используйте told.",
+        "a": "The chair told Nora to update the schedule.",
+        "why": "Ответственный указан.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Передайте вопрос: The director asked, 'When will the report be ready?' Используйте backshift.",
+        "a": "The director asked when the report would be ready.",
+        "why": "Wh + subject + would.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Передайте обещание: The analyst said, 'I will verify the figures by Friday.' Используйте promised.",
+        "a": "The analyst promised to verify the figures by Friday.",
+        "why": "Promise + to, срок сохранён.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The supplier [told] that delivery might be late. — замените только форму в скобках.",
+        "a": "said",
+        "why": "Say + that; прогноз источника.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "The board agreed [approving] the proposal. — замените только форму в скобках.",
+        "a": "to approve",
+        "why": "Agree + to.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The chair asked Nora [circulate] the minutes. — замените только форму в скобках.",
+        "a": "to circulate",
+        "why": "Ask + object + to.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "What might be late?",
+        "a": "delivery",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What should Nora update?",
+        "a": "the schedule",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "When will the analyst verify the figures?",
+        "a": "by Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What did the chair ask about?",
+        "a": "whether the report was ready",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "How many figures needed checking?",
+        "a": "two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "What should Ben send?",
+        "a": "the revised draft",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The manager told Ben ___ the figures. (to verify/verify)",
+        "a": "to verify",
+        "why": "Tell + object + to.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "Mia suggested ___ the draft. (to review/reviewing)",
+        "a": "reviewing",
+        "why": "Suggest + -ing.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The chair asked whether ___ checked the data. (the team had/had the team)",
+        "a": "the team had",
+        "why": "Косвенный общий вопрос.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The chair asked whether the report was ready.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The supplier said that",
+        "delivery might be late.",
+        "Say + that; прогноз источника."
+      ],
+      [
+        "The board agreed",
+        "to approve the proposal.",
+        "Agree + to."
+      ],
+      [
+        "The chair asked Nora",
+        "to circulate the minutes.",
+        "Ask + object + to."
+      ]
+    ],
+    "contrast": [
+      [
+        "The supplier said that delivery might be late.",
+        "The supplier told that delivery might be late.",
+        "Say + that; прогноз источника."
+      ],
+      [
+        "The board agreed to approve the proposal.",
+        "The board agreed approving the proposal.",
+        "Agree + to."
+      ],
+      [
+        "The chair asked Nora to circulate the minutes.",
+        "The chair asked Nora circulate the minutes.",
+        "Ask + object + to."
+      ]
+    ],
+    "rule": "В протоколе различайте слова участников, подтверждённые факты, решения, обязательства и открытые вопросы. Reported speech помогает указать источник: The supplier said that..., The board agreed to..., The manager asked Nora to... Не превращайте мнение или прогноз в факт. Сроки лучше указывать календарными датами, если они известны.",
+    "reading": [
+      "Meeting minutes",
+      "The supplier said that delivery might be late. The director asked Nora to update the schedule. The analyst agreed to verify the figures by Friday. The chair requested a further review next week."
+    ],
+    "listening": "The chair asked whether the report was ready. The analyst said that two figures needed checking. The manager asked Ben to send the revised draft.",
+    "S": [
+      "Доложите итоги совещания: сообщение, поручение, открытый вопрос и обещание.",
+      "The supplier said that delivery might be late. The chair told Nora to update the schedule. The director asked when the report would be ready. The analyst promised to verify the figures."
+    ],
+    "W": [
+      "Составьте мини-протокол: источники, решения, ответственные и сроки.",
+      "The supplier said that delivery might be late. The board agreed to review the schedule. The chair asked Nora to update it. The analyst promised to verify the figures by Friday."
+    ]
+  }
+]

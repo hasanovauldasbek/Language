@@ -1,0 +1,1001 @@
+﻿level,unit,id,word,kind,meaning_ru,example
+1,1,u01w01,name,single-token,имя,My name is Ali.
+1,1,u01w02,live,single-token,жить,I live in Tashkent.
+1,1,u01w03,work,single-token,работать,I work in an office.
+1,1,u01w04,study,single-token,учиться,I study English.
+1,1,u01w05,meet,single-token,встречать,I meet my friend.
+1,1,u01w06,ask,single-token,спрашивать,I ask a question.
+1,1,u01w07,answer,single-token,отвечать,Please answer me.
+1,1,u01w08,need,single-token,нуждаться,I need a pen.
+1,1,u01w09,help,single-token,помогать,Can you help me?
+1,1,u01w10,speak,single-token,говорить,I speak Uzbek.
+1,1,u01w11,read,single-token,читать,I read a book.
+1,1,u01w12,write,single-token,писать,I write my name.
+1,1,u01w13,listen,single-token,слушать,Listen to me.
+1,1,u01w14,learn,single-token,изучать,I learn new words.
+1,1,u01w15,time,single-token,время,What time is it?
+1,1,u01w16,day,single-token,день,I study every day.
+1,1,u01w17,friend,single-token,друг,My friend is here.
+1,1,u01w18,office,single-token,офис,The office is open.
+1,1,u01w19,question,single-token,вопрос,I have a question.
+1,1,u01w20,today,single-token,сегодня,We meet today.
+1,2,u02w01,I,single-token,я,I am a student.
+1,2,u02w02,you,single-token,ты; вы,You are my friend.
+1,2,u02w03,he,single-token,он,He is here.
+1,2,u02w04,she,single-token,она,She is a teacher.
+1,2,u02w05,we,single-token,мы,We are ready.
+1,2,u02w06,they,single-token,они,They are students.
+1,2,u02w07,it,single-token,это; оно,It is a book.
+1,2,u02w08,be,single-token,быть,I want to be a teacher.
+1,2,u02w09,my,single-token,мой,My bag is here.
+1,2,u02w10,your,single-token,твой; ваш,Your name is on the list.
+1,2,u02w11,his,single-token,его,His name is Tom.
+1,2,u02w12,her,single-token,её,Her bag is blue.
+1,2,u02w13,our,single-token,наш,Our class is small.
+1,2,u02w14,their,single-token,их,Their teacher is here.
+1,2,u02w15,student,single-token,учащийся,I am a student.
+1,2,u02w16,teacher,single-token,учитель,Our teacher is kind.
+1,2,u02w17,country,single-token,страна,Uzbekistan is my country.
+1,2,u02w18,city,single-token,город,Tashkent is a city.
+1,2,u02w19,from,single-token,из,I am from Uzbekistan.
+1,2,u02w20,hello,single-token,привет,"Hello, my name is Anna."
+1,3,u03w01,book,single-token,книга,This is a book.
+1,3,u03w02,pen,single-token,ручка,This is a pen.
+1,3,u03w03,pencil,single-token,карандаш,I have a pencil.
+1,3,u03w04,paper,single-token,бумага,I need some paper.
+1,3,u03w05,bag,single-token,сумка,My bag is black.
+1,3,u03w06,desk,single-token,парта; стол,The book is on my desk.
+1,3,u03w07,chair,single-token,стул,This chair is small.
+1,3,u03w08,phone,single-token,телефон,My phone is here.
+1,3,u03w09,computer,single-token,компьютер,That is a computer.
+1,3,u03w10,notebook,single-token,тетрадь,Open your notebook.
+1,3,u03w11,key,single-token,ключ,I have a key.
+1,3,u03w12,card,single-token,карточка,This is my card.
+1,3,u03w13,room,single-token,комната,The room is small.
+1,3,u03w14,door,single-token,дверь,Close the door.
+1,3,u03w15,window,single-token,окно,Open the window.
+1,3,u03w16,this,single-token,это; этот,This is my pen.
+1,3,u03w17,that,single-token,то; тот,That is your bag.
+1,3,u03w18,these,single-token,эти,These are my books.
+1,3,u03w19,those,single-token,те,Those are your pens.
+1,3,u03w20,thing,single-token,вещь,What is this thing?
+1,4,u04w01,one,single-token,один,I have one book.
+1,4,u04w02,two,single-token,два,I have two pens.
+1,4,u04w03,three,single-token,три,Three students are here.
+1,4,u04w04,four,single-token,четыре,There are four chairs.
+1,4,u04w05,five,single-token,пять,We have five books.
+1,4,u04w06,six,single-token,шесть,I need six cards.
+1,4,u04w07,seven,single-token,семь,There are seven days in a week.
+1,4,u04w08,eight,single-token,восемь,The class starts at eight.
+1,4,u04w09,nine,single-token,девять,We meet at nine.
+1,4,u04w10,ten,single-token,десять,I have ten pencils.
+1,4,u04w11,number,single-token,число; номер,Write your phone number.
+1,4,u04w12,minute,single-token,минута,Wait one minute.
+1,4,u04w13,hour,single-token,час,The class lasts one hour.
+1,4,u04w14,week,single-token,неделя,I work five days a week.
+1,4,u04w15,morning,single-token,утро,Good morning!
+1,4,u04w16,afternoon,single-token,день после полудня,We meet in the afternoon.
+1,4,u04w17,evening,single-token,вечер,I read in the evening.
+1,4,u04w18,night,single-token,ночь,Good night!
+1,4,u04w19,start,single-token,начинать,We start at nine.
+1,4,u04w20,finish,single-token,заканчивать,I finish at five.
+1,5,u05w01,family,single-token,семья,This is my family.
+1,5,u05w02,mother,single-token,мать,My mother is a teacher.
+1,5,u05w03,father,single-token,отец,My father works here.
+1,5,u05w04,sister,single-token,сестра,My sister is a student.
+1,5,u05w05,brother,single-token,брат,My brother is ten.
+1,5,u05w06,child,single-token,ребёнок,The child has a book.
+1,5,u05w07,parent,single-token,родитель,A parent is here.
+1,5,u05w08,son,single-token,сын,Her son is seven.
+1,5,u05w09,daughter,single-token,дочь,His daughter is at school.
+1,5,u05w10,home,single-token,дом,I am at home.
+1,5,u05w11,house,single-token,дом (здание),This is our house.
+1,5,u05w12,people,single-token,люди,Three people are in the room.
+1,5,u05w13,man,single-token,мужчина,The man is my father.
+1,5,u05w14,woman,single-token,женщина,The woman is my teacher.
+1,5,u05w15,old,single-token,старый; лет,I am twenty years old.
+1,5,u05w16,young,single-token,молодой,He is young.
+1,5,u05w17,kind,single-token,добрый,My teacher is kind.
+1,5,u05w18,happy,single-token,счастливый,We are happy.
+1,5,u05w19,small,single-token,маленький,Our house is small.
+1,5,u05w20,big,single-token,большой,Their house is big.
+1,6,u06w01,water,single-token,вода,I drink water.
+1,6,u06w02,tea,single-token,чай,I like tea.
+1,6,u06w03,coffee,single-token,кофе,She drinks coffee.
+1,6,u06w04,milk,single-token,молоко,He likes milk.
+1,6,u06w05,bread,single-token,хлеб,We need bread.
+1,6,u06w06,rice,single-token,рис,I eat rice.
+1,6,u06w07,fruit,single-token,фрукты,I like fruit.
+1,6,u06w08,apple,single-token,яблоко,This is an apple.
+1,6,u06w09,banana,single-token,банан,I have a banana.
+1,6,u06w10,egg,single-token,яйцо,She eats an egg.
+1,6,u06w11,food,single-token,еда,The food is good.
+1,6,u06w12,breakfast,single-token,завтрак,I eat breakfast at seven.
+1,6,u06w13,lunch,single-token,обед,We have lunch at one.
+1,6,u06w14,dinner,single-token,ужин,They eat dinner at home.
+1,6,u06w15,eat,single-token,есть,I eat an apple.
+1,6,u06w16,drink,single-token,пить,We drink tea.
+1,6,u06w17,like,single-token,нравиться,I like coffee.
+1,6,u06w18,want,single-token,хотеть,I want some water.
+1,6,u06w19,have,single-token,иметь,I have a cup of tea.
+1,6,u06w20,cup,single-token,чашка,This is my cup.
+1,7,u07w01,go,single-token,идти; ехать,I go to school.
+1,7,u07w02,come,single-token,приходить,Please come here.
+1,7,u07w03,get,single-token,получать,I get a message.
+1,7,u07w04,make,single-token,делать; создавать,I make tea.
+1,7,u07w05,take,single-token,брать,I take my bag.
+1,7,u07w06,give,single-token,давать,"Give me the pen, please."
+1,7,u07w07,open,single-token,открывать,Open the book.
+1,7,u07w08,close,single-token,закрывать,Close the window.
+1,7,u07w09,sit,single-token,сидеть,Please sit here.
+1,7,u07w10,stand,single-token,стоять,Stand near the door.
+1,7,u07w11,walk,single-token,идти пешком,I walk to work.
+1,7,u07w12,run,single-token,бежать,The children run.
+1,7,u07w13,play,single-token,играть,We play a game.
+1,7,u07w14,watch,single-token,смотреть,I watch TV.
+1,7,u07w15,look,single-token,смотреть,Look at the picture.
+1,7,u07w16,see,single-token,видеть,I see a bus.
+1,7,u07w17,hear,single-token,слышать,I hear your voice.
+1,7,u07w18,use,single-token,использовать,I use a computer.
+1,7,u07w19,put,single-token,класть,Put the pen on the desk.
+1,7,u07w20,find,single-token,находить,I can find my key.
+1,8,u08w01,school,single-token,школа,My school is near my home.
+1,8,u08w02,shop,single-token,магазин,The shop is open.
+1,8,u08w03,market,single-token,рынок,We go to the market.
+1,8,u08w04,bank,single-token,банк,The bank is near the shop.
+1,8,u08w05,park,single-token,парк,I walk in the park.
+1,8,u08w06,street,single-token,улица,This street is long.
+1,8,u08w07,bus,single-token,автобус,I go by bus.
+1,8,u08w08,car,single-token,машина,That is my car.
+1,8,u08w09,station,single-token,станция,The station is near here.
+1,8,u08w10,place,single-token,место,This is a nice place.
+1,8,u08w11,map,single-token,карта,I have a map.
+1,8,u08w12,left,single-token,налево; левый,Turn left.
+1,8,u08w13,right,single-token,направо; правый,Turn right.
+1,8,u08w14,near,single-token,рядом с,The shop is near the bank.
+1,8,u08w15,in,single-token,в,The pen is in the bag.
+1,8,u08w16,on,single-token,на,The book is on the desk.
+1,8,u08w17,under,single-token,под,The bag is under the chair.
+1,8,u08w18,here,single-token,здесь,Please sit here.
+1,8,u08w19,there,single-token,там,The bus is over there.
+1,8,u08w20,where,single-token,где,Where is the bank?
+1,9,u09w01,can,single-token,мочь,I can read English.
+1,9,u09w02,please,single-token,пожалуйста,Please open the door.
+1,9,u09w03,thanks,single-token,спасибо,Thanks for your help.
+1,9,u09w04,sorry,single-token,извините,"Sorry, I am late."
+1,9,u09w05,yes,single-token,да,"Yes, I can help."
+1,9,u09w06,no,single-token,нет,"No, I am not ready."
+1,9,u09w07,good,single-token,хороший,This is a good book.
+1,9,u09w08,bad,single-token,плохой,The weather is bad.
+1,9,u09w09,new,single-token,новый,I have a new phone.
+1,9,u09w10,easy,single-token,лёгкий,This question is easy.
+1,9,u09w11,hard,single-token,трудный,This word is hard.
+1,9,u09w12,ready,single-token,готовый,We are ready.
+1,9,u09w13,late,single-token,поздно; опоздавший,I am late for class.
+1,9,u09w14,early,single-token,рано,I get up early.
+1,9,u09w15,what,single-token,что; какой,What is your name?
+1,9,u09w16,who,single-token,кто,Who is your teacher?
+1,9,u09w17,when,single-token,когда,When is the class?
+1,9,u09w18,how,single-token,как,How are you?
+1,9,u09w19,why,single-token,почему,Why are you here?
+1,9,u09w20,which,single-token,который,Which book is yours?
+1,10,u10w01,class,single-token,занятие; класс,Our class starts at nine.
+1,10,u10w02,lesson,single-token,урок,This lesson is easy.
+1,10,u10w03,word,single-token,слово,Write the new word.
+1,10,u10w04,letter,single-token,буква; письмо,This letter is A.
+1,10,u10w05,sentence,single-token,предложение,Read this sentence.
+1,10,u10w06,text,single-token,текст,The text is short.
+1,10,u10w07,English,single-token,английский язык,I study English.
+1,10,u10w08,language,single-token,язык,English is a language.
+1,10,u10w09,practice,single-token,практика,I need more practice.
+1,10,u10w10,repeat,single-token,повторять,"Repeat the word, please."
+1,10,u10w11,check,single-token,проверять,Check your answer.
+1,10,u10w12,correct,single-token,правильный,Your answer is correct.
+1,10,u10w13,wrong,single-token,неправильный,This answer is wrong.
+1,10,u10w14,message,single-token,сообщение,I have a new message.
+1,10,u10w15,email,single-token,электронное письмо,I write an email.
+1,10,u10w16,form,single-token,анкета; форма,Fill in this form.
+1,10,u10w17,address,single-token,адрес,Write your address.
+1,10,u10w18,plan,single-token,план,We have a plan.
+1,10,u10w19,short,single-token,короткий,Write a short text.
+1,10,u10w20,long,single-token,длинный,This sentence is long.
+2,1,l02u01w01,wake,single-token,просыпаться,I wake at six.
+2,1,l02u01w02,wash,single-token,мыть,I wash my hands.
+2,1,l02u01w03,brush,single-token,чистить щёткой,I brush my teeth.
+2,1,l02u01w04,dress,single-token,одеваться,I dress before breakfast.
+2,1,l02u01w05,shower,single-token,душ,I have a shower.
+2,1,l02u01w06,soap,single-token,мыло,The soap is on the shelf.
+2,1,l02u01w07,towel,single-token,полотенце,I need a clean towel.
+2,1,l02u01w08,teeth,single-token,зубы,My teeth are clean.
+2,1,l02u01w09,face,single-token,лицо,Wash your face.
+2,1,l02u01w10,hair,single-token,волосы,Her hair is wet.
+2,1,l02u01w11,clean,single-token,чистый,My shirt is clean.
+2,1,l02u01w12,routine,single-token,распорядок,My morning routine is simple.
+2,1,l02u01w13,leave,single-token,уходить,I leave at eight.
+2,1,l02u01w14,arrive,single-token,прибывать,I arrive at nine.
+2,1,l02u01w15,return,single-token,возвращаться,I return home at six.
+2,1,l02u01w16,rest,single-token,отдыхать,I rest after work.
+2,1,l02u01w17,sleep,single-token,спать,I sleep for eight hours.
+2,1,l02u01w18,always,single-token,всегда,I always eat breakfast.
+2,1,l02u01w19,usually,single-token,обычно,I usually walk to work.
+2,1,l02u01w20,sometimes,single-token,иногда,I sometimes take a bus.
+2,2,l02u02w01,Monday,single-token,понедельник,We meet on Monday.
+2,2,l02u02w02,Tuesday,single-token,вторник,I work on Tuesday.
+2,2,l02u02w03,Wednesday,single-token,среда,The class is on Wednesday.
+2,2,l02u02w04,Thursday,single-token,четверг,Come on Thursday.
+2,2,l02u02w05,Friday,single-token,пятница,The shop closes early on Friday.
+2,2,l02u02w06,Saturday,single-token,суббота,I rest on Saturday.
+2,2,l02u02w07,Sunday,single-token,воскресенье,We visit our parents on Sunday.
+2,2,l02u02w08,weekend,single-token,выходные,I read at the weekend.
+2,2,l02u02w09,month,single-token,месяц,It is the first month of the year.
+2,2,l02u02w10,year,single-token,год,I study all year.
+2,2,l02u02w11,calendar,single-token,календарь,Check the calendar.
+2,2,l02u02w12,date,single-token,дата,Write the date here.
+2,2,l02u02w13,appointment,single-token,назначенная встреча,I have an appointment at ten.
+2,2,l02u02w14,meeting,single-token,совещание,The meeting starts at nine.
+2,2,l02u02w15,free,single-token,свободный,I am free on Tuesday.
+2,2,l02u02w16,busy,single-token,занятой,She is busy today.
+2,2,l02u02w17,next,single-token,следующий,See you next week.
+2,2,l02u02w18,last,single-token,прошлый,I was here last week.
+2,2,l02u02w19,tomorrow,single-token,завтра,We meet tomorrow.
+2,2,l02u02w20,yesterday,single-token,вчера,I was at home yesterday.
+2,3,l02u03w01,buy,single-token,покупать,I buy fruit at the market.
+2,3,l02u03w02,sell,single-token,продавать,They sell shoes.
+2,3,l02u03w03,pay,single-token,платить,I pay by card.
+2,3,l02u03w04,price,single-token,цена,What is the price?
+2,3,l02u03w05,cost,single-token,стоить,How much does it cost?
+2,3,l02u03w06,money,single-token,деньги,I have some money.
+2,3,l02u03w07,cash,single-token,наличные,Can I pay in cash?
+2,3,l02u03w08,change,single-token,сдача,Here is your change.
+2,3,l02u03w09,cheap,single-token,дешёвый,This bag is cheap.
+2,3,l02u03w10,expensive,single-token,дорогой,That coat is expensive.
+2,3,l02u03w11,size,single-token,размер,What size do you need?
+2,3,l02u03w12,colour,single-token,цвет,What colour do you like?
+2,3,l02u03w13,shirt,single-token,рубашка,The shirt is white.
+2,3,l02u03w14,trousers,single-token,брюки,These trousers are black.
+2,3,l02u03w15,shoe,single-token,туфля,This shoe is too small.
+2,3,l02u03w16,coat,single-token,пальто,I need a warm coat.
+2,3,l02u03w17,try,single-token,примерять; пробовать,Can I try this on?
+2,3,l02u03w18,choose,single-token,выбирать,Choose a colour.
+2,3,l02u03w19,receipt,single-token,чек,Keep the receipt.
+2,3,l02u03w20,customer,single-token,покупатель,The customer pays in cash.
+2,4,l02u04w01,cook,single-token,готовить еду,I cook dinner.
+2,4,l02u04w02,kitchen,single-token,кухня,The kitchen is small.
+2,4,l02u04w03,meal,single-token,приём пищи,We have a hot meal.
+2,4,l02u04w04,vegetable,single-token,овощ,A carrot is a vegetable.
+2,4,l02u04w05,potato,single-token,картофель,I cook a potato.
+2,4,l02u04w06,tomato,single-token,помидор,Put a tomato on the plate.
+2,4,l02u04w07,onion,single-token,лук,I cut an onion.
+2,4,l02u04w08,carrot,single-token,морковь,She eats a carrot.
+2,4,l02u04w09,chicken,single-token,курица; курятина,We have chicken for lunch.
+2,4,l02u04w10,fish,single-token,рыба,I like fish.
+2,4,l02u04w11,meat,single-token,мясо,He does not eat meat.
+2,4,l02u04w12,soup,single-token,суп,The soup is hot.
+2,4,l02u04w13,salad,single-token,салат,I make a salad.
+2,4,l02u04w14,cheese,single-token,сыр,I buy some cheese.
+2,4,l02u04w15,sugar,single-token,сахар,Do you want sugar?
+2,4,l02u04w16,salt,single-token,соль,Add a little salt.
+2,4,l02u04w17,bottle,single-token,бутылка,"A bottle of water, please."
+2,4,l02u04w18,plate,single-token,тарелка,The apple is on the plate.
+2,4,l02u04w19,knife,single-token,нож,Use a knife to cut the bread.
+2,4,l02u04w20,menu,single-token,меню,Can I see the menu?
+2,5,l02u05w01,train,single-token,поезд,The train leaves at ten.
+2,5,l02u05w02,ticket,single-token,билет,I buy a train ticket.
+2,5,l02u05w03,travel,single-token,путешествовать,We travel by train.
+2,5,l02u05w04,journey,single-token,поездка,The journey takes an hour.
+2,5,l02u05w05,stop,single-token,остановка,The bus stop is near the school.
+2,5,l02u05w06,road,single-token,дорога,The road is busy.
+2,5,l02u05w07,turn,single-token,поворачивать,Turn right at the shop.
+2,5,l02u05w08,straight,single-token,прямо,Go straight for two minutes.
+2,5,l02u05w09,far,single-token,далеко,The station is not far.
+2,5,l02u05w10,behind,single-token,позади,The park is behind the bank.
+2,5,l02u05w11,between,single-token,между,The shop is between two banks.
+2,5,l02u05w12,opposite,single-token,напротив,The cafe is opposite the station.
+2,5,l02u05w13,across,single-token,через; на другой стороне,Walk across the street.
+2,5,l02u05w14,corner,single-token,угол,The bus stops at the corner.
+2,5,l02u05w15,centre,single-token,центр,The office is in the city centre.
+2,5,l02u05w16,driver,single-token,водитель,Ask the driver.
+2,5,l02u05w17,passenger,single-token,пассажир,The passenger has a ticket.
+2,5,l02u05w18,platform,single-token,платформа,The train is at platform two.
+2,5,l02u05w19,airport,single-token,аэропорт,We go to the airport.
+2,5,l02u05w20,flight,single-token,авиарейс,The flight leaves at noon.
+2,6,l02u06w01,weather,single-token,погода,The weather is good today.
+2,6,l02u06w02,rain,single-token,дождь,There is rain in the morning.
+2,6,l02u06w03,snow,single-token,снег,There is snow on the road.
+2,6,l02u06w04,wind,single-token,ветер,The wind is cold.
+2,6,l02u06w05,sun,single-token,солнце,The sun is in the sky.
+2,6,l02u06w06,cloud,single-token,облако,There is a dark cloud.
+2,6,l02u06w07,hot,single-token,жаркий; горячий,It is hot today.
+2,6,l02u06w08,cold,single-token,холодный,The water is cold.
+2,6,l02u06w09,warm,single-token,тёплый,The room is warm.
+2,6,l02u06w10,cool,single-token,прохладный,The evening is cool.
+2,6,l02u06w11,wet,single-token,мокрый,My coat is wet.
+2,6,l02u06w12,dry,single-token,сухой,My shoes are dry.
+2,6,l02u06w13,spring,single-token,весна,It is warm in spring.
+2,6,l02u06w14,summer,single-token,лето,Summer is hot here.
+2,6,l02u06w15,autumn,single-token,осень,It rains in autumn.
+2,6,l02u06w16,winter,single-token,зима,Winter is cold.
+2,6,l02u06w17,umbrella,single-token,зонт,Take an umbrella.
+2,6,l02u06w18,jacket,single-token,куртка,Wear a jacket.
+2,6,l02u06w19,wear,single-token,носить одежду,I wear a coat in winter.
+2,6,l02u06w20,outside,single-token,снаружи,It is cold outside.
+2,7,l02u07w01,job,single-token,работа; должность,I have a new job.
+2,7,l02u07w02,company,single-token,компания,She works for a company.
+2,7,l02u07w03,team,single-token,команда,Our team is small.
+2,7,l02u07w04,manager,single-token,руководитель,The manager is in the office.
+2,7,l02u07w05,colleague,single-token,коллега,I help my colleague.
+2,7,l02u07w06,task,single-token,задача,This task is easy.
+2,7,l02u07w07,list,single-token,список,Make a list of tasks.
+2,7,l02u07w08,file,single-token,файл,Send me the file.
+2,7,l02u07w09,document,single-token,документ,Read the document.
+2,7,l02u07w10,report,single-token,отчёт,I write a short report.
+2,7,l02u07w11,send,single-token,отправлять,Send the email today.
+2,7,l02u07w12,receive,single-token,получать,I receive a message.
+2,7,l02u07w13,call,single-token,звонить,Call me at ten.
+2,7,l02u07w14,reply,single-token,отвечать,Please reply to the email.
+2,7,l02u07w15,copy,single-token,копировать,Copy the text.
+2,7,l02u07w16,print,single-token,печатать на принтере,Print the document.
+2,7,l02u07w17,prepare,single-token,подготавливать,Prepare the report.
+2,7,l02u07w18,complete,single-token,завершать,Complete the task today.
+2,7,l02u07w19,important,single-token,важный,This meeting is important.
+2,7,l02u07w20,urgent,single-token,срочный,The task is urgent.
+2,8,l02u08w01,body,single-token,тело,Move your body every day.
+2,8,l02u08w02,head,single-token,голова,My head hurts.
+2,8,l02u08w03,hand,single-token,кисть руки,Wash your hands.
+2,8,l02u08w04,arm,single-token,рука,Raise your arm.
+2,8,l02u08w05,leg,single-token,нога,My leg hurts.
+2,8,l02u08w06,foot,single-token,ступня,My foot hurts.
+2,8,l02u08w07,eye,single-token,глаз,Close one eye.
+2,8,l02u08w08,ear,single-token,ухо,My ear hurts.
+2,8,l02u08w09,mouth,single-token,рот,Open your mouth.
+2,8,l02u08w10,doctor,single-token,врач,I need a doctor.
+2,8,l02u08w11,nurse,single-token,медсестра; медбрат,The nurse is kind.
+2,8,l02u08w12,hospital,single-token,больница,The hospital is near the park.
+2,8,l02u08w13,pharmacy,single-token,аптека,Where is the pharmacy?
+2,8,l02u08w14,medicine,single-token,лекарство,Ask the doctor about the medicine.
+2,8,l02u08w15,health,single-token,здоровье,Sleep is important for health.
+2,8,l02u08w16,ill,single-token,больной,He is ill today.
+2,8,l02u08w17,well,single-token,здоровый; хорошо,I feel well today.
+2,8,l02u08w18,hurt,single-token,болеть,Does your arm hurt?
+2,8,l02u08w19,feel,single-token,чувствовать,I feel tired.
+2,8,l02u08w20,tired,single-token,уставший,I am tired after work.
+2,9,l02u09w01,visit,single-token,посещать,I visit my friend on Sunday.
+2,9,l02u09w02,invite,single-token,приглашать,We invite our neighbours.
+2,9,l02u09w03,party,single-token,вечеринка,The party starts at six.
+2,9,l02u09w04,birthday,single-token,день рождения,Today is her birthday.
+2,9,l02u09w05,gift,single-token,подарок,This is a gift for you.
+2,9,l02u09w06,music,single-token,музыка,I listen to music.
+2,9,l02u09w07,song,single-token,песня,I like this song.
+2,9,l02u09w08,film,single-token,фильм,We watch a film.
+2,9,l02u09w09,cinema,single-token,кинотеатр,Let's go to the cinema.
+2,9,l02u09w10,football,single-token,футбол,They play football.
+2,9,l02u09w11,sport,single-token,спорт,Sport is fun.
+2,9,l02u09w12,swim,single-token,плавать,I can swim.
+2,9,l02u09w13,dance,single-token,танцевать,She can dance.
+2,9,l02u09w14,draw,single-token,рисовать,I draw a picture.
+2,9,l02u09w15,picture,single-token,изображение,Look at this picture.
+2,9,l02u09w16,photo,single-token,фотография,Take a photo.
+2,9,l02u09w17,fun,single-token,веселье,We have fun together.
+2,9,l02u09w18,enjoy,single-token,получать удовольствие,I enjoy reading.
+2,9,l02u09w19,prefer,single-token,предпочитать,I prefer tea to coffee.
+2,9,l02u09w20,together,single-token,вместе,We study together.
+2,10,l02u10w01,think,single-token,думать,I think this is good.
+2,10,l02u10w02,know,single-token,знать,I know the answer.
+2,10,l02u10w03,understand,single-token,понимать,I understand the question.
+2,10,l02u10w04,remember,single-token,помнить,Remember the new word.
+2,10,l02u10w05,forget,single-token,забывать,Do not forget your bag.
+2,10,l02u10w06,mean,single-token,значить,What does this word mean?
+2,10,l02u10w07,explain,single-token,объяснять,Can you explain the rule?
+2,10,l02u10w08,show,single-token,показывать,Show me the answer.
+2,10,l02u10w09,example,single-token,пример,Give me an example.
+2,10,l02u10w10,rule,single-token,правило,Read the rule.
+2,10,l02u10w11,problem,single-token,проблема,We have a small problem.
+2,10,l02u10w12,idea,single-token,идея,I have an idea.
+2,10,l02u10w13,reason,single-token,причина,What is the reason?
+2,10,l02u10w14,because,single-token,потому что,I study because I like English.
+2,10,l02u10w15,but,single-token,но,"It is hard, but I try."
+2,10,l02u10w16,and,single-token,и,I read and write.
+2,10,l02u10w17,or,single-token,или,Tea or coffee?
+2,10,l02u10w18,so,single-token,поэтому,"It is cold, so I wear a coat."
+2,10,l02u10w19,better,single-token,лучше,I feel better today.
+2,10,l02u10w20,goal,single-token,цель,My goal is to speak English.
+3,1,l03u01w01,avenue,single-token,проспект,The museum is on this avenue.
+3,1,l03u01w02,square,single-token,площадь,We meet in the square.
+3,1,l03u01w03,bridge,single-token,мост,Cross the bridge.
+3,1,l03u01w04,river,single-token,река,The river is wide.
+3,1,l03u01w05,building,single-token,здание,That building is tall.
+3,1,l03u01w06,entrance,single-token,вход,The entrance is on the left.
+3,1,l03u01w07,exit,single-token,выход,Follow the exit sign.
+3,1,l03u01w08,pavement,single-token,тротуар,Walk on the pavement.
+3,1,l03u01w09,crossing,single-token,переход,Use the crossing.
+3,1,l03u01w10,traffic,single-token,дорожное движение,Traffic is heavy today.
+3,1,l03u01w11,light,single-token,светофор (traffic light),Wait at the traffic light.
+3,1,l03u01w12,block,single-token,квартал,Walk one block.
+3,1,l03u01w13,route,single-token,маршрут,This route is shorter.
+3,1,l03u01w14,distance,single-token,расстояние,The distance is two kilometres.
+3,1,l03u01w15,kilometre,single-token,километр,It is one kilometre away.
+3,1,l03u01w16,landmark,single-token,ориентир,The tower is a landmark.
+3,1,l03u01w17,tower,single-token,башня,You can see the tower.
+3,1,l03u01w18,roundabout,single-token,круговой перекрёсток,Turn at the roundabout.
+3,1,l03u01w19,path,single-token,тропинка,Follow the path.
+3,1,l03u01w20,location,single-token,местоположение,Send me the location.
+3,2,l03u02w01,museum,single-token,музей,The museum opens at ten.
+3,2,l03u02w02,library,single-token,библиотека,I borrow books from the library.
+3,2,l03u02w03,theatre,single-token,театр,The theatre is near the square.
+3,2,l03u02w04,gallery,single-token,галерея,The gallery is upstairs.
+3,2,l03u02w05,exhibition,single-token,выставка,The exhibition ends on Sunday.
+3,2,l03u02w06,visitor,single-token,посетитель,Every visitor needs a ticket.
+3,2,l03u02w07,guide,single-token,гид,The guide speaks English.
+3,2,l03u02w08,admission,single-token,входная плата,Admission is free today.
+3,2,l03u02w09,entrance fee,multiword,плата за вход,The entrance fee is five pounds.
+3,2,l03u02w10,opening,single-token,открытие,The opening is at nine.
+3,2,l03u02w11,closing,single-token,закрытие,Closing time is six.
+3,2,l03u02w12,floor,single-token,этаж,The café is on the first floor.
+3,2,l03u02w13,stairs,single-token,лестница,Take the stairs.
+3,2,l03u02w14,lift,single-token,лифт,The lift is over there.
+3,2,l03u02w15,upstairs,single-token,"наверх, наверху",Go upstairs.
+3,2,l03u02w16,downstairs,single-token,"вниз, внизу",The toilets are downstairs.
+3,2,l03u02w17,toilet,single-token,туалет,Where is the toilet?
+3,2,l03u02w18,accessible,single-token,доступный,The entrance is accessible.
+3,2,l03u02w19,quiet,single-token,тихий,Please be quiet in the library.
+3,2,l03u02w20,borrow,single-token,брать взаймы,Can I borrow this book?
+3,3,l03u03w01,underground,single-token,метро,We take the underground.
+3,3,l03u03w02,tram,single-token,трамвай,The tram is coming.
+3,3,l03u03w03,coach,single-token,междугородний автобус,The coach leaves at noon.
+3,3,l03u03w04,taxi,single-token,такси,Let's book a taxi.
+3,3,l03u03w05,fare,single-token,стоимость проезда,The fare is two pounds.
+3,3,l03u03w06,service,single-token,"рейс, обслуживание",The next service is at ten.
+3,3,l03u03w07,connection,single-token,"пересадка, соединение",We have a connection at Central.
+3,3,l03u03w08,transfer,single-token,пересадка,Allow time for the transfer.
+3,3,l03u03w09,single,single-token,билет в одну сторону,"A single, please."
+3,3,l03u03w10,return ticket,multiword,билет туда и обратно,I need a return ticket.
+3,3,l03u03w11,queue,single-token,очередь,Join the queue.
+3,3,l03u03w12,seat,single-token,сиденье,Is this seat free?
+3,3,l03u03w13,conductor,single-token,кондуктор,Ask the conductor.
+3,3,l03u03w14,timetable,single-token,расписание,Check the timetable.
+3,3,l03u03w15,delay,single-token,задержка,There is a ten-minute delay.
+3,3,l03u03w16,cancel,single-token,отменять,They may cancel the service.
+3,3,l03u03w17,departure,single-token,отправление,Departure is at eight.
+3,3,l03u03w18,arrival,single-token,прибытие,Arrival is at nine.
+3,3,l03u03w19,board,single-token,садиться в транспорт,Board the train now.
+3,3,l03u03w20,validate,single-token,валидировать билет,Validate your ticket before boarding.
+3,4,l03u04w01,luggage,single-token,багаж,Keep your luggage with you.
+3,4,l03u04w02,suitcase,single-token,чемодан,This suitcase is heavy.
+3,4,l03u04w03,backpack,single-token,рюкзак,My backpack is small.
+3,4,l03u04w04,passport,single-token,паспорт,Show your passport.
+3,4,l03u04w05,visa,single-token,виза,Check whether you need a visa.
+3,4,l03u04w06,terminal,single-token,терминал,We need Terminal Two.
+3,4,l03u04w07,gate,single-token,выход на посадку,Go to Gate Twelve.
+3,4,l03u04w08,boarding,single-token,посадка,Boarding begins at seven.
+3,4,l03u04w09,security,single-token,служба безопасности,We go through security.
+3,4,l03u04w10,customs,single-token,таможня,Follow the signs to customs.
+3,4,l03u04w11,check-in,single-token,регистрация,Check-in closes at six.
+3,4,l03u04w12,baggage,single-token,багаж,Where is baggage reclaim?
+3,4,l03u04w13,belt,single-token,"лента, ремень",The bags are on belt three.
+3,4,l03u04w14,domestic,single-token,внутренний,This is a domestic flight.
+3,4,l03u04w15,international,single-token,международный,It is an international flight.
+3,4,l03u04w16,destination,single-token,пункт назначения,What is your destination?
+3,4,l03u04w17,abroad,single-token,за границей,She works abroad.
+3,4,l03u04w18,land,single-token,приземляться,We land at noon.
+3,4,l03u04w19,depart,single-token,отправляться,We depart at eight.
+3,4,l03u04w20,miss,single-token,пропускать,Do not miss your flight.
+3,5,l03u05w01,hotel,single-token,гостиница,The hotel is near the station.
+3,5,l03u05w02,reception,single-token,стойка регистрации,Ask at reception.
+3,5,l03u05w03,reservation,single-token,бронирование,I have a reservation.
+3,5,l03u05w04,confirm,single-token,подтвердить,Please confirm the booking.
+3,5,l03u05w05,booking,single-token,бронирование,Your booking is for two nights.
+3,5,l03u05w06,guest,single-token,гость,The guest needs a key.
+3,5,l03u05w07,hostel,single-token,хостел,The hostel has a kitchen.
+3,5,l03u05w08,accommodation,single-token,жильё,We need accommodation.
+3,5,l03u05w09,double,single-token,двухместный,We booked a double room.
+3,5,l03u05w10,available,single-token,"доступный, свободный",Is a room available?
+3,5,l03u05w11,included,single-token,включённый,Is breakfast included?
+3,5,l03u05w12,deposit,single-token,залог,A deposit is required.
+3,5,l03u05w13,charge,single-token,плата,There is an extra charge.
+3,5,l03u05w14,bill,single-token,счёт,Could I have the bill?
+3,5,l03u05w15,checkout,single-token,выезд,Checkout is at eleven.
+3,5,l03u05w16,towel rail,multiword,держатель полотенца,The towel rail is broken.
+3,5,l03u05w17,blanket,single-token,одеяло,Could I have a blanket?
+3,5,l03u05w18,pillow,single-token,подушка,I need another pillow.
+3,5,l03u05w19,noisy,single-token,шумный,The room is noisy.
+3,5,l03u05w20,comfortable,single-token,удобный,The bed is comfortable.
+3,6,l03u06w01,post,single-token,почта,I send the letter by post.
+3,6,l03u06w02,parcel,single-token,посылка,I need to send a parcel.
+3,6,l03u06w03,envelope,single-token,конверт,Put the letter in the envelope.
+3,6,l03u06w04,stamp,single-token,марка,I need a stamp.
+3,6,l03u06w05,delivery,single-token,доставка,Delivery takes two days.
+3,6,l03u06w06,collect,single-token,забирать,Collect your parcel here.
+3,6,l03u06w07,counter,single-token,стойка,Go to counter four.
+3,6,l03u06w08,clerk,single-token,служащий,Ask the clerk for help.
+3,6,l03u06w09,weigh,single-token,взвешивать,Please weigh this parcel.
+3,6,l03u06w10,weight,single-token,вес,What is the weight?
+3,6,l03u06w11,package,single-token,"упаковка, посылка",The package is sealed.
+3,6,l03u06w12,tracking,single-token,отслеживание,Here is the tracking number.
+3,6,l03u06w13,signature,single-token,подпись,We need your signature.
+3,6,l03u06w14,sign,single-token,подписывать,"Sign here, please."
+3,6,l03u06w15,postcode,single-token,почтовый индекс,Write the postcode clearly.
+3,6,l03u06w16,sender,single-token,отправитель,The sender lives in London.
+3,6,l03u06w17,recipient,single-token,получатель,The recipient signs for the parcel.
+3,6,l03u06w18,label,single-token,этикетка,Put the label on the box.
+3,6,l03u06w19,fragile,single-token,хрупкий,The contents are fragile.
+3,6,l03u06w20,insured,single-token,застрахованный,Is the parcel insured?
+3,7,l03u07w01,account,single-token,счёт,I need to open an account.
+3,7,l03u07w02,balance,single-token,остаток,Check your balance.
+3,7,l03u07w03,withdraw,single-token,снимать деньги,I want to withdraw cash.
+3,7,l03u07w04,exchange,single-token,обменивать,Where can I exchange money?
+3,7,l03u07w05,currency,single-token,валюта,What currency do you use?
+3,7,l03u07w06,rate,single-token,курс,What is the exchange rate?
+3,7,l03u07w07,fee,single-token,комиссия,There is a small fee.
+3,7,l03u07w08,amount,single-token,сумма,Enter the amount.
+3,7,l03u07w09,payment,single-token,платёж,The payment is complete.
+3,7,l03u07w10,machine,single-token,автомат,Use the ticket machine.
+3,7,l03u07w11,PIN,single-token,ПИН-код,Never share your PIN.
+3,7,l03u07w12,transaction,single-token,операция,The transaction is complete.
+3,7,l03u07w13,statement,single-token,выписка,I need a bank statement.
+3,7,l03u07w14,branch,single-token,отделение,This branch opens at nine.
+3,7,l03u07w15,refund,single-token,возврат денег,Can I get a refund?
+3,7,l03u07w16,contactless,single-token,бесконтактный,Can I pay contactless?
+3,7,l03u07w17,total,single-token,итоговая сумма,The total is twelve pounds.
+3,7,l03u07w18,receipt number,multiword,номер квитанции,Keep the receipt number.
+3,7,l03u07w19,secure,single-token,безопасный,Use a secure connection.
+3,7,l03u07w20,limit,single-token,лимит,What is the daily limit?
+3,8,l03u08w01,clinic,single-token,клиника,The clinic opens at nine.
+3,8,l03u08w02,dentist,single-token,стоматолог,I need to see a dentist.
+3,8,l03u08w03,emergency,single-token,экстренная ситуация,Call for help in an emergency.
+3,8,l03u08w04,ambulance,single-token,скорая помощь,An ambulance is on its way.
+3,8,l03u08w05,police,single-token,полиция,Ask the police for help.
+3,8,l03u08w06,officer,single-token,"сотрудник, офицер",The officer asks for my name.
+3,8,l03u08w07,lost,single-token,потерянный,My bag is lost.
+3,8,l03u08w08,stolen,single-token,украденный,My bicycle was stolen.
+3,8,l03u08w09,describe,single-token,описывать,Can you describe the bag?
+3,8,l03u08w10,details,single-token,подробности,Write down the details.
+3,8,l03u08w11,contact,single-token,контакт,Give us a contact number.
+3,8,l03u08w12,safe,single-token,безопасный,Stay in a safe place.
+3,8,l03u08w13,danger,single-token,опасность,Keep away from danger.
+3,8,l03u08w14,injury,single-token,травма,Tell the nurse about the injury.
+3,8,l03u08w15,accident,single-token,несчастный случай,There was an accident.
+3,8,l03u08w16,assistance,single-token,помощь,I need assistance.
+3,8,l03u08w17,report number,multiword,номер заявления,Keep the report number.
+3,8,l03u08w18,witness,single-token,свидетель,A witness saw the accident.
+3,8,l03u08w19,identify,single-token,опознать,Can you identify the suitcase?
+3,8,l03u08w20,missing,single-token,пропавший,My wallet is missing.
+3,9,l03u09w01,institution,single-token,учреждение,This institution serves the public.
+3,9,l03u09w02,authority,single-token,орган власти,Contact the local authority.
+3,9,l03u09w03,council,single-token,муниципальный совет,The council provides local services.
+3,9,l03u09w04,department,single-token,отдел,Which department handles requests?
+3,9,l03u09w05,public,single-token,общественный,This is a public service.
+3,9,l03u09w06,citizen,single-token,гражданин,Every citizen can ask for information.
+3,9,l03u09w07,resident,single-token,житель,Residents can use this service.
+3,9,l03u09w08,application,single-token,заявление,Complete the application.
+3,9,l03u09w09,applicant,single-token,заявитель,The applicant needs identification.
+3,9,l03u09w10,request,single-token,запрос,Submit a request online.
+3,9,l03u09w11,submit,single-token,подавать,Submit the form by Friday.
+3,9,l03u09w12,required,single-token,необходимый,A signature is required.
+3,9,l03u09w13,copy of ID,multiword,копия удостоверения,Bring a copy of ID.
+3,9,l03u09w14,identification,single-token,удостоверение личности,Please bring identification.
+3,9,l03u09w15,certificate,single-token,"справка, сертификат",I need a certificate.
+3,9,l03u09w16,permit,single-token,разрешение,Apply for a parking permit.
+3,9,l03u09w17,deadline,single-token,крайний срок,The deadline is Friday.
+3,9,l03u09w18,process,single-token,"процесс, обрабатывать",The process takes five days.
+3,9,l03u09w19,status,single-token,статус,Check the application status.
+3,9,l03u09w20,outcome,single-token,результат,We will explain the outcome.
+3,10,l03u10w01,complaint,single-token,жалоба,I want to make a complaint.
+3,10,l03u10w02,issue,single-token,"вопрос, проблема",Please explain the issue.
+3,10,l03u10w03,fault,single-token,неисправность,There is a fault with the lift.
+3,10,l03u10w04,repair,single-token,ремонтировать,They will repair the lift.
+3,10,l03u10w05,replace,single-token,заменять,Can you replace this item?
+3,10,l03u10w06,damaged,single-token,повреждённый,The package is damaged.
+3,10,l03u10w07,incorrect,single-token,неверный,The address is incorrect.
+3,10,l03u10w08,solution,single-token,решение проблемы,We need a solution.
+3,10,l03u10w09,resolve,single-token,решать проблему,We will resolve the issue.
+3,10,l03u10w10,apologise,single-token,извиняться,We apologise for the delay.
+3,10,l03u10w11,inconvenience,single-token,неудобство,Sorry for the inconvenience.
+3,10,l03u10w12,arrange,single-token,организовать,We can arrange a repair.
+3,10,l03u10w13,follow-up,single-token,последующее обращение,Send a follow-up message.
+3,10,l03u10w14,reference,single-token,ссылочный номер,Quote your reference number.
+3,10,l03u10w15,evidence,single-token,доказательство,Keep the evidence of payment.
+3,10,l03u10w16,update,single-token,обновление,Please send an update.
+3,10,l03u10w17,expected,single-token,ожидаемый,What is the expected date?
+3,10,l03u10w18,response,single-token,ответ,We await your response.
+3,10,l03u10w19,escalate,single-token,передавать на более высокий уровень,Please escalate the issue if necessary.
+3,10,l03u10w20,satisfaction,single-token,удовлетворённость,We measure customer satisfaction.
+4,1,l04u01w01,neighbour,single-token,сосед,Our neighbour is friendly.
+4,1,l04u01w02,adult,single-token,взрослый,Every adult can join.
+4,1,l04u01w03,teenager,single-token,подросток,The teenager is reading.
+4,1,l04u01w04,relative,single-token,родственник,A relative is staying with us.
+4,1,l04u01w05,cousin,single-token,двоюродный брат или сестра,My cousin lives nearby.
+4,1,l04u01w06,uncle,single-token,дядя,My uncle is visiting us.
+4,1,l04u01w07,aunt,single-token,тётя,Her aunt is a nurse.
+4,1,l04u01w08,nephew,single-token,племянник,His nephew is eight.
+4,1,l04u01w09,niece,single-token,племянница,My niece loves music.
+4,1,l04u01w10,grandparent,single-token,бабушка или дедушка,A grandparent is coming to dinner.
+4,1,l04u01w11,grandson,single-token,внук,Their grandson is at school.
+4,1,l04u01w12,granddaughter,single-token,внучка,Their granddaughter is drawing.
+4,1,l04u01w13,partner,single-token,партнёр,Her partner works here.
+4,1,l04u01w14,couple,single-token,пара,The couple is moving house.
+4,1,l04u01w15,stranger,single-token,незнакомец,A stranger is asking for directions.
+4,1,l04u01w16,friendship,single-token,дружба,Their friendship is strong.
+4,1,l04u01w17,relationship,single-token,отношения,We have a good relationship.
+4,1,l04u01w18,familiar,single-token,знакомый,That voice sounds familiar.
+4,1,l04u01w19,friendly,single-token,дружелюбный,Our new colleague is friendly.
+4,1,l04u01w20,sociable,single-token,общительный,He is sociable and kind.
+4,2,l04u02w01,tall,single-token,высокий,Her brother is tall.
+4,2,l04u02w02,slim,single-token,стройный,The man in the photo is slim.
+4,2,l04u02w03,curly,single-token,кудрявый,She has curly hair.
+4,2,l04u02w04,blond,single-token,светловолосый,He has blond hair.
+4,2,l04u02w05,beard,single-token,борода,My uncle has a beard.
+4,2,l04u02w06,moustache,single-token,усы,The driver has a moustache.
+4,2,l04u02w07,glasses,single-token,очки,She is wearing glasses.
+4,2,l04u02w08,appearance,single-token,внешность,Describe the person's appearance.
+4,2,l04u02w09,personality,single-token,характер,He has a calm personality.
+4,2,l04u02w10,cheerful,single-token,жизнерадостный,Our neighbour is cheerful.
+4,2,l04u02w11,shy,single-token,застенчивый,The child is shy at first.
+4,2,l04u02w12,polite,single-token,вежливый,Please be polite to visitors.
+4,2,l04u02w13,honest,single-token,честный,She is honest about her mistakes.
+4,2,l04u02w14,patient,single-token,терпеливый,He is patient with children.
+4,2,l04u02w15,helpful,single-token,отзывчивый,The new clerk is helpful.
+4,2,l04u02w16,generous,single-token,щедрый,My aunt is generous.
+4,2,l04u02w17,serious,single-token,серьёзный,He looks serious today.
+4,2,l04u02w18,calm,single-token,спокойный,Stay calm during the meeting.
+4,2,l04u02w19,confident,single-token,уверенный,She sounds confident.
+4,2,l04u02w20,careful,single-token,внимательный,Be careful with the details.
+4,3,l04u03w01,conversation,single-token,разговор,We are having a conversation.
+4,3,l04u03w02,discussion,single-token,обсуждение,The discussion is about travel.
+4,3,l04u03w03,chat,single-token,непринуждённая беседа,We had a chat after class.
+4,3,l04u03w04,introduce,single-token,представлять,Let me introduce my cousin.
+4,3,l04u03w05,greet,single-token,приветствовать,Greet the guests politely.
+4,3,l04u03w06,welcome,single-token,приветствовать,We welcome new members.
+4,3,l04u03w07,mention,single-token,упоминать,Please mention the date.
+4,3,l04u03w08,suggest,single-token,предлагать,I suggest a short break.
+4,3,l04u03w09,agree,single-token,соглашаться,I agree with your idea.
+4,3,l04u03w10,disagree,single-token,не соглашаться,We disagree about the time.
+4,3,l04u03w11,opinion,single-token,мнение,What is your opinion?
+4,3,l04u03w12,point,single-token,"мысль, довод",That is a useful point.
+4,3,l04u03w13,topic,single-token,тема,Choose a topic for the discussion.
+4,3,l04u03w14,interrupt,single-token,перебивать,Try not to interrupt the speaker.
+4,3,l04u03w15,clarify,single-token,уточнять,Could you clarify the question?
+4,3,l04u03w16,pronounce,single-token,произносить,How do you pronounce this word?
+4,3,l04u03w17,accent,single-token,акцент,She speaks with a different accent.
+4,3,l04u03w18,voice,single-token,голос,Speak in a clear voice.
+4,3,l04u03w19,aloud,single-token,вслух,Read the message aloud.
+4,3,l04u03w20,expression,single-token,выражение,Learn this polite expression.
+4,4,l04u04w01,invitation,single-token,приглашение,Thank you for the invitation.
+4,4,l04u04w02,occasion,single-token,"событие, повод",This is a special occasion.
+4,4,l04u04w03,celebration,single-token,празднование,The celebration is on Sunday.
+4,4,l04u04w04,ceremony,single-token,церемония,The ceremony starts at noon.
+4,4,l04u04w05,festival,single-token,фестиваль,We are going to a festival.
+4,4,l04u04w06,event,single-token,мероприятие,The event is in May.
+4,4,l04u04w07,host,single-token,хозяин мероприятия,The host welcomes everyone.
+4,4,l04u04w08,attend,single-token,посещать,Can you attend the event?
+4,4,l04u04w09,join,single-token,присоединяться,Would you like to join us?
+4,4,l04u04w10,accept,single-token,принимать,I accept your invitation.
+4,4,l04u04w11,decline,single-token,отклонять,She must decline the invitation.
+4,4,l04u04w12,excuse,single-token,причина для отказа,He gives an excuse for leaving early.
+4,4,l04u04w13,promise,single-token,обещать,I promise to reply tomorrow.
+4,4,l04u04w14,bring,single-token,приносить,Please bring a small gift.
+4,4,l04u04w15,share,single-token,делиться,We share a meal.
+4,4,l04u04w16,surprise,single-token,сюрприз,The party is a surprise.
+4,4,l04u04w17,celebrate,single-token,праздновать,We are celebrating her birthday.
+4,4,l04u04w18,decorate,single-token,украшать,They are decorating the room.
+4,4,l04u04w19,gather,single-token,собираться,We gather at six.
+4,4,l04u04w20,cheerful greeting,multiword,радостное приветствие,She gives everyone a cheerful greeting.
+4,5,l04u05w01,schedule,single-token,график,Check your schedule for next week.
+4,5,l04u05w02,agenda,single-token,повестка,The agenda has three items.
+4,5,l04u05w03,arrangement,single-token,договорённость,We have an arrangement for Monday.
+4,5,l04u05w04,organise,single-token,организовывать,I am going to organise the meeting.
+4,5,l04u05w05,reschedule,single-token,переносить на другое время,Could we reschedule the call?
+4,5,l04u05w06,postpone,single-token,откладывать,We need to postpone the event.
+4,5,l04u05w07,remind,single-token,напоминать,Please remind me on Friday.
+4,5,l04u05w08,reminder,single-token,напоминание,I set a reminder for noon.
+4,5,l04u05w09,slot,single-token,временной интервал,The morning slot is free.
+4,5,l04u05w10,flexible,single-token,гибкий,My schedule is flexible.
+4,5,l04u05w11,convenient,single-token,удобный,Is Tuesday convenient for you?
+4,5,l04u05w12,suitable,single-token,подходящий,Find a suitable time.
+4,5,l04u05w13,alternative,single-token,альтернатива,Thursday is an alternative.
+4,5,l04u05w14,option,single-token,вариант,We have another option.
+4,5,l04u05w15,priority,single-token,приоритет,This meeting is our priority.
+4,5,l04u05w16,postpone until,multiword,отложить до,Can we postpone until Friday?
+4,5,l04u05w17,ahead,single-token,заранее,We need to think ahead.
+4,5,l04u05w18,later,single-token,позже,I will call you later.
+4,5,l04u05w19,meanwhile,single-token,тем временем,"Meanwhile, I will read the agenda."
+4,5,l04u05w20,eventually,single-token,в конце концов,We eventually agree on a date.
+4,6,l04u06w01,feeling,single-token,чувство,Describe your feeling in one sentence.
+4,6,l04u06w02,emotion,single-token,эмоция,Fear is an emotion.
+4,6,l04u06w03,worried,single-token,обеспокоенный,She is worried about the exam.
+4,6,l04u06w04,nervous,single-token,нервничающий,I feel nervous before the talk.
+4,6,l04u06w05,excited,single-token,взволнованный в хорошем смысле,They are excited about the trip.
+4,6,l04u06w06,pleased,single-token,довольный,I am pleased with the result.
+4,6,l04u06w07,proud,single-token,гордый,She is proud of her progress.
+4,6,l04u06w08,upset,single-token,расстроенный,He is upset about the delay.
+4,6,l04u06w09,disappointed,single-token,разочарованный,We are disappointed with the result.
+4,6,l04u06w10,embarrassed,single-token,смущённый,I feel embarrassed about my mistake.
+4,6,l04u06w11,bored,single-token,скучающий,The children are bored.
+4,6,l04u06w12,boring,single-token,скучный,The speech is boring.
+4,6,l04u06w13,interested,single-token,заинтересованный,I am interested in the course.
+4,6,l04u06w14,interesting,single-token,интересный,It is an interesting topic.
+4,6,l04u06w15,surprised,single-token,удивлённый,She is surprised by the news.
+4,6,l04u06w16,surprising,single-token,удивительный,That is a surprising result.
+4,6,l04u06w17,relaxed,single-token,расслабленный,I feel relaxed after a walk.
+4,6,l04u06w18,relaxing,single-token,расслабляющий,The music is relaxing.
+4,6,l04u06w19,uncomfortable,single-token,неуютный,This chair is uncomfortable.
+4,6,l04u06w20,grateful,single-token,благодарный,I am grateful for your help.
+4,7,l04u07w01,advice,single-token,совет,Thank you for your advice.
+4,7,l04u07w02,advise,single-token,советовать,I advise you to check the date.
+4,7,l04u07w03,recommend,single-token,рекомендовать,I recommend this course.
+4,7,l04u07w04,proposal,single-token,предложение,We are discussing a proposal.
+4,7,l04u07w05,propose,single-token,предлагать,I propose a different time.
+4,7,l04u07w06,decision,single-token,решение,We need to make a decision.
+4,7,l04u07w07,decide,single-token,решать,Let's decide together.
+4,7,l04u07w08,choice,single-token,выбор,This is a difficult choice.
+4,7,l04u07w09,compare,single-token,сравнивать,Compare the two options.
+4,7,l04u07w10,advantage,single-token,преимущество,The main advantage is the price.
+4,7,l04u07w11,disadvantage,single-token,недостаток,The disadvantage is the distance.
+4,7,l04u07w12,benefit,single-token,польза,The course has a clear benefit.
+4,7,l04u07w13,concern,single-token,опасение,I have one concern about the plan.
+4,7,l04u07w14,risk,single-token,риск,We need to discuss the risk.
+4,7,l04u07w15,compromise,single-token,компромисс,We can reach a compromise.
+4,7,l04u07w16,negotiate,single-token,вести переговоры,They are learning to negotiate.
+4,7,l04u07w17,offer,single-token,предлагать,I can offer another time.
+4,7,l04u07w18,consider,single-token,рассматривать,Please consider this option.
+4,7,l04u07w19,select,single-token,выбирать,Select the best date.
+4,7,l04u07w20,settle,single-token,урегулировать,Let's settle the question today.
+4,8,l04u08w01,online,single-token,онлайн,The meeting is online.
+4,8,l04u08w02,offline,single-token,офлайн,The course works offline.
+4,8,l04u08w03,screen,single-token,экран,Can you see my screen?
+4,8,l04u08w04,keyboard,single-token,клавиатура,Use the keyboard to type.
+4,8,l04u08w05,microphone,single-token,микрофон,Check your microphone.
+4,8,l04u08w06,camera,single-token,камера,Please turn on your camera.
+4,8,l04u08w07,speaker,single-token,динамик,The speaker is not working.
+4,8,l04u08w08,volume,single-token,громкость,Turn down the volume.
+4,8,l04u08w09,mute,single-token,выключить звук,Please mute your microphone.
+4,8,l04u08w10,unmute,single-token,включить звук,Unmute when you speak.
+4,8,l04u08w11,link,single-token,ссылка,I will send the link.
+4,8,l04u08w12,attachment,single-token,вложение,The attachment contains the agenda.
+4,8,l04u08w13,attach,single-token,прикреплять,Please attach the document.
+4,8,l04u08w14,download,single-token,скачивать,Download the file before class.
+4,8,l04u08w15,upload,single-token,загружать,Upload your answer here.
+4,8,l04u08w16,password,single-token,пароль,Do not share your password.
+4,8,l04u08w17,username,single-token,имя пользователя,Enter your username.
+4,8,l04u08w18,access,single-token,доступ,I need access to the file.
+4,8,l04u08w19,connect,single-token,подключаться,Connect to the meeting.
+4,8,l04u08w20,disconnect,single-token,отключаться,Do not disconnect yet.
+4,9,l04u09w01,future,single-token,будущее,We are discussing the future.
+4,9,l04u09w02,intend,single-token,намереваться,I intend to study abroad.
+4,9,l04u09w03,intention,single-token,намерение,My intention is to learn English.
+4,9,l04u09w04,hope,single-token,надеяться,I hope to see you soon.
+4,9,l04u09w05,expect,single-token,ожидать,We expect ten guests.
+4,9,l04u09w06,predict,single-token,предсказывать,It is hard to predict the weather.
+4,9,l04u09w07,prediction,single-token,прогноз,Her prediction is surprising.
+4,9,l04u09w08,possibility,single-token,возможность,There is a possibility of rain.
+4,9,l04u09w09,possible,single-token,возможный,Is a later meeting possible?
+4,9,l04u09w10,probably,single-token,вероятно,I will probably attend.
+4,9,l04u09w11,perhaps,single-token,возможно,Perhaps we can meet online.
+4,9,l04u09w12,certainly,single-token,безусловно,I will certainly help.
+4,9,l04u09w13,aim,single-token,стремиться,We aim to finish on Monday.
+4,9,l04u09w14,objective,single-token,цель,Our objective is clear.
+4,9,l04u09w15,progress,single-token,прогресс,We are making progress.
+4,9,l04u09w16,improve,single-token,улучшать,I want to improve my speaking.
+4,9,l04u09w17,develop,single-token,развивать,We are going to develop a course.
+4,9,l04u09w18,achieve,single-token,достигать,She wants to achieve her goal.
+4,9,l04u09w19,effort,single-token,усилие,Learning takes effort.
+4,9,l04u09w20,opportunity,single-token,возможность,This is a good opportunity to practise.
+4,10,l04u10w01,responsibility,single-token,ответственность,Each member has a responsibility.
+4,10,l04u10w02,responsible,single-token,ответственный,Who is responsible for the agenda?
+4,10,l04u10w03,participant,single-token,участник,Every participant gets a link.
+4,10,l04u10w04,member,single-token,член группы,Each member has a task.
+4,10,l04u10w05,leader,single-token,руководитель,The leader opens the meeting.
+4,10,l04u10w06,coordinate,single-token,координировать,I will coordinate the arrangements.
+4,10,l04u10w07,cooperation,single-token,сотрудничество,Good cooperation saves time.
+4,10,l04u10w08,support,single-token,поддерживать,We support the new plan.
+4,10,l04u10w09,assist,single-token,помогать,Can you assist the organiser?
+4,10,l04u10w10,organiser,single-token,организатор,The organiser sends the invitation.
+4,10,l04u10w11,assign,single-token,назначать,The leader will assign the tasks.
+4,10,l04u10w12,accept responsibility,multiword,принять ответственность,I accept responsibility for the report.
+4,10,l04u10w13,action,single-token,действие,We need to take action.
+4,10,l04u10w14,follow through,multiword,довести до конца,We must follow through on the plan.
+4,10,l04u10w15,check progress,multiword,проверять ход работы,We check progress every Friday.
+4,10,l04u10w16,record,single-token,записывать,Please record the decisions.
+4,10,l04u10w17,summary,single-token,краткое изложение,Send a short summary after the call.
+4,10,l04u10w18,summarise,single-token,обобщать,Could you summarise the discussion?
+4,10,l04u10w19,feedback,single-token,обратная связь,We welcome your feedback.
+4,10,l04u10w20,achievement,single-token,достижение,Finishing the course is an achievement.
+5,1,l05u01w01,article,single-token,артикль,An article can change the meaning.
+5,1,l05u01w02,object,single-token,предмет,I found an object on the desk.
+5,1,l05u01w03,item,single-token,"единица, предмет",The item is on sale.
+5,1,l05u01w04,umbrella stand,multiword,подставка для зонтов,There is an umbrella stand by the door.
+5,1,l05u01w05,engineer,single-token,инженер,She is an engineer.
+5,1,l05u01w06,artist,single-token,художник,An artist lives here.
+5,1,l05u01w07,architect,single-token,архитектор,We met an architect.
+5,1,l05u01w08,mechanic,single-token,механик,The mechanic fixed the car.
+5,1,l05u01w09,university,single-token,университет,He works at a university.
+5,1,l05u01w10,European,single-token,европейский,It is a European company.
+5,1,l05u01w11,honour,single-token,честь,It is an honour to be here.
+5,1,l05u01w12,honest person,multiword,честный человек,An honest person tells the truth.
+5,1,l05u01w13,instrument,single-token,инструмент,This is a musical instrument.
+5,1,l05u01w14,appliance,single-token,бытовой прибор,The appliance is switched off.
+5,1,l05u01w15,container,single-token,контейнер,I need a container for the parts.
+5,1,l05u01w16,device,single-token,устройство,The device is under the table.
+5,1,l05u01w17,visitor centre,multiword,центр для посетителей,There is a visitor centre near the lake.
+5,1,l05u01w18,entrance hall,multiword,вестибюль,We met in the entrance hall.
+5,1,l05u01w19,region,single-token,регион,The region is growing.
+5,1,l05u01w20,capital,single-token,столица,The capital has a large airport.
+5,2,l05u02w01,information,single-token,информация,We need some information.
+5,2,l05u02w02,equipment,single-token,оборудование,The equipment is new.
+5,2,l05u02w03,furniture,single-token,мебель,There is some furniture in the room.
+5,2,l05u02w04,transportation,single-token,транспортные перевозки,Transportation costs money.
+5,2,l05u02w05,research,single-token,исследовательская деятельность,Research takes time.
+5,2,l05u02w06,knowledge,single-token,знания,Knowledge grows with practice.
+5,2,l05u02w07,literature,single-token,литература,She studies English literature.
+5,2,l05u02w08,luggage tag,multiword,багажная бирка,I need a luggage tag.
+5,2,l05u02w09,material,single-token,материал,This material is strong.
+5,2,l05u02w10,resource,single-token,ресурс,Water is a valuable resource.
+5,2,l05u02w11,wood,single-token,древесина,The table is made of wood.
+5,2,l05u02w12,metal,single-token,металл,The frame is made of metal.
+5,2,l05u02w13,plastic,single-token,пластик,We recycle plastic.
+5,2,l05u02w14,fabric,single-token,ткань,This fabric is soft.
+5,2,l05u02w15,cloth,single-token,"ткань, тряпка",Use a clean cloth.
+5,2,l05u02w16,flour,single-token,мука,We need some flour.
+5,2,l05u02w17,butter,single-token,сливочное масло,There is some butter in the fridge.
+5,2,l05u02w18,chewing gum,multiword,жевательная резинка,There is some chewing gum in the packet.
+5,2,l05u02w19,loaf,single-token,буханка,I bought a loaf of bread.
+5,2,l05u02w20,packet,single-token,пакет,She opened a packet of flour.
+5,3,l05u03w01,quantity,single-token,количество,We need a larger quantity.
+5,3,l05u03w02,portion,single-token,порция,I would like a small portion.
+5,3,l05u03w03,litre,single-token,литр,We need a litre of milk.
+5,3,l05u03w04,gram,single-token,грамм,Add one gram of salt.
+5,3,l05u03w05,kilogram,single-token,килограмм,The bag weighs a kilogram.
+5,3,l05u03w06,percent,single-token,процент,Ten percent of the budget is reserved.
+5,3,l05u03w07,half,single-token,половина,Half of the seats are empty.
+5,3,l05u03w08,quarter,single-token,четверть,A quarter of the room is free.
+5,3,l05u03w09,several,single-token,несколько,Several people are waiting.
+5,3,l05u03w10,fewer,single-token,меньше (исчисляемые),We need fewer chairs.
+5,3,l05u03w11,less,single-token,меньше (неисчисляемые),We need less sugar.
+5,3,l05u03w12,plenty,single-token,"много, в достатке",There is plenty of space.
+5,3,l05u03w13,enough,single-token,достаточно,We have enough food.
+5,3,l05u03w14,extra,single-token,дополнительный,We need an extra table.
+5,3,l05u03w15,supply,single-token,"запас, снабжение",The supply of water is limited.
+5,3,l05u03w16,stock,single-token,запас товара,The shop has enough stock.
+5,3,l05u03w17,shortage,single-token,нехватка,There is a shortage of staff.
+5,3,l05u03w18,surplus,single-token,излишек,We have a surplus of paper.
+5,3,l05u03w19,measure,single-token,измерять,Measure the length first.
+5,3,l05u03w20,capacity,single-token,вместимость,The hall has a capacity of fifty.
+5,4,l05u04w01,mine,single-token,"мой, моя вещь",The red folder is mine.
+5,4,l05u04w02,yours,single-token,"твой, ваш",Is this pencil yours?
+5,4,l05u04w03,hers,single-token,её (принадлежность),The blue bag is hers.
+5,4,l05u04w04,ours,single-token,наш,The larger room is ours.
+5,4,l05u04w05,theirs,single-token,их,The tickets are theirs.
+5,4,l05u04w06,myself,single-token,"сам, себя",I made it myself.
+5,4,l05u04w07,yourself,single-token,"сам, себя",Please introduce yourself.
+5,4,l05u04w08,himself,single-token,"сам, себя",He hurt himself.
+5,4,l05u04w09,herself,single-token,"сама, себя",She wrote it herself.
+5,4,l05u04w10,ourselves,single-token,"сами, себя",We prepared it ourselves.
+5,4,l05u04w11,themselves,single-token,"сами, себя",They introduced themselves.
+5,4,l05u04w12,owner,single-token,владелец,The owner is waiting outside.
+5,4,l05u04w13,belong,single-token,принадлежать,These keys belong to me.
+5,4,l05u04w14,property,single-token,имущество,This is private property.
+5,4,l05u04w15,possess,single-token,владеть,They possess useful skills.
+5,4,l05u04w16,shared,single-token,общий,This is a shared space.
+5,4,l05u04w17,private,single-token,частный,The garden is private.
+5,4,l05u04w18,individual,single-token,отдельный человек,Each individual has a task.
+5,4,l05u04w19,each,single-token,каждый,Each student has a pen.
+5,4,l05u04w20,mutual,single-token,взаимный,We have mutual respect.
+5,5,l05u05w01,accurate,single-token,точный,The figures are accurate.
+5,5,l05u05w02,accurately,single-token,точно,She measured the table accurately.
+5,5,l05u05w03,precise,single-token,"точный, чёткий",Give a precise answer.
+5,5,l05u05w04,precisely,single-token,точно,He explained the rule precisely.
+5,5,l05u05w05,rapid,single-token,быстрый,The city has seen rapid growth.
+5,5,l05u05w06,rapidly,single-token,быстро,The city is growing rapidly.
+5,5,l05u05w07,slow,single-token,медленный,The service is slow today.
+5,5,l05u05w08,slowly,single-token,медленно,Please speak slowly.
+5,5,l05u05w09,soft,single-token,мягкий,The blanket is soft.
+5,5,l05u05w10,softly,single-token,"тихо, мягко",She spoke softly.
+5,5,l05u05w11,clear,single-token,ясный,The instructions are clear.
+5,5,l05u05w12,clearly,single-token,ясно,Please speak clearly.
+5,5,l05u05w13,correctly,single-token,правильно,He answered correctly.
+5,5,l05u05w14,carefully,single-token,внимательно,Read the label carefully.
+5,5,l05u05w15,fluently,single-token,бегло,She speaks English fluently.
+5,5,l05u05w16,fluent,single-token,беглый,He is fluent in English.
+5,5,l05u05w17,quality,single-token,качество,The quality is good.
+5,5,l05u05w18,performance,single-token,результативность,We reviewed the team's performance.
+5,5,l05u05w19,efficient,single-token,эффективный,This method is efficient.
+5,5,l05u05w20,efficiently,single-token,эффективно,The team works efficiently.
+5,6,l05u06w01,wide,single-token,широкий,The street is wide.
+5,6,l05u06w02,narrow,single-token,узкий,This path is narrow.
+5,6,l05u06w03,deep,single-token,глубокий,The river is deep.
+5,6,l05u06w04,shallow,single-token,мелкий,The pool is shallow.
+5,6,l05u06w05,heavy,single-token,тяжёлый,The box is heavy.
+5,6,l05u06w06,lightweight,single-token,лёгкий по весу,This bag is lightweight.
+5,6,l05u06w07,strong,single-token,"сильный, прочный",The shelf is strong.
+5,6,l05u06w08,weak,single-token,слабый,The signal is weak.
+5,6,l05u06w09,reliable,single-token,надёжный,This machine is reliable.
+5,6,l05u06w10,practical,single-token,практичный,The smaller car is practical.
+5,6,l05u06w11,useful,single-token,полезный,This chart is useful.
+5,6,l05u06w12,useless,single-token,бесполезный,The broken tool is useless.
+5,6,l05u06w13,modern,single-token,современный,The building is modern.
+5,6,l05u06w14,traditional,single-token,традиционный,They make traditional bread.
+5,6,l05u06w15,simple,single-token,простой,The design is simple.
+5,6,l05u06w16,complex,single-token,сложный,The process is complex.
+5,6,l05u06w17,cheaply,single-token,дёшево,We can travel cheaply by bus.
+5,6,l05u06w18,value,single-token,ценность,The second option offers good value.
+5,6,l05u06w19,feature,single-token,характеристика,Safety is an important feature.
+5,6,l05u06w20,criteria,single-token,критерии,We have three criteria for the decision.
+5,7,l05u07w01,obligation,single-token,обязанность,We have an obligation to help.
+5,7,l05u07w02,permission,single-token,разрешение,You need permission to enter.
+5,7,l05u07w03,prohibition,single-token,запрет,The sign shows a prohibition.
+5,7,l05u07w04,mandatory,single-token,обязательный,The safety course is mandatory.
+5,7,l05u07w05,optional,single-token,необязательный,The second activity is optional.
+5,7,l05u07w06,necessary,single-token,необходимый,A helmet is necessary here.
+5,7,l05u07w07,unnecessary,single-token,ненужный,This step is unnecessary.
+5,7,l05u07w08,allowed,single-token,разрешённый,Visitors are allowed inside.
+5,7,l05u07w09,forbidden,single-token,запрещённый,Smoking is forbidden here.
+5,7,l05u07w10,protect,single-token,защищать,Wear gloves to protect your hands.
+5,7,l05u07w11,helmet,single-token,шлем,You must wear a helmet.
+5,7,l05u07w12,gloves,single-token,перчатки,You should wear gloves.
+5,7,l05u07w13,mask,single-token,маска,You need a mask for this task.
+5,7,l05u07w14,warning,single-token,предупреждение,Read the warning carefully.
+5,7,l05u07w15,instruction,single-token,инструкция,Follow the instruction.
+5,7,l05u07w16,procedure,single-token,процедура,The procedure is simple.
+5,7,l05u07w17,regulation,single-token,нормативное правило,We must follow the regulation.
+5,7,l05u07w18,policy,single-token,"политика, правило",Read the company policy.
+5,7,l05u07w19,compulsory,single-token,обязательный,Attendance is compulsory.
+5,7,l05u07w20,permission slip,multiword,письменное разрешение,Bring a permission slip.
+5,8,l05u08w01,enquiry,single-token,запрос,I have an enquiry about the course.
+5,8,l05u08w02,interview,single-token,собеседование,The interview begins at noon.
+5,8,l05u08w03,respond,single-token,отвечать,Please respond to the question.
+5,8,l05u08w04,verify,single-token,"проверять, подтверждать",We need to verify the details.
+5,8,l05u08w05,confirmation,single-token,подтверждение,We need written confirmation.
+5,8,l05u08w06,exact,single-token,точный,What is the exact date?
+5,8,l05u08w07,specific,single-token,конкретный,Ask a specific question.
+5,8,l05u08w08,general,single-token,общий,This is a general question.
+5,8,l05u08w09,relevant,single-token,относящийся к делу,Is this fact relevant?
+5,8,l05u08w10,irrelevant,single-token,не относящийся к делу,That detail is irrelevant.
+5,8,l05u08w11,missing detail,multiword,недостающая деталь,We need the missing detail.
+5,8,l05u08w12,source,single-token,источник,What is the source of this information?
+5,8,l05u08w13,fact,single-token,факт,Is that a fact?
+5,8,l05u08w14,proof,single-token,доказательство,Do you have proof?
+5,8,l05u08w15,doubt,single-token,сомнение,I have a doubt about the figures.
+5,8,l05u08w16,assume,single-token,предполагать,Do not assume the answer.
+5,8,l05u08w17,assumption,single-token,предположение,The plan rests on an assumption.
+5,8,l05u08w18,uncertain,single-token,неуверенный,I am uncertain about the date.
+5,8,l05u08w19,certainty,single-token,уверенность,We cannot answer with certainty.
+5,8,l05u08w20,inquiry form,multiword,форма запроса,Please fill in the inquiry form.
+5,9,l05u09w01,above,single-token,над,The clock is above the door.
+5,9,l05u09w02,below,single-token,ниже,The label is below the screen.
+5,9,l05u09w03,beneath,single-token,под,The box is beneath the shelf.
+5,9,l05u09w04,beside,single-token,рядом,The chair is beside the window.
+5,9,l05u09w05,within,single-token,в пределах,Finish within an hour.
+5,9,l05u09w06,beyond,single-token,за пределами,The park is beyond the bridge.
+5,9,l05u09w07,towards,single-token,по направлению к,Walk towards the station.
+5,9,l05u09w08,through,single-token,"через, сквозь",Walk through the entrance.
+5,9,l05u09w09,along,single-token,вдоль,Walk along the river.
+5,9,l05u09w10,against,single-token,"прислонившись к, против",The ladder is against the wall.
+5,9,l05u09w11,onto,single-token,на (движение),Put the box onto the shelf.
+5,9,l05u09w12,into,single-token,внутрь,Put the documents into the folder.
+5,9,l05u09w13,out of,multiword,из,Take the key out of the bag.
+5,9,l05u09w14,around,single-token,вокруг,Walk around the building.
+5,9,l05u09w15,during,single-token,во время,Do not talk during the test.
+5,9,l05u09w16,since,single-token,с (момента),The shop has been open since nine.
+5,9,l05u09w17,until,single-token,до,Wait until noon.
+5,9,l05u09w18,throughout,single-token,на протяжении,The office is open throughout the week.
+5,9,l05u09w19,via,single-token,"через, посредством",Send the document via email.
+5,9,l05u09w20,per,single-token,"на, за единицу",The price is ten dollars per person.
+5,10,l05u10w01,avoid,single-token,избегать,Avoid making the same mistake.
+5,10,l05u10w02,refuse,single-token,отказываться,He refused to sign the form.
+5,10,l05u10w03,manage,single-token,"суметь, управлять",She managed to finish on time.
+5,10,l05u10w04,fail,single-token,не суметь,He failed to answer the question.
+5,10,l05u10w05,offer assistance,multiword,предложить помощь,We can offer assistance.
+5,10,l05u10w06,practise,single-token,практиковаться,She practises speaking daily.
+5,10,l05u10w07,keep,single-token,"продолжать, хранить",Keep working on the task.
+5,10,l05u10w08,stop doing,multiword,прекратить действие,Please stop doing that.
+5,10,l05u10w09,continue,single-token,продолжать,We can continue working.
+5,10,l05u10w10,allow,single-token,разрешать,They allow visitors to enter.
+5,10,l05u10w11,prevent,single-token,предотвращать,The lock prevents people from entering.
+5,10,l05u10w12,encourage,single-token,поощрять,We encourage students to read.
+5,10,l05u10w13,persuade,single-token,убеждать,She persuaded him to join.
+5,10,l05u10w14,refuse permission,multiword,отказать в разрешении,They may refuse permission.
+5,10,l05u10w15,intend to,multiword,намереваться,I intend to apply next week.
+5,10,l05u10w16,consider doing,multiword,рассматривать возможность,We will consider doing the work ourselves.
+5,10,l05u10w17,finish doing,multiword,закончить действие,Finish doing your homework first.
+5,10,l05u10w18,worth,single-token,"стоящий, достойный",The book is worth reading.
+5,10,l05u10w19,capable,single-token,способный,She is capable of leading the team.
+5,10,l05u10w20,independent,single-token,самостоятельный,He is an independent learner.

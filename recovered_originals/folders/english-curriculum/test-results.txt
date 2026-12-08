@@ -1,0 +1,30 @@
+29 checks passed. Chromium set_content with simulated storage. No real TTS or export/print/device tests.
+PASS 20 sequential levels
+PASS 4000 target headwords
+PASS 20 unique pilot words
+PASS unique IDs
+PASS initial route
+PASS 20 options
+PASS last level goal
+PASS daily allocation
+PASS daily completion
+PASS study word
+PASS answer hidden
+PASS wrong feedback
+PASS wrong item due
+PASS correct feedback
+PASS review rescheduled
+PASS empty due queue
+PASS stored attempts
+PASS stored interval
+PASS reading and listening feedback
+PASS draft saved
+PASS valid backup
+PASS reject malformed backup
+PASS reject wrong item
+PASS source count
+PASS valid restore
+PASS reject invalid restore
+PASS storage key isolated
+PASS mobile no overflow
+PASS no JavaScript errors

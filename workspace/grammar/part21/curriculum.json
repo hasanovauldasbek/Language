@@ -1,0 +1,3035 @@
+[
+  {
+    "en": "Main and subordinate clauses",
+    "ru": "Главные и придаточные части",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "We stayed inside ___ it was raining. (because/because of)",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "___ it was late, we continued. (Despite/Although)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "Call me ___ you arrive. (when/during)",
+        "a": "when",
+        "why": "When + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "___ you need help, call us. (In case of/If)",
+        "a": "If",
+        "why": "If + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "We left ___ the meeting ended. (after/during)",
+        "a": "after",
+        "why": "After + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We waited inside because the rain was heavy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "was",
+          "waited",
+          "because",
+          "inside",
+          "heavy.",
+          "We",
+          "the",
+          "rain"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "When the bus arrived, we collected our bags.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "bus",
+          "the",
+          "our",
+          "arrived,",
+          "collected",
+          "we",
+          "When",
+          "bags."
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Although the journey was long, the driver remained calm.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "long,",
+          "Although",
+          "the",
+          "remained",
+          "the",
+          "journey",
+          "calm.",
+          "driver",
+          "was"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We called the host after we arrived.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "after",
+          "arrived.",
+          "the",
+          "host",
+          "We",
+          "we",
+          "called"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Объедините с because: We waited. The room was locked.",
+        "a": "We waited because the room was locked.",
+        "why": "Причина.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Начните с When: I called her when I arrived.",
+        "a": "When I arrived, I called her.",
+        "why": "Запятая после начального придаточного.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Соедините фрагменты: Although it was late. We continued.",
+        "a": "Although it was late, we continued.",
+        "why": "Придаточная требует главной части.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Замените because of на because: We stayed home because of the rain. Используйте it was raining.",
+        "a": "We stayed home because it was raining.",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "We stayed inside [because of] it was raining. — замените только форму в скобках.",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "[Despite] it was late, we continued. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "Call me [during] you arrive. — замените только форму в скобках.",
+        "a": "when",
+        "why": "When + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "Why did we wait inside?",
+        "a": "because the rain was heavy",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "When did we collect our bags?",
+        "a": "when the bus arrived",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Who remained calm?",
+        "a": "the driver",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "What did I check?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "What did I offer?",
+        "a": "tea",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "How long did I stay?",
+        "a": "until the discussion ended",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "___ you sign, read the terms. (Before/During)",
+        "a": "Before",
+        "why": "Before + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "She waited ___ the bus arrived. (within/until)",
+        "a": "until",
+        "why": "Until + clause.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "We stopped ___ the road was closed. (because/because of)",
+        "a": "because",
+        "why": "Because + finite clause.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I checked the agenda before the meeting began.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We stayed inside",
+        "because it was raining.",
+        "Because + clause."
+      ],
+      [
+        "Although it was",
+        "late, we continued.",
+        "Although + clause."
+      ],
+      [
+        "Call me",
+        "when you arrive.",
+        "When + clause."
+      ]
+    ],
+    "contrast": [
+      [
+        "We stayed inside because it was raining.",
+        "We stayed inside because of it was raining.",
+        "Because + clause."
+      ],
+      [
+        "Although it was late, we continued.",
+        "Despite it was late, we continued.",
+        "Although + clause."
+      ],
+      [
+        "Call me when you arrive.",
+        "Call me during you arrive.",
+        "When + clause."
+      ]
+    ],
+    "rule": "Главная часть может стоять самостоятельно; придаточная зависит от другой части. Subordinators because, although, when, if вводят зависимую часть. Если она стоит перед главной, обычно ставится запятая. Не оставляйте придаточную часть отдельным предложением в формальном письме.",
+    "reading": [
+      "A delayed visit",
+      "We waited inside because the rain was heavy. When the bus arrived, we collected our bags. Although the journey was long, the driver remained calm. We called the host after we arrived."
+    ],
+    "listening": "I checked the agenda before the meeting began. When the guests arrived, I offered tea. I stayed until the discussion ended.",
+    "S": [
+      "Расскажите о поездке с when, because и although.",
+      "When I arrived, I called my friend. We waited because the bus was late. Although it was cold, we stayed outside."
+    ],
+    "W": [
+      "Напишите четыре связанные фразы о задержке и её причинах.",
+      "We postponed the visit because the room was unavailable. When the technician arrived, we checked the equipment. Although the delay was inconvenient, the meeting went ahead. We left after it ended."
+    ]
+  },
+  {
+    "en": "Defining relative clauses",
+    "ru": "Определительные придаточные",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "The person ___ called is my tutor. (who/which)",
+        "a": "who",
+        "why": "Who относится к человеку.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "The file ___ contains the figures is on the desk. (who/which)",
+        "a": "which",
+        "why": "Which относится к предмету.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "The woman ___ works here is my friend. (who/whose)",
+        "a": "who",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "The device that I ___ works well. (bought it/bought)",
+        "a": "bought",
+        "why": "Не повторяем дополнение.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "The man who ___ next door is a doctor. (lives/live)",
+        "a": "lives",
+        "why": "Согласование с man.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The file that contains the budget is on the server.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "server.",
+          "The",
+          "that",
+          "the",
+          "budget",
+          "contains",
+          "the",
+          "file",
+          "on",
+          "is"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The analyst who prepared it is on leave.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "prepared",
+          "is",
+          "on",
+          "it",
+          "analyst",
+          "who",
+          "leave.",
+          "The"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The colleague who checks the invoices can help.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "help.",
+          "can",
+          "the",
+          "who",
+          "The",
+          "colleague",
+          "invoices",
+          "checks"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We need the version that was updated yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "updated",
+          "was",
+          "version",
+          "the",
+          "We",
+          "need",
+          "yesterday.",
+          "that"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Объедините с who: The man is my tutor. He called yesterday.",
+        "a": "The man who called yesterday is my tutor.",
+        "why": "Who заменяет he.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Объедините с which: The file is ready. It contains the results.",
+        "a": "The file which contains the results is ready.",
+        "why": "Which — subject.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Уберите относительное слово: The book that I read was useful.",
+        "a": "The book I read was useful.",
+        "why": "That — object.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Исправьте: The report that I sent it was short.",
+        "a": "The report that I sent was short.",
+        "why": "Не дублируйте object.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "The person [which] called is my tutor. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Who относится к человеку.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "The file [who] contains the figures is on the desk. — замените только форму в скобках.",
+        "a": "which",
+        "why": "Which относится к предмету.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "The woman [whose] works here is my friend. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "Where is the budget file?",
+        "a": "on the server",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "Who is on leave?",
+        "a": "the analyst",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Who can help?",
+        "a": "the colleague who checks the invoices",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What is her name?",
+        "a": "Sara",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "What does the room have?",
+        "a": "a projector",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When does the guest arrive?",
+        "a": "at ten",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "The book ___ explains the rule is useful. (which/who)",
+        "a": "which",
+        "why": "Which — предмет.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "The student who ___ help is waiting. (need/needs)",
+        "a": "needs",
+        "why": "Согласование.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "The message that she ___ was brief. (sent/sent it)",
+        "a": "sent",
+        "why": "Относительное слово замещает дополнение.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The woman who manages bookings is named Sara.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The person who",
+        "called is my tutor.",
+        "Who относится к человеку."
+      ],
+      [
+        "The file which contains the",
+        "figures is on the desk.",
+        "Which относится к предмету."
+      ],
+      [
+        "The woman who works",
+        "here is my friend.",
+        "Who — подлежащее."
+      ]
+    ],
+    "contrast": [
+      [
+        "The person who called is my tutor.",
+        "The person which called is my tutor.",
+        "Who относится к человеку."
+      ],
+      [
+        "The file which contains the figures is on the desk.",
+        "The file who contains the figures is on the desk.",
+        "Which относится к предмету."
+      ],
+      [
+        "The woman who works here is my friend.",
+        "The woman whose works here is my friend.",
+        "Who — подлежащее."
+      ]
+    ],
+    "rule": "Defining relative clause уточняет, о каком человеке или предмете речь. Who — о людях, which — о предметах, that — в обоих случаях в определительных конструкциях. Запятые не нужны. Если относительное слово является дополнением, его часто можно опустить.",
+    "reading": [
+      "Finding the right document",
+      "The file that contains the budget is on the server. The analyst who prepared it is on leave. The colleague who checks the invoices can help. We need the version that was updated yesterday."
+    ],
+    "listening": "The woman who manages bookings is named Sara. The room which has a projector is available. The guest who requested the room arrives at ten.",
+    "S": [
+      "Опишите коллегу, документ и предмет с относительными придаточными.",
+      "The colleague who helps me is Nora. The file that I use is on the server. The device which prints labels is new."
+    ],
+    "W": [
+      "Составьте список трёх требований к системе с defining clauses.",
+      "We need a system that stores tasks. The employees who use it need training. The report which lists the deadlines must be easy to read."
+    ]
+  },
+  {
+    "en": "Non-defining relative clauses",
+    "ru": "Неопределительные придаточные",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "Nora, ___ works here, is on leave. (who/that)",
+        "a": "who",
+        "why": "Non-defining: who.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "The new server, ___ arrived yesterday, is ready. (that/which)",
+        "a": "which",
+        "why": "Non-defining: which.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "Ben, ___ office is upstairs, will join us. (whose/who)",
+        "a": "whose",
+        "why": "Whose + noun.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "The report was late, ___ caused a delay. (that/which)",
+        "a": "which",
+        "why": "Which относится к ситуации.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Sara, whom we ___ yesterday, is a tutor. (met/met her)",
+        "a": "met",
+        "why": "Whom заменяет дополнение.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Maya, who joined us on Monday, works in finance.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "us",
+          "Maya,",
+          "on",
+          "who",
+          "finance.",
+          "in",
+          "Monday,",
+          "works",
+          "joined"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her desk, which is near the window, has a new computer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Her",
+          "the",
+          "which",
+          "new",
+          "desk,",
+          "has",
+          "computer.",
+          "near",
+          "is",
+          "a",
+          "window,"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her tutor, whose name is Ben, checks her work.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Her",
+          "her",
+          "tutor,",
+          "name",
+          "whose",
+          "Ben,",
+          "checks",
+          "is",
+          "work."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She completed her training early, which pleased the manager.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "pleased",
+          "completed",
+          "She",
+          "early,",
+          "which",
+          "the",
+          "training",
+          "manager.",
+          "her"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Объедините с who и запятыми: Nora is my sister. She lives in London.",
+        "a": "Nora, who lives in London, is my sister.",
+        "why": "Дополнительная информация.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Исправьте: The server, that arrived yesterday, works well.",
+        "a": "The server, which arrived yesterday, works well.",
+        "why": "Non-defining требует which.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Объедините с which: The printer broke. This delayed the work.",
+        "a": "The printer broke, which delayed the work.",
+        "why": "Which относится ко всей части.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Добавьте запятые: Ben who is our tutor lives nearby. (Ben уже известен)",
+        "a": "Ben, who is our tutor, lives nearby.",
+        "why": "Дополнительная информация об известном лице.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "Nora, [that] works here, is on leave. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Non-defining: who.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "The new server, [that] arrived yesterday, is ready. — замените только форму в скобках.",
+        "a": "which",
+        "why": "Non-defining: which.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "Ben, [who] office is upstairs, will join us. — замените только форму в скобках.",
+        "a": "whose",
+        "why": "Whose + noun.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "Where does Maya work?",
+        "a": "in finance",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "Where is her desk?",
+        "a": "near the window",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What is her tutor's name?",
+        "a": "Ben",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "When does the library open?",
+        "a": "at nine",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "Who offered help?",
+        "a": "the librarian",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What was free?",
+        "a": "the guide",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "Our office, ___ is near the station, is open. (which/that)",
+        "a": "which",
+        "why": "Which после запятой.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "Mia, ___ is the manager, approved it. (that/who)",
+        "a": "who",
+        "why": "Who, не that.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The printer failed, ___ delayed the work. (which/what)",
+        "a": "which",
+        "why": "Which относится к факту.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The library, which opens at nine, is near the park.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Nora, who works",
+        "here, is on leave.",
+        "Non-defining: who."
+      ],
+      [
+        "The new server, which",
+        "arrived yesterday, is ready.",
+        "Non-defining: which."
+      ],
+      [
+        "Ben, whose office is",
+        "upstairs, will join us.",
+        "Whose + noun."
+      ]
+    ],
+    "contrast": [
+      [
+        "Nora, who works here, is on leave.",
+        "Nora, that works here, is on leave.",
+        "Non-defining: who."
+      ],
+      [
+        "The new server, which arrived yesterday, is ready.",
+        "The new server, that arrived yesterday, is ready.",
+        "Non-defining: which."
+      ],
+      [
+        "Ben, whose office is upstairs, will join us.",
+        "Ben, who office is upstairs, will join us.",
+        "Whose + noun."
+      ]
+    ],
+    "rule": "Non-defining clauses дают дополнительную информацию о уже определённом лице или предмете. Они выделяются запятыми, не допускают that и не допускают опускания относительного слова. Which может относиться ко всей предыдущей ситуации.",
+    "reading": [
+      "A new colleague",
+      "Maya, who joined us on Monday, works in finance. Her desk, which is near the window, has a new computer. Her tutor, whose name is Ben, checks her work. She completed her training early, which pleased the manager."
+    ],
+    "listening": "The library, which opens at nine, is near the park. The librarian, who speaks English, offered help. The guide was free, which surprised us.",
+    "S": [
+      "Представьте знакомого коллегу и два известных предмета, добавляя информацию.",
+      "Sara, who works in finance, is my colleague. Our server, which is new, works well."
+    ],
+    "W": [
+      "Напишите короткое представление проекта с двумя non-defining clauses.",
+      "The new platform, which was launched in May, stores requests. Nora, who manages the project, prepares weekly reports."
+    ]
+  },
+  {
+    "en": "Whose, where, when and prepositions",
+    "ru": "Относительные связи и предлоги",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The person ___ laptop failed called IT. (whose/who)",
+        "a": "whose",
+        "why": "Whose + noun.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "The office ___ we work is small. (which/where)",
+        "a": "where",
+        "why": "Where = in which.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "I remember the day ___ we met. (when/where)",
+        "a": "when",
+        "why": "When относится ко времени.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "The person to ___ I spoke was helpful. (that/whom)",
+        "a": "whom",
+        "why": "После предлога whom.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "This is the room where we ___. (meet/meet there)",
+        "a": "meet",
+        "why": "Where уже обозначает место.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The room where we hold interviews is upstairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "hold",
+          "where",
+          "upstairs.",
+          "we",
+          "interviews",
+          "room",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The person whose office is next door is the director.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "office",
+          "next",
+          "is",
+          "person",
+          "The",
+          "whose",
+          "is",
+          "the",
+          "director.",
+          "door"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The day when the new policy begins is Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "Monday.",
+          "begins",
+          "policy",
+          "when",
+          "the",
+          "is",
+          "new",
+          "day"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The colleague to whom we sent the email has replied.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "sent",
+          "colleague",
+          "to",
+          "replied.",
+          "The",
+          "the",
+          "has",
+          "whom",
+          "we",
+          "email"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Объедините с whose: The woman is here. Her bag is missing.",
+        "a": "The woman whose bag is missing is here.",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Используйте where: This is the room. We meet in this room.",
+        "a": "This is the room where we meet.",
+        "why": "Where заменяет место.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Перестройте формально: The person I spoke to was kind. Используйте to whom.",
+        "a": "The person to whom I spoke was kind.",
+        "why": "Предлог + whom.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Исправьте: The room where we meet there is small.",
+        "a": "The room where we meet is small.",
+        "why": "Уберите лишнее there.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The person [who] laptop failed called IT. — замените только форму в скобках.",
+        "a": "whose",
+        "why": "Whose + noun.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "The office [which] we work is small. — замените только форму в скобках.",
+        "a": "where",
+        "why": "Where = in which.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "I remember the day [where] we met. — замените только форму в скобках.",
+        "a": "when",
+        "why": "When относится ко времени.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Where is the interview room?",
+        "a": "upstairs",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "Who is next door?",
+        "a": "the director",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "When does the policy begin?",
+        "a": "Monday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What does the town have?",
+        "a": "a small library",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Who was kind?",
+        "a": "the teacher",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "When did I finish school?",
+        "a": "2018",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The colleague ___ desk is empty is away. (whose/whom)",
+        "a": "whose",
+        "why": "Whose + noun.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "The topic about ___ we spoke was important. (that/which)",
+        "a": "which",
+        "why": "После предлога which.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "The year ___ I started was 2020. (when/where)",
+        "a": "when",
+        "why": "When — время.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The town where I grew up has a small library.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The person whose",
+        "laptop failed called IT.",
+        "Whose + noun."
+      ],
+      [
+        "The office where",
+        "we work is small.",
+        "Where = in which."
+      ],
+      [
+        "I remember the",
+        "day when we met.",
+        "When относится ко времени."
+      ]
+    ],
+    "contrast": [
+      [
+        "The person whose laptop failed called IT.",
+        "The person who laptop failed called IT.",
+        "Whose + noun."
+      ],
+      [
+        "The office where we work is small.",
+        "The office which we work is small.",
+        "Where = in which."
+      ],
+      [
+        "I remember the day when we met.",
+        "I remember the day where we met.",
+        "When относится ко времени."
+      ]
+    ],
+    "rule": "Whose обозначает принадлежность, where — место, when — время. После предлога в формальном стиле возможны whom и which: the person to whom I spoke. В нейтральной речи предлог часто остаётся в конце: the person I spoke to. Не добавляйте лишнее местоимение there.",
+    "reading": [
+      "An office directory",
+      "The room where we hold interviews is upstairs. The person whose office is next door is the director. The day when the new policy begins is Monday. The colleague to whom we sent the email has replied."
+    ],
+    "listening": "The town where I grew up has a small library. The teacher whose class I attended was kind. The year when I finished school was 2018.",
+    "S": [
+      "Опишите место работы, день важного события и знакомого с whose.",
+      "The office where I work is near the park. I remember the day when I started. The colleague whose desk is next to mine is Ben."
+    ],
+    "W": [
+      "Создайте справочную запись из трёх предложений с where, whose и to whom.",
+      "The room where interviews take place is upstairs. The employee whose office is nearby can help. The person to whom requests should be sent is the coordinator."
+    ]
+  },
+  {
+    "en": "Content clauses",
+    "ru": "Изъяснительные придаточные",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "I believe ___ the plan is feasible. (that/to)",
+        "a": "that",
+        "why": "Believe + that-clause.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "She asked ___ the room was free. (yes/no question) (that/whether)",
+        "a": "whether",
+        "why": "Whether вводит вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "We discussed ___ to postpone the meeting. (whether/that)",
+        "a": "whether",
+        "why": "Whether + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "I know where the office ___. (is it/is)",
+        "a": "is",
+        "why": "Прямой порядок слов.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "The decision depends on ___ the budget is approved. (whether/if)",
+        "a": "whether",
+        "why": "После предлога whether.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager believes that the new system is useful.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "manager",
+          "that",
+          "is",
+          "new",
+          "useful.",
+          "system",
+          "the",
+          "believes"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team discussed whether to extend the trial.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "The",
+          "team",
+          "extend",
+          "to",
+          "whether",
+          "discussed",
+          "trial."
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora explained that the budget was limited.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "that",
+          "Nora",
+          "limited.",
+          "explained",
+          "was",
+          "budget",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They agreed to decide after the review.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "agreed",
+          "to",
+          "They",
+          "review.",
+          "decide",
+          "the",
+          "after"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Объедините с that: I think this. The plan is feasible.",
+        "a": "I think that the plan is feasible.",
+        "why": "That-clause.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Встроенный вопрос: Where is the room? Начните I know.",
+        "a": "I know where the room is.",
+        "why": "Прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Передайте дилемму: Should we leave? Начните We must decide whether.",
+        "a": "We must decide whether to leave.",
+        "why": "Whether + to.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Исправьте: She asked where was the office.",
+        "a": "She asked where the office was.",
+        "why": "Порядок слов.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "I believe [to] the plan is feasible. — замените только форму в скобках.",
+        "a": "that",
+        "why": "Believe + that-clause.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "She asked [that] the room was free. (yes/no question) — замените только форму в скобках.",
+        "a": "whether",
+        "why": "Whether вводит вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "We discussed [that] to postpone the meeting. — замените только форму в скобках.",
+        "a": "whether",
+        "why": "Whether + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What does the manager believe?",
+        "a": "that the new system is useful",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What did the team discuss?",
+        "a": "whether to extend the trial",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "What did Nora explain?",
+        "a": "that the budget was limited",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What did Ben ask?",
+        "a": "whether the train was late",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What had changed?",
+        "a": "the timetable",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What did he want to know?",
+        "a": "when the next train left",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "He explained ___ the device was broken. (that/to)",
+        "a": "that",
+        "why": "Explain + that.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "Tell me what you ___. (do you need/need)",
+        "a": "need",
+        "why": "Встроенный вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "We must decide ___ to proceed. (whether/that)",
+        "a": "whether",
+        "why": "Whether + to.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Ben asked whether the train was late.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I believe that",
+        "the plan is feasible.",
+        "Believe + that-clause."
+      ],
+      [
+        "She asked whether",
+        "the room was free.",
+        "Whether вводит вопрос."
+      ],
+      [
+        "We discussed whether",
+        "to postpone the meeting.",
+        "Whether + to-infinitive."
+      ]
+    ],
+    "contrast": [
+      [
+        "I believe that the plan is feasible.",
+        "I believe to the plan is feasible.",
+        "Believe + that-clause."
+      ],
+      [
+        "She asked whether the room was free. (yes/no question)",
+        "She asked that the room was free. (yes/no question)",
+        "Whether вводит вопрос."
+      ],
+      [
+        "We discussed whether to postpone the meeting.",
+        "We discussed that to postpone the meeting.",
+        "Whether + to-infinitive."
+      ]
+    ],
+    "rule": "That-clause передаёт содержание мысли, сообщения или факта: I believe that it works. В ряде случаев that можно опустить. Whether/if вводят косвенный общий вопрос; после предлога обычно whether. Встроенный вопрос имеет прямой порядок слов.",
+    "reading": [
+      "A decision meeting",
+      "The manager believes that the new system is useful. The team discussed whether to extend the trial. Nora explained that the budget was limited. They agreed to decide after the review."
+    ],
+    "listening": "Ben asked whether the train was late. Mia explained that the timetable had changed. He wanted to know when the next train left.",
+    "S": [
+      "Сформулируйте мнение, факт и вопрос с придаточными.",
+      "I think that the plan is clear. I know where the room is. I wonder whether the guests have arrived."
+    ],
+    "W": [
+      "Напишите сводку принятия решения, используя that, whether и wh-clause.",
+      "The manager believes that the project is feasible. We must decide whether to extend the trial. The analyst will explain how the costs were calculated."
+    ]
+  },
+  {
+    "en": "Time clauses",
+    "ru": "Придаточные времени",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "I will call when I ___. (arrive/will arrive)",
+        "a": "arrive",
+        "why": "Present Simple для будущего ориентира.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "Wait until the train ___. (will stop/stops)",
+        "a": "stops",
+        "why": "Until + present.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "___ I was working, she called. (While/During)",
+        "a": "While",
+        "why": "While + clause.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "Send the file as soon as it ___ ready. (will be/is)",
+        "a": "is",
+        "why": "As soon as + present.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "We left after the meeting ___. (ended/end)",
+        "a": "ended",
+        "why": "Завершённое прошлое.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will call the driver when the goods arrive.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "arrive.",
+          "when",
+          "will",
+          "goods",
+          "We",
+          "the",
+          "driver",
+          "the",
+          "call"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Before we unload them, we will check the labels.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "labels.",
+          "we",
+          "check",
+          "we",
+          "unload",
+          "them,",
+          "the",
+          "will",
+          "Before"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will update the records as soon as the check is complete.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "the",
+          "soon",
+          "as",
+          "records",
+          "check",
+          "We",
+          "as",
+          "update",
+          "is",
+          "will",
+          "complete."
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The driver will wait until we sign the form.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "driver",
+          "form.",
+          "sign",
+          "until",
+          "the",
+          "we",
+          "wait",
+          "will"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Исправьте: I will call when I will arrive.",
+        "a": "I will call when I arrive.",
+        "why": "Future time clause.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Начните с Before: Check the file before you send it.",
+        "a": "Before you send it, check the file.",
+        "why": "Запятая после начальной части.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Объедините с while: I was reading. She was writing.",
+        "a": "While I was reading, she was writing.",
+        "why": "Одновременность.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Объедините с until: I waited. The bus arrived.",
+        "a": "I waited until the bus arrived.",
+        "why": "Действие до момента.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "I will call when I [will arrive]. — замените только форму в скобках.",
+        "a": "arrive",
+        "why": "Present Simple для будущего ориентира.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "Wait until the train [will stop]. — замените только форму в скобках.",
+        "a": "stops",
+        "why": "Until + present.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "[During] I was working, she called. — замените только форму в скобках.",
+        "a": "While",
+        "why": "While + clause.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "When will we call the driver?",
+        "a": "when the goods arrive",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What will we check?",
+        "a": "the labels",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "When will we update the records?",
+        "a": "as soon as the check is complete",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "When will I send the message?",
+        "a": "when I reach the office",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What will I check?",
+        "a": "the address",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "When will I call again?",
+        "a": "as soon as I receive a reply",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "Before you ___, check the door. (leave/will leave)",
+        "a": "leave",
+        "why": "Before + present.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "I will wait until she ___. (will come/comes)",
+        "a": "comes",
+        "why": "Until + present.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "___ the alarm rang, we left. (When/During)",
+        "a": "When",
+        "why": "When + clause.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I will send the message when I reach the office.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I will call",
+        "when I arrive.",
+        "Present Simple для будущего ориентира."
+      ],
+      [
+        "Wait until",
+        "the train stops.",
+        "Until + present."
+      ],
+      [
+        "While I was",
+        "working, she called.",
+        "While + clause."
+      ]
+    ],
+    "contrast": [
+      [
+        "I will call when I arrive.",
+        "I will call when I will arrive.",
+        "Present Simple для будущего ориентира."
+      ],
+      [
+        "Wait until the train stops.",
+        "Wait until the train will stop.",
+        "Until + present."
+      ],
+      [
+        "While I was working, she called.",
+        "During I was working, she called.",
+        "While + clause."
+      ]
+    ],
+    "rule": "When, before, after, while, until, as soon as описывают временную связь. В будущих придаточных времени обычно используется Present Simple или Present Perfect, не will. While описывает одновременность; until — продолжение до момента; as soon as — немедленную последовательность.",
+    "reading": [
+      "A delivery schedule",
+      "We will call the driver when the goods arrive. Before we unload them, we will check the labels. We will update the records as soon as the check is complete. The driver will wait until we sign the form."
+    ],
+    "listening": "I will send the message when I reach the office. I will check the address before I send it. I will call again as soon as I receive a reply.",
+    "S": [
+      "Опишите последовательность подготовки встречи.",
+      "Before I book the room, I will check the schedule. When the guests arrive, I will welcome them. I will send the minutes after the meeting ends."
+    ],
+    "W": [
+      "Составьте инструкцию с четырьмя временными придаточными.",
+      "Check the labels before you unload the goods. Call the manager when the goods arrive. Update the system as soon as you finish. Wait until the manager confirms the record."
+    ]
+  },
+  {
+    "en": "Reason and result clauses",
+    "ru": "Причина и следствие",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "We stayed home ___ it was snowing. (because/because of)",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The room was ___ cold that we left. (such/so)",
+        "a": "so",
+        "why": "So + adjective.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "It was ___ a difficult task that we asked for help. (such/so)",
+        "a": "such",
+        "why": "Such + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "The printer failed, ___ we used another one. (because of/so)",
+        "a": "so",
+        "why": "So вводит следствие.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "We delayed the visit ___ the storm. (because of/because)",
+        "a": "because of",
+        "why": "Because of + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The printer was so slow that we missed the deadline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "we",
+          "the",
+          "printer",
+          "missed",
+          "so",
+          "that",
+          "was",
+          "deadline.",
+          "The",
+          "slow"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We used another printer because the first one stopped.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "another",
+          "used",
+          "first",
+          "printer",
+          "the",
+          "stopped.",
+          "We",
+          "one",
+          "because"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "It was such a busy morning that we had no break.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "was",
+          "that",
+          "such",
+          "busy",
+          "break.",
+          "had",
+          "we",
+          "morning",
+          "no",
+          "It"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We reported the fault, so the technician came.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "fault,",
+          "came.",
+          "We",
+          "so",
+          "the",
+          "the",
+          "technician",
+          "reported"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Объедините с because: We left. It was noisy.",
+        "a": "We left because it was noisy.",
+        "why": "Причина.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Объедините с so: The printer failed. We called IT.",
+        "a": "The printer failed, so we called IT.",
+        "why": "Следствие.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Объедините с so...that: The room was very hot. We opened the window.",
+        "a": "The room was so hot that we opened the window.",
+        "why": "So + adjective + that.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Исправьте: It was so a difficult task that we stopped.",
+        "a": "It was such a difficult task that we stopped.",
+        "why": "Such + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "We stayed home [because of] it was snowing. — замените только форму в скобках.",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "The room was [such] cold that we left. — замените только форму в скобках.",
+        "a": "so",
+        "why": "So + adjective.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "It was [so] a difficult task that we asked for help. — замените только форму в скобках.",
+        "a": "such",
+        "why": "Such + noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "Why did we miss the deadline?",
+        "a": "the printer was so slow",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Why did we use another printer?",
+        "a": "because the first one stopped",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "What did we not have?",
+        "a": "a break",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "Where did we move?",
+        "a": "outside",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Why did we arrive late?",
+        "a": "because of the traffic",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What did we do?",
+        "a": "waited",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "He spoke ___ quietly that I could not hear. (so/such)",
+        "a": "so",
+        "why": "So + adverb.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "It was ___ a long queue that we left. (so/such)",
+        "a": "such",
+        "why": "Such + a + adjective + noun.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "We cancelled the trip ___ the road was blocked. (because/because of)",
+        "a": "because",
+        "why": "Because + clause.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The hall was so noisy that we moved outside.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We stayed home",
+        "because it was snowing.",
+        "Because + clause."
+      ],
+      [
+        "The room was so",
+        "cold that we left.",
+        "So + adjective."
+      ],
+      [
+        "It was such a difficult",
+        "task that we asked for help.",
+        "Such + noun phrase."
+      ]
+    ],
+    "contrast": [
+      [
+        "We stayed home because it was snowing.",
+        "We stayed home because of it was snowing.",
+        "Because + clause."
+      ],
+      [
+        "The room was so cold that we left.",
+        "The room was such cold that we left.",
+        "So + adjective."
+      ],
+      [
+        "It was such a difficult task that we asked for help.",
+        "It was so a difficult task that we asked for help.",
+        "Such + noun phrase."
+      ]
+    ],
+    "rule": "Because, since и as могут вводить причину. So соединяет причину и результат; so + adjective/adverb + that и such + noun phrase + that выражают степень с результатом. Because of требует именную группу. Не соединяйте в одной обычной паре because и so.",
+    "reading": [
+      "A printing problem",
+      "The printer was so slow that we missed the deadline. We used another printer because the first one stopped. It was such a busy morning that we had no break. We reported the fault, so the technician came."
+    ],
+    "listening": "The hall was so noisy that we moved outside. We arrived late because of the traffic. The host was busy, so we waited.",
+    "S": [
+      "Опишите проблему, причину и результат.",
+      "We arrived late because the bus broke down. The room was so busy that we waited outside. The host came, so we entered."
+    ],
+    "W": [
+      "Подготовьте краткое объяснение задержки с because, so и so...that.",
+      "The delivery was delayed because the road was closed. The delay was so long that we changed the schedule. The supplier confirmed a new date, so we informed the client."
+    ]
+  },
+  {
+    "en": "Purpose clauses",
+    "ru": "Придаточные цели",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "I spoke slowly ___ everyone could understand. (so that/so much)",
+        "a": "so that",
+        "why": "So that + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "We sent a map so that the guests ___ find us. (could to/could)",
+        "a": "could",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "She saved a copy ___ keep a backup. (to/for to)",
+        "a": "to",
+        "why": "Общий субъект: to.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "He opened the door so that we ___ enter. (can to/could)",
+        "a": "could",
+        "why": "Could + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "We will provide instructions in order ___ users can register. (that/to that)",
+        "a": "that",
+        "why": "In order that + clause.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We sent the agenda so that participants could prepare.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "prepare.",
+          "so",
+          "sent",
+          "that",
+          "the",
+          "We",
+          "participants",
+          "agenda",
+          "could"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We booked a larger room so that everyone could sit comfortably.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "comfortably.",
+          "that",
+          "sit",
+          "larger",
+          "booked",
+          "a",
+          "could",
+          "so",
+          "room",
+          "We",
+          "everyone"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora printed a checklist to guide the discussion.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "the",
+          "checklist",
+          "to",
+          "printed",
+          "Nora",
+          "discussion.",
+          "guide"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The facilitator shared examples in order that participants could practise.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "shared",
+          "could",
+          "that",
+          "examples",
+          "facilitator",
+          "practise.",
+          "in",
+          "participants",
+          "order"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Объедините с so that: I printed the notes. The guests could read them.",
+        "a": "I printed the notes so that the guests could read them.",
+        "why": "Разные субъекты.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Сократите цель: I called so that I could confirm the time. Используйте to.",
+        "a": "I called to confirm the time.",
+        "why": "Один субъект.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Исправьте: I spoke slowly so that he could to understand.",
+        "a": "I spoke slowly so that he could understand.",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Замените to на so that I could: I saved the file to read it later.",
+        "a": "I saved the file so that I could read it later.",
+        "why": "Развёрнутая цель.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "I spoke slowly [so much] everyone could understand. — замените только форму в скобках.",
+        "a": "so that",
+        "why": "So that + subject.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "We sent a map so that the guests [could to] find us. — замените только форму в скобках.",
+        "a": "could",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "She saved a copy [for to] keep a backup. — замените только форму в скобках.",
+        "a": "to",
+        "why": "Общий субъект: to.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "Why did we send the agenda?",
+        "a": "so that participants could prepare",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "Why did we book a larger room?",
+        "a": "so that everyone could sit comfortably",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "Why did Nora print a checklist?",
+        "a": "to guide the discussion",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "Who needed to find the address?",
+        "a": "Ben",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What did I bring?",
+        "a": "a charger",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "Why did he arrive early?",
+        "a": "to meet the host",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "I wrote it down ___ you could remember. (so that/so many)",
+        "a": "so that",
+        "why": "Purpose clause.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "She called ___ confirm the date. (for/to)",
+        "a": "to",
+        "why": "To + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "Please speak clearly so that everyone ___ hear. (can/can to)",
+        "a": "can",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I sent a message so that Ben could find the address.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I spoke slowly so",
+        "that everyone could understand.",
+        "So that + subject."
+      ],
+      [
+        "We sent a map so",
+        "that the guests could find us.",
+        "Modal + V1."
+      ],
+      [
+        "She saved a copy",
+        "to keep a backup.",
+        "Общий субъект: to."
+      ]
+    ],
+    "contrast": [
+      [
+        "I spoke slowly so that everyone could understand.",
+        "I spoke slowly so much everyone could understand.",
+        "So that + subject."
+      ],
+      [
+        "We sent a map so that the guests could find us.",
+        "We sent a map so that the guests could to find us.",
+        "Modal + V1."
+      ],
+      [
+        "She saved a copy to keep a backup.",
+        "She saved a copy for to keep a backup.",
+        "Общий субъект: to."
+      ]
+    ],
+    "rule": "So that + subject + modal/verb выражает цель, особенно если действующие лица различны. In order that — более формальная модель. To + V1 подходит, когда цель относится к субъекту главного действия. So that не следует путать с so...that степени.",
+    "reading": [
+      "Preparing a workshop",
+      "We sent the agenda so that participants could prepare. We booked a larger room so that everyone could sit comfortably. Nora printed a checklist to guide the discussion. The facilitator shared examples in order that participants could practise."
+    ],
+    "listening": "I sent a message so that Ben could find the address. I brought a charger so that he could use his phone. He arrived early to meet the host.",
+    "S": [
+      "Объясните, как организуете обучение, используя so that и to.",
+      "I print examples so that learners can practise. I check the room to avoid delays."
+    ],
+    "W": [
+      "Напишите план мероприятия, указав цели для разных участников.",
+      "We will send reminders so that guests can arrive on time. We will test the projector to avoid interruptions. We will share a summary so that absent colleagues can review the discussion."
+    ]
+  },
+  {
+    "en": "Concession and contrast clauses",
+    "ru": "Уступка и противопоставление",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "___ the task was difficult, we finished. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "___ the delay, we finished. (Although/Despite)",
+        "a": "Despite",
+        "why": "Despite + noun.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "___ the system failed yesterday, we recovered the data. (known fact) (Even though/Even if)",
+        "a": "Even though",
+        "why": "Even though — факт.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "The first plan is cheap, ___ the second is faster. (because of/whereas)",
+        "a": "whereas",
+        "why": "Whereas — контраст.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "___ being tired, she continued. (In spite of/Although)",
+        "a": "In spite of",
+        "why": "In spite of + -ing.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Although the first option is cheap, it is slow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "first",
+          "the",
+          "is",
+          "Although",
+          "option",
+          "is",
+          "it",
+          "slow.",
+          "cheap,"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The second is faster, whereas the first is easier to install.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "install.",
+          "faster,",
+          "is",
+          "to",
+          "is",
+          "easier",
+          "first",
+          "second",
+          "the",
+          "whereas",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Despite the high cost, we prefer the second option.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "option.",
+          "we",
+          "second",
+          "cost,",
+          "prefer",
+          "high",
+          "the",
+          "Despite",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Even if the price rises, we will review it again.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "we",
+          "if",
+          "price",
+          "rises,",
+          "review",
+          "again.",
+          "it",
+          "the",
+          "will",
+          "Even"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Объедините с although: It was cold. We went outside.",
+        "a": "Although it was cold, we went outside.",
+        "why": "Уступка.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Замените although на despite: Although it was raining, we continued. Используйте the rain.",
+        "a": "Despite the rain, we continued.",
+        "why": "Despite + noun.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Объедините с whereas: Plan A is cheaper. Plan B is faster.",
+        "a": "Plan A is cheaper, whereas Plan B is faster.",
+        "why": "Контраст.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Исправьте: Although it was late, but we continued.",
+        "a": "Although it was late, we continued.",
+        "why": "Уберите but.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "[Despite] the task was difficult, we finished. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "[Although] the delay, we finished. — замените только форму в скобках.",
+        "a": "Despite",
+        "why": "Despite + noun.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "[Even if] the system failed yesterday, we recovered the data. (known fact) — замените только форму в скобках.",
+        "a": "Even though",
+        "why": "Even though — факт.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "Which option is cheap?",
+        "a": "the first option",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "Which option is faster?",
+        "a": "the second",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "Which option do we prefer?",
+        "a": "the second option",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "Where did we arrive?",
+        "a": "the office",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "Who arrived early?",
+        "a": "Ben",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "Which was faster?",
+        "a": "the taxi",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "___ it was expensive, we bought it. (Although/Despite)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "___ the rain, we went outside. (Even though/Despite)",
+        "a": "Despite",
+        "why": "Despite + noun.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "Even ___ it rains tomorrow, we will go. (hypothetical) (if/though)",
+        "a": "if",
+        "why": "Even if — гипотеза.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Although the train was late, we reached the office.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Although the task",
+        "was difficult, we finished.",
+        "Although + clause."
+      ],
+      [
+        "Despite the",
+        "delay, we finished.",
+        "Despite + noun."
+      ],
+      [
+        "Even though the system failed",
+        "yesterday, we recovered the data.",
+        "Even though — факт."
+      ]
+    ],
+    "contrast": [
+      [
+        "Although the task was difficult, we finished.",
+        "Despite the task was difficult, we finished.",
+        "Although + clause."
+      ],
+      [
+        "Despite the delay, we finished.",
+        "Although the delay, we finished.",
+        "Despite + noun."
+      ],
+      [
+        "Even though the system failed yesterday, we recovered the data. (known fact)",
+        "Even if the system failed yesterday, we recovered the data. (known fact)",
+        "Even though — факт."
+      ]
+    ],
+    "rule": "Although/even though + clause выражают уступку. Despite/in spite of + noun или -ing. Whereas и while могут противопоставлять факты. Не используйте although и but для соединения одной пары частей. Even if означает гипотетическое условие, а even though — известный факт.",
+    "reading": [
+      "Two options",
+      "Although the first option is cheap, it is slow. The second is faster, whereas the first is easier to install. Despite the high cost, we prefer the second option. Even if the price rises, we will review it again."
+    ],
+    "listening": "Although the train was late, we reached the office. Despite the traffic, Ben arrived early. The bus was cheaper, whereas the taxi was faster.",
+    "S": [
+      "Сравните два решения с although, whereas и despite.",
+      "Although the first is cheap, it takes longer. The second is fast, whereas the first is simple. Despite the cost, I prefer the second."
+    ],
+    "W": [
+      "Подготовьте сравнительную записку из трёх сложных предложений.",
+      "Although the current system is reliable, it is slow. The new system is faster, whereas the current one is cheaper. Despite the initial cost, the new system may save time."
+    ]
+  },
+  {
+    "en": "Clause integration in reports",
+    "ru": "Придаточные в аналитических текстах",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The report shows ___ costs increased. (that/to)",
+        "a": "that",
+        "why": "Content clause.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "The figures ___ we received are incomplete. (who/which)",
+        "a": "which",
+        "why": "Relative clause.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "___ demand increased, revenue fell. (Although/Despite)",
+        "a": "Although",
+        "why": "Concession.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "We will review the data when the trial ___. (will end/ends)",
+        "a": "ends",
+        "why": "Time clause.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The team needs more data ___ the sample is small. (because/because of)",
+        "a": "because",
+        "why": "Reason clause.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The report shows that the trial reduced waiting time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "trial",
+          "The",
+          "report",
+          "shows",
+          "time.",
+          "that",
+          "the",
+          "reduced",
+          "waiting"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Although demand increased, the system remained stable.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "system",
+          "stable.",
+          "remained",
+          "the",
+          "demand",
+          "Although",
+          "increased,"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team needs more data because the sample is small.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "more",
+          "small.",
+          "is",
+          "sample",
+          "team",
+          "the",
+          "because",
+          "data",
+          "needs",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "When the trial ends, the team will prepare a final report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "ends,",
+          "the",
+          "trial",
+          "final",
+          "will",
+          "When",
+          "report.",
+          "the",
+          "team",
+          "prepare",
+          "a"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Объедините с that: The data indicate this. Waiting time fell.",
+        "a": "The data indicate that waiting time fell.",
+        "why": "Content clause.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Объедините с although: The sample is small. The findings are useful.",
+        "a": "Although the sample is small, the findings are useful.",
+        "why": "Ограничение.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Объедините с who: We contacted the staff. They collected the data.",
+        "a": "We contacted the staff who collected the data.",
+        "why": "Defining clause.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Исправьте: We will publish the report when the trial will end.",
+        "a": "We will publish the report when the trial ends.",
+        "why": "Future time clause.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The report shows [to] costs increased. — замените только форму в скобках.",
+        "a": "that",
+        "why": "Content clause.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "The figures [who] we received are incomplete. — замените только форму в скобках.",
+        "a": "which",
+        "why": "Relative clause.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "[Despite] demand increased, revenue fell. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Concession.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "What did the trial reduce?",
+        "a": "waiting time",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What remained stable?",
+        "a": "the system",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "Why does the team need more data?",
+        "a": "because the sample is small",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What was missing?",
+        "a": "two records",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "Who did we contact?",
+        "a": "the staff who collected the data",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "When will we update the table?",
+        "a": "when the records arrive",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The analyst asked ___ the figures were reliable. (yes/no) (whether/that)",
+        "a": "whether",
+        "why": "Embedded question.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The server failed, ___ delayed the review. (what/which)",
+        "a": "which",
+        "why": "Sentential relative.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "We shared the notes so that everyone ___ review them. (could/could to)",
+        "a": "could",
+        "why": "Purpose clause.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The analyst explained that two records were missing.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The report shows",
+        "that costs increased.",
+        "Content clause."
+      ],
+      [
+        "The figures which",
+        "we received are incomplete.",
+        "Relative clause."
+      ],
+      [
+        "Although demand",
+        "increased, revenue fell.",
+        "Concession."
+      ]
+    ],
+    "contrast": [
+      [
+        "The report shows that costs increased.",
+        "The report shows to costs increased.",
+        "Content clause."
+      ],
+      [
+        "The figures which we received are incomplete.",
+        "The figures who we received are incomplete.",
+        "Relative clause."
+      ],
+      [
+        "Although demand increased, revenue fell.",
+        "Despite demand increased, revenue fell.",
+        "Concession."
+      ]
+    ],
+    "rule": "В отчёте выбирайте тип связи по смыслу: relative для уточнения, content для источника или вывода, reason для причины, concession для ограничения, time для хронологии. Не перегружайте предложение несколькими вложениями; отделяйте факты от предположений и выводов.",
+    "reading": [
+      "A pilot project review",
+      "The report shows that the trial reduced waiting time. Although demand increased, the system remained stable. The team needs more data because the sample is small. When the trial ends, the team will prepare a final report."
+    ],
+    "listening": "The analyst explained that two records were missing. We contacted the staff who collected the data. We will update the table when the records arrive.",
+    "S": [
+      "Доложите о проекте: факт, причина, ограничение и следующий шаг.",
+      "The data show that waiting time fell. We need more records because the sample is small. Although the results are encouraging, we will review them when the trial ends."
+    ],
+    "W": [
+      "Напишите аналитический абзац из четырёх предложений с разными типами придаточных.",
+      "The review indicates that the trial reduced delays. Although the sample is limited, the initial results are useful. We contacted the staff who gathered the records. We will update the report when the remaining data arrive."
+    ]
+  }
+]

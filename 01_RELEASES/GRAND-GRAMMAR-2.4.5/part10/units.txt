@@ -1,0 +1,370 @@
+# Past Simple: be|Прошедшее состояние
+R|Was употребляется с I/he/she/it, were — с you/we/they. В вопросе was/were ставится перед подлежащим; отрицание was not/were not. There was/there were вводят наличие в прошлом. Условное were рассматривается позднее.
+C|I was at work yesterday.|I were at work yesterday.|I + was.
+C|They were at the meeting.|They was at the meeting.|They + were.
+C|Was the office open yesterday? (open — прилагательное)|Did the office open yesterday? (open — прилагательное)|Be без do.
+V|I was|at work yesterday.|I + was.
+V|They were|at the meeting.|They + were.
+V|Was the|office open yesterday?|Be без do.
+F|I ___ at work yesterday. (was/were)|was|I + was.
+F|They ___ at the meeting. (was/were)|were|They + were.
+F|___ the office open yesterday? (open — прилагательное) (Was/Did)|Was|Be без do.
+F|There ___ three visitors. (was/were)|were|Множественное число.
+F|The printer ___ ready. (wasn't/weren't)|wasn't|Printer + was.
+B|The meeting was in Room Two.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|There were six participants.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The screen was ready.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The discussion was useful.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The meeting was in Room Two.|The meeting was not in Room Two.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: There were six participants.|Were there six participants?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The screen was ready.|The screen was not ready.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The discussion was useful.|Was the discussion useful?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I [were] at work yesterday. — замените только форму в скобках.|was|I + was.
+E|They [was] at the meeting. — замените только форму в скобках.|were|They + were.
+E|[Did] the office open yesterday? (open — прилагательное) — замените только форму в скобках.|Was|Be без do.
+READ|Yesterday's meeting|The meeting was in Room Two. There were six participants. The screen was ready. The discussion was useful.
+RQ|Where was the meeting?|in Room Two|Ответ по первому предложению текста.
+RQ|How many participants were there?|six|Ответ по предложению 2 текста.
+RQ|Was the screen ready?|yes|Ответ по предложению 3 текста.
+L|The office was closed yesterday. Two guards were at the entrance. The visitors were outside.
+LQ|Was the office open?|no|Ответ по предложению 1 аудио.
+LQ|How many guards were there?|two|Ответ по предложению 2 аудио.
+LQ|Where were the visitors?|outside|Ответ по предложению 3 аудио.
+S|Опишите вчерашнее состояние офиса и людей.|The room was ready. The visitors were early. I was busy.
+W|Составьте заметку о готовности помещения вчера.|The main room was available. There were ten chairs. The microphone was not ready.
+X|Where ___ you last night? (were/was)|were|You + were.
+X|There ___ one empty seat. (were/was)|was|Единственное число.
+X|The instructions ___ clear. (were/was)|were|Множественное число.
+# Regular past verbs|Правильные глаголы
+R|Past Simple с -ed описывает завершённые действия в прошлом. После e добавляется d, после согласной + y — ied; у некоторых коротких глаголов удваивается согласная. Окончание произносится /t/, /d/ или /ɪd/ в зависимости от последнего звука основы.
+C|She checked the report yesterday.|She check the report yesterday.|Завершённое действие.
+C|We planned the visit last week.|We planed the visit last week.|Plan → planned.
+C|He studied English last night.|He studyed English last night.|Study → studied.
+V|She checked|the report yesterday.|Завершённое действие.
+V|We planned the|visit last week.|Plan → planned.
+V|He studied|English last night.|Study → studied.
+F|She ___ the report yesterday. (checked/check)|checked|Завершённое действие.
+F|We ___ the visit last week. (planed/planned)|planned|Plan → planned.
+F|He ___ English last night. (studied/studyed)|studied|Study → studied.
+F|They ___ the shop at six. (closeed/closed)|closed|После e добавляем d.
+F|I ___ the office on Monday. (visited/visit)|visited|Past Simple.
+B|Sara checked the figures on Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She printed two copies.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Her manager approved the report.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Sara emailed the final version.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Sara checked the figures on Monday.|Sara did not check the figures on Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: She printed two copies.|Did she print two copies?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: Her manager approved the report.|Her manager did not approve the report.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We booked a room yesterday.|Did we book a room yesterday?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|She [check] the report yesterday. — замените только форму в скобках.|checked|Завершённое действие.
+E|We [planed] the visit last week. — замените только форму в скобках.|planned|Plan → planned.
+E|He [studyed] English last night. — замените только форму в скобках.|studied|Study → studied.
+READ|A completed task|Sara checked the figures on Monday. She printed two copies. Her manager approved the report. Sara emailed the final version.
+RQ|When did Sara check the figures?|on Monday|Ответ по первому предложению текста.
+RQ|How many copies did she print?|two|Ответ по предложению 2 текста.
+RQ|Who approved the report?|her manager|Ответ по предложению 3 текста.
+L|We booked a room yesterday. We invited twelve guests. They arrived at ten.
+LQ|What did they book?|a room|Ответ по предложению 1 аудио.
+LQ|How many guests did they invite?|twelve|Ответ по предложению 2 аудио.
+LQ|When did they arrive?|at ten|Ответ по предложению 3 аудио.
+S|Расскажите о пяти завершённых делах вчера.|I checked messages. I planned a visit. I called a client.
+W|Напишите краткий отчёт о выполненных действиях с правильными глаголами.|We checked the application, printed a copy and emailed the result. The client replied.
+X|The bus ___ at the gate. (stopped/stoped)|stopped|Удвоение p.
+X|We ___ yesterday. (agreeed/agreed)|agreed|Agree → agreed.
+X|She ___ the box. (carried/carryed)|carried|Carry → carried.
+# Irregular past verbs|Неправильные глаголы
+R|Неправильные глаголы требуют запоминания второй формы: go–went, take–took, write–wrote, send–sent, buy–bought. Форма Past Simple одинакова для всех лиц, кроме be. Не смешивайте V2 и V3: went, а не gone после подлежащего без вспомогательного.
+C|I went to the bank yesterday.|I gone to the bank yesterday.|Go → went.
+C|She wrote a letter last night.|She written a letter last night.|Write → wrote.
+C|They took the train.|They taken the train.|Take → took.
+V|I went to|the bank yesterday.|Go → went.
+V|She wrote a|letter last night.|Write → wrote.
+V|They took|the train.|Take → took.
+F|I ___ to the bank yesterday. (went/gone)|went|Go → went.
+F|She ___ a letter last night. (written/wrote)|wrote|Write → wrote.
+F|They ___ the train. (took/taken)|took|Take → took.
+F|We ___ the invitation. (sended/sent)|sent|Send → sent.
+F|He ___ a ticket. (bought/buyed)|bought|Buy → bought.
+B|Ben took the bus yesterday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|He met his colleague at the entrance.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|They wrote a new plan.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|He sent it before lunch.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Ben took the bus yesterday.|Ben did not take the bus yesterday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: He met his colleague at the entrance.|Did he meet his colleague at the entrance?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: They wrote a new plan.|They did not write a new plan.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: He sent it before lunch.|Did he send it before lunch?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I [gone] to the bank yesterday. — замените только форму в скобках.|went|Go → went.
+E|She [written] a letter last night. — замените только форму в скобках.|wrote|Write → wrote.
+E|They [taken] the train. — замените только форму в скобках.|took|Take → took.
+READ|A trip to the office|Ben took the bus yesterday. He met his colleague at the entrance. They wrote a new plan. He sent it before lunch.
+RQ|How did Ben travel?|by bus|Ответ по первому предложению текста.
+RQ|Who did he meet?|his colleague|Ответ по предложению 2 текста.
+RQ|What did they write?|a new plan|Ответ по предложению 3 текста.
+L|I bought two tickets. We went to the museum. We saw a new exhibition.
+LQ|How many tickets did the speaker buy?|two|Ответ по предложению 1 аудио.
+LQ|Where did they go?|to the museum|Ответ по предложению 2 аудио.
+LQ|What did they see?|a new exhibition|Ответ по предложению 3 аудио.
+S|Расскажите о поездке, используя пять неправильных глаголов.|I went to town. I took a bus. I met a friend. We saw a museum.
+W|Опишите выполненные действия: went, met, wrote, sent, made.|I went to the office and met the team. We made a plan, wrote a summary and sent it.
+X|I ___ the message yesterday. (saw/seen)|saw|See → saw.
+X|She ___ the key. (finded/found)|found|Find → found.
+X|We ___ a decision. (made/maked)|made|Make → made.
+# Past questions and negatives|Вопросы и отрицания в прошлом
+R|Did + подлежащее + V1 образует вопрос; did not + V1 — отрицание. Did уже выражает прошлое, поэтому did went неверно. В вопросе к подлежащему Who sent it? did обычно не требуется. Be образует вопросы без did.
+C|Did she send the email?|Did she sent the email?|Did + V1.
+C|They didn't go to the meeting.|They didn't went to the meeting.|После didn't V1.
+C|Where did you buy the ticket?|Where did you bought the ticket?|Did + buy.
+V|Did she|send the email?|Did + V1.
+V|They didn't go|to the meeting.|После didn't V1.
+V|Where did you|buy the ticket?|Did + buy.
+F|Did she ___ the email? (send/sent)|send|Did + V1.
+F|They ___ to the meeting. (didn't went/didn't go)|didn't go|После didn't V1.
+F|Where did you ___ the ticket? (buy/bought)|buy|Did + buy.
+F|Who ___ you yesterday? (did called/called)|called|Who — подлежащее.
+F|___ the office closed? (состояние) (Was/Did)|Was|Be + adjective.
+B|The assistant did not receive the file.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She called the sender at noon.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|He sent another copy.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The assistant received it later.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: She called the sender at noon.|She did not call the sender at noon.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: He sent another copy.|Did he send another copy?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The assistant received it later.|The assistant did not receive it later.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I called the office instead.|Did I call the office instead?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|Did she [sent] the email? — замените только форму в скобках.|send|Did + V1.
+E|They [didn't went] to the meeting. — замените только форму в скобках.|didn't go|После didn't V1.
+E|Where did you [bought] the ticket? — замените только форму в скобках.|buy|Did + buy.
+READ|A missing document|The assistant did not receive the file. She called the sender at noon. He sent another copy. The assistant received it later.
+RQ|Did the assistant receive the file?|no|Ответ по первому предложению текста.
+RQ|When did she call?|at noon|Ответ по предложению 2 текста.
+RQ|What did he send?|another copy|Ответ по предложению 3 текста.
+L|Did you check the inbox? I did not find your message. I called the office instead.
+LQ|What does the speaker ask about checking?|the inbox|Ответ по предложению 1 аудио.
+LQ|Did the speaker find the message?|no|Ответ по предложению 2 аудио.
+LQ|What did the speaker call?|the office|Ответ по предложению 3 аудио.
+S|Проведите короткое интервью о вчерашних событиях.|Did you send the report? Where did you go? I didn't see the message.
+W|Напишите запрос о пропавшем документе с тремя вопросами в прошлом.|Did you send the file yesterday? When did you send it? Which address did you use?
+X|Did he ___ the report? (see/saw)|see|Did + see.
+X|We ___ the parcel. (didn't received/didn't receive)|didn't receive|V1.
+X|When ___ you leave yesterday? (did/do)|did|Past Simple.
+# Past Continuous|Действие в процессе в прошлом
+R|Was/were + V-ing описывает процесс около определённого момента в прошлом. Он не обязательно завершился. Вопрос: Was she working? Отрицание: She wasn't working. Past Simple обычно показывает событие как целое.
+C|At eight I was reading the report.|At eight I were reading the report.|I + was.
+C|They were waiting outside.|They was waiting outside.|They + were.
+C|Was she working at noon?|Did she working at noon?|Was + V-ing.
+V|At eight I|was reading the report.|I + was.
+V|They were|waiting outside.|They + were.
+V|Was she|working at noon?|Was + V-ing.
+F|At eight I ___ the report. (was reading/were reading)|was reading|I + was.
+F|They ___ outside. (was waiting/were waiting)|were waiting|They + were.
+F|___ she working at noon? (Was/Did)|Was|Was + V-ing.
+F|He was ___ when I arrived. (write/writing)|writing|V-ing.
+F|We ___ at ten. (weren't sleeping/weren't sleep)|weren't sleeping|Were not + V-ing.
+B|At nine, I was reviewing the schedule.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|My colleague was calling a client.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Two visitors were waiting at reception.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager was reading a report.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: My colleague was calling a client.|My colleague was not calling a client.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Two visitors were waiting at reception.|Were two visitors waiting at reception?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The manager was reading a report.|The manager was not reading a report.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: My sister was reading a book.|Was my sister reading a book?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|At eight I [were reading] the report. — замените только форму в скобках.|was reading|I + was.
+E|They [was waiting] outside. — замените только форму в скобках.|were waiting|They + were.
+E|[Did] she working at noon? — замените только форму в скобках.|Was|Was + V-ing.
+READ|At nine yesterday|At nine, I was reviewing the schedule. My colleague was calling a client. Two visitors were waiting at reception. The manager was reading a report.
+RQ|What was the speaker reviewing?|the schedule|Ответ по первому предложению текста.
+RQ|Who was the colleague calling?|a client|Ответ по предложению 2 текста.
+RQ|Where were they waiting?|at reception|Ответ по предложению 3 текста.
+L|At seven I was cooking dinner. My sister was reading a book. The children were playing outside.
+LQ|What was the speaker doing?|cooking dinner|Ответ по предложению 1 аудио.
+LQ|What was the sister reading?|a book|Ответ по предложению 2 аудио.
+LQ|Where were the children playing?|outside|Ответ по предложению 3 аудио.
+S|Опишите, что происходило вчера в определённое время.|At eight I was travelling. My colleague was checking messages.
+W|Напишите краткую сцену: что делали три человека в 10 утра.|At ten, I was reading the agenda. Lina was answering calls. Two visitors were waiting.
+X|At six the team ___ the plan. (was discussing/discussing)|was discussing|Was + V-ing.
+X|You ___ at noon. (was driving/were driving)|were driving|You + were.
+X|What ___ they doing at eight? (were/did)|were|Were + doing.
+# Interrupted actions|Фон и прерывающее событие
+R|Past Continuous задаёт фон, Past Simple — отдельное событие внутри процесса: I was reading when the phone rang. While часто вводит длительный процесс, when — событие, но союзы не жёстко привязаны ко времени. Определяйте отношение событий.
+C|I was reading when the phone rang.|I was reading when the phone ringed.|Короткое событие.
+C|While she was driving, it started to rain.|While she was drive, it started to rain.|Фоновый процесс.
+C|They were talking when the manager arrived.|They were talking when the manager arrive.|Событие в прошлом.
+V|I was reading|when the phone rang.|Короткое событие.
+V|While she was driving,|it started to rain.|Фоновый процесс.
+V|They were talking|when the manager arrived.|Событие в прошлом.
+F|I was reading when the phone ___. (rang/ringed)|rang|Короткое событие.
+F|While she ___, it started to rain. (was drive/was driving)|was driving|Фоновый процесс.
+F|They were talking when the manager ___. (arrived/arrive)|arrived|Событие в прошлом.
+F|At the moment the lights went out, we ___. (were work/were working)|were working|Действие в процессе.
+F|He ___ the cup while he was walking. (dropped/drop)|dropped|Отдельное событие.
+B|We were discussing the schedule when the lights went out.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The technician arrived a minute later.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The visitors were waiting in the corridor.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The meeting resumed at noon.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We were discussing the schedule when the lights went out.|We were not discussing the schedule when the lights went out.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The technician arrived a minute later.|Did the technician arrive a minute later?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The visitors were waiting in the corridor.|The visitors were not waiting in the corridor.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I was writing an email when my phone rang.|Was I writing an email when my phone rang?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I was reading when the phone [ringed]. — замените только форму в скобках.|rang|Короткое событие.
+E|While she [was drive], it started to rain. — замените только форму в скобках.|was driving|Фоновый процесс.
+E|They were talking when the manager [arrive]. — замените только форму в скобках.|arrived|Событие в прошлом.
+READ|An interrupted meeting|We were discussing the schedule when the lights went out. The technician arrived a minute later. The visitors were waiting in the corridor. The meeting resumed at noon.
+RQ|What were they discussing?|the schedule|Ответ по первому предложению текста.
+RQ|When did the technician arrive?|a minute later|Ответ по предложению 2 текста.
+RQ|Where were the visitors waiting?|in the corridor|Ответ по предложению 3 текста.
+L|I was writing an email when my phone rang. My manager asked for a file. I sent it immediately.
+LQ|What was the speaker writing?|an email|Ответ по предложению 1 аудио.
+LQ|What did the manager ask for?|a file|Ответ по предложению 2 аудио.
+LQ|When did the speaker send it?|immediately|Ответ по предложению 3 аудио.
+S|Опишите прерванное действие с when и while.|I was reading when the phone rang. While I was talking, the bus arrived.
+W|Напишите учебный отчёт об инциденте: фон, событие, реакция.|We were testing the system when the screen froze. The technician arrived and restarted it.
+X|The bell ___ while we were eating. (rang/ringed)|rang|Ring → rang.
+X|I was ___ the figures when she called. (check/checking)|checking|V-ing.
+X|While they were waiting, the bus ___. (came/come)|came|Come → came.
+# Parallel actions and sequences|Параллельность и последовательность
+R|Два Continuous могут описывать одновременно идущие процессы. Несколько Past Simple обычно выражают последовательность завершённых событий. While помогает показать одновременность; then/after that — последовательность. Выбирайте форму по тому, как автор рассматривает события.
+C|While I was writing, she was checking the data.|While I was writing, she was check the data.|Два процесса.
+C|He opened the door and sat down.|He opened the door and sitted down.|Последовательность.
+C|The team finished the task and then left.|The team finish the task and then left.|Завершённые события.
+V|While I was writing,|she was checking the data.|Два процесса.
+V|He opened the|door and sat down.|Последовательность.
+V|The team finished the|task and then left.|Завершённые события.
+F|While I was writing, she ___ the data. (was checking/was check)|was checking|Два процесса.
+F|He opened the door and ___ down. (sitted/sat)|sat|Последовательность.
+F|The team ___ the task and then left. (finished/finish)|finished|Завершённые события.
+F|At noon, we were eating while they ___. (was travelling/were travelling)|were travelling|Параллельные процессы.
+F|She read the message and ___ immediately. (replied/replyed)|replied|Reply → replied.
+B|Mina checked the file and printed it.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|While she was printing, Ali was calling a client.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|They met at two and discussed the plan.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|After that, they wrote a summary.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Mina checked the file and printed it.|Mina did not check the file or print it.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: They met at two and discussed the plan.|Did they meet at two and discuss the plan?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I opened the email and downloaded the attachment.|I did not open the email or download the attachment.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We sent the final version at five.|Did we send the final version at five?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|While I was writing, she [was check] the data. — замените только форму в скобках.|was checking|Два процесса.
+E|He opened the door and [sitted] down. — замените только форму в скобках.|sat|Последовательность.
+E|The team [finish] the task and then left. — замените только форму в скобках.|finished|Завершённые события.
+READ|An afternoon at work|Mina checked the file and printed it. While she was printing, Ali was calling a client. They met at two and discussed the plan. After that, they wrote a summary.
+RQ|What did Mina print?|the file|Ответ по первому предложению текста.
+RQ|Who was Ali calling?|a client|Ответ по предложению 2 текста.
+RQ|When did they meet?|at two|Ответ по предложению 3 текста.
+L|I opened the email and downloaded the attachment. While I was reading, my colleague was preparing slides. We sent the final version at five.
+LQ|What did the speaker download?|the attachment|Ответ по предложению 1 аудио.
+LQ|What was the colleague preparing?|slides|Ответ по предложению 2 аудио.
+LQ|When did they send it?|at five|Ответ по предложению 3 аудио.
+S|Расскажите последовательность трёх событий и два параллельных процесса.|I arrived, opened the file and checked it. While I was reading, she was taking notes.
+W|Опишите рабочий эпизод с then и while.|We opened the report and checked the figures. While I was editing it, my colleague was preparing slides. Then we sent it.
+X|We packed the boxes and ___ them out. (carried/carryed)|carried|Past Simple.
+X|While he was speaking, I ___ notes. (was take/was taking)|was taking|Параллельность.
+X|They ___ the contract and went home. (signed/sign)|signed|Последовательность.
+# Used to and past habits|Привычки в прошлом
+R|Used to + V1 описывает прежнюю привычку или состояние, часто уже изменившееся. В нейтральной письменной норме did not use to / did you use to. Would может описывать повторявшиеся действия в установленном прошлом контексте, но не обычно состояния. Be used to + noun/-ing означает привыкнуть к чему-либо.
+C|I used to walk to school. (раньше)|I use to walk to school. (раньше)|Used to в утверждении.
+C|Did you use to live here?|Did you used to live here?|После did use to.
+C|She didn't use to drive.|She didn't used to drive.|После didn't use to.
+V|I used to|walk to school.|Used to в утверждении.
+V|Did you use|to live here?|После did use to.
+V|She didn't|use to drive.|После didn't use to.
+F|I ___ walk to school. (раньше) (used to/use to)|used to|Used to в утверждении.
+F|Did you ___ live here? (used to/use to)|use to|После did use to.
+F|She didn't ___ drive. (use to/used to)|use to|После didn't use to.
+F|I am used to ___ early. (привык) (work/working)|working|Be used to + -ing.
+F|He ___ everyone here. (прежнее состояние) (used to know/would know)|used to know|Used to для состояния.
+B|We used to work in a small office.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Our manager used to write notes by hand.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Now we use a digital system.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are used to working online.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We used to work in a small office.|We did not use to work in a small office.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Our manager used to write notes by hand.|Did our manager use to write notes by hand?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We are used to working online.|We are not used to working online.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I used to travel by bus.|Did I use to travel by bus?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I [use to] walk to school. (раньше) — замените только форму в скобках.|used to|Used to в утверждении.
+E|Did you [used to] live here? — замените только форму в скобках.|use to|После did use to.
+E|She didn't [used to] drive. — замените только форму в скобках.|use to|После didn't use to.
+READ|An old routine|We used to work in a small office. Our manager used to write notes by hand. Now we use a digital system. We are used to working online.
+RQ|Where did they use to work?|in a small office|Ответ по первому предложению текста.
+RQ|How did the manager write notes?|by hand|Ответ по предложению 2 текста.
+RQ|What do they use now?|a digital system|Ответ по предложению 3 текста.
+L|I used to travel by bus. Now I walk to work. I am used to the new route.
+LQ|How did the speaker use to travel?|by bus|Ответ по предложению 1 аудио.
+LQ|How does the speaker travel now?|on foot|Ответ по предложению 2 аудио.
+LQ|What is the speaker used to?|the new route|Ответ по предложению 3 аудио.
+S|Сравните старые и новые привычки с used to и now.|I used to study at night. Now I study in the morning.
+W|Напишите сравнение старого и нового рабочего процесса.|We used to print every form. Now we use digital forms. We are used to working online.
+X|We ___ outside. (used to play/used to played)|used to play|Used to + V1.
+X|Did they ___ us? (used to visit/use to visit)|use to visit|Did + use to.
+X|She is used to ___. (the noise/hear the noise)|the noise|Be used to + noun.
+# Narrative time markers|Временные маркеры рассказа
+R|Yesterday, last week, ago и in 2022 обычно задают завершённое прошлое. Ago отсчитывает время назад от момента речи. Before/after/then помогают упорядочить события. Не смешивайте ago с since; finished past time естественно сочетается с Past Simple.
+C|I called her two days ago.|I called her two days since.|Ago — назад.
+C|We visited the office last week.|We visit the office last week.|Завершённый период.
+C|She sent the email before lunch. (до обеда)|She sent the email while lunch. (до обеда)|Before.
+V|I called her|two days ago.|Ago — назад.
+V|We visited the|office last week.|Завершённый период.
+V|She sent the|email before lunch.|Before.
+F|I called her two days ___. (ago/since)|ago|Ago — назад.
+F|We ___ the office last week. (visit/visited)|visited|Завершённый период.
+F|She sent the email ___ lunch. (до обеда) (before/while)|before|Before.
+F|He arrived ___ the meeting ended. (после) (since/after)|after|After.
+F|They ___ the shop in 2022. (opened/have opened)|opened|Завершённый прошлый период.
+B|The team met on Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|They reviewed the contract two days later.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|They signed it on Friday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|After that, they informed the client.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The team met on Monday.|The team did not meet on Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: They reviewed the contract two days later.|Did they review the contract two days later?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The office opened in 2020.|The office did not open in 2020.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: It moved to a new building last year.|Did it move to a new building last year?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I called her two days [since]. — замените только форму в скобках.|ago|Ago — назад.
+E|We [visit] the office last week. — замените только форму в скобках.|visited|Завершённый период.
+E|She sent the email [while] lunch. (до обеда) — замените только форму в скобках.|before|Before.
+READ|A brief timeline|The team met on Monday. They reviewed the contract two days later. They signed it on Friday. After that, they informed the client.
+RQ|When did the team meet?|on Monday|Ответ по первому предложению текста.
+RQ|When did they review it?|two days later|Ответ по предложению 2 текста.
+RQ|When did they sign it?|on Friday|Ответ по предложению 3 текста.
+L|The office opened in 2020. It moved to a new building last year. The team celebrated last Friday.
+LQ|When did the office open?|in 2020|Ответ по предложению 1 аудио.
+LQ|When did it move?|last year|Ответ по предложению 2 аудио.
+LQ|When did the team celebrate?|last Friday|Ответ по предложению 3 аудио.
+S|Расскажите историю с тремя временными маркерами.|I arrived yesterday. Two hours later I met the team. After that I sent a report.
+W|Составьте хронологию трёх выполненных действий с датами.|We received the request on Monday. We checked it on Tuesday. We sent the reply on Friday.
+X|I ___ the message yesterday. (received/receive)|received|Yesterday.
+X|We met three years ___. (for/ago)|ago|Ago.
+X|She ___ at noon last Friday. (left/leave)|left|Past Simple.
+# Past integration and reporting|Отчёт о прошлом
+R|В отчёте Past Simple сообщает завершённые действия и результаты; Past Continuous описывает обстоятельства на момент события; used to — прежний регулярный процесс. Уточняйте даты и порядок событий. Не добавляйте непроверенные причины или показатели.
+C|We completed the review last Friday.|We complete the review last Friday.|Завершённое действие.
+C|At the time of the call, I was checking the figures.|At the time of the call, I was check the figures.|Фоновый процесс.
+C|The manager did not approve the draft yesterday.|The manager did not approved the draft yesterday.|Did + V1.
+V|We completed the|review last Friday.|Завершённое действие.
+V|At the time of the|call, I was checking the figures.|Фоновый процесс.
+V|The manager did not|approve the draft yesterday.|Did + V1.
+F|We ___ the review last Friday. (completed/complete)|completed|Завершённое действие.
+F|At the time of the call, I ___ the figures. (was check/was checking)|was checking|Фоновый процесс.
+F|The manager ___ the draft yesterday. (did not approve/did not approved)|did not approve|Did + V1.
+F|Our team ___ on paper forms. (used to relied/used to rely)|used to rely|Used to + V1.
+F|The technician ___ the fault. (found/finded)|found|Find → found.
+B|The team reviewed the process last week.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|They found two errors.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The technician corrected both errors on Friday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team sent a summary to the manager.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The team reviewed the process last week.|The team did not review the process last week.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: They found two errors.|Did they find two errors?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The technician corrected both errors on Friday.|The technician did not correct both errors on Friday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The team sent a summary to the manager.|Did the team send a summary to the manager?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|We [complete] the review last Friday. — замените только форму в скобках.|completed|Завершённое действие.
+E|At the time of the call, I [was check] the figures. — замените только форму в скобках.|was checking|Фоновый процесс.
+E|The manager [did not approved] the draft yesterday. — замените только форму в скобках.|did not approve|Did + V1.
+READ|A completed review|The team reviewed the process last week. They found two errors. The technician corrected both errors on Friday. The team sent a summary to the manager.
+RQ|When did the team review the process?|last week|Ответ по первому предложению текста.
+RQ|How many errors did they find?|two|Ответ по предложению 2 текста.
+RQ|Who corrected the errors?|the technician|Ответ по предложению 3 текста.
+L|We checked the application yesterday. One page was missing. The applicant sent it at noon.
+LQ|What did they check?|the application|Ответ по предложению 1 аудио.
+LQ|What was missing?|one page|Ответ по предложению 2 аудио.
+LQ|When did the applicant send it?|at noon|Ответ по предложению 3 аудио.
+S|Доложите о завершённом поручении и обстоятельствах одного события.|We checked the form. A page was missing. The client sent it while we were reviewing the file.
+W|Напишите отчёт о выполненной работе из пяти предложений.|We reviewed the process on Monday. We found two errors. The technician fixed them. We tested the system. We sent a summary.
+X|The meeting ___ productive. (was/were)|was|Meeting + was.
+X|Did they ___ the audit? (finished/finish)|finish|Did + V1.
+X|While we were testing, the system ___. (stopped/stoped)|stopped|Past Simple.

@@ -1,0 +1,2 @@
+Master entries: 4109; unchanged old entries: 3530; verified SHA256: 4108; bytes: 276031145; standalone entries: 576
+Verified all current archive entries against manifest; historical entries matched previous SHA256 manifest including its own hash. Release entries independently hashed and matched master.

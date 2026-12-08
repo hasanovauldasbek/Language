@@ -1,0 +1,2985 @@
+[
+  {
+    "en": "Negative inversion",
+    "ru": "Инверсия после отрицательных наречий",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "Never ___ seen such a result. (have I/I have)",
+        "a": "have I",
+        "why": "Have стоит перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "Rarely ___ miss a deadline. (she does/does she)",
+        "a": "does she",
+        "why": "Do-support; далее V1.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "Only after the audit ___ identify the issue. (did we/we did)",
+        "a": "did we",
+        "why": "Инверсия в главной части.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "Little ___ know about the delay. (he did/did he)",
+        "a": "did he",
+        "why": "Начальное little с отрицательным смыслом.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "Only Nora ___ the password. (knows/does knows)",
+        "a": "knows",
+        "why": "Only относится к подлежащему.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Rarely does the team examine archived files.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "archived",
+          "does",
+          "team",
+          "Rarely",
+          "files.",
+          "the",
+          "examine"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Only after a second review did it identify a discrepancy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "review",
+          "did",
+          "second",
+          "after",
+          "it",
+          "a",
+          "a",
+          "discrepancy.",
+          "Only",
+          "identify"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora recorded the discrepancy in the register.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Nora",
+          "the",
+          "register.",
+          "discrepancy",
+          "the",
+          "in",
+          "recorded"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Never before had the department faced this particular issue.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "particular",
+          "department",
+          "Never",
+          "this",
+          "issue.",
+          "the",
+          "faced",
+          "before",
+          "had"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Начните с Never: I have never seen this before.",
+        "a": "Never have I seen this before.",
+        "why": "Have + subject.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Начните с Rarely: She rarely works late.",
+        "a": "Rarely does she work late.",
+        "why": "Does + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Начните с Only after the call: We understood the problem only after the call.",
+        "a": "Only after the call did we understand the problem.",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Восстановите нейтральный порядок: Never had he been so busy.",
+        "a": "He had never been so busy.",
+        "why": "Подлежащее перед had.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "Never [I have] seen such a result. — замените только форму в скобках.",
+        "a": "have I",
+        "why": "Have стоит перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "Rarely [she does] miss a deadline. — замените только форму в скобках.",
+        "a": "does she",
+        "why": "Do-support; далее V1.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "Only after the audit [we did] identify the issue. — замените только форму в скобках.",
+        "a": "did we",
+        "why": "Инверсия в главной части.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What does the team rarely examine?",
+        "a": "archived files",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "When did it identify a discrepancy?",
+        "a": "after a second review",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Where did Nora record it?",
+        "a": "in the register",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "When do we rarely receive urgent requests?",
+        "a": "on Sunday",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "When did the technician arrive?",
+        "a": "after lunch",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "What did he find?",
+        "a": "a loose connection",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "Seldom ___ request an extension. (do they/they do)",
+        "a": "do they",
+        "why": "Начальное seldom.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "Not until Monday ___ receive the file. (we did/did we)",
+        "a": "did we",
+        "why": "Инверсия после not until.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "Never ___ encountered this error before. (had she/she had)",
+        "a": "had she",
+        "why": "Had перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Rarely do we receive urgent requests on Sunday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Never have I",
+        "seen such a result.",
+        "Have стоит перед подлежащим."
+      ],
+      [
+        "Rarely does she",
+        "miss a deadline.",
+        "Do-support; далее V1."
+      ],
+      [
+        "Only after the audit",
+        "did we identify the issue.",
+        "Инверсия в главной части."
+      ]
+    ],
+    "contrast": [
+      [
+        "Never have I seen such a result.",
+        "Never I have seen such a result.",
+        "Have стоит перед подлежащим."
+      ],
+      [
+        "Rarely does she miss a deadline.",
+        "Rarely she does miss a deadline.",
+        "Do-support; далее V1."
+      ],
+      [
+        "Only after the audit did we identify the issue.",
+        "Only after the audit we did identify the issue.",
+        "Инверсия в главной части."
+      ]
+    ],
+    "rule": "В формальном английском начальные never, rarely, seldom, little, not until, only after вызывают инверсию в главной части: вспомогательный глагол перед подлежащим. Если вспомогательного нет, добавьте do/does/did и V1. После only + подлежащее инверсия не нужна. Используйте этот приём для акцента, а не для каждого предложения.",
+    "reading": [
+      "An unusual audit",
+      "Rarely does the team examine archived files. Only after a second review did it identify a discrepancy. Nora recorded the discrepancy in the register. Never before had the department faced this particular issue."
+    ],
+    "listening": "Rarely do we receive urgent requests on Sunday. Only after lunch did the technician arrive. He found a loose connection.",
+    "S": [
+      "Расскажите о редком событии, употребив never или rarely в начале.",
+      "Rarely do we change the schedule. Never have I seen so many requests in one day."
+    ],
+    "W": [
+      "Напишите заметку об обнаружении ошибки; используйте only after и нейтральное предложение.",
+      "Only after the second review did we identify the discrepancy. We corrected the record and informed the manager."
+    ]
+  },
+  {
+    "en": "Emphasis and cleft sentences",
+    "ru": "Эмфаза и расщеплённые предложения",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "It was Nora ___ signed the form. (who/which)",
+        "a": "who",
+        "why": "Who относится к человеку.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "What we need ___ more time. (are needing/is)",
+        "a": "is",
+        "why": "What-clause как подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "I do ___ your concern. (understand/understands)",
+        "a": "understand",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "It was on Monday ___ we received the file. (what/that)",
+        "a": "that",
+        "why": "It-cleft выделяет время.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "What matters most ___ accuracy. (is/are)",
+        "a": "is",
+        "why": "Единственная основная мысль.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "It was the finance team that approved the payment.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "payment.",
+          "was",
+          "finance",
+          "team",
+          "It",
+          "that",
+          "the",
+          "approved"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "What the manager needed was a written confirmation.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "needed",
+          "a",
+          "written",
+          "was",
+          "the",
+          "manager",
+          "confirmation.",
+          "What"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora sent the confirmation at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "confirmation",
+          "Nora",
+          "the",
+          "sent",
+          "noon.",
+          "at"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She did check the amount before sending it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "sending",
+          "before",
+          "the",
+          "check",
+          "She",
+          "did",
+          "it.",
+          "amount"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Выделите Nora через It was ... who: Nora called the client.",
+        "a": "It was Nora who called the client.",
+        "why": "Акцент на исполнителе.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Выделите время: We met on Friday.",
+        "a": "It was on Friday that we met.",
+        "why": "It was + time + that.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Усильте утверждение через did: I sent the file.",
+        "a": "I did send the file.",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Начните с What we need: We need a clear plan.",
+        "a": "What we need is a clear plan.",
+        "why": "What-cleft.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "It was Nora [which] signed the form. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Who относится к человеку.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "What we need [are needing] more time. — замените только форму в скобках.",
+        "a": "is",
+        "why": "What-clause как подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "I do [understands] your concern. — замените только форму в скобках.",
+        "a": "understand",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "Who approved the payment?",
+        "a": "the finance team",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What did the manager need?",
+        "a": "a written confirmation",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "When did Nora send it?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "Who requested a change?",
+        "a": "the supplier",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "What do we need now?",
+        "a": "a revised schedule",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When did we receive it?",
+        "a": "yesterday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "It was the budget ___ caused the delay. (that/what)",
+        "a": "that",
+        "why": "It-cleft.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "She did ___ the client. (called/call)",
+        "a": "call",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "What I want is ___ the deadline. (to clarify/clarify to)",
+        "a": "to clarify",
+        "why": "Инфинитив после what-clause.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "It was the supplier who requested a change.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "It was Nora",
+        "who signed the form.",
+        "Who относится к человеку."
+      ],
+      [
+        "What we need",
+        "is more time.",
+        "What-clause как подлежащее."
+      ],
+      [
+        "I do",
+        "understand your concern.",
+        "Do + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "It was Nora who signed the form.",
+        "It was Nora which signed the form.",
+        "Who относится к человеку."
+      ],
+      [
+        "What we need is more time.",
+        "What we need are needing more time.",
+        "What-clause как подлежащее."
+      ],
+      [
+        "I do understand your concern.",
+        "I do understands your concern.",
+        "Do + V1."
+      ]
+    ],
+    "rule": "It is/was X that/who ... выделяет конкретный элемент; what ... is/was X выделяет содержание мысли. Эмфатическое do/does/did усиливает утверждение, после него используется V1. Не превращайте каждую фразу в cleft: избыток акцента ухудшает ясность.",
+    "reading": [
+      "Clarifying responsibility",
+      "It was the finance team that approved the payment. What the manager needed was a written confirmation. Nora sent the confirmation at noon. She did check the amount before sending it."
+    ],
+    "listening": "It was the supplier who requested a change. What we need now is a revised schedule. We did receive the original file yesterday.",
+    "S": [
+      "Уточните, кто выполнил поручение и что нужно сейчас.",
+      "It was Ben who called. What we need now is a confirmation."
+    ],
+    "W": [
+      "Напишите ответ на ошибочное предположение о сроке; используйте cleft и emphatic do.",
+      "It was on Tuesday that we agreed on the deadline. We did send the notice to all participants."
+    ]
+  },
+  {
+    "en": "Ellipsis and substitution",
+    "ru": "Эллипсис и замещение",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "Nora can attend, and so ___ Ben. (can/does)",
+        "a": "can",
+        "why": "Повторяем modal.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "I haven't finished, and neither ___ she. (does/has)",
+        "a": "has",
+        "why": "Neither + auxiliary + subject.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "This pen is broken. Take the blue ___. (one/it one)",
+        "a": "one",
+        "why": "One заменяет pen.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "They promised to reply, and they ___. (did it so/did so)",
+        "a": "did so",
+        "why": "Do so заменяет действие.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "She likes tea, and so ___ I. (do/am)",
+        "a": "do",
+        "why": "Do соответствует likes.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora had two old forms and needed new ones.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "old",
+          "Nora",
+          "forms",
+          "had",
+          "ones.",
+          "new",
+          "and",
+          "needed",
+          "two"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Ben could print them, and so could Sara.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Ben",
+          "Sara.",
+          "them,",
+          "so",
+          "print",
+          "could",
+          "and",
+          "could"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora asked Ben to print them, and he did so.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "and",
+          "asked",
+          "Nora",
+          "Ben",
+          "them,",
+          "to",
+          "he",
+          "so.",
+          "print",
+          "did"
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Neither Nora nor Sara had access to the printer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "Nora",
+          "Neither",
+          "had",
+          "access",
+          "the",
+          "Sara",
+          "printer.",
+          "nor"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Уберите повтор через so: I can swim. Ben can swim too.",
+        "a": "I can swim, and so can Ben.",
+        "why": "So + modal + subject.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Замените повтор через one: I prefer the red pen to the blue pen.",
+        "a": "I prefer the red pen to the blue one.",
+        "why": "One заменяет pen.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Используйте neither: I am not tired. Nora is not tired either.",
+        "a": "I am not tired, and neither is Nora.",
+        "why": "Neither + be + subject.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Ответьте кратко утвердительно: Have you checked the file?",
+        "a": "Yes, I have.",
+        "why": "Have сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "Nora can attend, and so [does] Ben. — замените только форму в скобках.",
+        "a": "can",
+        "why": "Повторяем modal.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "I haven't finished, and neither [does] she. — замените только форму в скобках.",
+        "a": "has",
+        "why": "Neither + auxiliary + subject.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "This pen is broken. Take the blue [it one]. — замените только форму в скобках.",
+        "a": "one",
+        "why": "One заменяет pen.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What did Nora need?",
+        "a": "new forms",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "Who else could print them?",
+        "a": "Sara",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Who printed the forms?",
+        "a": "Ben",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "Who else can join?",
+        "a": "my colleague",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What do we need?",
+        "a": "two chairs",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What did Ben reserve?",
+        "a": "the room",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "I won't attend, and neither ___ Ben. (will/do)",
+        "a": "will",
+        "why": "Повторяем will.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "These forms are outdated. Use the new ___. (one/ones)",
+        "a": "ones",
+        "why": "Множественное число.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "Have you finished? Yes, I ___. (have/do)",
+        "a": "have",
+        "why": "Краткий ответ с have.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I can join the meeting, and so can my colleague.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Nora can attend,",
+        "and so can Ben.",
+        "Повторяем modal."
+      ],
+      [
+        "I haven't finished,",
+        "and neither has she.",
+        "Neither + auxiliary + subject."
+      ],
+      [
+        "This pen is broken.",
+        "Take the blue one.",
+        "One заменяет pen."
+      ]
+    ],
+    "contrast": [
+      [
+        "Nora can attend, and so can Ben.",
+        "Nora can attend, and so does Ben.",
+        "Повторяем modal."
+      ],
+      [
+        "I haven't finished, and neither has she.",
+        "I haven't finished, and neither does she.",
+        "Neither + auxiliary + subject."
+      ],
+      [
+        "This pen is broken. Take the blue one.",
+        "This pen is broken. Take the blue it one.",
+        "One заменяет pen."
+      ]
+    ],
+    "rule": "В разговоре и связном тексте можно опускать повторяемый материал, если смысл восстанавливается: I can, she hasn't, so do I, neither do I. One/ones заменяют исчисляемое существительное; do so заменяет действие, когда это естественно. Не опускайте сведения, нужные для однозначности.",
+    "reading": [
+      "Choosing documents",
+      "Nora had two old forms and needed new ones. Ben could print them, and so could Sara. Nora asked Ben to print them, and he did so. Neither Nora nor Sara had access to the printer."
+    ],
+    "listening": "I can join the meeting, and so can my colleague. We need two chairs, not the broken ones. Ben promised to reserve the room, and he did so.",
+    "S": [
+      "Составьте короткий диалог о планах с so и neither.",
+      "I can attend on Monday. So can I. I cannot attend on Friday. Neither can I."
+    ],
+    "W": [
+      "Отредактируйте письмо с повторами; используйте one/ones и do so.",
+      "The old forms are invalid. Please use the new ones. All staff should update their records and do so by Friday."
+    ]
+  },
+  {
+    "en": "Nominalisation",
+    "ru": "Номинализация",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The ___ of the pilot took a week. (evaluation/evaluate)",
+        "a": "evaluation",
+        "why": "После артикля нужен noun.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "We made a ___ yesterday. (decide/decision)",
+        "a": "decision",
+        "why": "Make a decision.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "The ___ in costs was significant. (reduction/reduce)",
+        "a": "reduction",
+        "why": "Reduction — существительное.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "Their ___ is required. (approve/approval)",
+        "a": "approval",
+        "why": "Притяжательное + noun.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The team ___ the changes. (implemented/implementation)",
+        "a": "implemented",
+        "why": "Нужно сказуемое.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The evaluation of the pilot lasted two weeks.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "two",
+          "pilot",
+          "of",
+          "weeks.",
+          "the",
+          "lasted",
+          "evaluation",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team recommended a reduction in waiting time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "team",
+          "The",
+          "in",
+          "recommended",
+          "reduction",
+          "time.",
+          "a",
+          "waiting"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The director approved the proposal on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Friday.",
+          "proposal",
+          "director",
+          "the",
+          "approved",
+          "The",
+          "on"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Implementation will begin after training.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "Implementation",
+          "training.",
+          "begin",
+          "after"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Номинализируйте evaluate: We evaluated the project. The ___ of the project was useful.",
+        "a": "The evaluation of the project was useful.",
+        "why": "Evaluate → evaluation.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Перепишите с активным глаголом и исполнителем: Approval was given by Nora.",
+        "a": "Nora approved it.",
+        "why": "Явное действие и исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Заполните целое предложение с reduction: Costs fell. A ___ in costs was recorded.",
+        "a": "A reduction in costs was recorded.",
+        "why": "Reduce → reduction.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Перепишите с decide: The team made a decision to wait.",
+        "a": "The team decided to wait.",
+        "why": "Глагол делает текст короче.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The [evaluate] of the pilot took a week. — замените только форму в скобках.",
+        "a": "evaluation",
+        "why": "После артикля нужен noun.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "We made a [decide] yesterday. — замените только форму в скобках.",
+        "a": "decision",
+        "why": "Make a decision.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "The [reduce] in costs was significant. — замените только форму в скобках.",
+        "a": "reduction",
+        "why": "Reduction — существительное.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "How long did the evaluation last?",
+        "a": "two weeks",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What did the team recommend?",
+        "a": "a reduction in waiting time",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "When did the director approve it?",
+        "a": "on Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What is complete?",
+        "a": "the assessment of the site",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "What did the engineer recommend improving?",
+        "a": "ventilation",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Who accepted it?",
+        "a": "the manager",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "The ___ of the network is planned. (expansion/expand)",
+        "a": "expansion",
+        "why": "Noun после the.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "We need to ___ the risk. (assessment/assess)",
+        "a": "assess",
+        "why": "To + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "The ___ of testing took two days. (completion/complete)",
+        "a": "completion",
+        "why": "Completion — процесс завершения.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The assessment of the site is complete.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The evaluation of the",
+        "pilot took a week.",
+        "После артикля нужен noun."
+      ],
+      [
+        "We made",
+        "a decision yesterday.",
+        "Make a decision."
+      ],
+      [
+        "The reduction in",
+        "costs was significant.",
+        "Reduction — существительное."
+      ]
+    ],
+    "contrast": [
+      [
+        "The evaluation of the pilot took a week.",
+        "The evaluate of the pilot took a week.",
+        "После артикля нужен noun."
+      ],
+      [
+        "We made a decision yesterday.",
+        "We made a decide yesterday.",
+        "Make a decision."
+      ],
+      [
+        "The reduction in costs was significant.",
+        "The reduce in costs was significant.",
+        "Reduction — существительное."
+      ]
+    ],
+    "rule": "Номинализация превращает действие или качество в существительное: evaluate → evaluation, decide → decision, improve → improvement. Она удобна для тематических связей и заголовков, но может скрывать исполнителя и утяжелять текст. Сохраняйте явного исполнителя, когда важна ответственность.",
+    "reading": [
+      "A pilot review",
+      "The evaluation of the pilot lasted two weeks. The team recommended a reduction in waiting time. The director approved the proposal on Friday. Implementation will begin after training."
+    ],
+    "listening": "The assessment of the site is complete. The engineer recommended an improvement in ventilation. The manager accepted the recommendation.",
+    "S": [
+      "Объясните, кто принял решение и как его реализуют.",
+      "The manager decided to revise the plan. Implementation will start next week."
+    ],
+    "W": [
+      "Напишите абзац с двумя номинализациями, затем сохраните ясного исполнителя.",
+      "The evaluation revealed several gaps. The team proposed a revision of the schedule. Nora will implement the changes."
+    ]
+  },
+  {
+    "en": "Non-finite clauses",
+    "ru": "Неличные формы и причастные обороты",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "___ the figures, Nora sent the report. (Having checked/Having check)",
+        "a": "Having checked",
+        "why": "Having + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "___ in plain English, the guide is easy to follow. (Writing/Written)",
+        "a": "Written",
+        "why": "Пассивное значение.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "___ late, Ben completed the review. (Working/Worked)",
+        "a": "Working",
+        "why": "Активный оборот.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "Having ___ the request, we replied. (receive/received)",
+        "a": "received",
+        "why": "Предшествующее действие.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "After reviewing the file, ___ found an error. (Nora/the report)",
+        "a": "Nora",
+        "why": "Nora выполняет оба действия.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Having received the request, Nora checked the address.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Having",
+          "received",
+          "request,",
+          "Nora",
+          "checked",
+          "the",
+          "address.",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Finding an error, she contacted the applicant.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Finding",
+          "an",
+          "contacted",
+          "the",
+          "error,",
+          "she",
+          "applicant."
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The corrected form arrived on Tuesday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "form",
+          "The",
+          "Tuesday.",
+          "corrected",
+          "on",
+          "arrived"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Written clearly, the new form was easier to process.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "form",
+          "clearly,",
+          "the",
+          "was",
+          "Written",
+          "new",
+          "easier",
+          "process."
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Сократите через having: After Nora checked the report, she sent it.",
+        "a": "Having checked the report, Nora sent it.",
+        "why": "Одинаковое подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Сократите через V3: The guide which was written in simple language is useful.",
+        "a": "The guide written in simple language is useful.",
+        "why": "Пассивный модификатор; в задании используйте defining phrase.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Исправьте dangling modifier: While checking the report, an error was found by Ben.",
+        "a": "While checking the report, Ben found an error.",
+        "why": "Ben проверял.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Разверните: Having finished the task, she left. Начните с After she had.",
+        "a": "After she had finished the task, she left.",
+        "why": "Явное подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "[Having check] the figures, Nora sent the report. — замените только форму в скобках.",
+        "a": "Having checked",
+        "why": "Having + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "[Writing] in plain English, the guide is easy to follow. — замените только форму в скобках.",
+        "a": "Written",
+        "why": "Пассивное значение.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "[Worked] late, Ben completed the review. — замените только форму в скобках.",
+        "a": "Working",
+        "why": "Активный оборот.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What did Nora check?",
+        "a": "the address",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "Who did she contact?",
+        "a": "the applicant",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "When did it arrive?",
+        "a": "on Tuesday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "How many questions did Ben prepare?",
+        "a": "two",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What did he check?",
+        "a": "his notes",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "When did the meeting begin?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "___ the audit, we left. (Having finished/Having finishing)",
+        "a": "Having finished",
+        "why": "Having + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "___ for beginners, the course uses simple examples. (Designing/Designed)",
+        "a": "Designed",
+        "why": "Пассивная характеристика.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "Walking into the office, ___ noticed a strange sound. (I/the lights)",
+        "a": "I",
+        "why": "Подлежащее выполняет walking.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Having read the agenda, Ben prepared two questions.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Having checked the figures,",
+        "Nora sent the report.",
+        "Having + V3."
+      ],
+      [
+        "Written in plain English, the",
+        "guide is easy to follow.",
+        "Пассивное значение."
+      ],
+      [
+        "Working late, Ben",
+        "completed the review.",
+        "Активный оборот."
+      ]
+    ],
+    "contrast": [
+      [
+        "Having checked the figures, Nora sent the report.",
+        "Having check the figures, Nora sent the report.",
+        "Having + V3."
+      ],
+      [
+        "Written in plain English, the guide is easy to follow.",
+        "Writing in plain English, the guide is easy to follow.",
+        "Пассивное значение."
+      ],
+      [
+        "Working late, Ben completed the review.",
+        "Worked late, Ben completed the review.",
+        "Активный оборот."
+      ]
+    ],
+    "rule": "Participle clauses с -ing обычно выражают одновременное действие или причину, having + V3 — предшествующее действие, V3 — пассивное значение. Подразумеваемое подлежащее оборота должно быть тем же, что у главной части; иначе возникает dangling modifier. Не используйте сокращение, когда исполнитель неясен.",
+    "reading": [
+      "Reviewing an application",
+      "Having received the request, Nora checked the address. Finding an error, she contacted the applicant. The corrected form arrived on Tuesday. Written clearly, the new form was easier to process."
+    ],
+    "listening": "Having read the agenda, Ben prepared two questions. Waiting for the meeting, he checked his notes. The meeting began at noon.",
+    "S": [
+      "Опишите порядок проверки с having + V3.",
+      "Having checked the list, I called the client. Finding a mismatch, I requested a correction."
+    ],
+    "W": [
+      "Напишите мини-отчёт с одним активным и одним пассивным причастным оборотом.",
+      "Having reviewed the draft, we sent feedback. Written in plain language, the revised guide was easier to use."
+    ]
+  },
+  {
+    "en": "Advanced relative clauses",
+    "ru": "Продвинутые относительные конструкции",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "The person to ___ I wrote replied. (whom/that)",
+        "a": "whom",
+        "why": "После предлога whom.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "We reviewed three bids, two of ___ were incomplete. (that/which)",
+        "a": "which",
+        "why": "Of which относится к bids.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "The manager, ___ joined yesterday, led the meeting. (who/that)",
+        "a": "who",
+        "why": "Non-defining clause.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "The tool with ___ we measured the distance was accurate. (what/which)",
+        "a": "which",
+        "why": "Предлог + which.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "The file was missing, ___ delayed the review. (which/that)",
+        "a": "which",
+        "why": "Which относится к целому факту.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We received three bids, two of which met the criteria.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "two",
+          "of",
+          "bids,",
+          "received",
+          "criteria.",
+          "the",
+          "We",
+          "met",
+          "which",
+          "three"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The consultant to whom we sent the bids replied.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "replied.",
+          "we",
+          "the",
+          "consultant",
+          "to",
+          "whom",
+          "bids",
+          "sent",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team selected the cheaper bid.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "selected",
+          "team",
+          "the",
+          "cheaper",
+          "The",
+          "bid."
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supplier, whose office is nearby, agreed to meet.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "supplier,",
+          "meet.",
+          "agreed",
+          "is",
+          "to",
+          "nearby,",
+          "office",
+          "whose"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Соедините с two of which: We received three reports. Two were incomplete.",
+        "a": "We received three reports, two of which were incomplete.",
+        "why": "Quantifier + of which.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Перестройте формально: The person I spoke to was helpful.",
+        "a": "The person to whom I spoke was helpful.",
+        "why": "Предлог перед whom.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Соедините с whose: Nora attended. Her report was ready.",
+        "a": "Nora, whose report was ready, attended.",
+        "why": "Non-defining.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Соедините с which, относящимся к факту: The server failed. This delayed the test.",
+        "a": "The server failed, which delayed the test.",
+        "why": "Which относится к факту.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "The person to [that] I wrote replied. — замените только форму в скобках.",
+        "a": "whom",
+        "why": "После предлога whom.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "We reviewed three bids, two of [that] were incomplete. — замените только форму в скобках.",
+        "a": "which",
+        "why": "Of which относится к bids.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "The manager, [that] joined yesterday, led the meeting. — замените только форму в скобках.",
+        "a": "who",
+        "why": "Non-defining clause.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "How many met the criteria?",
+        "a": "two",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Who replied?",
+        "a": "the consultant",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Which bid did the team select?",
+        "a": "the cheaper bid",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "How many attended?",
+        "a": "three",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "How many engineers were on the panel?",
+        "a": "two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "When did it finish?",
+        "a": "at four",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "The people, some of ___ were new, attended. (whom/that)",
+        "a": "whom",
+        "why": "Of whom.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "The rule under ___ we operate is clear. (that/which)",
+        "a": "which",
+        "why": "Предлог + which.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "Nora, ___ report was ready, left early. (whose/who)",
+        "a": "whose",
+        "why": "Whose обозначает принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We invited five applicants, three of whom attended.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The person to",
+        "whom I wrote replied.",
+        "После предлога whom."
+      ],
+      [
+        "We reviewed three bids,",
+        "two of which were incomplete.",
+        "Of which относится к bids."
+      ],
+      [
+        "The manager, who joined",
+        "yesterday, led the meeting.",
+        "Non-defining clause."
+      ]
+    ],
+    "contrast": [
+      [
+        "The person to whom I wrote replied.",
+        "The person to that I wrote replied.",
+        "После предлога whom."
+      ],
+      [
+        "We reviewed three bids, two of which were incomplete.",
+        "We reviewed three bids, two of that were incomplete.",
+        "Of which относится к bids."
+      ],
+      [
+        "The manager, who joined yesterday, led the meeting.",
+        "The manager, that joined yesterday, led the meeting.",
+        "Non-defining clause."
+      ]
+    ],
+    "rule": "Предлог может стоять перед whom/which в формальном стиле: the person to whom I spoke. После quantifier + of используются whom/which. Non-defining clauses отделяются запятыми; that в них не употребляется. Which иногда относится ко всему предыдущему высказыванию. Проверяйте, к какому элементу относится придаточное.",
+    "reading": [
+      "Three bids",
+      "We received three bids, two of which met the criteria. The consultant to whom we sent the bids replied. The team selected the cheaper bid. The supplier, whose office is nearby, agreed to meet."
+    ],
+    "listening": "We invited five applicants, three of whom attended. The panel, which included two engineers, interviewed them. The interview finished at four.",
+    "S": [
+      "Опишите три предложения поставщиков, используя two of which.",
+      "We received three bids, two of which were affordable. The supplier to whom we wrote answered quickly."
+    ],
+    "W": [
+      "Напишите абзац о проверке заявок, используя два разных относительных оборота.",
+      "We reviewed six applications, four of which were complete. The consultant, whose comments were useful, recommended further checks."
+    ]
+  },
+  {
+    "en": "Advanced conditional inversion",
+    "ru": "Инверсия в условиях",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "___ you need help, contact us. (Should/If should)",
+        "a": "Should",
+        "why": "Should + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "___ we known, we would have acted. (Had if/Had)",
+        "a": "Had",
+        "why": "Had + subject + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "Were the plan ___, we would revise it. (to fail/fail to)",
+        "a": "to fail",
+        "why": "Were + subject + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "Had she ___ the notice, she would have replied. (saw/seen)",
+        "a": "seen",
+        "why": "Had + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "Should the client ___, we can proceed. (agree/agrees)",
+        "a": "agree",
+        "why": "Should + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Should the printer fail, staff can use the spare unit.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "use",
+          "spare",
+          "the",
+          "the",
+          "fail,",
+          "can",
+          "printer",
+          "unit.",
+          "Should",
+          "staff"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Were both units to fail, the team would contact IT.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "units",
+          "both",
+          "team",
+          "to",
+          "the",
+          "contact",
+          "Were",
+          "would",
+          "fail,",
+          "IT."
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The spare unit is in room six.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "spare",
+          "six.",
+          "room",
+          "is",
+          "unit",
+          "in",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Had the earlier warning been noticed, repairs could have started sooner.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "repairs",
+          "sooner.",
+          "Had",
+          "started",
+          "warning",
+          "have",
+          "could",
+          "earlier",
+          "been",
+          "noticed,",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Инвертируйте: If you should need help, contact us.",
+        "a": "Should you need help, contact us.",
+        "why": "Should + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Инвертируйте: If we had known, we would have waited.",
+        "a": "Had we known, we would have waited.",
+        "why": "Убираем if.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Инвертируйте: If the plan were to fail, we would revise it.",
+        "a": "Were the plan to fail, we would revise it.",
+        "why": "Were + subject.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Верните if: Had she arrived earlier, she would have met Ben.",
+        "a": "If she had arrived earlier, she would have met Ben.",
+        "why": "Прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "[If should] you need help, contact us. — замените только форму в скобках.",
+        "a": "Should",
+        "why": "Should + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "[Had if] we known, we would have acted. — замените только форму в скобках.",
+        "a": "Had",
+        "why": "Had + subject + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "Were the plan [fail to], we would revise it. — замените только форму в скобках.",
+        "a": "to fail",
+        "why": "Were + subject + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What can staff use?",
+        "a": "the spare unit",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Who would the team contact?",
+        "a": "IT",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Where is the spare unit?",
+        "a": "in room six",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What should you take?",
+        "a": "a message",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "What would we send?",
+        "a": "a link",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "When is the meeting scheduled?",
+        "a": "Thursday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "___ we to change the date, costs would rise. (Were/Would were)",
+        "a": "Were",
+        "why": "Were to inversion.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "Had they ___ earlier, they could have joined. (arrive/arrived)",
+        "a": "arrived",
+        "why": "V3.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "Should you ___ assistance, call us. (require/requires)",
+        "a": "require",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Should the client call, please take a message.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Should you need",
+        "help, contact us.",
+        "Should + subject + V1."
+      ],
+      [
+        "Had we known,",
+        "we would have acted.",
+        "Had + subject + V3."
+      ],
+      [
+        "Were the plan to",
+        "fail, we would revise it.",
+        "Were + subject + to-infinitive."
+      ]
+    ],
+    "contrast": [
+      [
+        "Should you need help, contact us.",
+        "If should you need help, contact us.",
+        "Should + subject + V1."
+      ],
+      [
+        "Had we known, we would have acted.",
+        "Had if we known, we would have acted.",
+        "Had + subject + V3."
+      ],
+      [
+        "Were the plan to fail, we would revise it.",
+        "Were the plan fail to, we would revise it.",
+        "Were + subject + to-infinitive."
+      ]
+    ],
+    "rule": "Формальные условия могут опускать if: Should you need..., Were we to..., Had we known.... Should обозначает возможное событие, were to — гипотезу, had + V3 — альтернативное прошлое. Не добавляйте if к инвертированной форме. Это стилистический вариант, не обязательная замена.",
+    "reading": [
+      "A contingency note",
+      "Should the printer fail, staff can use the spare unit. Were both units to fail, the team would contact IT. The spare unit is in room six. Had the earlier warning been noticed, repairs could have started sooner."
+    ],
+    "listening": "Should the client call, please take a message. Were the meeting to move online, we would send a link. The meeting is scheduled for Thursday.",
+    "S": [
+      "Опишите два резервных сценария через should и were to.",
+      "Should the supplier call, we will respond. Were the delivery to fail, we would use our reserve stock."
+    ],
+    "W": [
+      "Составьте формальное уведомление о возможной проблеме и резервной мере.",
+      "Should you encounter any issue, contact support. Were the system to become unavailable, we would switch to the backup process."
+    ]
+  },
+  {
+    "en": "Hedging and stance",
+    "ru": "Осторожная оценка и позиция автора",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "The results ___ that costs may fall. (suggest/suggests)",
+        "a": "suggest",
+        "why": "Множественное подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "The method appears ___ well. (working to/to work)",
+        "a": "to work",
+        "why": "Appear + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "The delay may ___ a supply issue. (reflect/reflects)",
+        "a": "reflect",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "The outcome is likely ___. (improve to/to improve)",
+        "a": "to improve",
+        "why": "Likely to + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "There is ___ evidence of a change. (some/a many)",
+        "a": "some",
+        "why": "Evidence неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The results suggest that the new process may save time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "process",
+          "time.",
+          "save",
+          "The",
+          "suggest",
+          "new",
+          "results",
+          "that",
+          "may"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The study involved only twelve participants.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "twelve",
+          "study",
+          "participants.",
+          "involved",
+          "The",
+          "only"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team recommended a larger trial.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "trial.",
+          "a",
+          "larger",
+          "team",
+          "The",
+          "recommended"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The findings do not establish a causal relationship.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "establish",
+          "The",
+          "causal",
+          "findings",
+          "do",
+          "relationship.",
+          "not",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Смягчите утверждение через may: The change reduces costs.",
+        "a": "The change may reduce costs.",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Используйте appears to: The tool works well.",
+        "a": "The tool appears to work well.",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Смягчите через likely: The process will improve.",
+        "a": "The process is likely to improve.",
+        "why": "Likely to + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Исправьте: The results suggests a change.",
+        "a": "The results suggest a change.",
+        "why": "Согласование.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "The results [suggests] that costs may fall. — замените только форму в скобках.",
+        "a": "suggest",
+        "why": "Множественное подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "The method appears [working to] well. — замените только форму в скобках.",
+        "a": "to work",
+        "why": "Appear + to-infinitive.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "The delay may [reflects] a supply issue. — замените только форму в скобках.",
+        "a": "reflect",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What may the process save?",
+        "a": "time",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "How many participants were involved?",
+        "a": "twelve",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What did the team recommend?",
+        "a": "a larger trial",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "What may the delay reflect?",
+        "a": "a network issue",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "Who has not confirmed the cause?",
+        "a": "the technician",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "When is the further test planned?",
+        "a": "Monday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "The estimate ___ too high. (may be/may is)",
+        "a": "may be",
+        "why": "May + be.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "The data appear ___ the claim. (supporting to/to support)",
+        "a": "to support",
+        "why": "Appear + to.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "This finding ___ causation. (does not prove/does not proves)",
+        "a": "does not prove",
+        "why": "Does not + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The delay may reflect a network issue.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The results suggest",
+        "that costs may fall.",
+        "Множественное подлежащее."
+      ],
+      [
+        "The method appears",
+        "to work well.",
+        "Appear + to-infinitive."
+      ],
+      [
+        "The delay may",
+        "reflect a supply issue.",
+        "Modal + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "The results suggest that costs may fall.",
+        "The results suggests that costs may fall.",
+        "Множественное подлежащее."
+      ],
+      [
+        "The method appears to work well.",
+        "The method appears working to well.",
+        "Appear + to-infinitive."
+      ],
+      [
+        "The delay may reflect a supply issue.",
+        "The delay may reflects a supply issue.",
+        "Modal + V1."
+      ]
+    ],
+    "rule": "Hedging помогает не выдавать гипотезу за установленный факт: may/might, appears to, suggests that, is likely to. Указывайте основание и ограничение вывода. Modals требуют V1; appear/seem требуют to-infinitive. Не смягчайте достоверные факты без причины.",
+    "reading": [
+      "A preliminary study",
+      "The results suggest that the new process may save time. The study involved only twelve participants. The team recommended a larger trial. The findings do not establish a causal relationship."
+    ],
+    "listening": "The delay may reflect a network issue. The technician has not confirmed the cause. A further test is planned for Monday.",
+    "S": [
+      "Объясните гипотезу, не выдавая её за факт.",
+      "The results suggest a possible improvement, but the sample is small. Further testing is needed."
+    ],
+    "W": [
+      "Напишите вывод с may, suggests и одним ограничением.",
+      "The survey suggests that the service may be more accessible. However, the sample is limited. Further evaluation is required."
+    ]
+  },
+  {
+    "en": "Agreement and information structure",
+    "ru": "Согласование и информационная структура",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The list of requirements ___ ready. (is/are)",
+        "a": "is",
+        "why": "Главное слово list.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "A number of requests ___ open. (remains/remain)",
+        "a": "remain",
+        "why": "A number of + plural.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "The number of requests ___ increased. (has/have)",
+        "a": "has",
+        "why": "The number — singular.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "There ___ two reasons for the delay. (is/are)",
+        "a": "are",
+        "why": "Plural reasons.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "Each of the forms ___ a signature. (needs/need)",
+        "a": "needs",
+        "why": "Each — singular.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The list of devices is complete.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "list",
+          "devices",
+          "is",
+          "of",
+          "complete."
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A number of chargers remain missing.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "chargers",
+          "number",
+          "missing.",
+          "remain",
+          "of",
+          "A"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team ordered four replacement chargers.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "ordered",
+          "team",
+          "replacement",
+          "The",
+          "four",
+          "chargers."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The number of available chargers will be recorded tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "recorded",
+          "available",
+          "chargers",
+          "of",
+          "tomorrow.",
+          "number",
+          "be",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Исправьте: The list of documents are ready.",
+        "a": "The list of documents is ready.",
+        "why": "Главное слово list.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Перепишите с a number of: Several applications remain open.",
+        "a": "A number of applications remain open.",
+        "why": "Plural verb.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Исправьте: The number of applicants have risen.",
+        "a": "The number of applicants has risen.",
+        "why": "Number singular.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Начните с There: Two options are available.",
+        "a": "There are two options available.",
+        "why": "There are + plural.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "The list of requirements [are] ready. — замените только форму в скобках.",
+        "a": "is",
+        "why": "Главное слово list.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "A number of requests [remains] open. — замените только форму в скобках.",
+        "a": "remain",
+        "why": "A number of + plural.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "The number of requests [have] increased. — замените только форму в скобках.",
+        "a": "has",
+        "why": "The number — singular.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What is complete?",
+        "a": "the list of devices",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What remains missing?",
+        "a": "chargers",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "How many replacements did it order?",
+        "a": "four",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What has increased?",
+        "a": "the number of participants",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "How many rooms are available?",
+        "a": "two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "What does each room need?",
+        "a": "a projector",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "The quality of the results ___ important. (is/are)",
+        "a": "is",
+        "why": "Quality — singular.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "A number of devices ___ replaced. (was/were)",
+        "a": "were",
+        "why": "Plural devices.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "The number of devices ___ recorded. (was/were)",
+        "a": "was",
+        "why": "Number — singular.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The number of participants has increased.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The list of",
+        "requirements is ready.",
+        "Главное слово list."
+      ],
+      [
+        "A number of",
+        "requests remain open.",
+        "A number of + plural."
+      ],
+      [
+        "The number of",
+        "requests has increased.",
+        "The number — singular."
+      ]
+    ],
+    "contrast": [
+      [
+        "The list of requirements is ready.",
+        "The list of requirements are ready.",
+        "Главное слово list."
+      ],
+      [
+        "A number of requests remain open.",
+        "A number of requests remains open.",
+        "A number of + plural."
+      ],
+      [
+        "The number of requests has increased.",
+        "The number of requests have increased.",
+        "The number — singular."
+      ]
+    ],
+    "rule": "Глагол согласуется с главным словом группы, а не с ближайшим существительным: the list of items is. A number of + plural обычно требует множественного, the number of + plural — единственного. There is/are согласуется с последующей группой в нейтральном письменном стиле. Размещайте известное до нового, если это делает текст яснее.",
+    "reading": [
+      "An inventory note",
+      "The list of devices is complete. A number of chargers remain missing. The team ordered four replacement chargers. The number of available chargers will be recorded tomorrow."
+    ],
+    "listening": "The number of participants has increased. There are two available rooms. Each room needs a projector.",
+    "S": [
+      "Расскажите о ресурсах, используя a number of и the number of.",
+      "A number of laptops are available. The number of requests has increased."
+    ],
+    "W": [
+      "Составьте отчёт о заявках с тремя типами согласования.",
+      "The list of applicants is ready. A number of files remain incomplete. The number of missing signatures has fallen."
+    ]
+  },
+  {
+    "en": "Advanced editing and register",
+    "ru": "Продвинутая редактура и регистр",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The team aims to reduce costs and ___ quality. (improve/improving)",
+        "a": "improve",
+        "why": "Параллельные инфинитивы.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "___ the task was complex, we finished it. (Despite/Although)",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The manager asked ___ we could attend. (whether/that whether)",
+        "a": "whether",
+        "why": "Whether вводит косвенный вопрос.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The proposal was approved ___ the committee. (with/by)",
+        "a": "by",
+        "why": "By — исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The results suggest that the change may ___. (help/helps)",
+        "a": "help",
+        "why": "Modal + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The draft contained two unclear references.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "draft",
+          "contained",
+          "unclear",
+          "references.",
+          "two"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora replaced them with specific department names.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "specific",
+          "names.",
+          "department",
+          "with",
+          "replaced",
+          "Nora",
+          "them"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She also added a deadline of Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "added",
+          "of",
+          "a",
+          "also",
+          "deadline",
+          "She",
+          "Friday."
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The revised report made responsibility clearer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "revised",
+          "clearer.",
+          "The",
+          "report",
+          "made",
+          "responsibility"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Упростите с active voice: The revision of the document was performed by Nora.",
+        "a": "Nora revised the document.",
+        "why": "Ясный исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Исправьте параллелизм: We aim to check files and improving accuracy.",
+        "a": "We aim to check files and improve accuracy.",
+        "why": "Одинаковая форма.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Добавьте осторожность через may: The new method saves time.",
+        "a": "The new method may save time.",
+        "why": "Необоснованный категоричный вывод заменён гипотезой.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Соедините с although: Time was limited. We completed the review.",
+        "a": "Although time was limited, we completed the review.",
+        "why": "Уступка.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The team aims to reduce costs and [improving] quality. — замените только форму в скобках.",
+        "a": "improve",
+        "why": "Параллельные инфинитивы.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "[Despite] the task was complex, we finished it. — замените только форму в скобках.",
+        "a": "Although",
+        "why": "Although + clause.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The manager asked [that whether] we could attend. — замените только форму в скобках.",
+        "a": "whether",
+        "why": "Whether вводит косвенный вопрос.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "How many unclear references were there?",
+        "a": "two",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What did Nora use instead?",
+        "a": "specific department names",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What was the deadline?",
+        "a": "Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What did the draft omit?",
+        "a": "the deadline",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "Who added the date?",
+        "a": "Ben",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "When was it sent?",
+        "a": "Thursday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "Having reviewed the file, ___ identified an error. (we/the file)",
+        "a": "we",
+        "why": "Общее подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The list of tasks ___ complete. (are/is)",
+        "a": "is",
+        "why": "Главное слово list.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "We recommend ___ the schedule. (revising/to revising)",
+        "a": "revising",
+        "why": "Recommend + -ing.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The initial draft omitted the deadline.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The team aims to",
+        "reduce costs and improve quality.",
+        "Параллельные инфинитивы."
+      ],
+      [
+        "Although the task was",
+        "complex, we finished it.",
+        "Although + clause."
+      ],
+      [
+        "The manager asked",
+        "whether we could attend.",
+        "Whether вводит косвенный вопрос."
+      ]
+    ],
+    "contrast": [
+      [
+        "The team aims to reduce costs and improve quality.",
+        "The team aims to reduce costs and improving quality.",
+        "Параллельные инфинитивы."
+      ],
+      [
+        "Although the task was complex, we finished it.",
+        "Despite the task was complex, we finished it.",
+        "Although + clause."
+      ],
+      [
+        "The manager asked whether we could attend.",
+        "The manager asked that whether we could attend.",
+        "Whether вводит косвенный вопрос."
+      ]
+    ],
+    "rule": "Редактура проверяет смысл, грамматику, референты, согласование, параллелизм и регистр. Сложность оправдана лишь тогда, когда она передаёт смысл точнее. В деловом тексте предпочтительны ясный исполнитель, логичная связь и конкретный срок. Избегайте избыточных номинализаций и категоричных выводов без доказательств.",
+    "reading": [
+      "An editorial review",
+      "The draft contained two unclear references. Nora replaced them with specific department names. She also added a deadline of Friday. The revised report made responsibility clearer."
+    ],
+    "listening": "The initial draft omitted the deadline. Ben added a date and named the responsible team. The final version was sent on Thursday.",
+    "S": [
+      "Объясните три улучшения редактору отчёта.",
+      "I named the responsible team, clarified the deadline and removed an unnecessary phrase."
+    ],
+    "W": [
+      "Напишите четыре предложения о результатах проверки: факт, ограничение, рекомендация, ответственный.",
+      "The review identified two issues. Although the sample was limited, the findings suggest that the process may need revision. We recommend collecting more data. Nora will coordinate the next review."
+    ]
+  }
+]

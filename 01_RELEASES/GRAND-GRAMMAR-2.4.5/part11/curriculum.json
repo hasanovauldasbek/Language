@@ -1,0 +1,2958 @@
+[
+  {
+    "en": "Will: decisions and offers",
+    "ru": "Решения, обещания и предложения",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "The phone is ringing. I ___ it. (will answer/will answers)",
+        "a": "will answer",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "I promise I ___ the file today. (will to send/will send)",
+        "a": "will send",
+        "why": "Обещание.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "___ you help me? (с will) (Will/Do)",
+        "a": "Will",
+        "why": "Вопрос с will.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "I ___ your request. (won't forgot/won't forget)",
+        "a": "won't forget",
+        "why": "Won't + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "She ___ you later. (will call/will calls)",
+        "a": "will call",
+        "why": "После will нет -s.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The printer is broken.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "printer",
+          "The",
+          "broken.",
+          "is"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Lina says she will call the technician.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "she",
+          "says",
+          "call",
+          "technician.",
+          "Lina",
+          "will",
+          "the"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Omar will print the copies elsewhere.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Omar",
+          "print",
+          "elsewhere.",
+          "the",
+          "copies",
+          "will"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting will start on time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "time.",
+          "will",
+          "start",
+          "The",
+          "meeting"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The printer is broken.",
+        "a": "The printer is not broken.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: Lina says she will call the technician.",
+        "a": "Does Lina say she will call the technician?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Omar will print the copies elsewhere.",
+        "a": "Omar will not print the copies elsewhere.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The meeting will start on time.",
+        "a": "Will the meeting start on time?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "The phone is ringing. I [will answers] it. — замените только форму в скобках.",
+        "a": "will answer",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "I promise I [will to send] the file today. — замените только форму в скобках.",
+        "a": "will send",
+        "why": "Обещание.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "[Do] you help me? (с will) — замените только форму в скобках.",
+        "a": "Will",
+        "why": "Вопрос с will.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What is broken?",
+        "a": "the printer",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Who will Lina call?",
+        "a": "the technician",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Where will Omar print the copies?",
+        "a": "elsewhere",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "What will the speaker send?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "When will the speaker call?",
+        "a": "at six",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "What won't the speaker forget?",
+        "a": "the attachment",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "Don't worry. We ___ you. (will help/will helped)",
+        "a": "will help",
+        "why": "Предложение помощи.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "Will they ___ soon? (arrives/arrive)",
+        "a": "arrive",
+        "why": "Will + V1.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "He ___ late. (won't be/won't is)",
+        "a": "won't be",
+        "why": "Will + be.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I will send you the agenda today.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The phone is ringing.",
+        "I will answer it.",
+        "Will + V1."
+      ],
+      [
+        "I promise I will",
+        "send the file today.",
+        "Обещание."
+      ],
+      [
+        "Will you",
+        "help me?",
+        "Вопрос с will."
+      ]
+    ],
+    "contrast": [
+      [
+        "The phone is ringing. I will answer it.",
+        "The phone is ringing. I will answers it.",
+        "Will + V1."
+      ],
+      [
+        "I promise I will send the file today.",
+        "I promise I will to send the file today.",
+        "Обещание."
+      ],
+      [
+        "Will you help me? (с will)",
+        "Do you help me? (с will)",
+        "Вопрос с will."
+      ]
+    ],
+    "rule": "Will + базовая форма выражает решение в момент речи, обещание, готовность помочь или прогноз. После will нет -s и to. Вопрос: Will you help? Отрицание: will not / won't. Для заранее принятого намерения часто используют going to; граница зависит от контекста.",
+    "reading": [
+      "An offer of help",
+      "The printer is broken. Lina says she will call the technician. Omar will print the copies elsewhere. The meeting will start on time."
+    ],
+    "listening": "I will send you the agenda today. I will call you at six. I won't forget the attachment.",
+    "S": [
+      "Предложите помощь в трёх ситуациях и дайте обещание.",
+      "I'll call the technician. I'll check the file. I won't forget."
+    ],
+    "W": [
+      "Напишите краткий ответ коллеге с обещанием и предложением помощи.",
+      "I will review the file today. I will send you a copy. I won't miss the deadline."
+    ]
+  },
+  {
+    "en": "Going to: intentions",
+    "ru": "Намерения",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "We ___ start a course. (are going to/is going to)",
+        "a": "are going to",
+        "why": "We + are.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "She is going to ___ tonight. (studies/study)",
+        "a": "study",
+        "why": "Going to + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "I ___ send the letter. (am going to/going to)",
+        "a": "am going to",
+        "why": "Нужен be.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "___ you going to attend? (Do/Are)",
+        "a": "Are",
+        "why": "Вопрос с be.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "They are ___ cancel the visit. (намерение) (not going to/not go to)",
+        "a": "not going to",
+        "why": "Be not going to.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Maya is going to study English.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "study",
+          "is",
+          "going",
+          "Maya",
+          "English.",
+          "to"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She is going to practise every morning.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "practise",
+          "every",
+          "is",
+          "going",
+          "morning.",
+          "She"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her colleague is going to join her.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "going",
+          "Her",
+          "is",
+          "colleague",
+          "her.",
+          "join",
+          "to"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They are going to share their notes.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "their",
+          "notes.",
+          "They",
+          "are",
+          "share",
+          "going"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Maya is going to study English.",
+        "a": "Maya is not going to study English.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She is going to practise every morning.",
+        "a": "Is she going to practise every morning?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Her colleague is going to join her.",
+        "a": "Her colleague is not going to join her.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They are going to share their notes.",
+        "a": "Are they going to share their notes?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "We [is going to] start a course. — замените только форму в скобках.",
+        "a": "are going to",
+        "why": "We + are.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "She is going to [studies] tonight. — замените только форму в скобках.",
+        "a": "study",
+        "why": "Going to + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "I [going to] send the letter. — замените только форму в скобках.",
+        "a": "am going to",
+        "why": "Нужен be.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What is Maya going to study?",
+        "a": "English",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "When is she going to practise?",
+        "a": "every morning",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Who is going to join her?",
+        "a": "her colleague",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "Where are they going to go?",
+        "a": "the museum",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "Where will they buy tickets?",
+        "a": "online",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When are they going to leave?",
+        "a": "at nine",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "He ___ buy a ticket. (is going to/is go to)",
+        "a": "is going to",
+        "why": "Be going to.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "We are going to ___ the figures. (checked/check)",
+        "a": "check",
+        "why": "V1.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "What ___ they going to do? (are/do)",
+        "a": "are",
+        "why": "Вопрос с be.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We are going to visit the museum.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We are going",
+        "to start a course.",
+        "We + are."
+      ],
+      [
+        "She is going",
+        "to study tonight.",
+        "Going to + V1."
+      ],
+      [
+        "I am going",
+        "to send the letter.",
+        "Нужен be."
+      ]
+    ],
+    "contrast": [
+      [
+        "We are going to start a course.",
+        "We is going to start a course.",
+        "We + are."
+      ],
+      [
+        "She is going to study tonight.",
+        "She is going to studies tonight.",
+        "Going to + V1."
+      ],
+      [
+        "I am going to send the letter.",
+        "I going to send the letter.",
+        "Нужен be."
+      ]
+    ],
+    "rule": "Am/is/are going to + V1 выражает намерение или прогноз по текущим признакам. Be согласуется с подлежащим. Не путайте с движением: I am going to the office — движение; I am going to call — намерение. Will также может выражать намерение в подходящем контексте.",
+    "reading": [
+      "A new course",
+      "Maya is going to study English. She is going to practise every morning. Her colleague is going to join her. They are going to share their notes."
+    ],
+    "listening": "We are going to visit the museum. We are going to buy tickets online. We are going to leave at nine.",
+    "S": [
+      "Расскажите о четырёх заранее выбранных намерениях.",
+      "I am going to study tonight. I am going to read a book. We are going to practise together."
+    ],
+    "W": [
+      "Составьте учебный план на неделю с going to.",
+      "I am going to study every morning. I am going to review grammar on Friday. We are going to practise speaking on Sunday."
+    ]
+  },
+  {
+    "en": "Predictions and evidence",
+    "ru": "Прогнозы и признаки",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "Look at those clouds! It ___. (is going to rain/is going rain)",
+        "a": "is going to rain",
+        "why": "Наблюдаемые признаки + be going to.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "I think the project ___. (will succeeds/will succeed)",
+        "a": "will succeed",
+        "why": "Прогноз + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "The glass is on the edge. It ___. (is going to fall/is going to falls)",
+        "a": "is going to fall",
+        "why": "Признак возможного падения.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "It ___ an hour. (probably will takes/will probably take)",
+        "a": "will probably take",
+        "why": "Will + наречие + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "She ___ late. (возможность) (may arrive/may arrives)",
+        "a": "may arrive",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The sky is very dark.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "dark.",
+          "is",
+          "very",
+          "sky"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The guide says it is going to rain.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "rain.",
+          "it",
+          "going",
+          "says",
+          "guide",
+          "is",
+          "to"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The group will probably wait inside.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "group",
+          "probably",
+          "will",
+          "wait",
+          "inside."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They may change the route.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "They",
+          "change",
+          "the",
+          "route.",
+          "may"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The sky is very dark.",
+        "a": "The sky is not very dark.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The guide says it is going to rain.",
+        "a": "Does the guide say it is going to rain?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The group will probably wait inside.",
+        "a": "The group will probably not wait inside.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They may change the route.",
+        "a": "May they change the route?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "Look at those clouds! It [is going rain]. — замените только форму в скобках.",
+        "a": "is going to rain",
+        "why": "Наблюдаемые признаки + be going to.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "I think the project [will succeeds]. — замените только форму в скобках.",
+        "a": "will succeed",
+        "why": "Прогноз + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "The glass is on the edge. It [is going to falls]. — замените только форму в скобках.",
+        "a": "is going to fall",
+        "why": "Признак возможного падения.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What is dark?",
+        "a": "the sky",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What does the guide expect?",
+        "a": "rain",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "Where will the group probably wait?",
+        "a": "inside",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "When is the delivery expected?",
+        "a": "late",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "Why might the delivery be late?",
+        "a": "the roads are crowded",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What may they need?",
+        "a": "more time",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "I expect demand ___. (will rise/will rises)",
+        "a": "will rise",
+        "why": "Прогноз.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "Look! The box ___. (going to fall/is going to fall)",
+        "a": "is going to fall",
+        "why": "Be going to.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The system ___ under heavy load. (might fail/might fails)",
+        "a": "might fail",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I think the delivery will arrive late.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Look at those clouds!",
+        "It is going to rain.",
+        "Наблюдаемые признаки + be going to."
+      ],
+      [
+        "I think the",
+        "project will succeed.",
+        "Прогноз + V1."
+      ],
+      [
+        "The glass is on the",
+        "edge. It is going to fall.",
+        "Признак возможного падения."
+      ]
+    ],
+    "contrast": [
+      [
+        "Look at those clouds! It is going to rain.",
+        "Look at those clouds! It is going rain.",
+        "Наблюдаемые признаки + be going to."
+      ],
+      [
+        "I think the project will succeed.",
+        "I think the project will succeeds.",
+        "Прогноз + V1."
+      ],
+      [
+        "The glass is on the edge. It is going to fall.",
+        "The glass is on the edge. It is going to falls.",
+        "Признак возможного падения."
+      ]
+    ],
+    "rule": "Will часто выражает прогноз как мнение; going to часто подчёркивает наблюдаемые признаки. Возможны обе формы в некоторых ситуациях. Слова probably, I think, look at помогают передать степень уверенности. Прогноз не равен гарантии.",
+    "reading": [
+      "A weather forecast",
+      "The sky is very dark. The guide says it is going to rain. The group will probably wait inside. They may change the route."
+    ],
+    "listening": "I think the delivery will arrive late. The roads are crowded. We may need more time.",
+    "S": [
+      "Сделайте два осторожных прогноза и один прогноз по наблюдаемым признакам.",
+      "I think demand will rise. Costs may fall. Look at the clouds; it is going to rain."
+    ],
+    "W": [
+      "Напишите прогноз для учебного проекта, обозначая неопределённость.",
+      "We expect demand will rise. The system may need more capacity. Based on the current test, it is going to require an update."
+    ]
+  },
+  {
+    "en": "Arrangements with Present Continuous",
+    "ru": "Согласованные планы",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "We ___ the client tomorrow at ten. (are meeting/are meet)",
+        "a": "are meeting",
+        "why": "Договорённость.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "She ___ on Friday. (билет куплен) (is fly/is flying)",
+        "a": "is flying",
+        "why": "Be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "___ you meeting Ali tonight? (Are/Do)",
+        "a": "Are",
+        "why": "Вопрос с be.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "I ___ dinner with Nora tomorrow. (am have/am having)",
+        "a": "am having",
+        "why": "Договорённость.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "They ___ on Monday. (aren't coming/aren't come)",
+        "a": "aren't coming",
+        "why": "Be not + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "I am meeting the supplier at nine.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "supplier",
+          "meeting",
+          "nine.",
+          "the",
+          "am",
+          "I"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Lina is visiting the bank at eleven.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "Lina",
+          "bank",
+          "visiting",
+          "at",
+          "eleven.",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We are having lunch with the director at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "noon.",
+          "director",
+          "the",
+          "having",
+          "lunch",
+          "at",
+          "with",
+          "are"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The guests are leaving in the evening.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "guests",
+          "The",
+          "in",
+          "are",
+          "leaving",
+          "the",
+          "evening."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I am meeting the supplier at nine.",
+        "a": "I am not meeting the supplier at nine.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: Lina is visiting the bank at eleven.",
+        "a": "Is Lina visiting the bank at eleven?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We are having lunch with the director at noon.",
+        "a": "We are not having lunch with the director at noon.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The guests are leaving in the evening.",
+        "a": "Are the guests leaving in the evening?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "We [are meet] the client tomorrow at ten. — замените только форму в скобках.",
+        "a": "are meeting",
+        "why": "Договорённость.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "She [is fly] on Friday. (билет куплен) — замените только форму в скобках.",
+        "a": "is flying",
+        "why": "Be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "[Do] you meeting Ali tonight? — замените только форму в скобках.",
+        "a": "Are",
+        "why": "Вопрос с be.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "When is the speaker meeting the supplier?",
+        "a": "at nine",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "Where is Lina going?",
+        "a": "the bank",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "Who are they having lunch with?",
+        "a": "the director",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "Who is the speaker seeing?",
+        "a": "the doctor",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Where are they meeting?",
+        "a": "at the clinic",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Who is driving the speaker?",
+        "a": "my sister",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "We ___ the office at noon tomorrow. (are visiting/are visit)",
+        "a": "are visiting",
+        "why": "Организованный визит.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "What time ___ she arriving tomorrow? (does/is)",
+        "a": "is",
+        "why": "Be + arriving.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "I ___ the dentist on Tuesday. (am seeing/am see)",
+        "a": "am seeing",
+        "why": "Запись на приём.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am seeing the doctor tomorrow morning.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We are meeting the",
+        "client tomorrow at ten.",
+        "Договорённость."
+      ],
+      [
+        "She is",
+        "flying on Friday.",
+        "Be + V-ing."
+      ],
+      [
+        "Are you",
+        "meeting Ali tonight?",
+        "Вопрос с be."
+      ]
+    ],
+    "contrast": [
+      [
+        "We are meeting the client tomorrow at ten.",
+        "We are meet the client tomorrow at ten.",
+        "Договорённость."
+      ],
+      [
+        "She is flying on Friday. (билет куплен)",
+        "She is fly on Friday. (билет куплен)",
+        "Be + V-ing."
+      ],
+      [
+        "Are you meeting Ali tonight?",
+        "Do you meeting Ali tonight?",
+        "Вопрос с be."
+      ]
+    ],
+    "rule": "Present Continuous с будущим обстоятельством времени обозначает организованную договорённость. Часто есть участники, место или бронь. Без будущего контекста та же форма описывает текущий процесс. Going to может обозначать менее определённое намерение.",
+    "reading": [
+      "Tomorrow's appointments",
+      "I am meeting the supplier at nine. Lina is visiting the bank at eleven. We are having lunch with the director at noon. The guests are leaving in the evening."
+    ],
+    "listening": "I am seeing the doctor tomorrow morning. We are meeting at the clinic. My sister is driving me there.",
+    "S": [
+      "Назовите три согласованные договорённости с точным временем.",
+      "I am meeting a client at ten. We are having lunch at noon. I am seeing a doctor on Friday."
+    ],
+    "W": [
+      "Напишите расписание личных встреч на завтра.",
+      "I am meeting the team at nine. We are visiting the site at eleven. I am having lunch with Ali at one."
+    ]
+  },
+  {
+    "en": "Timetables and time clauses",
+    "ru": "Расписание и придаточные времени",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "The train ___ at eight according to the timetable. (leaves/leave)",
+        "a": "leaves",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "I'll call you when I ___. (will arrive/arrive)",
+        "a": "arrive",
+        "why": "Придаточное времени.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "Wait here until the bus ___. (comes/will come)",
+        "a": "comes",
+        "why": "Until + present.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "We will leave as soon as she ___ ready. (will be/is)",
+        "a": "is",
+        "why": "Будущее в придаточном времени.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "I don't know when he ___. (will arrive/will arrives)",
+        "a": "will arrive",
+        "why": "Косвенный вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The bus leaves at seven.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "at",
+          "seven.",
+          "leaves",
+          "bus"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will call you when we arrive.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "will",
+          "when",
+          "we",
+          "call",
+          "you",
+          "arrive."
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will wait until the guide comes.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "wait",
+          "We",
+          "comes.",
+          "will",
+          "guide",
+          "the",
+          "until"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The tour starts at ten.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "starts",
+          "The",
+          "tour",
+          "at",
+          "ten."
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The bus leaves at seven.",
+        "a": "The bus does not leave at seven.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We will call you when we arrive.",
+        "a": "Will we call you when we arrive?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We will wait until the guide comes.",
+        "a": "We will not wait until the guide comes.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The tour starts at ten.",
+        "a": "Does the tour start at ten?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "The train [leave] at eight according to the timetable. — замените только форму в скобках.",
+        "a": "leaves",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "I'll call you when I [will arrive]. — замените только форму в скобках.",
+        "a": "arrive",
+        "why": "Придаточное времени.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "Wait here until the bus [will come]. — замените только форму в скобках.",
+        "a": "comes",
+        "why": "Until + present.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "When does the bus leave?",
+        "a": "at seven",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "When will they call?",
+        "a": "when they arrive",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "Who will they wait for?",
+        "a": "the guide",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "When does the workshop begin?",
+        "a": "at nine",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "When will the speaker message the listener?",
+        "a": "when it ends",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "When will they meet?",
+        "a": "after you finish work",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "The course ___ next Monday according to the calendar. (starts/start)",
+        "a": "starts",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "I'll send the file after I ___ it. (will check/check)",
+        "a": "check",
+        "why": "Придаточное времени.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "Call me before you ___. (leave/will leave)",
+        "a": "leave",
+        "why": "Before + present.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The workshop begins at nine.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The train leaves at",
+        "eight according to the timetable.",
+        "Расписание."
+      ],
+      [
+        "I'll call you",
+        "when I arrive.",
+        "Придаточное времени."
+      ],
+      [
+        "Wait here until",
+        "the bus comes.",
+        "Until + present."
+      ]
+    ],
+    "contrast": [
+      [
+        "The train leaves at eight according to the timetable.",
+        "The train leave at eight according to the timetable.",
+        "Расписание."
+      ],
+      [
+        "I'll call you when I arrive.",
+        "I'll call you when I will arrive.",
+        "Придаточное времени."
+      ],
+      [
+        "Wait here until the bus comes.",
+        "Wait here until the bus will come.",
+        "Until + present."
+      ]
+    ],
+    "rule": "Present Simple описывает официальное расписание. В придаточном времени после when, before, after, until, as soon as обычно используется present form для будущего: I'll call when I arrive. Will допустим в косвенном вопросе о будущем: I don't know when he will arrive.",
+    "reading": [
+      "A travel plan",
+      "The bus leaves at seven. We will call you when we arrive. We will wait until the guide comes. The tour starts at ten."
+    ],
+    "listening": "The workshop begins at nine. I will message you when it ends. We will meet after you finish work.",
+    "S": [
+      "Объясните план поездки с when, until, after.",
+      "The train leaves at eight. I'll call when I arrive. We will wait until the guide comes."
+    ],
+    "W": [
+      "Напишите инструкцию о следующих шагах после согласования.",
+      "We will send the report when the director approves it. We will call after the client replies."
+    ]
+  },
+  {
+    "en": "Future Continuous",
+    "ru": "Будущий процесс",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "At nine tomorrow I ___. (will be travelling/will travelling)",
+        "a": "will be travelling",
+        "why": "Will be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "They ___ at noon. (will be work/will be working)",
+        "a": "will be working",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "Will you ___ the room at ten? (be using/be use)",
+        "a": "be using",
+        "why": "Вопрос о процессе.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "She ___ the meeting. (won't attending/won't be attending)",
+        "a": "won't be attending",
+        "why": "Will not be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "This time tomorrow we ___. (will be flying/will be flew)",
+        "a": "will be flying",
+        "why": "Будущий процесс.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "At noon I will be travelling to the site.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "site.",
+          "travelling",
+          "noon",
+          "the",
+          "At",
+          "will",
+          "be",
+          "to",
+          "I"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Lina will be meeting visitors.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "visitors.",
+          "will",
+          "meeting",
+          "be",
+          "Lina"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician will be testing the system.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "testing",
+          "be",
+          "technician",
+          "system.",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will be working until five.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "until",
+          "be",
+          "working",
+          "five.",
+          "will"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Lina will be meeting visitors.",
+        "a": "Lina will not be meeting visitors.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The technician will be testing the system.",
+        "a": "Will the technician be testing the system?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We will be working until five.",
+        "a": "We will not be working until five.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: My colleague will be answering calls.",
+        "a": "Will my colleague be answering calls?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "At nine tomorrow I [will travelling]. — замените только форму в скобках.",
+        "a": "will be travelling",
+        "why": "Will be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "They [will be work] at noon. — замените только форму в скобках.",
+        "a": "will be working",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "Will you [be use] the room at ten? — замените только форму в скобках.",
+        "a": "be using",
+        "why": "Вопрос о процессе.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "Where will the speaker be travelling?",
+        "a": "to the site",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Who will Lina be meeting?",
+        "a": "visitors",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "What will the technician be testing?",
+        "a": "the system",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What will the speaker be attending?",
+        "a": "a workshop",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What will the colleague be doing?",
+        "a": "answering calls",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "When will they be returning?",
+        "a": "at four",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "At six he ___ home. (will be driving/will driving)",
+        "a": "will be driving",
+        "why": "Will be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "We ___ the plan at noon. (will be discuss/will be discussing)",
+        "a": "will be discussing",
+        "why": "V-ing.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "Will they ___ at the hotel? (be staying/be stayed)",
+        "a": "be staying",
+        "why": "Future Continuous.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "At ten I will be attending a workshop.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "At nine tomorrow",
+        "I will be travelling.",
+        "Will be + V-ing."
+      ],
+      [
+        "They will be",
+        "working at noon.",
+        "Процесс."
+      ],
+      [
+        "Will you be using",
+        "the room at ten?",
+        "Вопрос о процессе."
+      ]
+    ],
+    "contrast": [
+      [
+        "At nine tomorrow I will be travelling.",
+        "At nine tomorrow I will travelling.",
+        "Will be + V-ing."
+      ],
+      [
+        "They will be working at noon.",
+        "They will be work at noon.",
+        "Процесс."
+      ],
+      [
+        "Will you be using the room at ten?",
+        "Will you be use the room at ten?",
+        "Вопрос о процессе."
+      ]
+    ],
+    "rule": "Will be + V-ing обозначает процесс вокруг определённого момента в будущем: at ten tomorrow I will be travelling. Может употребляться в нейтральных вопросах о планируемом процессе. Не означает автоматически завершение действия.",
+    "reading": [
+      "Tomorrow at noon",
+      "At noon I will be travelling to the site. Lina will be meeting visitors. The technician will be testing the system. We will be working until five."
+    ],
+    "listening": "At ten I will be attending a workshop. My colleague will be answering calls. We will be returning at four.",
+    "S": [
+      "Опишите, что будет происходить завтра в три разных момента.",
+      "At eight I will be travelling. At ten I will be working. At six I will be studying."
+    ],
+    "W": [
+      "Напишите сообщение о доступности команды завтра.",
+      "At ten we will be attending a meeting. At noon Lina will be travelling. We will be working in the office after two."
+    ]
+  },
+  {
+    "en": "Future Perfect",
+    "ru": "Завершение к будущему сроку",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "By Friday we ___ the report. (will have finished/will have finish)",
+        "a": "will have finished",
+        "why": "Will have + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "By noon she ___ the file. (will have send/will have sent)",
+        "a": "will have sent",
+        "why": "Send → sent.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "Will they ___ the review by June? (have completed/has completed)",
+        "a": "have completed",
+        "why": "Will + have.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "By the time you arrive, I ___. (will have leave/will have left)",
+        "a": "will have left",
+        "why": "V3 left.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "We ___ the results by Monday. (won't have received/won't has received)",
+        "a": "won't have received",
+        "why": "Won't have + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By Wednesday we will have collected the forms.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "forms.",
+          "Wednesday",
+          "will",
+          "collected",
+          "we",
+          "By",
+          "have"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By Thursday the team will have checked them.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Thursday",
+          "By",
+          "team",
+          "them.",
+          "checked",
+          "have",
+          "will"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By Friday the manager will have approved the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Friday",
+          "report.",
+          "the",
+          "manager",
+          "approved",
+          "the",
+          "will",
+          "have",
+          "By"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will send the final version on Friday afternoon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "final",
+          "We",
+          "Friday",
+          "the",
+          "on",
+          "afternoon.",
+          "send",
+          "version",
+          "will"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We will send the final version on Friday afternoon.",
+        "a": "We will not send the final version on Friday afternoon.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Перепишите целиком, исправив выделенную форму: By noon she [will have send] the file.",
+        "a": "By noon she will have sent the file.",
+        "why": "Send → sent.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Перепишите целиком, исправив выделенную форму: Will they [has completed] the review by June?",
+        "a": "Will they have completed the review by June?",
+        "why": "Will + have.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Перепишите целиком, исправив выделенную форму: By the time you arrive, I [will have leave].",
+        "a": "By the time you arrive, I will have left.",
+        "why": "V3 left.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "By Friday we [will have finish] the report. — замените только форму в скобках.",
+        "a": "will have finished",
+        "why": "Will have + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "By noon she [will have send] the file. — замените только форму в скобках.",
+        "a": "will have sent",
+        "why": "Send → sent.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "Will they [has completed] the review by June? — замените только форму в скобках.",
+        "a": "have completed",
+        "why": "Will + have.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What will they have collected?",
+        "a": "the forms",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "When will the checking be complete?",
+        "a": "by Thursday",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Who will have approved the report?",
+        "a": "the manager",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What will the speaker have printed?",
+        "a": "the agenda",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "When will the room be ready?",
+        "a": "by two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What will the speaker have sent?",
+        "a": "the summary",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "By tomorrow he ___ the letter. (will have written/will have wrote)",
+        "a": "will have written",
+        "why": "Write → written.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "By six the team ___ the figures. (will have check/will have checked)",
+        "a": "will have checked",
+        "why": "V3 checked.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "Will you ___ the report by then? (have read/has read)",
+        "a": "have read",
+        "why": "Will have + V3.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "By noon I will have printed the agenda.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "By Friday we will",
+        "have finished the report.",
+        "Will have + V3."
+      ],
+      [
+        "By noon she will",
+        "have sent the file.",
+        "Send → sent."
+      ],
+      [
+        "Will they have completed",
+        "the review by June?",
+        "Will + have."
+      ]
+    ],
+    "contrast": [
+      [
+        "By Friday we will have finished the report.",
+        "By Friday we will have finish the report.",
+        "Will have + V3."
+      ],
+      [
+        "By noon she will have sent the file.",
+        "By noon she will have send the file.",
+        "Send → sent."
+      ],
+      [
+        "Will they have completed the review by June?",
+        "Will they has completed the review by June?",
+        "Will + have."
+      ]
+    ],
+    "rule": "Will have + V3 описывает действие, завершённое к будущему ориентиру. By Friday задаёт срок, а не продолжительность. By the time + present clause обозначает будущий ориентир. Не путайте will finish (будущее действие) и will have finished (результат к моменту).",
+    "reading": [
+      "A deadline plan",
+      "By Wednesday we will have collected the forms. By Thursday the team will have checked them. By Friday the manager will have approved the report. We will send the final version on Friday afternoon."
+    ],
+    "listening": "By noon I will have printed the agenda. By two I will have prepared the room. By four I will have sent the summary.",
+    "S": [
+      "Назовите три результата, которые будут достигнуты к заданному сроку.",
+      "By noon I will have sent the file. By Friday we will have completed the review."
+    ],
+    "W": [
+      "Напишите план контрольных точек с by и Future Perfect.",
+      "By Tuesday we will have collected the data. By Thursday we will have checked it. By Friday we will have sent the report."
+    ]
+  },
+  {
+    "en": "Future Perfect Continuous",
+    "ru": "Продолжительность к будущему моменту",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "By June I ___ here for two years. (will have been working/will have been work)",
+        "a": "will have been working",
+        "why": "Форма will have been + ing.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "By noon she ___ for three hours. (will been studying/will have been studying)",
+        "a": "will have been studying",
+        "why": "Нужен have.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "By next year we ___ him for ten years. (will have known/will have been knowing)",
+        "a": "will have known",
+        "why": "Know — состояние.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "Will you ___ long by then? (has been waiting/have been waiting)",
+        "a": "have been waiting",
+        "why": "Will + have been.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "By six they ___ for eight hours. (will have been travelling/will have be travelling)",
+        "a": "will have been travelling",
+        "why": "Been + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By June I will have been studying for six months.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "have",
+          "studying",
+          "months.",
+          "six",
+          "By",
+          "I",
+          "been",
+          "June",
+          "will",
+          "for"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "My teacher will have been teaching here for five years.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "have",
+          "teacher",
+          "five",
+          "teaching",
+          "here",
+          "will",
+          "years.",
+          "been",
+          "My",
+          "for"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will have been practising together for three months.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "practising",
+          "been",
+          "We",
+          "have",
+          "months.",
+          "three",
+          "for",
+          "will",
+          "together"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We plan to continue in July.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "plan",
+          "We",
+          "in",
+          "July.",
+          "continue",
+          "to"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: My teacher will have been teaching here for five years.",
+        "a": "My teacher will not have been teaching here for five years.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We will have been practising together for three months.",
+        "a": "Will we have been practising together for three months?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We plan to continue in July.",
+        "a": "We do not plan to continue in July.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The driver will have been driving for four hours.",
+        "a": "Will the driver have been driving for four hours?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "By June I [will have been work] here for two years. — замените только форму в скобках.",
+        "a": "will have been working",
+        "why": "Форма will have been + ing.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "By noon she [will been studying] for three hours. — замените только форму в скобках.",
+        "a": "will have been studying",
+        "why": "Нужен have.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "By next year we [will have been knowing] him for ten years. — замените только форму в скобках.",
+        "a": "will have known",
+        "why": "Know — состояние.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "How long will the speaker have been studying?",
+        "a": "six months",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "How long will the teacher have been teaching?",
+        "a": "five years",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "How long will they have been practising together?",
+        "a": "three months",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "How long will they have been waiting?",
+        "a": "two hours",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "How long will the driver have been driving?",
+        "a": "four hours",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "When will they take a break?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "By July he ___ for a year. (will have been teaching/will has been teaching)",
+        "a": "will have been teaching",
+        "why": "Will + have.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "By Friday I ___ for six weeks. (will have training/will have been training)",
+        "a": "will have been training",
+        "why": "Been + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "By May she ___ the flat for ten years. (will have owned/will have been owning)",
+        "a": "will have owned",
+        "why": "Own — состояние.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "By noon we will have been waiting for two hours.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "By June I will have",
+        "been working here for two years.",
+        "Форма will have been + ing."
+      ],
+      [
+        "By noon she will have",
+        "been studying for three hours.",
+        "Нужен have."
+      ],
+      [
+        "By next year we will",
+        "have known him for ten years.",
+        "Know — состояние."
+      ]
+    ],
+    "contrast": [
+      [
+        "By June I will have been working here for two years.",
+        "By June I will have been work here for two years.",
+        "Форма will have been + ing."
+      ],
+      [
+        "By noon she will have been studying for three hours.",
+        "By noon she will been studying for three hours.",
+        "Нужен have."
+      ],
+      [
+        "By next year we will have known him for ten years.",
+        "By next year we will have been knowing him for ten years.",
+        "Know — состояние."
+      ]
+    ],
+    "rule": "Will have been + V-ing подчёркивает длительность процесса к будущему ориентиру. Часто употребляется for + период. Не предполагает, что действие обязательно прекратится. С глаголами состояния обычно выбирают Future Perfect: will have known.",
+    "reading": [
+      "A training milestone",
+      "By June I will have been studying for six months. My teacher will have been teaching here for five years. We will have been practising together for three months. We plan to continue in July."
+    ],
+    "listening": "By noon we will have been waiting for two hours. The driver will have been driving for four hours. We will take a break at noon.",
+    "S": [
+      "Опишите длительность двух процессов к будущей дате.",
+      "By July I will have been studying for six months. By noon we will have been working for three hours."
+    ],
+    "W": [
+      "Составьте записку о длительности проекта к контрольной дате.",
+      "By June we will have been developing the system for a year. We will have been testing it for two months."
+    ]
+  },
+  {
+    "en": "Future conditions and probability",
+    "ru": "Условия и вероятность",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "If the client ___, we will start. (agrees/will agree)",
+        "a": "agrees",
+        "why": "Условие в present.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "We ___ more time. (may needs/may need)",
+        "a": "may need",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "The train is due to ___ at six. (arrive/arrives)",
+        "a": "arrive",
+        "why": "Due to + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "It is likely to ___ tomorrow. (rains/rain)",
+        "a": "rain",
+        "why": "Likely to + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "If it rains, we ___ inside. (will wait/will waits)",
+        "a": "will wait",
+        "why": "Главная часть.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If the client approves the proposal, we will start on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "we",
+          "client",
+          "start",
+          "approves",
+          "the",
+          "If",
+          "the",
+          "will",
+          "on",
+          "proposal,",
+          "Monday."
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team may need extra equipment.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "need",
+          "team",
+          "equipment.",
+          "extra",
+          "may",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The delivery is due to arrive on Tuesday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "due",
+          "Tuesday.",
+          "arrive",
+          "to",
+          "is",
+          "delivery",
+          "The",
+          "on"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "If it is late, we will revise the schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "the",
+          "late,",
+          "we",
+          "is",
+          "schedule.",
+          "it",
+          "revise",
+          "If"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The team may need extra equipment.",
+        "a": "The team may not need extra equipment.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The delivery is due to arrive on Tuesday.",
+        "a": "Is the delivery due to arrive on Tuesday?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We might need a taxi.",
+        "a": "We might not need a taxi.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The bus is due to arrive at eight.",
+        "a": "Is the bus due to arrive at eight?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "If the client [will agree], we will start. — замените только форму в скобках.",
+        "a": "agrees",
+        "why": "Условие в present.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "We [may needs] more time. — замените только форму в скобках.",
+        "a": "may need",
+        "why": "May + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "The train is due to [arrives] at six. — замените только форму в скобках.",
+        "a": "arrive",
+        "why": "Due to + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "When will they start if approved?",
+        "a": "on Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "What may the team need?",
+        "a": "extra equipment",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "When is the delivery due?",
+        "a": "on Tuesday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "When will they travel if the weather improves?",
+        "a": "tomorrow",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "What might they need?",
+        "a": "a taxi",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "When is the bus due?",
+        "a": "at eight",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "If the manager ___ the draft, we will send it. (approves/will approve)",
+        "a": "approves",
+        "why": "Условная часть.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "We might ___ the date. (changed/change)",
+        "a": "change",
+        "why": "Might + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "I don't know if she ___. (will come/will comes)",
+        "a": "will come",
+        "why": "If = whether.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "If the weather improves, we will travel tomorrow.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "If the client",
+        "agrees, we will start.",
+        "Условие в present."
+      ],
+      [
+        "We may",
+        "need more time.",
+        "May + V1."
+      ],
+      [
+        "The train is due",
+        "to arrive at six.",
+        "Due to + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "If the client agrees, we will start.",
+        "If the client will agree, we will start.",
+        "Условие в present."
+      ],
+      [
+        "We may need more time.",
+        "We may needs more time.",
+        "May + V1."
+      ],
+      [
+        "The train is due to arrive at six.",
+        "The train is due to arrives at six.",
+        "Due to + V1."
+      ]
+    ],
+    "rule": "В реальном будущем условии if + Present Simple, главное предложение часто will/may/can + V1. If может означать whether в косвенном вопросе, где will возможен. Might и may показывают возможность; be likely to — вероятность, be due to — ожидаемое событие по плану.",
+    "reading": [
+      "A conditional plan",
+      "If the client approves the proposal, we will start on Monday. The team may need extra equipment. The delivery is due to arrive on Tuesday. If it is late, we will revise the schedule."
+    ],
+    "listening": "If the weather improves, we will travel tomorrow. We might need a taxi. The bus is due to arrive at eight.",
+    "S": [
+      "Объясните план с условием и возможным риском.",
+      "If we receive approval, we will start. We may need more staff."
+    ],
+    "W": [
+      "Напишите краткий план действий при двух условиях.",
+      "If the supplier confirms, we will order the materials. If the delivery is late, we will revise the schedule."
+    ]
+  },
+  {
+    "en": "Future integration and planning",
+    "ru": "Планирование и прогнозирование",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "According to the timetable, the session ___ at ten. (starts/start)",
+        "a": "starts",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "We ___ the client tomorrow at ten. (are meet/are meeting)",
+        "a": "are meeting",
+        "why": "Договорённость.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "By Friday we ___ the review. (will have completed/will have complete)",
+        "a": "will have completed",
+        "why": "Результат к сроку.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "At noon we ___ the system. (will be test/will be testing)",
+        "a": "will be testing",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "If the data arrives, we ___ it. (will check/will checks)",
+        "a": "will check",
+        "why": "Условие.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The review starts at nine on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "review",
+          "starts",
+          "on",
+          "nine",
+          "Monday.",
+          "at"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We are meeting the client on Tuesday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "client",
+          "Tuesday.",
+          "on",
+          "the",
+          "are",
+          "We",
+          "meeting"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By Friday we will have prepared a draft.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "prepared",
+          "draft.",
+          "will",
+          "we",
+          "Friday",
+          "have",
+          "a",
+          "By"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We may revise the final deadline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "may",
+          "deadline.",
+          "We",
+          "revise",
+          "the",
+          "final"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The review starts at nine on Monday.",
+        "a": "The review does not start at nine on Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We are meeting the client on Tuesday.",
+        "a": "Are we meeting the client on Tuesday?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We may revise the final deadline.",
+        "a": "We may not revise the final deadline.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I am meeting the supplier tomorrow.",
+        "a": "Am I meeting the supplier tomorrow?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "According to the timetable, the session [start] at ten. — замените только форму в скобках.",
+        "a": "starts",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "We [are meet] the client tomorrow at ten. — замените только форму в скобках.",
+        "a": "are meeting",
+        "why": "Договорённость.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "By Friday we [will have complete] the review. — замените только форму в скобках.",
+        "a": "will have completed",
+        "why": "Результат к сроку.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "When does the review start?",
+        "a": "at nine on Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "When are they meeting the client?",
+        "a": "on Tuesday",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What will they have prepared?",
+        "a": "a draft",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "Who is the speaker meeting?",
+        "a": "the supplier",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "What will the speaker be reviewing?",
+        "a": "the samples",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "When will the result have been sent?",
+        "a": "by five",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "She ___ tonight. (is going to study/is going to studies)",
+        "a": "is going to study",
+        "why": "Намерение.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "I promise I ___ today. (will replies/will reply)",
+        "a": "will reply",
+        "why": "Обещание.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "I'll call when the meeting ___. (ends/will end)",
+        "a": "ends",
+        "why": "Придаточное времени.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am meeting the supplier tomorrow.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "According to the timetable,",
+        "the session starts at ten.",
+        "Расписание."
+      ],
+      [
+        "We are meeting the",
+        "client tomorrow at ten.",
+        "Договорённость."
+      ],
+      [
+        "By Friday we will",
+        "have completed the review.",
+        "Результат к сроку."
+      ]
+    ],
+    "contrast": [
+      [
+        "According to the timetable, the session starts at ten.",
+        "According to the timetable, the session start at ten.",
+        "Расписание."
+      ],
+      [
+        "We are meeting the client tomorrow at ten.",
+        "We are meet the client tomorrow at ten.",
+        "Договорённость."
+      ],
+      [
+        "By Friday we will have completed the review.",
+        "By Friday we will have complete the review.",
+        "Результат к сроку."
+      ]
+    ],
+    "rule": "Выбирайте форму по смыслу: will — решение/обещание/прогноз; going to — намерение или признаки; Present Continuous — договорённость; Present Simple — расписание; Future Continuous — процесс; Future Perfect — результат к сроку. В отчётах отделяйте обещание от вероятности.",
+    "reading": [
+      "A project schedule",
+      "The review starts at nine on Monday. We are meeting the client on Tuesday. By Friday we will have prepared a draft. We may revise the final deadline."
+    ],
+    "listening": "I am meeting the supplier tomorrow. At noon I will be reviewing the samples. By five I will have sent the result.",
+    "S": [
+      "Сформулируйте план недели с четырьмя разными будущими конструкциями.",
+      "The meeting starts at nine. We are visiting the site tomorrow. At noon we will be testing. By Friday we will have sent a report."
+    ],
+    "W": [
+      "Подготовьте проектный план с расписанием, договорённостью, прогнозом и контрольной точкой.",
+      "The review starts on Monday. We are meeting the client on Tuesday. We may need more data. By Friday we will have prepared the draft."
+    ]
+  }
+]

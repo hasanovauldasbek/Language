@@ -1,0 +1,401 @@
+{
+  "schema": "lingua.en.curriculum.v2",
+  "levels": [
+    {
+      "id": 1,
+      "cefr": "Pre-A1 → A1",
+      "title": "First contact",
+      "topic": "Имя, страна, числа, вещи, простые просьбы",
+      "grammar": "be; this/that; a/an; basic sounds",
+      "outcome": "Представиться и заполнить простую анкету",
+      "words": 200,
+      "cumulative": 200,
+      "status": "переход: прежний том сохранён"
+    },
+    {
+      "id": 2,
+      "cefr": "A1",
+      "title": "Daily life",
+      "topic": "Семья, распорядок, дом, время",
+      "grammar": "Present Simple; plurals; possessives",
+      "outcome": "Описать свой день и понять короткое сообщение",
+      "words": 200,
+      "cumulative": 400,
+      "status": "переход: прежний том сохранён"
+    },
+    {
+      "id": 3,
+      "cefr": "A1",
+      "title": "Places & services",
+      "topic": "Город, транспорт, покупки, направления",
+      "grammar": "there is/are; can; imperatives; prepositions",
+      "outcome": "Спросить дорогу и сделать простой заказ",
+      "words": 200,
+      "cumulative": 600,
+      "status": "переход: прежний том сохранён"
+    },
+    {
+      "id": 4,
+      "cefr": "A1 → A2",
+      "title": "People & plans",
+      "topic": "Интересы, встречи, планы, приглашения",
+      "grammar": "Present Continuous; going to; basic Past Simple",
+      "outcome": "Написать приглашение и договориться о встрече",
+      "words": 200,
+      "cumulative": 800,
+      "status": "переход: прежний том сохранён"
+    },
+    {
+      "id": 5,
+      "cefr": "A2",
+      "title": "Everyday grammar",
+      "topic": "Здоровье, питание, путешествия, обязанности",
+      "grammar": "count/non-count; some/any; must/have to; comparatives",
+      "outcome": "Описать проблему и попросить помощи",
+      "words": 200,
+      "cumulative": 1000,
+      "status": "план"
+    },
+    {
+      "id": 6,
+      "cefr": "A2",
+      "title": "Time & experience",
+      "topic": "События, поездки, опыт, сроки",
+      "grammar": "Past Simple/Continuous; introductory Present Perfect",
+      "outcome": "Рассказать о событии и написать короткое письмо",
+      "words": 200,
+      "cumulative": 1200,
+      "status": "план"
+    },
+    {
+      "id": 7,
+      "cefr": "A2 → B1",
+      "title": "Sentence architecture",
+      "topic": "Рабочие задачи, инструкции, покупки онлайн",
+      "grammar": "questions; modals; conjunctions; infinitive/-ing",
+      "outcome": "Объяснить последовательность действий",
+      "words": 200,
+      "cumulative": 1400,
+      "status": "план"
+    },
+    {
+      "id": 8,
+      "cefr": "B1",
+      "title": "Paragraph & story",
+      "topic": "Образование, новости, культура, цифровая жизнь",
+      "grammar": "relative clauses; narrative tenses; reference",
+      "outcome": "Написать связный рассказ и кратко пересказать текст",
+      "words": 200,
+      "cumulative": 1600,
+      "status": "план"
+    },
+    {
+      "id": 9,
+      "cefr": "B1",
+      "title": "Clear communication",
+      "topic": "Мнения, решения, причины и последствия",
+      "grammar": "conditionals 0/1/2; because/although; discourse markers",
+      "outcome": "Аргументировать простое решение",
+      "words": 200,
+      "cumulative": 1800,
+      "status": "план"
+    },
+    {
+      "id": 10,
+      "cefr": "B1",
+      "title": "Workplace English",
+      "topic": "Письма, графики работы, поручения",
+      "grammar": "polite requests; reported speech; passive basics",
+      "outcome": "Составить запрос и ответ коллеге",
+      "words": 200,
+      "cumulative": 2000,
+      "status": "план"
+    },
+    {
+      "id": 11,
+      "cefr": "B1 → B2",
+      "title": "Meetings & management",
+      "topic": "Совещания, переговоры, обязанности",
+      "grammar": "modals for advice; indirect questions; hedging basics",
+      "outcome": "Провести краткий брифинг и написать протокол",
+      "words": 200,
+      "cumulative": 2200,
+      "status": "план"
+    },
+    {
+      "id": 12,
+      "cefr": "B2",
+      "title": "Professional correspondence",
+      "topic": "Клиенты, организации, жалобы и ответы",
+      "grammar": "register; complex noun phrases; advanced passive",
+      "outcome": "Подготовить официальное письмо и записку",
+      "words": 200,
+      "cumulative": 2400,
+      "status": "план"
+    },
+    {
+      "id": 13,
+      "cefr": "B2",
+      "title": "IELTS foundations",
+      "topic": "Образование, общество, окружающая среда",
+      "grammar": "complex sentences; cohesion; lexical precision",
+      "outcome": "Выполнить учебные задания IELTS с разбором",
+      "words": 200,
+      "cumulative": 2600,
+      "status": "план"
+    },
+    {
+      "id": 14,
+      "cefr": "B2",
+      "title": "Executive communication",
+      "topic": "Презентации, сравнение вариантов, рекомендации",
+      "grammar": "emphasis; concession; structured argument",
+      "outcome": "Подготовить резюме руководителю и выступление",
+      "words": 200,
+      "cumulative": 2800,
+      "status": "план"
+    },
+    {
+      "id": 15,
+      "cefr": "B2 → C1",
+      "title": "Data & analytical writing",
+      "topic": "Графики, статистика, тенденции, показатели",
+      "grammar": "comparisons; quantifiers; cautious claims",
+      "outcome": "Объяснить график и написать аналитический абзац",
+      "words": 200,
+      "cumulative": 3000,
+      "status": "план"
+    },
+    {
+      "id": 16,
+      "cefr": "C1",
+      "title": "Analytical reports",
+      "topic": "Источники, ограничения, выводы, риски",
+      "grammar": "information structure; nominalisation; precision",
+      "outcome": "Подготовить отчёт с доказательствами",
+      "words": 200,
+      "cumulative": 3200,
+      "status": "план"
+    },
+    {
+      "id": 17,
+      "cefr": "C1",
+      "title": "Technical instructions",
+      "topic": "Процессы, системы, безопасность, интерфейсы",
+      "grammar": "imperatives; conditionals; clear reference",
+      "outcome": "Написать пошаговую инструкцию и провести проверку",
+      "words": 200,
+      "cumulative": 3400,
+      "status": "план"
+    },
+    {
+      "id": 18,
+      "cefr": "C1",
+      "title": "Requirements & specifications",
+      "topic": "Проекты, функции, критерии приёмки",
+      "grammar": "shall/must distinctions; ambiguity control",
+      "outcome": "Подготовить проверяемое техническое задание",
+      "words": 200,
+      "cumulative": 3600,
+      "status": "план"
+    },
+    {
+      "id": 19,
+      "cefr": "C1",
+      "title": "Research & academic writing",
+      "topic": "Методология, литература, данные, цитирование",
+      "grammar": "hedging; synthesis; academic cohesion",
+      "outcome": "Написать исследовательскую записку и аннотацию",
+      "words": 200,
+      "cumulative": 3800,
+      "status": "план"
+    },
+    {
+      "id": 20,
+      "cefr": "C1+ / отдельные задачи C2",
+      "title": "Professional mastery",
+      "topic": "Стратегия, управление, комплексное исследование",
+      "grammar": "style adaptation; argument; editing",
+      "outcome": "Защитить комплексный отчёт и выполнить пробный экзамен",
+      "words": 200,
+      "cumulative": 4000,
+      "status": "план"
+    }
+  ],
+  "pilotWords": [
+    {
+      "id": "p01",
+      "en": "name",
+      "ru": "имя",
+      "example": "My name is Sam."
+    },
+    {
+      "id": "p02",
+      "en": "live",
+      "ru": "жить",
+      "example": "I live in Tashkent."
+    },
+    {
+      "id": "p03",
+      "en": "work",
+      "ru": "работать",
+      "example": "I work in an office."
+    },
+    {
+      "id": "p04",
+      "en": "study",
+      "ru": "учиться",
+      "example": "I study English every day."
+    },
+    {
+      "id": "p05",
+      "en": "meet",
+      "ru": "встречать",
+      "example": "I meet my friend at nine."
+    },
+    {
+      "id": "p06",
+      "en": "ask",
+      "ru": "спрашивать",
+      "example": "I ask a question."
+    },
+    {
+      "id": "p07",
+      "en": "answer",
+      "ru": "отвечать",
+      "example": "Please answer the question."
+    },
+    {
+      "id": "p08",
+      "en": "need",
+      "ru": "нуждаться",
+      "example": "I need a pen."
+    },
+    {
+      "id": "p09",
+      "en": "help",
+      "ru": "помогать",
+      "example": "Can you help me?"
+    },
+    {
+      "id": "p10",
+      "en": "speak",
+      "ru": "говорить",
+      "example": "I speak Uzbek."
+    },
+    {
+      "id": "p11",
+      "en": "read",
+      "ru": "читать",
+      "example": "I read a short text."
+    },
+    {
+      "id": "p12",
+      "en": "write",
+      "ru": "писать",
+      "example": "I write my name."
+    },
+    {
+      "id": "p13",
+      "en": "listen",
+      "ru": "слушать",
+      "example": "I listen to the teacher."
+    },
+    {
+      "id": "p14",
+      "en": "learn",
+      "ru": "изучать",
+      "example": "I learn new words."
+    },
+    {
+      "id": "p15",
+      "en": "time",
+      "ru": "время",
+      "example": "What time is it?"
+    },
+    {
+      "id": "p16",
+      "en": "day",
+      "ru": "день",
+      "example": "I study every day."
+    },
+    {
+      "id": "p17",
+      "en": "friend",
+      "ru": "друг",
+      "example": "My friend is here."
+    },
+    {
+      "id": "p18",
+      "en": "office",
+      "ru": "офис",
+      "example": "The office is open."
+    },
+    {
+      "id": "p19",
+      "en": "question",
+      "ru": "вопрос",
+      "example": "I have a question."
+    },
+    {
+      "id": "p20",
+      "en": "today",
+      "ru": "сегодня",
+      "example": "We meet today."
+    }
+  ],
+  "resources": [
+    [
+      "CEFR",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors"
+    ],
+    [
+      "Cambridge Empower",
+      "https://www.cambridgeenglish.org/educators-organisations/he-adult/general/"
+    ],
+    [
+      "Cambridge activities",
+      "https://www.cambridgeenglish.org/learning-english/activities-for-learners/"
+    ],
+    [
+      "English Vocabulary Profile",
+      "https://englishprofile.org/?menu=english-vocabulary-profile"
+    ],
+    [
+      "British Council",
+      "https://learnenglish.britishcouncil.org/getting-started"
+    ],
+    [
+      "Oxford 3000/5000",
+      "https://www.oxfordlearnersdictionaries.com/us/about/wordlists/oxford3000-5000.html"
+    ],
+    [
+      "Oxford Phrase List",
+      "https://www.oxfordlearnersdictionaries.com/us/about/wordlists/index.html"
+    ],
+    [
+      "Compass 4000 Essential English Words",
+      "https://www.compasspub.com/eng/compass/skill_view.asp?h_seq=2249"
+    ],
+    [
+      "Nation Four Strands",
+      "https://www.tandfonline.com/doi/abs/10.2167/illt039.0"
+    ],
+    [
+      "Nation 2024",
+      "https://doi.org/10.3390/languages9050160"
+    ],
+    [
+      "NGSL / NAWL",
+      "https://www.newgeneralservicelist.com/word-lists"
+    ],
+    [
+      "IELTS Academic sample tasks",
+      "https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test"
+    ],
+    [
+      "IELTS scoring",
+      "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail"
+    ]
+  ]
+}

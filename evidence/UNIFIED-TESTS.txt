@@ -1,0 +1,125 @@
+123 checks passed
+PASS clean global dashboard
+PASS 25 academy cards
+PASS search filters
+PASS search resets
+PASS embedded 01 answer graded
+PASS embedded 01 shared profile
+PASS bridge preserves first attempt after review
+PASS embedded 02 answer graded
+PASS embedded 02 shared profile
+PASS embedded 03 answer graded
+PASS embedded 03 shared profile
+PASS embedded 04 answer graded
+PASS embedded 04 shared profile
+PASS embedded 05 answer graded
+PASS embedded 05 shared profile
+PASS embedded 06 answer graded
+PASS embedded 06 shared profile
+PASS embedded 07 answer graded
+PASS embedded 07 shared profile
+PASS embedded 08 answer graded
+PASS embedded 08 shared profile
+PASS embedded 09 answer graded
+PASS embedded 09 shared profile
+PASS embedded 10 answer graded
+PASS embedded 10 shared profile
+PASS embedded 11 answer graded
+PASS embedded 11 shared profile
+PASS embedded 12 answer graded
+PASS embedded 12 shared profile
+PASS embedded 13 answer graded
+PASS embedded 13 shared profile
+PASS embedded 14 answer graded
+PASS embedded 14 shared profile
+PASS embedded 15 answer graded
+PASS embedded 15 shared profile
+PASS embedded 16 answer graded
+PASS embedded 16 shared profile
+PASS embedded 17 answer graded
+PASS embedded 17 shared profile
+PASS embedded 18 answer graded
+PASS embedded 18 shared profile
+PASS embedded 19 answer graded
+PASS embedded 19 shared profile
+PASS embedded 20 answer graded
+PASS embedded 20 shared profile
+PASS embedded 21 answer graded
+PASS embedded 21 shared profile
+PASS embedded 22 answer graded
+PASS embedded 22 shared profile
+PASS embedded 23 answer graded
+PASS embedded 23 shared profile
+PASS embedded 24 answer graded
+PASS embedded 24 shared profile
+PASS embedded 25 answer graded
+PASS embedded 25 shared profile
+PASS global aggregate distinct IDs across 25 courses
+PASS adaptive due route
+PASS wrong answers prioritized over corrected answer
+PASS route opens lesson directly
+PASS 25 graph groups
+PASS 10 lesson nodes in selected course
+PASS prerequisites for Part 25
+PASS knowledge graph opens requested lesson
+PASS new tense persistence
+PASS construction bridge
+PASS transform bridge
+PASS cohesion bridge
+PASS mastery bridge
+PASS capstone bridge
+PASS 25 analytic rows
+PASS per course stats not conflated
+PASS incomplete exam blocked
+PASS exam variant 1
+PASS variant 1 all correct
+PASS variant 1 all 25 per-part totals
+PASS exam variant 2
+PASS variant 2 all correct
+PASS variant 2 all 25 per-part totals
+PASS exam variant 3
+PASS variant 3 all correct
+PASS variant 3 all 25 per-part totals
+PASS per-part threshold overrides total
+PASS full backup contains 31 profiles
+PASS full backup includes exam
+PASS invalid global import atomic rejection
+PASS valid global import
+PASS wrong legacy part rejected
+PASS Part 01 legacy import without part ID
+PASS legacy format 02
+PASS legacy format 03
+PASS legacy format 04
+PASS legacy format 05
+PASS legacy format 06
+PASS legacy format 07
+PASS legacy format 08
+PASS legacy format 09
+PASS legacy format 10
+PASS legacy format 11
+PASS legacy format 12
+PASS legacy format 13
+PASS legacy format 14
+PASS legacy format 15
+PASS legacy format 16
+PASS legacy format 17
+PASS legacy format 18
+PASS legacy format 19
+PASS legacy format 20
+PASS legacy format 21
+PASS legacy format 22
+PASS legacy format 23
+PASS legacy format 24
+PASS legacy format 25
+PASS lab format tense
+PASS lab format construction
+PASS lab format transform
+PASS lab format cohesion
+PASS lab format mastery
+PASS lab format capstone
+PASS all profiles restored after fresh render
+PASS mobile dashboard no overflow
+PASS mobile catalogue no overflow
+PASS mobile graph no overflow
+PASS no JS errors: []
+Chromium set_content, actual iframe srcdoc and DOM events, simulated persistent storage and download. Native file:// blocked by administrator.

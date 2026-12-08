@@ -1,0 +1,370 @@
+# Time and aspect map|Время и аспект
+R|Сначала определите временной ориентир: настоящее, прошлое или будущее. Затем выберите взгляд на действие: Simple — факт/событие, Continuous — процесс, Perfect — предшествование относительно ориентира, Perfect Continuous — длительность до ориентира. Это учебная карта, а не исчерпывающее описание всех употреблений. Английское будущее выражается несколькими конструкциями.
+C|Every Monday we meet as a regular routine.|Every Monday we are meeting as a regular routine.|Привычка.
+C|At the moment we are meeting with a client.|At the moment we meet with a client.|Процесс сейчас.
+C|Yesterday we met at nine.|Yesterday we have met at nine.|Завершённое прошлое.
+V|Every Monday we meet|as a regular routine.|Привычка.
+V|At the moment we|are meeting with a client.|Процесс сейчас.
+V|Yesterday we|met at nine.|Завершённое прошлое.
+F|Every Monday we ___ as a regular routine. (meet/are meeting)|meet|Привычка.
+F|At the moment we ___ with a client. (meet/are meeting)|are meeting|Процесс сейчас.
+F|Yesterday we ___ at nine. (met/have met)|met|Завершённое прошлое.
+F|We ___ the client, so we know the requirements now. (have meet/have met)|have met|Результат.
+F|By tomorrow we ___ the figures. (will have checked/will have check)|will have checked|Результат к сроку.
+B|We meet every Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Today we are discussing a new project.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We have already agreed on a budget.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|By Friday we will have written a plan.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We meet every Monday.|We do not meet every Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We have already agreed on a budget.|Have we already agreed on a budget?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I work in a small office.|I do not work in a small office.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I have finished two tasks.|Have I finished two tasks?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|Every Monday we [are meeting] as a regular routine. — замените только форму в скобках.|meet|Привычка.
+E|At the moment we [meet] with a client. — замените только форму в скобках.|are meeting|Процесс сейчас.
+E|Yesterday we [have met] at nine. — замените только форму в скобках.|met|Завершённое прошлое.
+READ|Three views of a project|We meet every Monday. Today we are discussing a new project. We have already agreed on a budget. By Friday we will have written a plan.
+RQ|When do they regularly meet?|every Monday|Ответ по первому предложению текста.
+RQ|What are they discussing?|a new project|Ответ по предложению 2 текста.
+RQ|What have they agreed on?|a budget|Ответ по предложению 3 текста.
+L|I work in a small office. Today I am working from home. I have finished two tasks.
+LQ|Where does the speaker work?|in a small office|Ответ по предложению 1 аудио.
+LQ|Where is the speaker working today?|from home|Ответ по предложению 2 аудио.
+LQ|How many tasks has the speaker finished?|two|Ответ по предложению 3 аудио.
+S|Опишите один проект как факт, процесс, результат и план.|We manage requests. We are improving the form. We have checked the data. We will send a report.
+W|Составьте четыре предложения с разными аспектами и объясните выбор.|Our team meets weekly. We are reviewing a new form. We have completed three tests. By Friday we will have prepared the report.
+X|At eight yesterday I ___. (was travelling/was travel)|was travelling|Процесс в прошлом.
+X|By noon yesterday I ___ the report. (had finish/had finished)|had finished|Предшествование.
+X|We have been ___ since nine. (working/work)|working|Длительность.
+# Present versus past|Настоящее и завершённое прошлое
+R|Present Simple характеризует актуальную привычку/факт; Past Simple помещает событие или состояние в завершённое прошлое. При сопоставлении прошлого и настоящего используйте явные ориентиры then, now, last year, today. Present Continuous применим для текущих изменений.
+C|Last year she worked in another office.|Last year she works in another office.|Прошлое.
+C|Now she works here permanently.|Now she worked here permanently.|Актуальный факт.
+C|Yesterday we sent the report.|Yesterday we send the report.|Завершённое прошлое.
+V|Last year she|worked in another office.|Прошлое.
+V|Now she|works here permanently.|Актуальный факт.
+V|Yesterday we|sent the report.|Завершённое прошлое.
+F|Last year she ___ in another office. (worked/works)|worked|Прошлое.
+F|Now she ___ here permanently. (worked/works)|works|Актуальный факт.
+F|Yesterday we ___ the report. (sent/send)|sent|Завершённое прошлое.
+F|Every day he ___ the mailbox. (текущая привычка) (checked/checks)|checks|Simple present.
+F|Today we ___ a new form right now. (are testing/was testing)|are testing|Текущий процесс.
+B|Last year we used paper forms.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Now we use an online system.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|This week we are testing a new feature.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Our team reviews feedback every day.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Our team reviews feedback every day.|Our team does not review feedback every day.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I lived in Bukhara last year.|Did I live in Bukhara last year?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I am learning English this month.|I am not learning English this month.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Перепишите целиком, исправив выделенную форму: Every day he [checked] the mailbox. (текущая привычка)|Every day he checks the mailbox.|Simple present.
+E|Last year she [works] in another office. — замените только форму в скобках.|worked|Прошлое.
+E|Now she [worked] here permanently. — замените только форму в скобках.|works|Актуальный факт.
+E|Yesterday we [send] the report. — замените только форму в скобках.|sent|Завершённое прошлое.
+READ|Then and now|Last year we used paper forms. Now we use an online system. This week we are testing a new feature. Our team reviews feedback every day.
+RQ|What did they use last year?|paper forms|Ответ по первому предложению текста.
+RQ|What do they use now?|an online system|Ответ по предложению 2 текста.
+RQ|What are they testing?|a new feature|Ответ по предложению 3 текста.
+L|I lived in Bukhara last year. Now I live in Tashkent. I am learning English this month.
+LQ|Where did the speaker live last year?|in Bukhara|Ответ по предложению 1 аудио.
+LQ|Where does the speaker live now?|in Tashkent|Ответ по предложению 2 аудио.
+LQ|What is the speaker learning?|English|Ответ по предложению 3 аудио.
+S|Сравните свою прошлую и текущую работу.|Last year I worked in a small office. Now I work in a larger team.
+W|Напишите сравнение двух периодов деятельности отдела.|Last year we used paper forms. Now we use a digital service. We are improving it this week.
+X|Last Monday I ___ the team. (met/meet)|met|Прошлое.
+X|She ___ here now. (сейчас живёт) (lived/lives)|lives|Настоящее состояние.
+X|The office ___ closed yesterday. (was/is)|was|Прошлое состояние.
+# Past Simple versus Present Perfect|Прошедшее событие и актуальный результат
+R|Past Simple обычно используется с завершённым временем: yesterday, in 2023. Present Perfect связывает событие с настоящим без указания завершённого момента; период today/this week может ещё продолжаться. В американской речи Past Simple с just/already/yet распространён; здесь отрабатывается британская учебная норма.
+C|I sent the file yesterday.|I have sent the file yesterday.|Yesterday.
+C|I have sent the file, so you can open it now.|I have send the file, so you can open it now.|Present Perfect.
+C|She visited Paris in 2019.|She has visited Paris in 2019.|Завершённая дата.
+V|I sent|the file yesterday.|Yesterday.
+V|I have sent the file,|so you can open it now.|Present Perfect.
+V|She visited|Paris in 2019.|Завершённая дата.
+F|I ___ the file yesterday. (sent/have sent)|sent|Yesterday.
+F|I ___ the file, so you can open it now. (have send/have sent)|have sent|Present Perfect.
+F|She ___ Paris in 2019. (visited/has visited)|visited|Завершённая дата.
+F|Have you ever ___ Paris? (visit/visited)|visited|Опыт.
+F|We ___ the audit last month. (finished/have finished)|finished|Завершённый период.
+B|We received the request on Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We have checked all the documents.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager approved the draft yesterday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We have sent the final version.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We received the request on Monday.|We did not receive the request on Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We have checked all the documents.|Have we checked all the documents?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The manager approved the draft yesterday.|The manager did not approve the draft yesterday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We have sent the final version.|Have we sent the final version?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I [have sent] the file yesterday. — замените только форму в скобках.|sent|Yesterday.
+E|I [have send] the file, so you can open it now. — замените только форму в скобках.|have sent|Present Perfect.
+E|She [has visited] Paris in 2019. — замените только форму в скобках.|visited|Завершённая дата.
+READ|A task update|We received the request on Monday. We have checked all the documents. The manager approved the draft yesterday. We have sent the final version.
+RQ|When did they receive the request?|on Monday|Ответ по первому предложению текста.
+RQ|What have they checked?|all the documents|Ответ по предложению 2 текста.
+RQ|When did the manager approve the draft?|yesterday|Ответ по предложению 3 текста.
+L|I bought a ticket yesterday. I have packed my bag. The train leaves at eight.
+LQ|When did the speaker buy the ticket?|yesterday|Ответ по предложению 1 аудио.
+LQ|What has the speaker packed?|my bag|Ответ по предложению 2 аудио.
+LQ|When does the train leave?|at eight|Ответ по предложению 3 аудио.
+S|Назовите событие с датой и его актуальный результат.|I bought a ticket yesterday. I have packed my bag, so I am ready.
+W|Напишите статус с датами прошлых действий и результатами к настоящему.|We received the request on Monday. We checked the documents yesterday. We have sent the reply.
+X|He ___ at noon yesterday. (called/has called)|called|Точное прошлое.
+X|We have ___ your message. (receive/received)|received|Результат.
+X|They ___ here in 2020. (moved/have moved)|moved|Завершённая дата.
+# Simple versus Continuous|Факт и процесс
+R|Simple рассматривает событие как целое, привычку или состояние. Continuous показывает процесс вокруг ориентира. Present: I read/I am reading. Past: I read/I was reading. Future: I will read/I will be reading. Continuous не доказывает завершённость, а Simple не обязательно обозначает короткое действие.
+C|At noon yesterday I was reading the report.|At noon yesterday I was read the report.|Процесс.
+C|I read the whole report yesterday.|I readed the whole report yesterday.|Завершённое событие; read /red/.
+C|Right now she is checking the data.|Right now she is check the data.|Процесс.
+V|At noon yesterday I|was reading the report.|Процесс.
+V|I read the|whole report yesterday.|Завершённое событие; read /red/.
+V|Right now she|is checking the data.|Процесс.
+F|At noon yesterday I ___ the report. (was reading/was read)|was reading|Процесс.
+F|I ___ the whole report yesterday. (readed/read)|read|Завершённое событие; read /red/.
+F|Right now she ___ the data. (is checking/is check)|is checking|Процесс.
+F|She ___ the data every week. (check/checks)|checks|Привычка.
+F|At ten tomorrow I ___. (will be working/will working)|will be working|Будущий процесс.
+B|I check the figures every Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Yesterday I checked the final figures.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|At noon today I am checking a different table.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Tomorrow at noon I will be reviewing the report.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: I check the figures every Monday.|I do not check the figures every Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I was writing when the phone rang.|Was I writing when the phone rang?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I finished the letter at six.|I did not finish the letter at six.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I am printing it now.|Am I printing it now?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|At noon yesterday I [was read] the report. — замените только форму в скобках.|was reading|Процесс.
+E|I [readed] the whole report yesterday. — замените только форму в скобках.|read|Завершённое событие; read /red/.
+E|Right now she [is check] the data. — замените только форму в скобках.|is checking|Процесс.
+READ|One task, several views|I check the figures every Monday. Yesterday I checked the final figures. At noon today I am checking a different table. Tomorrow at noon I will be reviewing the report.
+RQ|When does the speaker usually check the figures?|every Monday|Ответ по первому предложению текста.
+RQ|What did the speaker check yesterday?|the final figures|Ответ по предложению 2 текста.
+RQ|What is the speaker checking today?|a different table|Ответ по предложению 3 текста.
+L|I was writing when the phone rang. I finished the letter at six. I am printing it now.
+LQ|What was the speaker doing?|writing|Ответ по предложению 1 аудио.
+LQ|When did the speaker finish the letter?|at six|Ответ по предложению 2 аудио.
+LQ|What is the speaker doing now?|printing it|Ответ по предложению 3 аудио.
+S|Расскажите о привычке, завершённом деле и процессе в прошлом.|I check messages every morning. I checked them yesterday. I was checking them when Ali arrived.
+W|Опишите один процесс в разных временных контекстах.|I review reports every week. Yesterday I reviewed the budget report. At noon tomorrow I will be reviewing another report.
+X|When the phone rang, I ___. (was writing/was write)|was writing|Фон.
+X|He ___ the answer. (is knowing/knows)|knows|Состояние.
+X|They ___ at noon. (will be travelling/will travelling)|will be travelling|Будущий процесс.
+# Perfect across reference points|Предшествование относительно ориентира
+R|Present Perfect связывает прошлое с настоящим, Past Perfect — с прошлым ориентиром, Future Perfect — с будущим. Структуры have/has, had, will have + V3. Сравнивайте не только время события, но и момент, к которому оно оценивается.
+C|The room is ready now. We have prepared it.|The room is ready now. We have prepare it.|Результат сейчас.
+C|When she arrived, we had prepared the room.|When she arrived, we had prepare the room.|До прошлого ориентира.
+C|By her arrival tomorrow, we will have prepared the room.|By her arrival tomorrow, we will have prepare the room.|До будущего ориентира.
+V|The room is ready|now. We have prepared it.|Результат сейчас.
+V|When she arrived, we|had prepared the room.|До прошлого ориентира.
+V|By her arrival tomorrow, we|will have prepared the room.|До будущего ориентира.
+F|The room is ready now. We ___ it. (have prepared/have prepare)|have prepared|Результат сейчас.
+F|When she arrived, we ___ the room. (had prepare/had prepared)|had prepared|До прошлого ориентира.
+F|By her arrival tomorrow, we ___ the room. (will have prepared/will have prepare)|will have prepared|До будущего ориентира.
+F|I have ___ the summary. (wrote/written)|written|V3.
+F|Before noon yesterday she had ___ the file. (sent/send)|sent|Had + V3.
+B|We have completed the first phase.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Before the review, we had collected the samples.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|By next Friday we will have completed the second phase.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager will review the results next week.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We have completed the first phase.|We have not completed the first phase.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The manager will review the results next week.|Will the manager review the results next week?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I have read the report.|I have not read the report.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I had read the draft before the meeting.|Had I read the draft before the meeting?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|The room is ready now. We [have prepare] it. — замените только форму в скобках.|have prepared|Результат сейчас.
+E|When she arrived, we [had prepare] the room. — замените только форму в скобках.|had prepared|До прошлого ориентира.
+E|By her arrival tomorrow, we [will have prepare] the room. — замените только форму в скобках.|will have prepared|До будущего ориентира.
+READ|Milestones|We have completed the first phase. Before the review, we had collected the samples. By next Friday we will have completed the second phase. The manager will review the results next week.
+RQ|What have they completed?|the first phase|Ответ по первому предложению текста.
+RQ|What had they collected?|the samples|Ответ по предложению 2 текста.
+RQ|When will they have completed the second phase?|by next Friday|Ответ по предложению 3 текста.
+L|I have read the report. I had read the draft before the meeting. By tomorrow I will have checked the figures.
+LQ|What has the speaker read?|the report|Ответ по предложению 1 аудио.
+LQ|What had the speaker read?|the draft|Ответ по предложению 2 аудио.
+LQ|What will the speaker have checked?|the figures|Ответ по предложению 3 аудио.
+S|Объясните три результата с разными ориентирами.|I have finished the report. I had checked the figures before the meeting. By Friday I will have sent it.
+W|Составьте три контрольные точки одного проекта.|We have completed phase one. Before the meeting we had collected the data. By Friday we will have completed phase two.
+X|By Friday they will have ___ the task. (completed/complete)|completed|Future Perfect.
+X|He has ___ the printer. (broke/broken)|broken|Present Perfect.
+X|We had ___ our seats before the meeting began. (taken/took)|taken|Past Perfect.
+# Duration and time expressions|Длительность и временные выражения
+R|For обозначает период, since — начало периода, ago — расстояние назад от момента речи, by — крайний ориентир, until — продолжение до ориентира. Perfect Continuous часто подчёркивает длительность до настоящего, прошлого или будущего. Для состояний обычно используется Simple Perfect.
+C|I have worked here since 2020.|I have worked here for 2020.|Точка начала.
+C|We have been waiting for two hours.|We have been waiting since two hours.|Период.
+C|She arrived two hours ago.|She arrived two hours since.|Расстояние назад.
+V|I have worked|here since 2020.|Точка начала.
+V|We have been|waiting for two hours.|Период.
+V|She arrived|two hours ago.|Расстояние назад.
+F|I have worked here ___ 2020. (since/for)|since|Точка начала.
+F|We have been waiting ___ two hours. (since/for)|for|Период.
+F|She arrived two hours ___. (ago/since)|ago|Расстояние назад.
+F|Submit the report ___ Friday. (не позднее) (until/by)|by|Крайний срок.
+F|We will stay ___ Friday. (продолжение) (until/by)|until|Until.
+B|We have been waiting since Monday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The supplier promised delivery by Friday.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We will keep the office open until six.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We need to revise the plan if the delivery is late.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We have been waiting since Monday.|We have not been waiting since Monday.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We will keep the office open until six.|Will we keep the office open until six?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We need to revise the plan if the delivery is late.|We do not need to revise the plan if the delivery is late.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I have lived here for five years.|Have I lived here for five years?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I have worked here [for] 2020. — замените только форму в скобках.|since|Точка начала.
+E|We have been waiting [since] two hours. — замените только форму в скобках.|for|Период.
+E|She arrived two hours [since]. — замените только форму в скобках.|ago|Расстояние назад.
+READ|A deadline and a delay|We have been waiting since Monday. The supplier promised delivery by Friday. We will keep the office open until six. We need to revise the plan if the delivery is late.
+RQ|Since when have they been waiting?|since Monday|Ответ по первому предложению текста.
+RQ|What is the delivery deadline?|by Friday|Ответ по предложению 2 текста.
+RQ|Until when will the office remain open?|until six|Ответ по предложению 3 текста.
+L|I have lived here for five years. My colleague arrived two days ago. We will work until noon.
+LQ|How long has the speaker lived here?|five years|Ответ по предложению 1 аудио.
+LQ|When did the colleague arrive?|two days ago|Ответ по предложению 2 аудио.
+LQ|Until when will they work?|until noon|Ответ по предложению 3 аудио.
+S|Опишите длительность, момент начала, прошлое событие и срок.|I have worked here since June. I arrived two hours ago. I will finish by Friday.
+W|Напишите записку о сроках проекта с since, for, by и until.|We have been testing since Monday. We will work until Thursday. By Friday we will have completed the review.
+X|I have known her ___ three years. (for/since)|for|Период.
+X|By noon we will have been ___ for four hours. (work/working)|working|Длительность к сроку.
+X|He left an hour ___. (ago/for)|ago|Ago.
+# Narrative integration|Связный рассказ о прошлом
+R|В рассказе Past Simple двигает последовательность событий, Past Continuous показывает фон, Past Perfect объясняет более раннее событие, Past Perfect Continuous — длительность до прошлого ориентира. Не перегружайте текст Perfect, если хронология уже ясна. Сохраняйте ориентир.
+C|I was checking the screen when the power failed.|I was checking the screen when the power fail.|Основное событие.
+C|Before the meeting began, we had printed the agenda.|Before the meeting began, we had print the agenda.|Более раннее действие.
+C|At noon they were waiting for a reply.|At noon they were wait for a reply.|Фон.
+V|I was checking the|screen when the power failed.|Основное событие.
+V|Before the meeting began,|we had printed the agenda.|Более раннее действие.
+V|At noon they were|waiting for a reply.|Фон.
+F|I was checking the screen when the power ___. (failed/fail)|failed|Основное событие.
+F|Before the meeting began, we had ___ the agenda. (print/printed)|printed|Более раннее действие.
+F|At noon they ___ for a reply. (were waiting/were wait)|were waiting|Фон.
+F|She was tired because she had been ___ for hours. (work/working)|working|Длительность до момента.
+F|The technician arrived and ___ the problem. (fixed/fix)|fixed|Последовательность.
+B|We had prepared the slides before the meeting.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|While we were testing the projector, the screen froze.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The technician arrived at ten.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|He restarted the system and the meeting began.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We had prepared the slides before the meeting.|We had not prepared the slides before the meeting.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The technician arrived at ten.|Did the technician arrive at ten?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I had been travelling for three hours when the bus stopped.|I had not been travelling for three hours when the bus stopped.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The driver called for help.|Did the driver call for help?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I was checking the screen when the power [fail]. — замените только форму в скобках.|failed|Основное событие.
+E|Before the meeting began, we had [print] the agenda. — замените только форму в скобках.|printed|Более раннее действие.
+E|At noon they [were wait] for a reply. — замените только форму в скобках.|were waiting|Фон.
+READ|An unexpected delay|We had prepared the slides before the meeting. While we were testing the projector, the screen froze. The technician arrived at ten. He restarted the system and the meeting began.
+RQ|What had they prepared?|the slides|Ответ по первому предложению текста.
+RQ|What froze?|the screen|Ответ по предложению 2 текста.
+RQ|When did the technician arrive?|at ten|Ответ по предложению 3 текста.
+L|I had been travelling for three hours when the bus stopped. The driver called for help. We arrived at noon.
+LQ|How long had the speaker been travelling?|three hours|Ответ по предложению 1 аудио.
+LQ|Who called for help?|the driver|Ответ по предложению 2 аудио.
+LQ|When did they arrive?|at noon|Ответ по предложению 3 аудио.
+S|Расскажите историю с фоном, ранним событием и реакцией.|We had prepared the room. While we were waiting, the lights went out. The technician fixed the problem.
+W|Напишите учебный рассказ об инциденте, ясно отделяя фон от событий.|We had checked the screen before the meeting. While we were presenting, it froze. The technician arrived and restarted it. The meeting continued.
+X|The team had ___ before I arrived. (left/leave)|left|Предшествование.
+X|While we were working, the phone ___. (ringed/rang)|rang|Прерывание.
+X|After the call I ___ a summary. (wrote/written)|wrote|Past Simple.
+# Future choices in context|Выбор будущей конструкции
+R|Будущее не сводится к will. Сравнивайте намерение, договорённость, расписание, прогноз и срок. Future Continuous описывает процесс в будущем, Perfect — результат к ориентиру. В придаточном времени обычно present; в косвенном вопросе возможно will. Отмечайте неопределённость прогнозов.
+C|The timetable says the train leaves at nine.|The timetable says the train leave at nine.|Расписание.
+C|I promise I will call you.|I promise I will calls you.|Обещание.
+C|We are going to review the proposal.|We are going to reviews the proposal.|Намерение.
+V|The timetable says the|train leaves at nine.|Расписание.
+V|I promise I|will call you.|Обещание.
+V|We are going|to review the proposal.|Намерение.
+F|The timetable says the train ___ at nine. (leaves/leave)|leaves|Расписание.
+F|I promise I ___ you. (will calls/will call)|will call|Обещание.
+F|We are going to ___ the proposal. (review/reviews)|review|Намерение.
+F|At noon tomorrow we ___ the supplier. (will meeting/will be meeting)|will be meeting|Процесс в будущем.
+F|By Friday we ___ the contract. (will have signed/will have sign)|will have signed|Результат.
+B|The workshop starts at nine.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are meeting the trainer at eight.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We may change the lunch break.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|By five we will have completed the course.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The workshop starts at nine.|The workshop does not start at nine.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are meeting the trainer at eight.|Are we meeting the trainer at eight?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We may change the lunch break.|We may not change the lunch break.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I am going to study tonight.|Am I going to study tonight?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|The timetable says the train [leave] at nine. — замените только форму в скобках.|leaves|Расписание.
+E|I promise I [will calls] you. — замените только форму в скобках.|will call|Обещание.
+E|We are going to [reviews] the proposal. — замените только форму в скобках.|review|Намерение.
+READ|A plan with alternatives|The workshop starts at nine. We are meeting the trainer at eight. We may change the lunch break. By five we will have completed the course.
+RQ|When does the workshop start?|at nine|Ответ по первому предложению текста.
+RQ|When are they meeting the trainer?|at eight|Ответ по предложению 2 текста.
+RQ|What may they change?|the lunch break|Ответ по предложению 3 текста.
+L|I am going to study tonight. Tomorrow at noon I will be attending a class. By Friday I will have finished the unit.
+LQ|When is the speaker going to study?|tonight|Ответ по предложению 1 аудио.
+LQ|What will the speaker be attending?|a class|Ответ по предложению 2 аудио.
+LQ|What will the speaker have finished?|the unit|Ответ по предложению 3 аудио.
+S|Предложите план и объясните различие между намерением и договорённостью.|I am going to visit the office. I am meeting the manager at ten. By Friday I will have sent a report.
+W|Напишите расписание, договорённость, прогноз и контрольную точку.|The meeting starts at nine. We are meeting the client at ten. The delivery may be late. By Friday we will have checked the samples.
+X|I'll reply when I ___ the data. (receive/will receive)|receive|Придаточное времени.
+X|We ___ the client tomorrow at ten. (are visit/are visiting)|are visiting|Договорённость.
+X|The delivery ___ late. (may arrive/may arrives)|may arrive|Вероятность.
+# Reporting trends and evidence|Данные, тенденции и доказательства
+R|При описании данных Past Simple подходит для завершённого периода, Present Simple — содержания графика и общих закономерностей, Present Perfect — изменений до настоящего, Continuous — текущего тренда. Будущие значения маркируйте как прогнозы, не факты. Указывайте единицы и даты.
+C|The chart shows monthly totals.|The chart show monthly totals.|Содержание графика.
+C|Sales rose in 2022. (завершённый год)|Sales have risen in 2022. (завершённый год)|Past Simple.
+C|Costs have fallen since January.|Costs have fell since January.|Present Perfect.
+V|The chart|shows monthly totals.|Содержание графика.
+V|Sales rose|in 2022.|Past Simple.
+V|Costs have|fallen since January.|Present Perfect.
+F|The chart ___ monthly totals. (shows/show)|shows|Содержание графика.
+F|Sales ___ in 2022. (завершённый год) (have risen/rose)|rose|Past Simple.
+F|Costs ___ since January. (have fallen/have fell)|have fallen|Present Perfect.
+F|Demand ___ at the moment. (is grow/is growing)|is growing|Тренд.
+F|We expect sales ___ next year. (will rise/will rises)|will rise|Прогноз.
+B|The chart shows monthly requests.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Requests rose in March.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Response times have fallen since April.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team expects demand will rise next month.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The chart shows monthly requests.|The chart does not show monthly requests.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Requests rose in March.|Did requests rise in March?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: Response times have fallen since April.|Response times have not fallen since April.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The team expects demand will rise next month.|Does the team expect demand will rise next month?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|The chart [show] monthly totals. — замените только форму в скобках.|shows|Содержание графика.
+E|Sales [have risen] in 2022. (завершённый год) — замените только форму в скобках.|rose|Past Simple.
+E|Costs [have fell] since January. — замените только форму в скобках.|have fallen|Present Perfect.
+READ|A fictional performance review|The chart shows monthly requests. Requests rose in March. Response times have fallen since April. The team expects demand will rise next month.
+RQ|What does the chart show?|monthly requests|Ответ по первому предложению текста.
+RQ|When did requests rise?|in March|Ответ по предложению 2 текста.
+RQ|What has fallen?|response times|Ответ по предложению 3 текста.
+L|The table shows weekly sales. Sales fell in June. Demand is rising now.
+LQ|What does the table show?|weekly sales|Ответ по предложению 1 аудио.
+LQ|When did sales fall?|in June|Ответ по предложению 2 аудио.
+LQ|What is rising?|demand|Ответ по предложению 3 аудио.
+S|Опишите вымышленные данные за завершённый период и текущий тренд.|In this example, sales rose last month. Demand is rising now. We expect costs will fall.
+W|Напишите аналитический абзац на учебных данных; отделите факт, тренд и прогноз.|The chart shows monthly requests. Requests rose in March. Response times have fallen since April. We expect demand will rise next month.
+X|The number of requests ___ since June. (has increased/have increased)|has increased|Number + has.
+X|The team ___ 50 cases last month. (record/recorded)|recorded|Завершённый период.
+X|The system ___ gradually. (is improving/is improve)|is improving|Continuous.
+# Professional tense mastery|Профессиональное владение временами
+R|В рабочем отчёте Present Simple описывает функции, Past Simple — датированные действия, Perfect — статус результата, Continuous — текущие процессы, будущие конструкции — следующие шаги. В каждом абзаце сохраняйте ясный временной ориентир. Перечитайте и проверьте согласование, вспомогательные и V3.
+C|Our department handles requests every day.|Our department handle requests every day.|Постоянная функция.
+C|We received the request yesterday.|We have received the request yesterday.|Датированное событие.
+C|We have checked the documents; they are ready now.|We have check the documents; they are ready now.|Актуальный результат.
+V|Our department handles|requests every day.|Постоянная функция.
+V|We received|the request yesterday.|Датированное событие.
+V|We have checked the|documents; they are ready now.|Актуальный результат.
+F|Our department ___ requests every day. (handles/handle)|handles|Постоянная функция.
+F|We ___ the request yesterday. (have received/received)|received|Датированное событие.
+F|We ___ the documents; they are ready now. (have checked/have check)|have checked|Актуальный результат.
+F|We ___ the draft now. (are review/are reviewing)|are reviewing|Текущий процесс.
+F|By Friday we ___ the final reply. (will have sent/will have send)|will have sent|Контрольная точка.
+B|Our team manages incoming applications.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We received a request yesterday.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|We have checked the documents.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are preparing a reply and will send it tomorrow.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Our team manages incoming applications.|Our team does not manage incoming applications.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We received a request yesterday.|Did we receive a request yesterday?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We have checked the documents.|We have not checked the documents.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are preparing a reply and will send it tomorrow.|Are we preparing a reply, and will we send it tomorrow?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|Our department [handle] requests every day. — замените только форму в скобках.|handles|Постоянная функция.
+E|We [have received] the request yesterday. — замените только форму в скобках.|received|Датированное событие.
+E|We [have check] the documents; they are ready now. — замените только форму в скобках.|have checked|Актуальный результат.
+READ|A management briefing|Our team manages incoming applications. We received a request yesterday. We have checked the documents. We are preparing a reply and will send it tomorrow.
+RQ|What does the team manage?|incoming applications|Ответ по первому предложению текста.
+RQ|When did they receive the request?|yesterday|Ответ по предложению 2 текста.
+RQ|What have they checked?|the documents|Ответ по предложению 3 текста.
+L|The team completed the review on Monday. We have identified two issues. By Friday we will have prepared a plan.
+LQ|When did the team complete the review?|on Monday|Ответ по предложению 1 аудио.
+LQ|How many issues have they identified?|two|Ответ по предложению 2 аудио.
+LQ|What will they have prepared?|a plan|Ответ по предложению 3 аудио.
+S|Доложите руководителю: функция, сделанное, текущий статус, следующий шаг.|We manage requests. We received one yesterday. We have checked it. We are preparing a reply. We will send it tomorrow.
+W|Напишите профессиональный статус из пяти предложений с четырьмя временными формами и объясните выбор.|Our team manages applications. We received the request on Monday. We have checked the documents. We are preparing a reply. By Friday we will have sent the final version.
+X|Before the meeting we had ___ the agenda. (prepared/prepare)|prepared|Предшествование.
+X|The team has been ___ since Monday. (work/working)|working|Длительность.
+X|We will call when the client ___. (replies/will reply)|replies|Придаточное времени.

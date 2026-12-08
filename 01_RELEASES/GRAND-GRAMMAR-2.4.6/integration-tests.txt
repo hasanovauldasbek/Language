@@ -1,0 +1,17 @@
+PASS portal 16 available / 25 entries; all portal links present
+PASS part 01: loads, 16 accessible / 25 parts, links resolve
+PASS part 02: loads, 16 accessible / 25 parts, links resolve
+PASS part 03: loads, 16 accessible / 25 parts, links resolve
+PASS part 04: loads, 16 accessible / 25 parts, links resolve
+PASS part 05: loads, 16 accessible / 25 parts, links resolve
+PASS part 06: loads, 16 accessible / 25 parts, links resolve
+PASS part 07: loads, 16 accessible / 25 parts, links resolve
+PASS part 08: loads, 16 accessible / 25 parts, links resolve
+PASS part 09: loads, 16 accessible / 25 parts, links resolve
+PASS part 10: loads, 16 accessible / 25 parts, links resolve
+PASS part 11: loads, 16 accessible / 25 parts, links resolve
+PASS part 12: loads, 16 accessible / 25 parts, links resolve
+PASS part 13: loads, 16 accessible / 25 parts, links resolve
+PASS part 14: loads, 16 accessible / 25 parts, links resolve
+PASS part 15: loads, 16 accessible / 25 parts, links resolve
+PASS part 16: loads, 16 accessible / 25 parts, links resolve

@@ -1,0 +1,370 @@
+# Can and could: ability|Способность и возможность
+R|Can + V1 обозначает способность или доступную возможность. Could часто описывает общую способность в прошлом, а также условную возможность. Для успешного единичного действия в прошлом в утверждении часто используют managed to или was able to. После can/could нет to и окончания -s.
+C|She can speak English.|She can to speak English.|Can + V1.
+C|He could swim when he was six.|He can swim when he was six.|Общая способность в прошлом.
+C|They can use the room today.|They can uses the room today.|После can — V1.
+V|She can|speak English.|Can + V1.
+V|He could swim|when he was six.|Общая способность в прошлом.
+V|They can use|the room today.|После can — V1.
+F|She can ___ English. (speak/to speak)|speak|Can + V1.
+F|He ___ swim when he was six. (can/could)|could|Общая способность в прошлом.
+F|They can ___ the room today. (use/uses)|use|После can — V1.
+F|I ___ open the locked door yesterday. (could to/managed to)|managed to|Единичное успешное действие: managed to.
+F|Can she ___ a car? (drive/drives)|drive|Can + subject + V1.
+B|Lina can type quickly.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|She could read English at age ten.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Yesterday she managed to repair a printer.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|She will be able to teach beginners next month.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте общий вопрос: She can drive.|Can she drive?|Can перед подлежащим.
+T|Сделайте отрицание через cannot: They can enter.|They cannot enter.|Cannot пишется слитно.
+T|Выразите способность в прошлом: I can swim. (at age six)|I could swim at age six.|Could — общая прошлая способность.
+T|Выразите будущую способность: He can travel. (next year)|He will be able to travel next year.|Will be able to.
+E|She can [to speak] English. — замените только форму в скобках.|speak|Can + V1.
+E|He [can] swim when he was six. — замените только форму в скобках.|could|Общая способность в прошлом.
+E|They can [uses] the room today. — замените только форму в скобках.|use|После can — V1.
+READ|A practical course|Lina can type quickly. She could read English at age ten. Yesterday she managed to repair a printer. She will be able to teach beginners next month.
+RQ|What can Lina do quickly?|type|Ответ по первому предложению текста.
+RQ|At what age could she read English?|ten|Ответ по предложению 2 текста.
+RQ|What did she manage to repair?|a printer|Ответ по предложению 3 текста.
+L|I can speak two languages. My colleague can fix computers. We managed to finish before noon.
+LQ|How many languages can the speaker speak?|two|Ответ по предложению 1 аудио.
+LQ|What can the colleague fix?|computers|Ответ по предложению 2 аудио.
+LQ|When did we finish?|before noon|Ответ по предложению 3 аудио.
+S|Опишите нынешние навыки, прошлые навыки и будущую цель.|I can write emails. I could read at age six. I will be able to give a presentation next year.
+W|Составьте описание навыков кандидата с can, could и be able to.|She can manage schedules. She could use spreadsheets at school. After training she will be able to analyse data.
+X|We will ___ travel next week. (be able to/can to)|be able to|Will be able to — будущая способность.
+X|He could ___ at age five. (reading/read)|read|Could + V1.
+X|She ___ access the file. (cannot/cans not)|cannot|Отрицание cannot.
+# Permission and polite requests|Разрешение и вежливые просьбы
+R|Can I...? — обычная просьба о разрешении; May I...? звучит формальнее; Could I...? — вежливая просьба. Could you...? — просьба к собеседнику, не обязательно прошлое. Ответ Yes, you can/may зависит от регистра. Не ставим to после модального глагола.
+C|Could you send the document, please?|Could you to send the document, please?|Could + V1.
+C|May I enter the room?|May to I enter the room?|May I + V1.
+C|Can we use this desk?|Can we using this desk?|Can + V1.
+V|Could you send|the document, please?|Could + V1.
+V|May I|enter the room?|May I + V1.
+V|Can we|use this desk?|Can + V1.
+F|Could you ___ the document, please? (send/to send)|send|Could + V1.
+F|___ I enter the room? (May to/May)|May|May I + V1.
+F|Can we ___ this desk? (use/using)|use|Can + V1.
+F|Could I ___ your pen? (borrowed/borrow)|borrow|Could I + V1.
+F|You may ___ now. (leave/leaves)|leave|May + V1.
+B|A visitor asks to use the waiting room.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The receptionist gives permission.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The visitor asks for a glass of water.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The receptionist offers a seat near the door.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Преобразуйте в вежливую просьбу с could: Send me the link.|Could you send me the link?|Could you + V1.
+T|Спросите формальное разрешение с may: I enter the room.|May I enter the room?|May I + V1.
+T|Спросите разрешение с can: We use the printer.|Can we use the printer?|Can we + V1.
+T|Исправьте форму: Could you to wait here?|Could you wait here?|После could нет to.
+E|Could you [to send] the document, please? — замените только форму в скобках.|send|Could + V1.
+E|[May to] I enter the room? — замените только форму в скобках.|May|May I + V1.
+E|Can we [using] this desk? — замените только форму в скобках.|use|Can + V1.
+READ|At the reception desk|A visitor asks to use the waiting room. The receptionist gives permission. The visitor asks for a glass of water. The receptionist offers a seat near the door.
+RQ|What does the visitor ask to use?|the waiting room|Ответ по первому предложению текста.
+RQ|Does the receptionist give permission?|yes|Ответ по предложению 2 текста.
+RQ|What does the visitor ask for?|a glass of water|Ответ по предложению 3 текста.
+L|May I use your phone? Could you print the agenda? Please send it before noon.
+LQ|What does the speaker ask to use?|your phone|Ответ по предложению 1 аудио.
+LQ|What should be printed?|the agenda|Ответ по предложению 2 аудио.
+LQ|When should it be sent?|before noon|Ответ по предложению 3 аудио.
+S|Разыграйте диалог на ресепшене: разрешение и две просьбы.|May I come in? Could you show me the room? Could you send the link, please?
+W|Напишите вежливый запрос коллеге с could you и may I.|Could you send me the latest agenda? May I share it with the participants? Thank you for your help.
+X|Could you ___ the question? (repeat/repeated)|repeat|Вежливая просьба: V1.
+X|May I ___ a question? (asking/ask)|ask|May I + V1.
+X|___ I sit here? (Can/Does can)|Can|Can самостоятельно образует вопрос.
+# Must and have to|Обязанность и необходимость
+R|Must выражает сильную обязанность, требование или настойчивое указание. Have to часто описывает необходимость, в том числе внешние правила; различие не абсолютно. В прошлом используем had to, в будущем will have to. Must не принимает -s; have to меняется по лицу и времени.
+C|Visitors must wear a badge.|Visitors must to wear a badge.|Must + V1.
+C|She has to attend the briefing.|She have to attend the briefing.|She + has to.
+C|We had to wait yesterday.|We must to wait yesterday.|Had to — прошедшая необходимость.
+V|Visitors must|wear a badge.|Must + V1.
+V|She has to|attend the briefing.|She + has to.
+V|We had|to wait yesterday.|Had to — прошедшая необходимость.
+F|Visitors must ___ a badge. (wear/to wear)|wear|Must + V1.
+F|She ___ attend the briefing. (have to/has to)|has to|She + has to.
+F|We ___ wait yesterday. (had to/must to)|had to|Had to — прошедшая необходимость.
+F|They will ___ renew the permit next year. (must to/have to)|have to|Will have to.
+F|Does he ___ sign the form? (have to/has to)|have to|Does + have to.
+B|Visitors have to show identification.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Staff must lock the archive at night.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The supervisor has to sign the register.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Tomorrow the team will have to renew the access cards.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Поставьте в прошлое с had to: We must leave early.|We had to leave early.|Had to — прошлое.
+T|Поставьте в будущее с will have to: He has to renew the badge.|He will have to renew the badge.|Will have to.
+T|Сделайте общий вопрос: She has to sign the form.|Does she have to sign the form?|Does + have to.
+T|Исправьте форму: Visitors must to show identification.|Visitors must show identification.|Must + V1.
+E|Visitors must [to wear] a badge. — замените только форму в скобках.|wear|Must + V1.
+E|She [have to] attend the briefing. — замените только форму в скобках.|has to|She + has to.
+E|We [must to] wait yesterday. — замените только форму в скобках.|had to|Had to — прошедшая необходимость.
+READ|Office procedures|Visitors have to show identification. Staff must lock the archive at night. The supervisor has to sign the register. Tomorrow the team will have to renew the access cards.
+RQ|What do visitors have to show?|identification|Ответ по первому предложению текста.
+RQ|What must staff lock?|the archive|Ответ по предложению 2 текста.
+RQ|Who has to sign the register?|the supervisor|Ответ по предложению 3 текста.
+L|You must wear a helmet. We had to wait for approval. She has to submit the form on Monday.
+LQ|What must you wear?|a helmet|Ответ по предложению 1 аудио.
+LQ|What did we have to wait for?|approval|Ответ по предложению 2 аудио.
+LQ|When does she have to submit the form?|on Monday|Ответ по предложению 3 аудио.
+S|Объясните три обязательных правила вашей работы.|We must protect data. Visitors have to show identification. I have to submit reports on time.
+W|Напишите короткую инструкцию для посетителей с must и have to.|Visitors must wear a badge. They have to sign the register and follow safety instructions.
+X|He must ___ the report. (submit/submits)|submit|Must + V1.
+X|I ___ leave early last night. (must to/had to)|had to|Had to + V1.
+X|Do we ___ pay today? (have to/has to)|have to|Do + have to.
+# Prohibition and no obligation|Запрет и отсутствие обязанности
+R|Must not/mustn't означает запрет; do not have to и need not означают отсутствие необходимости. Не заменяйте одно другим. Can't также может выражать запрет в контексте правил. Для прошедшей ненужной обязанности употребляется didn't have to; needn't have done означает, что действие всё-таки сделали, но зря.
+C|The door is locked for safety. You must not enter.|The door is locked for safety. You do not have to enter.|Запрет входить.
+C|Attendance is optional. You do not have to come.|Attendance is optional. You must not come.|Нет обязанности.
+C|You must not share the confidential code. It is forbidden.|You do not have to share the confidential code. It is forbidden.|Запрещено раскрывать код.
+V|The door is locked for|safety. You must not enter.|Запрет входить.
+V|Attendance is optional. You|do not have to come.|Нет обязанности.
+V|You must not share the|confidential code. It is forbidden.|Запрещено раскрывать код.
+F|The door is locked for safety. You ___ enter. (must not/do not have to)|must not|Запрет входить.
+F|Attendance is optional. You ___ come. (must not/do not have to)|do not have to|Нет обязанности.
+F|You ___ share the confidential code. It is forbidden. (must not/do not have to)|must not|Запрещено раскрывать код.
+F|She ___ print a copy. A digital copy is sufficient. (must not/does not have to)|does not have to|Печатать необязательно.
+F|You ___ wait for me. (need not/need not to)|need not|Модальное need not + V1.
+B|Guests must not enter the archive.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|They do not have to print the invitation.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|They may leave their bags at reception.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They must not use the emergency exit except in an emergency.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Выразите запрет с must not: Do not enter the archive.|You must not enter the archive.|Must not — запрет.
+T|Выразите отсутствие обязанности: Printing is optional. (you, print)|You do not have to print.|Do not have to — необязательно.
+T|Замените need not на do not have to: You need not wait.|You do not have to wait.|Смысл сохраняется.
+T|Исправьте форму: She does not has to attend.|She does not have to attend.|Does + have to.
+E|The door is locked for safety. You [do not have to] enter. — замените только форму в скобках.|must not|Запрет входить.
+E|Attendance is optional. You [must not] come. — замените только форму в скобках.|do not have to|Нет обязанности.
+E|You [do not have to] share the confidential code. It is forbidden. — замените только форму в скобках.|must not|Запрещено раскрывать код.
+READ|A visitor notice|Guests must not enter the archive. They do not have to print the invitation. They may leave their bags at reception. They must not use the emergency exit except in an emergency.
+RQ|Where must guests not enter?|the archive|Ответ по первому предложению текста.
+RQ|What do guests not have to print?|the invitation|Ответ по предложению 2 текста.
+RQ|Where may they leave their bags?|at reception|Ответ по предложению 3 текста.
+L|You must not touch the equipment. You do not have to wear a tie. You need not bring a laptop.
+LQ|What must you not touch?|the equipment|Ответ по предложению 1 аудио.
+LQ|What is optional?|a tie|Ответ по предложению 2 аудио.
+LQ|What need you not bring?|a laptop|Ответ по предложению 3 аудио.
+S|Объясните посетителю два запрета и две необязательные вещи.|You must not enter the archive. You must not take photos. You do not have to print a ticket or wear a tie.
+W|Напишите правила мероприятия, различая запреты и необязательные действия.|Guests must not block exits. They do not have to bring printed invitations. They need not bring a laptop.
+X|The meeting is optional. We ___ attend. (need not/must not)|need not|Отсутствие необходимости.
+X|Photography is prohibited. Visitors ___ take photos. (do not have to/must not)|must not|Запрет.
+X|We ___ pay yesterday because it was free. (did not have to/must not to)|did not have to|Отсутствие обязанности в прошлом.
+# Should and ought to|Советы и рекомендации
+R|Should + V1 и ought to + V1 выражают совет, ожидание или умеренную обязанность. Should not — отрицательная рекомендация, не обязательно запрет. Had better + V1 — настоятельный совет с возможным негативным последствием. В вопросах обычно Should I...?; ought to менее частотно.
+C|You should check the figures.|You should to check the figures.|Should + V1.
+C|We ought to reply today.|We ought reply today.|Ought to + V1.
+C|He should not skip the training.|He should not skips the training.|Should not + V1.
+V|You should|check the figures.|Should + V1.
+V|We ought|to reply today.|Ought to + V1.
+V|He should not|skip the training.|Should not + V1.
+F|You should ___ the figures. (check/to check)|check|Should + V1.
+F|We ought ___ today. (reply/to reply)|to reply|Ought to + V1.
+F|He should not ___ the training. (skip/skips)|skip|Should not + V1.
+F|You had better ___ now. (to leave/leave)|leave|Had better + V1.
+F|___ I call the client? (Should/Do should)|Should|Should перед подлежащим.
+B|The mentor recommends daily practice.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The student should review new words.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|She ought to ask questions.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|She should not copy every answer.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Дайте совет с should: Check the address.|You should check the address.|Should + V1.
+T|Замените should на ought to: You should rest.|You ought to rest.|Ought to + V1.
+T|Сделайте отрицание без сокращения: You should ignore the warning.|You should not ignore the warning.|Should not + V1.
+T|Сделайте вопрос: I should call the client.|Should I call the client?|Should перед I.
+E|You should [to check] the figures. — замените только форму в скобках.|check|Should + V1.
+E|We ought [reply] today. — замените только форму в скобках.|to reply|Ought to + V1.
+E|He should not [skips] the training. — замените только форму в скобках.|skip|Should not + V1.
+READ|A mentor's advice|The mentor recommends daily practice. The student should review new words. She ought to ask questions. She should not copy every answer.
+RQ|What does the mentor recommend?|daily practice|Ответ по первому предложению текста.
+RQ|What should the student review?|new words|Ответ по предложению 2 текста.
+RQ|What ought she to ask?|questions|Ответ по предложению 3 текста.
+L|You should check the address. You ought to take a short break. You had better leave before six.
+LQ|What should be checked?|the address|Ответ по предложению 1 аудио.
+LQ|What ought you to take?|a short break|Ответ по предложению 2 аудио.
+LQ|When should you leave?|before six|Ответ по предложению 3 аудио.
+S|Дайте пять рекомендаций новому сотруднику с should и ought to.|You should arrive on time. You ought to check the calendar. You should ask questions and save files. You should not ignore deadlines.
+W|Напишите рекомендации по улучшению процесса с тремя should.|We should verify the figures, document changes and review the results weekly.
+X|She should ___ after work. (rest/rests)|rest|Should + V1.
+X|They ought ___ the plan. (reviewing/to review)|to review|Ought to + V1.
+X|You had better ___ the keys. (not forget/not to forget)|not forget|Had better not + V1.
+# May, might and could|Вероятность и неопределённость
+R|May, might и could + V1 выражают возможность: It might rain. Они не задают фиксированных процентов вероятности. May not/might not могут означать, что событие возможно не произойдёт. Could также выражает способность или условную возможность; контекст различает значения. Must в выводе означает сильную уверенность, не обязанность.
+C|The sky is dark. It might rain later.|The sky is dark. It might to rain later.|Might + V1.
+C|She may be late today.|She may is late today.|May + V1.
+C|The update could cause delays.|The update could causes delays.|Could + V1.
+V|The sky is dark.|It might rain later.|Might + V1.
+V|She may|be late today.|May + V1.
+V|The update|could cause delays.|Could + V1.
+F|The sky is dark. It might ___ later. (rain/to rain)|rain|Might + V1.
+F|She may ___ late today. (is/be)|be|May + V1.
+F|The update could ___ delays. (cause/causes)|cause|Could + V1.
+F|The supplier might not ___ today. (replies/reply)|reply|Might not + V1.
+F|We may ___ extra time tomorrow. (need/needed)|need|May + V1.
+B|The supplier may deliver the parts on Friday.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Bad weather might delay transport.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team could use a local supplier.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager will review the risks tomorrow.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Выразите возможность с might: It will rain tomorrow.|It might rain tomorrow.|Might не утверждает неизбежность.
+T|Выразите неопределённость с may: She is late.|She may be late.|May + be.
+T|Сделайте отрицание с might not: They might arrive today.|They might not arrive today.|Возможность отсутствия события.
+T|Исправьте форму: It could takes an hour.|It could take an hour.|Could + V1.
+E|The sky is dark. It might [to rain] later. — замените только форму в скобках.|rain|Might + V1.
+E|She may [is] late today. — замените только форму в скобках.|be|May + V1.
+E|The update could [causes] delays. — замените только форму в скобках.|cause|Could + V1.
+READ|A risk review|The supplier may deliver the parts on Friday. Bad weather might delay transport. The team could use a local supplier. The manager will review the risks tomorrow.
+RQ|When may the supplier deliver the parts?|on Friday|Ответ по первому предложению текста.
+RQ|What might delay transport?|bad weather|Ответ по предложению 2 текста.
+RQ|What alternative could the team use?|a local supplier|Ответ по предложению 3 текста.
+L|The flight might be late. The train may be available instead. We could call the travel desk.
+LQ|What might be late?|the flight|Ответ по предложению 1 аудио.
+LQ|What may be available instead?|the train|Ответ по предложению 2 аудио.
+LQ|Who could we call?|the travel desk|Ответ по предложению 3 аудио.
+S|Назовите три риска проекта и одну возможную альтернативу.|The delivery may be late. Costs might rise. The system could fail. We could use a backup system.
+W|Напишите осторожный прогноз, избегая категорических утверждений.|Demand may increase next month. Transport costs might rise. The team could review the budget if necessary.
+X|It could ___ an hour. (take/takes)|take|Could + V1.
+X|They might ___ after lunch. (arriving/arrive)|arrive|Might + V1.
+X|The plan may not ___ as expected. (work/works)|work|May not + V1.
+# Deduction: must, can't, might|Логические выводы
+R|Must + V1 выражает сильный вывод на основе признаков: The lights are on; she must be home. Can't + V1 — сильный отрицательный вывод. Might/may/could — возможное объяснение. Must not чаще обозначает запрет; отрицательный вывод обычно can't. Вывод — не доказанный факт.
+C|Her light is on and I hear her voice. She must be home.|Her light is on and I hear her voice. She must is home.|Must + be для сильного вывода.
+C|The box is empty. It cannot contain the files.|The box is empty. It cannot contains the files.|Cannot + V1.
+C|I am not sure. He might be in a meeting.|I am not sure. He might is in a meeting.|Might выражает неопределённость.
+V|Her light is on and I|hear her voice. She must be home.|Must + be для сильного вывода.
+V|The box is empty.|It cannot contain the files.|Cannot + V1.
+V|I am not sure. He|might be in a meeting.|Might выражает неопределённость.
+F|Her light is on and I hear her voice. She must ___ home. (be/is)|be|Must + be для сильного вывода.
+F|The box is empty. It cannot ___ the files. (contains/contain)|contain|Cannot + V1.
+F|I am not sure. He might ___ in a meeting. (be/is)|be|Might выражает неопределённость.
+F|The printer is unplugged. It can't ___ now. (works/work)|work|Can't + V1.
+F|The keys are missing. They could ___ in the car. (be/are)|be|Could + be — возможное объяснение.
+B|The folder is empty.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The assistant thinks the file might be on the server.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The server is offline.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team checks the paper copies instead.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Выразите сильный вывод с must: She is probably at work.|She must be at work.|Must + be, более сильный вывод.
+T|Выразите сильный отрицательный вывод: It is impossible that he is here. (can't)|He can't be here.|Can't + be.
+T|Выразите возможность: Perhaps the key is in the drawer. (might)|The key might be in the drawer.|Might + be.
+T|Исправьте форму: They must are busy.|They must be busy.|Must + V1.
+E|Her light is on and I hear her voice. She must [is] home. — замените только форму в скобках.|be|Must + be для сильного вывода.
+E|The box is empty. It cannot [contains] the files. — замените только форму в скобках.|contain|Cannot + V1.
+E|I am not sure. He might [is] in a meeting. — замените только форму в скобках.|be|Might выражает неопределённость.
+READ|A missing document|The folder is empty. The assistant thinks the file might be on the server. The server is offline. The team checks the paper copies instead.
+RQ|What is empty?|the folder|Ответ по первому предложению текста.
+RQ|Where might the file be?|on the server|Ответ по предложению 2 текста.
+RQ|Is the server online?|no|Ответ по предложению 3 текста.
+L|The meeting room is locked. The visitors might be at reception. The receptionist can confirm their location.
+LQ|What is locked?|the meeting room|Ответ по предложению 1 аудио.
+LQ|Where might the visitors be?|at reception|Ответ по предложению 2 аудио.
+LQ|Who can confirm their location?|the receptionist|Ответ по предложению 3 аудио.
+S|Предложите три объяснения отсутствующего документа, различая уверенность.|It might be in the archive. It could be on the server. It cannot be in this empty folder.
+W|Напишите короткую записку о проблеме, отделяя наблюдения от предположений.|The server is offline. The issue might be a network fault. The technician must check the connection before we draw a conclusion.
+X|The shop is closed and dark. It must ___ closed for the day. (be/is)|be|Must + be, вывод.
+X|He is in Paris now. He can't ___ in London at the same time. (is/be)|be|Can't + V1.
+X|The email is delayed. There might ___ a network issue. (be/is)|be|Might + be.
+# Modal perfect|Модальные конструкции о прошлом
+R|Modal + have + V3 относится к прошлому: might have lost — возможное прошлое; must have left — сильный вывод; can't have left — отрицательный вывод; should have checked — сожаление или критика; could have helped — возможная или неиспользованная возможность. Контекст определяет смысл.
+C|She might have missed the bus.|She might have miss the bus.|Modal + have + V3.
+C|He must have forgotten the password.|He must have forgot the password.|Forget → forgotten.
+C|We should have checked the figures.|We should have check the figures.|Should have + V3.
+V|She might have|missed the bus.|Modal + have + V3.
+V|He must have|forgotten the password.|Forget → forgotten.
+V|We should have|checked the figures.|Should have + V3.
+F|She might have ___ the bus. (missed/miss)|missed|Modal + have + V3.
+F|He must have ___ the password. (forgot/forgotten)|forgotten|Forget → forgotten.
+F|We should have ___ the figures. (checked/check)|checked|Should have + V3.
+F|They can't have ___ the file. (saw/seen)|seen|See → seen.
+F|I could have ___ you yesterday. (helped/help)|helped|Could have + V3.
+B|The team missed the deadline.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager thinks the email might have gone to spam.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The assistant should have checked the inbox.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team agrees to review the procedure.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Выразите возможное прошлое с might have: Perhaps she lost the key.|She might have lost the key.|Might have + V3.
+T|Выразите сожаление с should have: We did not check the figures.|We should have checked the figures.|Should have + V3.
+T|Исправьте форму: He must have went home.|He must have gone home.|Go → gone.
+T|Исправьте форму: They could have took a taxi.|They could have taken a taxi.|Take → taken.
+E|She might have [miss] the bus. — замените только форму в скобках.|missed|Modal + have + V3.
+E|He must have [forgot] the password. — замените только форму в скобках.|forgotten|Forget → forgotten.
+E|We should have [check] the figures. — замените только форму в скобках.|checked|Should have + V3.
+READ|A missed deadline|The team missed the deadline. The manager thinks the email might have gone to spam. The assistant should have checked the inbox. The team agrees to review the procedure.
+RQ|What did the team miss?|the deadline|Ответ по первому предложению текста.
+RQ|Where might the email have gone?|to spam|Ответ по предложению 2 текста.
+RQ|What should the assistant have checked?|the inbox|Ответ по предложению 3 текста.
+L|I might have left the key at home. We should have called earlier. The driver must have taken a different route.
+LQ|Where might the key be?|at home|Ответ по предложению 1 аудио.
+LQ|When should we have called?|earlier|Ответ по предложению 2 аудио.
+LQ|What must the driver have taken?|a different route|Ответ по предложению 3 аудио.
+S|Расскажите о вчерашней проблеме: предположение, сожаление и альтернативное действие.|The file might have been lost. We should have made a backup. We could have asked for help.
+W|Напишите ретроспективу задачи, различая факт и предположение.|We missed the deadline. The message may have gone to spam. We should have confirmed receipt. Next time we will check earlier.
+X|She may have ___ the email. (sent/send)|sent|May have + V3.
+X|He should have ___ a note. (wrote/written)|written|Write → written.
+X|They must have ___ early. (left/leave)|left|Leave → left.
+# Would and hypothetical politeness|Would: вежливость и условность
+R|Would + V1 используется в вежливых просьбах, гипотетических ситуациях и некоторых описаниях привычек в прошлом. Would like + noun/to-infinitive выражает желание. Would rather + V1 выражает предпочтение. В условном предложении второго типа would обычно в главной части, не в if-придаточном.
+C|I would like to book a room.|I would like book a room.|Would like + to-infinitive.
+C|Would you help me, please?|Would you to help me, please?|Would + V1.
+C|I'd rather wait here.|I'd rather to wait here.|Would rather + V1.
+V|I would like|to book a room.|Would like + to-infinitive.
+V|Would you|help me, please?|Would + V1.
+V|I'd rather|wait here.|Would rather + V1.
+F|I would like ___ a room. (to book/book)|to book|Would like + to-infinitive.
+F|Would you ___ me, please? (to help/help)|help|Would + V1.
+F|I'd rather ___ here. (wait/to wait)|wait|Would rather + V1.
+F|If I had time, I would ___ you. (joined/join)|join|Would + V1 в главной части.
+F|When we were children, we would ___ outside. (play/played)|play|Would + V1 — повторявшееся действие.
+B|Nora would like to book a larger room.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Her colleague would rather meet online.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager would invite more staff if space allowed.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|They discuss both options.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте вежливую просьбу с would: Help me with the form.|Would you help me with the form?|Would you + V1.
+T|Выразите желание с would like: I want to book a room.|I would like to book a room.|Would like + to-infinitive.
+T|Выразите предпочтение с would rather: I prefer to wait.|I would rather wait.|Would rather + V1.
+T|Исправьте форму: We would to invite more guests.|We would invite more guests.|Would + V1.
+E|I would like [book] a room. — замените только форму в скобках.|to book|Would like + to-infinitive.
+E|Would you [to help] me, please? — замените только форму в скобках.|help|Would + V1.
+E|I'd rather [to wait] here. — замените только форму в скобках.|wait|Would rather + V1.
+READ|A meeting proposal|Nora would like to book a larger room. Her colleague would rather meet online. The manager would invite more staff if space allowed. They discuss both options.
+RQ|What would Nora like to book?|a larger room|Ответ по первому предложению текста.
+RQ|How would her colleague rather meet?|online|Ответ по предложению 2 текста.
+RQ|Who would the manager invite?|more staff|Ответ по предложению 3 текста.
+L|I would like a cup of tea. Would you send me the agenda? I would rather meet after lunch.
+LQ|What would the speaker like?|a cup of tea|Ответ по предложению 1 аудио.
+LQ|What should be sent?|the agenda|Ответ по предложению 2 аудио.
+LQ|When would the speaker rather meet?|after lunch|Ответ по предложению 3 аудио.
+S|Разыграйте вежливый выбор формата встречи и времени.|I would like to meet in person. I would rather meet after lunch. Would you confirm the room?
+W|Напишите деловое приглашение с would like и would you.|We would like to invite you to a short meeting. Would you confirm your availability by Friday?
+X|Would you like ___ us? (to join/joining)|to join|Would like + to-infinitive.
+X|She would rather ___ at home. (staying/stay)|stay|Would rather + V1.
+X|If we had a larger room, we would ___ more guests. (invite/invited)|invite|Would + V1.
+# Modal choices in professional communication|Модальные конструкции в деловой коммуникации
+R|Выбор модальной формы влияет на тон: must — обязательное требование; should — рекомендация; may — разрешение или возможность; could/would — вежливая просьба; might — неопределённость. В документах отличайте обязательные требования от пожеланий и рисков; не используйте must для каждой просьбы.
+C|All staff must follow safety rules.|All staff must to follow safety rules.|Обязательное требование + V1.
+C|Could you confirm the time?|Could you confirms the time?|Вежливая просьба.
+C|The delivery may be delayed.|The delivery may is delayed.|May + be — возможность.
+V|All staff must|follow safety rules.|Обязательное требование + V1.
+V|Could you|confirm the time?|Вежливая просьба.
+V|The delivery|may be delayed.|May + be — возможность.
+F|All staff must ___ safety rules. (follow/to follow)|follow|Обязательное требование + V1.
+F|Could you ___ the time? (confirms/confirm)|confirm|Вежливая просьба.
+F|The delivery may ___ delayed. (be/is)|be|May + be — возможность.
+F|We should ___ the procedure. (reviewed/review)|review|Should + V1 — рекомендация.
+F|Visitors may ___ the waiting room. (use/to use)|use|May + V1 — разрешение.
+B|All users must update their passwords.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The support team may extend the deadline.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Managers should review the feedback.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The project could reduce processing time.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте вежливую просьбу с could: Confirm the meeting time.|Could you confirm the meeting time?|Could you + V1.
+T|Выразите обязательное требование с must: It is required that staff sign the register.|Staff must sign the register.|Must + V1.
+T|Выразите рекомендацию с should: It is advisable to review the plan. (we)|We should review the plan.|Should + V1.
+T|Выразите риск с might: Perhaps costs will rise.|Costs might rise.|Might + V1.
+E|All staff must [to follow] safety rules. — замените только форму в скобках.|follow|Обязательное требование + V1.
+E|Could you [confirms] the time? — замените только форму в скобках.|confirm|Вежливая просьба.
+E|The delivery may [is] delayed. — замените только форму в скобках.|be|May + be — возможность.
+READ|An implementation memo|All users must update their passwords. The support team may extend the deadline. Managers should review the feedback. The project could reduce processing time.
+RQ|What must all users update?|their passwords|Ответ по первому предложению текста.
+RQ|What may the team extend?|the deadline|Ответ по предложению 2 текста.
+RQ|What should managers review?|the feedback|Ответ по предложению 3 текста.
+L|Could you confirm the budget? The supplier might request more time. All expenses must be recorded.
+LQ|What should be confirmed?|the budget|Ответ по предложению 1 аудио.
+LQ|What might the supplier request?|more time|Ответ по предложению 2 аудио.
+LQ|What must be recorded?|all expenses|Ответ по предложению 3 аудио.
+S|Доложите правило, рекомендацию, риск и вежливый запрос.|Staff must save records. We should review the data. Costs might rise. Could you confirm the budget?
+W|Составьте служебное сообщение из четырёх пунктов с must, should, may и could.|Staff must protect confidential data. Managers should check records weekly. The deadline may change. Could you confirm receipt?
+X|The team must not ___ passwords. (share/shares)|share|Must not + V1 — запрет.
+X|Would you ___ the draft? (approval/approve)|approve|Would you + V1.
+X|The change might ___ costs. (reduce/reduces)|reduce|Might + V1 — возможный эффект.

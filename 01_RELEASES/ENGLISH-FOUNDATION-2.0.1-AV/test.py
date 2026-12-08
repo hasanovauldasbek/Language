@@ -1,0 +1,29 @@
+from pathlib import Path
+import json,fitz,subprocess,base64
+from playwright.sync_api import sync_playwright
+P=Path(__file__).parent;D=json.loads((P/'av-data.json').read_text());checks=[]
+def ck(v,m):
+ assert v,m;checks.append(m)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']);page=b.new_page(viewport={'width':1300,'height':900});errs=[];page.on('pageerror',lambda e:errs.append(str(e)))
+ page.evaluate("""()=>{let s={};Object.defineProperty(window,'localStorage',{value:{getItem:k=>s[k]??null,setItem:(k,v)=>s[k]=String(v),removeItem:k=>delete s[k]}})}""")
+ page.set_content((P/'English-Foundation-2.0.1-AV.html').read_text(),wait_until='domcontentloaded');ck(page.locator('#foundation').is_visible(),'Legacy Foundation opens');ck(page.locator('#avunit option').count()==10,'10 AV units');page.locator('#avstudio').scroll_into_view_if_needed();page.screenshot(path=str(P/'app-preview.png'))
+ for u in D['units']:
+  page.locator('#avunit').select_option(str(u['id']));ck(page.locator('#avtrans').is_hidden(),f'Unit {u["id"]}: hidden transcript');ck(page.locator('#avplayer').get_attribute('src').startswith('data:audio/mpeg;base64,'),f'Unit {u["id"]}: offline audio');
+  for i,(_,a) in enumerate(u['questions']):page.locator('#avq'+str(i)).fill(a)
+  page.locator('#avcheck').click();ck(page.locator('#avmsg').inner_text().startswith('3/3'),f'Unit {u["id"]}: scoring');ck(page.locator('#avtrans').is_visible(),f'Unit {u["id"]}: transcript unlocked')
+ ck(page.locator('#avL').inner_text()=='10/10','Listening stats');page.locator('#avplayerrate').select_option('0.75');ck(page.locator('#avplayer').evaluate('(a)=>a.playbackRate')==.75,'Playback rate');page.locator('#avloop').click();ck(page.locator('#avplayer').evaluate('(a)=>a.loop'),'Loop toggle');
+ ck(page.locator('#avplayer').evaluate('async a=>{a.load(); if(a.readyState>=1)return a.duration>0;return await new Promise(r=>{a.onloadedmetadata=()=>r(a.duration>0);a.onerror=()=>r(false);setTimeout(()=>r(false),4000)})}'),'Audio decodes in Chromium')
+ page.locator('#avunit').select_option('1');page.locator('[data-av="spell"]').click();page.locator('#avspellinput').fill('neme');page.locator('#avspellform button').click();ck('Исправьте' in page.locator('#avspellresult').inner_text(),'Wrong spelling marked');page.locator('[data-av="review"]').click();page.locator('#avspellinput').fill('name');page.locator('#avspellform button').click();ck('Верно' in page.locator('#avspellresult').inner_text(),'Correct spelling marked');ck(page.locator('#avW').inner_text()=='1/200','Spelling stats');page.locator('#avnext').click();ck('Нет слов' in page.locator('#avcontent').inner_text(),'Correct review scheduled')
+ page.locator('[data-av="library"]').click();ck(page.locator('#avcontent a').count()==8,'Six libraries + two source links');ck(page.locator('#avvoa1').get_attribute('src').endswith('hq.mp3?download=1'),'Higher bitrate VOA link');page.locator('#avfile').set_input_files(str(P/'audio/dialogue-01.mp3'));ck(page.locator('#avlocal').get_attribute('src').startswith('blob:'),'Local audio import');
+ page.locator('[data-av="speak"]').click();page.locator('#avdraft').fill('I study English.');page.locator('#avself').check();page.locator('#avsavespeak').click();ck(page.locator('#avS').inner_text()=='1/10','Speaking self assessment');page.locator('#avunit').select_option('2');page.locator('#avunit').select_option('1');ck(page.locator('#avdraft').input_value()=='I study English.','Speech draft restored');
+ page.locator('#avrecord').click();page.wait_for_timeout(400);ck('Запись не началась' in page.locator('#avmsg').inner_text() or page.locator('#avstop').is_enabled(),'Microphone starts or reports unavailable');
+ if page.locator('#avstop').is_enabled():page.locator('#avstop').click();page.wait_for_timeout(200)
+ page.locator('[data-av="settings"]').click();ck(page.locator('#avvoice').count()==1,'Voice selector');good={'schema':'lingua.en.av.v1','unit':2,'listen':{'1':3},'speech':{},'spell':{}};page.locator('#avrestore').set_input_files({'name':'backup.json','mimeType':'application/json','buffer':json.dumps(good).encode()});page.wait_for_timeout(250);ck(page.locator('#avunit').input_value()=='2','Backup restore');page.locator('#avrestore').set_input_files({'name':'bad.json','mimeType':'application/json','buffer':b'{}'});page.wait_for_timeout(250);ck('отклонён' in page.locator('#avmsg').inner_text(),'Malformed backup rejected');
+ for n in ['route','daily','words','unit','sources','foundation']:
+  page.locator(f'[data-page="{n}"]').click();ck(page.locator('#'+n).is_visible(),'Legacy '+n+' opens')
+ page.set_viewport_size({'width':390,'height':844});page.locator('[data-av="listen"]').click();page.locator('#avstudio').scroll_into_view_if_needed();ck(page.evaluate('document.documentElement.scrollWidth<=innerWidth'),'Mobile width');page.screenshot(path=str(P/'app-mobile.png'));ck(not errs,'No uncaught JS errors');b.close()
+ck(len(D['clips'])==200,'200 individual clips');ck(len(list((P/'audio').glob('*.mp3')))==210,'210 MP3 files');ck(all((P/'audio'/f'{w["id"]}.mp3').read_bytes()==base64.b64decode(D['clips'][w['id']].split(',')[1]) for u in D['units'] for w in u['words']),'All embedded word audio matches files')
+for f,n in [('English-AV-Practice-30p.pdf',30),('English-AV-Answer-Key-10p.pdf',10)]:
+ d=fitz.open(P/f);ck(len(d)==n,f+' count');ck(all(0<=l['bbox'][0] and l['bbox'][2]<=p.rect.width and 0<=l['bbox'][1] and l['bbox'][3]<=p.rect.height for p in d for b in p.get_text('dict')['blocks'] for l in b.get('lines',[])),f+' text bounds')
+(P/'test-results.txt').write_text(f'{len(checks)} checks passed. Chromium set_content, emulated localStorage. Remote audio not streamed; real microphone and Windows voice not verified.\n'+'\n'.join('PASS '+c for c in checks)+'\n');print(len(checks),'checks passed')

@@ -1,0 +1,3 @@
+Master entries: 4786; unchanged old entries: 4109; computed SHA256: 4785; bytes: 320958619; standalone entries: 674
+Independent final read: 4785 SHA-256 verified; 4109 prior entries match old manifest (including old manifest itself); CRC verified by successful ZIP reads; final launcher text verified.
+Final standalone archive: 674 entries; all 50 PDFs, 2500 workbook pages + 500 answer pages.

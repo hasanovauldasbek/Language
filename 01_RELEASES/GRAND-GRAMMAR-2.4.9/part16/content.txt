@@ -1,0 +1,230 @@
+# Yes-no questions with be|Общие вопросы с be
+R|С глаголом be вопрос образуется перестановкой: She is ready → Is she ready? Be в настоящем согласуется с подлежащим, в прошлом — was/were. В кратких ответах повторяется вспомогательная форма: Yes, she is / No, she isn't. Do здесь не требуется.
+F|[Is/Does] the room ready?|Be + adjective, вопрос с is.
+F|[Are/Do] your colleagues here?|Are перед подлежащим.
+F|[Was/Did] the office open yesterday?|Open — прилагательное, was.
+F|Yes, they [are/do]. (Are they ready?)|Краткий ответ повторяет are.
+F|[Were/Did] the files on the desk?|Be + место.
+X|[Am/Do] I on the list?|Am перед I.
+X|[Is/Are] the manager available?|Manager — ед. число.
+X|No, he [wasn't/didn't]. (Was he there?)|Ответ с was.
+READ|A reception enquiry|The receptionist checks the visitor list.|What does the receptionist check?|the visitor list
+R2|The meeting room is ready.|Is the room ready?|yes
+R2|The manager is not available.|Is the manager available?|no
+R4|The assistant is at reception.
+L|Are the documents ready?|What does the speaker ask about?|the documents
+L2|The documents are on the desk.|Where are the documents?|on the desk
+L2|The director is not here yet.|Is the director here?|no
+T|Сделайте общий вопрос: The room is ready.|Is the room ready?|Is перед subject.
+T|Сделайте общий вопрос: They were at home.|Were they at home?|Were перед subject.
+T|Дайте краткий отрицательный ответ без сокращения: Is she ready?|No, she is not.|Повторяем is.
+T|Сделайте вопрос: I am on the list.|Am I on the list?|Am перед I.
+S|Уточните готовность помещения, наличие коллег и состояние оборудования.|Is the room ready? Are the guests here? Is the projector working?
+W|Напишите три вопроса о готовности совещания и краткие ответы.|Is the room ready? Yes, it is. Are the chairs here? Yes, they are. Is the screen on? No, it isn't.
+# Do, does and did questions|Вопросы с do, does и did
+R|В Present Simple используем do/does + subject + V1. В Past Simple — did + subject + V1. Does и did уже несут показатели лица или времени; не добавляйте -s или V2 к смысловому глаголу. С be и модальными глаголами do не требуется.
+F|[Does/Do] she work here?|She + does.
+F|Did he [send/sent] the message?|Did + V1.
+F|[Do/Does] your colleagues speak English?|Множественное число + do.
+F|Does the printer [work/works]?|Does + V1.
+F|[Did/Was] they arrive yesterday?|Did + arrive.
+X|Did you [find/found] the keys?|Did + V1.
+X|[Does/Do] your brother live nearby?|Brother — ед. число.
+X|Do you [need/needs] help?|Do + V1.
+READ|A short interview|The interviewer asks about travel habits.|What does the interviewer ask about?|travel habits
+R2|The candidate travels by bus.|How does the candidate travel?|by bus
+R2|The candidate started work in June.|When did the candidate start work?|in June
+R4|The interviewer records the answers.
+L|Do you work on Saturdays?|Which day does the question mention?|Saturdays
+L2|I work from Monday to Friday.|When does the speaker work?|from Monday to Friday
+L2|I started here last year.|When did the speaker start?|last year
+T|Сделайте общий вопрос: She reads the reports.|Does she read the reports?|Does + V1.
+T|Сделайте общий вопрос: They sent the message.|Did they send the message?|Did + V1.
+T|Сделайте общий вопрос: You need a badge.|Do you need a badge?|Do + V1.
+T|Исправьте форму: Did he went home?|Did he go home?|Did + go.
+S|Проведите короткое интервью о привычках и вчерашних действиях.|Do you use the app? Does your colleague work here? Did you send the file yesterday?
+W|Составьте пять вопросов для первичного опроса клиента.|Do you have an account? Do you need help? Does your device work? Did you receive the code? Did you reset the password?
+# Wh questions: information|Специальные вопросы
+R|What, where, when, why, how, which, whose запрашивают определённую информацию. Для вопросов не к подлежащему обычно используется wh-word + auxiliary + subject + verb. Which выбирает из ограниченного набора; what — более открытый вопрос. How long — длительность, how often — частота, how many — число.
+F|Where [does/do] she live?|Where + does + subject + V1.
+F|How [many/much] chairs do we need?|Countable plural → how many.
+F|How [long/many] did you wait? (длительность)|How long.
+F|[Whose/Who] bag is this?|Whose спрашивает о принадлежности.
+F|[Which/When] of these two routes is shorter?|Which — выбор из двух.
+X|Why [did/was] you leave early?|Why + did + subject + V1.
+X|How [often/many] do you exercise? (частота)|How often.
+X|Where [are/do] the keys?|Where + be.
+READ|A travel enquiry|The passenger wants to travel on Friday.|When does the passenger want to travel?|on Friday
+R2|The direct train takes two hours.|How long does the train take?|two hours
+R2|The fare is twenty pounds.|How much is the fare?|twenty pounds
+R4|The clerk shows two departure times.
+L|The bus leaves at eight.|When does the bus leave?|at eight
+L2|It stops at the museum.|Where does it stop?|at the museum
+L2|Tickets cost five pounds.|How much do tickets cost?|five pounds
+T|Спросите о месте: She works in London.|Where does she work?|Where + does + V1.
+T|Спросите о времени: They arrived at noon.|When did they arrive?|When + did + V1.
+T|Спросите о количестве: We need six chairs.|How many chairs do we need?|How many + plural noun.
+T|Спросите о причине: He left because he was ill.|Why did he leave?|Why + did + V1.
+S|Задайте вопросы о маршруте: место, время, цена, длительность.|Where does the train stop? When does it leave? How much is the fare? How long does it take?
+W|Напишите запрос с четырьмя специальными вопросами о конференции.|Where is the venue? When does the event start? How many seats are available? How much does registration cost?
+# Subject and object questions|Вопросы к подлежащему и дополнению
+R|Если who/what заменяет подлежащее, нейтральный утвердительный вопрос обычно без do: Who called you? Если спрашиваем об объекте, используем вспомогательный: Who did you call? Вопросы к подлежащему могут содержать другие auxiliaries: Who has arrived? Уточняйте, какой участник неизвестен.
+F|[Who called/Who did called] you yesterday?|Who — подлежащее, Past Simple V2.
+F|Who did you [call/called] yesterday?|Who — объект, did + V1.
+F|What [happened/did happened] at noon?|What — подлежащее.
+F|Who has [arrived/arrive] already?|Who + has + V3.
+F|What does she [need/needs]?|What — объект, does + V1.
+X|Who [wrote/did wrote] this letter?|Who — подлежащее.
+X|Who did the manager [invite/invited]?|Who — объект.
+X|What [caused/did caused] the delay?|What — подлежащее.
+READ|A task assignment|Maya prepared the report.|Who prepared the report?|Maya
+R2|She sent it to Omar.|Who did she send it to?|Omar
+R2|The printer caused the delay.|What caused the delay?|the printer
+R4|The manager thanked Maya for the work.
+L|Nora opened the window.|Who opened the window?|Nora
+L2|She called Karim at noon.|Who did she call?|Karim
+L2|The power failure stopped the printer.|What stopped the printer?|the power failure
+T|Спросите о подлежащем: Lina wrote the note.|Who wrote the note?|Who вместо Lina.
+T|Спросите о дополнении: Lina called Omar.|Who did Lina call?|Did + call.
+T|Спросите о подлежащем: The storm caused the delay.|What caused the delay?|What вместо the storm.
+T|Спросите об объекте: The assistant sent a report.|What did the assistant send?|What + did + V1.
+S|Проведите расследование бытовой задержки: кто сделал, кого уведомили, что произошло.|Who called? Who did you call? What caused the delay? What did you check?
+W|Напишите четыре вопроса о распределении поручений: два к подлежащему и два к объекту.|Who prepared the agenda? Who approved it? What did the assistant send? Who did the manager invite?
+# Questions with auxiliaries and modals|Вопросы с have, be и модальными глаголами
+R|Если сказуемое содержит вспомогательный глагол, первый auxiliary перемещается перед подлежащим: Has she finished? Are they working? Will you attend? Can he help? В вопросах с несколькими auxiliary переносится только первый: Will she have finished? Do не добавляется.
+F|[Has/Does] she finished the report?|Has перед subject.
+F|[Are/Do] they working now?|Are + V-ing.
+F|[Can/Does can] he help us?|Can самостоятельно образует вопрос.
+F|Will you [be attending/are attending] the meeting?|Will + be + V-ing.
+F|Has he [written/wrote] the note?|Has + V3.
+X|[Have/Do have] you seen the message?|Have + subject + V3.
+X|[Should/Do should] we wait?|Should + subject + V1.
+X|Will she have [finished/finish] by noon?|Will have + V3.
+READ|A project check-in|The team has completed the first stage.|Has the team completed the first stage?|yes
+R2|Two analysts are reviewing the results.|What are the analysts reviewing?|the results
+R2|The manager will attend on Friday.|When will the manager attend?|on Friday
+R4|The assistant can arrange the room.
+L|Have you received the invitation?|What does the question mention?|the invitation
+L2|I have not received it yet.|Has the speaker received it?|no
+L2|I can check the inbox now.|What can the speaker check?|the inbox
+T|Сделайте общий вопрос: She has finished the report.|Has she finished the report?|Has перед subject.
+T|Сделайте общий вопрос: They are working.|Are they working?|Are перед subject.
+T|Сделайте общий вопрос: He can help.|Can he help?|Can перед subject.
+T|Сделайте общий вопрос: She will have finished by noon.|Will she have finished by noon?|Переносится will.
+S|Уточните статус поручения: готовый результат, текущий процесс, срок и возможность помощи.|Have you checked the file? Are you preparing the reply? Will you finish today? Can I help?
+W|Напишите пять вопросов для статуса проекта с have, be, will и can.|Have we received approval? Are we testing the update? Will the supplier arrive? Can we finish today? Has the team checked the figures?
+# Alternative and tag questions|Альтернативные и разделительные вопросы
+R|Alternative questions предлагают выбор через or: Tea or coffee? Do you prefer tea or coffee? Tag questions обычно используют вспомогательный глагол и местоимение с противоположной полярностью: She is ready, isn't she? They didn't call, did they? I am ready, aren't I? Интонация зависит от цели подтверждения.
+F|She is ready, [isn't she/is she]? (обычный подтверждающий tag)|Положительная основа + отрицательный tag.
+F|They didn't call, [did they/didn't they]? (нейтральный tag)|Отрицательная основа + положительный tag.
+F|You can help, [can't you/don't you]?|Повторяем can.
+F|I am late, [aren't I/amn't I]?|Обычная форма aren't I.
+F|Would you prefer tea [or/and] coffee? (выбор одного)|Or предлагает альтернативу.
+X|He works here, [doesn't he/isn't he]?|Present Simple → does.
+X|We have finished, [haven't we/don't we]?|Perfect → have.
+X|She won't attend, [will she/won't she]?|Отрицательная основа + will.
+READ|Confirming a booking|The receptionist offers a morning or afternoon appointment.|What two times does the receptionist offer?|morning or afternoon
+R2|The customer chooses the afternoon.|Which time does the customer choose?|the afternoon
+R2|The receptionist confirms the address.|What does the receptionist confirm?|the address
+R4|They check the contact number.
+L|Would you prefer a call or an email?|What two options are offered?|a call or an email
+L2|I would prefer an email.|Which option does the speaker prefer?|an email
+L2|The address is correct, isn't it?|What does the speaker confirm?|the address
+T|Добавьте нейтральный tag: She is ready.|She is ready, isn't she?|Is → isn't she.
+T|Добавьте нейтральный tag: They did not call.|They did not call, did they?|Отрицание + did they.
+T|Добавьте нейтральный tag: He works here.|He works here, doesn't he?|Present Simple + doesn't he.
+T|Спросите о выборе с prefer: tea / coffee.|Do you prefer tea or coffee?|Or разделяет альтернативы.
+S|Предложите два варианта встречи и уточните договорённости с tag questions.|Would you prefer Monday or Tuesday? Tuesday is better, isn't it? We can meet online, can't we?
+W|Напишите диалог подтверждения брони с двумя альтернативными и двумя tag questions.|Do you prefer morning or afternoon? Would you like a call or an email? The date is correct, isn't it? You have the address, haven't you?
+# Indirect and embedded questions|Косвенные вопросы
+R|Внутри косвенного вопроса сохраняется прямой порядок слов: Could you tell me where the office is? Для общего встроенного вопроса используется if/whether: Do you know if she is free? Do/does/did не нужны внутри встроенного вопроса, если они только служили для инверсии. Внешняя вопросительная конструкция сохраняет свой знак вопроса.
+F|Could you tell me where [the office is/is the office]?|Встроенный вопрос — прямой порядок.
+F|Do you know [if she is/is she] free?|If + subject + verb.
+F|I wonder what [he needs/does he need].|Встроенная часть без инверсии.
+F|Could you tell me when [the train leaves/does the train leave]?|When + subject + verb.
+F|Please confirm whether [the room is/is the room] available.|Whether + прямой порядок.
+X|Do you know where [she works/does she work]?|Встроенный вопрос.
+X|Could you tell me how much [it costs/does it cost]?|How much + subject + verb.
+X|I wonder why [he left/did he leave].|Past Simple без did внутри.
+READ|A polite information request|The visitor wants to find the conference room.|What does the visitor want to find?|the conference room
+R2|She asks whether the room is open.|What does she ask about?|whether the room is open
+R2|The assistant explains that it is on the second floor.|Where is the room?|on the second floor
+R4|She also asks about the registration desk.
+L|Could you tell me when the train leaves?|What does the speaker want to know?|when the train leaves
+L2|The train leaves at nine.|When does the train leave?|at nine
+L2|Please confirm whether seats are available.|What should be confirmed?|whether seats are available
+T|Начните с Could you tell me: Where is the office?|Could you tell me where the office is?|Встроенный порядок subject + verb.
+T|Начните с Do you know: Is she free?|Do you know if she is free?|If вводит общий вопрос.
+T|Начните с I wonder: Why did he leave?|I wonder why he left.|Без did, V2.
+T|Исправьте порядок: Do you know where does she work?|Do you know where she works?|Встроенная часть с прямым порядком.
+S|Вежливо уточните адрес, расписание и доступность помещения.|Could you tell me where the room is? Do you know when the meeting starts? Could you confirm whether the room is free?
+W|Напишите официальный запрос с тремя встроенными вопросами.|Could you tell me when the documents will be ready? Please confirm whether the application is complete and where I should submit it.
+# Negation: not, no and never|Отрицания и их значение
+R|Not ставится после вспомогательного или be: She is not ready, She does not work. No перед существительным означает отсутствие: no time. Never выражает отсутствие события за рассматриваемый период. В стандартном английском для одного отрицания обычно избегают сочетания not + nobody/nothing: I didn't see anybody / I saw nobody.
+F|She [does not work/does not works] on Sundays.|Does not + V1.
+F|We have [no/not] time today.|No + noun.
+F|I have [never/not never] seen that film.|Never уже отрицательное.
+F|They didn't see [anybody/nobody]. (одно отрицание)|Not + anybody.
+F|The room is [not/no] ready.|Be + not + adjective.
+X|He did not [send/sent] the message.|Did not + V1.
+X|There are [no/not] chairs in the room.|No + noun.
+X|She has not [received/receive] a reply.|Has not + V3.
+READ|A missing reply|The client has not received the email.|Has the client received the email?|no
+R2|There is no attachment in the draft.|What is missing in the draft?|the attachment
+R2|The assistant never sends empty reports.|Does the assistant send empty reports?|no
+R4|She checks the file before sending it again.
+L|I do not have a printer.|Does the speaker have a printer?|no
+L2|There is no paper in this room.|What is missing?|paper
+L2|Nobody has replied yet.|Has anybody replied?|no
+T|Сделайте отрицание без сокращения: She works on Sundays.|She does not work on Sundays.|Does not + V1.
+T|Замените not any на no: We do not have any time.|We have no time.|No + noun.
+T|Исправьте одно отрицание через anybody: I did not see nobody.|I did not see anybody.|Not + anybody.
+T|Сделайте отрицание без сокращения: They have received the reply.|They have not received the reply.|Have + not + V3.
+S|Объясните, какие задачи не готовы, чего нет и чего вы никогда не делаете.|I have not finished the report. There is no reply. I never share confidential passwords.
+W|Напишите статус незавершённой задачи с тремя разными отрицательными конструкциями.|We have not received approval. There is no final budget. The team does not submit incomplete reports.
+# Negative questions and short replies|Отрицательные вопросы и краткие ответы
+R|Отрицательные вопросы часто выражают ожидание, удивление или уточнение: Isn't she ready? Didn't you call? В ответе Yes означает утвердительный факт, No — отрицательный: Didn't you call? Yes, I did (позвонил); No, I didn't (не позвонил). Уточняйте факт полным ответом, если возможна двусмысленность.
+F|Didn't you call? Yes, I [did/didn't]. (я позвонил)|Yes + did утверждает факт.
+F|Isn't she ready? No, she [isn't/is]. (она не готова)|No + negative auxiliary.
+F|Haven't you finished? Yes, I [have/haven't]. (закончил)|Yes + have.
+F|Can't he come? No, he [can't/can]. (не может)|No + can't.
+F|[Doesn't/Don't] she work here?|She + doesn't.
+X|Didn't they arrive? No, they [didn't/did]. (не прибыли)|No + didn't.
+X|Isn't the room open? Yes, it [is/isn't]. (открыта)|Yes + is.
+X|Won't you attend? Yes, I [will/won't]. (приду)|Yes + will.
+READ|Clarifying a misunderstanding|The manager expected a reply yesterday.|When did the manager expect a reply?|yesterday
+R2|The assistant sent the email yesterday.|Did the assistant send the email?|yes
+R2|The client did not receive it.|Did the client receive it?|no
+R4|The assistant offers to send it again.
+L|Didn't you receive my message?|What does the speaker ask about?|my message
+L2|No, I didn't receive it.|Did the second speaker receive it?|no
+L2|Please send it again.|What should the first speaker do?|send it again
+T|Сделайте отрицательный вопрос с сокращением: Did you call?|Didn't you call?|Didn't + subject + V1.
+T|Ответьте кратко утвердительно: Didn't you call?|Yes, I did.|Yes = действие было.
+T|Ответьте кратко отрицательно: Isn't she ready?|No, she isn't.|No = она не готова.
+T|Сделайте отрицательный вопрос с сокращением: Has she finished?|Hasn't she finished?|Hasn't + subject + V3.
+S|Разыграйте ситуацию недопонимания: уточните получение сообщения и дайте ясный ответ.|Didn't you receive my email? No, I didn't. Could you send it again? Yes, I will.
+W|Напишите четыре уточняющих вопроса и однозначные ответы.|Didn't you call? Yes, I did. Isn't the room ready? No, it isn't. Haven't they arrived? Yes, they have. Can't she attend? No, she can't.
+# Professional questioning and interviews|Искусство вопросов в профессиональной деятельности
+R|Выбирайте форму вопроса по цели: yes/no для подтверждения, wh для открытой информации, alternative для выбора, embedded question для вежливого уточнения. Избегайте навязывающих формулировок; сначала спрашивайте о фактах, затем о причинах и вариантах решения. Для проверки поручения уточняйте результат, срок, ответственного и критерий готовности.
+F|Could you tell me when [the report will be ready/will the report be ready]?|Встроенный вопрос — прямой порядок.
+F|Who [is responsible/does responsible] for this task?|Be + adjective; who — subject.
+F|What [did/do] the team complete yesterday?|Yesterday — did.
+F|Do you prefer an online [or/and] an in-person meeting? (выбор)|Or предлагает выбор.
+F|How [many/much] requests remain open?|Requests — исчисляемое мн. число.
+X|Could you explain why [the deadline changed/did the deadline change]?|Встроенный вопрос без инверсии.
+X|[Has/Does] the supplier confirmed the date?|Has + V3.
+X|What does the client [need/needs] next?|Does + V1.
+READ|A management briefing|The assistant asks which tasks are complete.|What does the assistant ask about?|which tasks are complete
+R2|The analyst confirms that two reports are ready.|How many reports are ready?|two
+R2|The technician explains the reason for a delay.|What does the technician explain?|the reason for a delay
+R4|The manager asks for a revised deadline.
+L|Who is responsible for the update?|What does the question ask about?|the responsible person
+L2|Maya is responsible for the update.|Who is responsible?|Maya
+L2|The update should be ready on Friday.|When should the update be ready?|on Friday
+T|Сделайте вежливое уточнение с Could you tell me: When is the deadline?|Could you tell me when the deadline is?|Прямой порядок во встроенной части.
+T|Спросите о результате: The team completed two reports.|How many reports did the team complete?|How many + did + V1.
+T|Спросите об ответственном: Maya is responsible for the update.|Who is responsible for the update?|Who — подлежащее.
+T|Исправьте порядок: Could you explain why did the delivery fail?|Could you explain why the delivery failed?|Встроенный вопрос: subject + V2.
+S|Проведите брифинг: задайте вопросы о результате, сроке, риске, ответственном и следующем действии.|What have we completed? Who is responsible? When will it be ready? What might delay us? What should we do next?
+W|Подготовьте запрос о статусе пяти поручений, используя открытые и закрытые вопросы.|Have you completed the review? Which items remain open? Who is responsible for each item? Could you confirm the deadline? What support do you need?

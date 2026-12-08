@@ -1,0 +1,626 @@
+{
+  "ru": [
+    {
+      "cat": "Грамотность",
+      "q": "Выберите нормативное написание.",
+      "options": [
+        "в последствии",
+        "впоследствие",
+        "впоследствии"
+      ],
+      "a": 2,
+      "why": "Наречие «впоследствии» пишется слитно и оканчивается на -ии."
+    },
+    {
+      "cat": "Грамотность",
+      "q": "Вставьте слово: «Благодаря ___ отдела проект завершён».",
+      "options": [
+        "поддержке",
+        "поддержки",
+        "поддержкой"
+      ],
+      "a": 0,
+      "why": "Предлог «благодаря» требует дательного падежа."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Выберите нормативное сочетание.",
+      "options": [
+        "оказать решение",
+        "предоставить информацию",
+        "представить доступ"
+      ],
+      "a": 1,
+      "why": "Информацию предоставляют; решение принимают."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Чем точнее заменить «делать анализ»?",
+      "options": [
+        "реализовывать",
+        "согласовывать",
+        "анализировать"
+      ],
+      "a": 2,
+      "why": "Анализировать — исследовать состав, связи и закономерности."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Какое описание проблемы конкретно?",
+      "options": [
+        "Три отдела повторно вводят одни и те же данные.",
+        "Работу нужно улучшить.",
+        "Необходимо повысить качество системы."
+      ],
+      "a": 0,
+      "why": "Конкретная проблема описывает наблюдаемое положение дел."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Какое предложение формулирует проверяемую цель?",
+      "options": [
+        "Стать самым эффективным отделом.",
+        "Сократить время регистрации заявки с 10 до 5 минут.",
+        "Обеспечить хороший сервис."
+      ],
+      "a": 1,
+      "why": "Проверяемая цель содержит показатель и целевое значение."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Что является аргументом в пользу электронного журнала?",
+      "options": [
+        "Мне нравится электронный журнал.",
+        "Все должны пользоваться журналом.",
+        "Пилот показал сокращение повторного ввода данных."
+      ],
+      "a": 2,
+      "why": "Результат пилота может служить доказательством."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Какой вывод допустим: в пилоте 8 из 10 сотрудников выбрали новый интерфейс?",
+      "options": [
+        "В пилоте большинство предпочло новый интерфейс.",
+        "Все сотрудники страны предпочитают новый интерфейс.",
+        "Новый интерфейс объективно лучше во всём."
+      ],
+      "a": 0,
+      "why": "Вывод ограничен выборкой и измеренным предпочтением."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Какая просьба руководителю наиболее конкретна?",
+      "options": [
+        "Просим рассмотреть всё необходимое.",
+        "Просим согласовать проект графика до 15 декабря.",
+        "Просим решить вопрос в ближайшее время."
+      ],
+      "a": 1,
+      "why": "Действие, объект и срок делают запрос ясным."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Какой фрагмент уместен в нейтральном отчёте о задержке?",
+      "options": [
+        "Поставщик опять всё испортил.",
+        "Всё ужасно, нужно срочно вмешаться.",
+        "Поставка задержана на два дня; причина уточняется."
+      ],
+      "a": 2,
+      "why": "Нейтральный стиль отделяет факт от оценки и неизвестных причин."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "Из 50 заявок 40 обработаны вовремя. Какова доля?",
+      "options": [
+        "80%",
+        "20%",
+        "90%"
+      ],
+      "a": 0,
+      "why": "40 / 50 = 0,8, то есть 80%."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "В январе было 20 жалоб, в феврале 15. Какой вывод верен?",
+      "options": [
+        "Качество обслуживания выросло на 25%.",
+        "Число жалоб уменьшилось на 5, или на 25%.",
+        "Число жалоб уменьшилось на 5%."
+      ],
+      "a": 1,
+      "why": "Изменение числа жалоб не доказывает изменение качества в том же размере."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Какое требование можно проверить тестом?",
+      "options": [
+        "Система должна быть современной.",
+        "Пользователю должно быть приятно работать.",
+        "После сохранения заявки система показывает её уникальный номер."
+      ],
+      "a": 2,
+      "why": "Наблюдаемый результат можно проверить."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Какой пункт описывает исключение?",
+      "options": [
+        "Если файл больше 10 МБ, загрузка отклоняется с сообщением.",
+        "Загружать файлы удобно.",
+        "Интерфейс должен быть качественным."
+      ],
+      "a": 0,
+      "why": "Исключение задаёт условие и ожидаемое поведение."
+    }
+  ],
+  "en": [
+    {
+      "cat": "Грамотность",
+      "q": "Choose the correct sentence.",
+      "options": [
+        "The report has submit yesterday.",
+        "The report were submitted yesterday.",
+        "The report was submitted yesterday."
+      ],
+      "a": 2,
+      "why": "Use was with the singular subject and the past participle."
+    },
+    {
+      "cat": "Грамотность",
+      "q": "Choose the correct phrase.",
+      "options": [
+        "We are interested in the results.",
+        "We are interested on the results.",
+        "We are interested at the results."
+      ],
+      "a": 0,
+      "why": "Interested takes the preposition in."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Choose the natural collocation.",
+      "options": [
+        "make a deadline",
+        "meet a deadline",
+        "do a deadline"
+      ],
+      "a": 1,
+      "why": "Meet a deadline means complete work by the specified time."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Choose the precise verb: The analyst ___ the two options.",
+      "options": [
+        "did",
+        "made",
+        "compared"
+      ],
+      "a": 2,
+      "why": "Compare expresses the action of examining similarities and differences."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Which statement describes an observable problem?",
+      "options": [
+        "Staff enter the same data in two systems.",
+        "The system should be better.",
+        "We need innovation."
+      ],
+      "a": 0,
+      "why": "An observable problem describes what happens now."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Which goal is measurable?",
+      "options": [
+        "Make the service excellent.",
+        "Reduce approval time from four days to two.",
+        "Improve everything quickly."
+      ],
+      "a": 1,
+      "why": "A measurable goal has a metric and a target."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Which statement supports the claim with evidence?",
+      "options": [
+        "I like the new system.",
+        "Everyone should support the new system.",
+        "A pilot reduced duplicate entries from 30 to 10 per week."
+      ],
+      "a": 2,
+      "why": "A measured pilot result can support a claim."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Eight of ten pilot users chose option A. What follows?",
+      "options": [
+        "Most pilot users preferred option A.",
+        "All users everywhere prefer A.",
+        "A is better in every respect."
+      ],
+      "a": 0,
+      "why": "Limit the conclusion to the measured sample."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Which request specifies action and deadline?",
+      "options": [
+        "Please consider the matter as appropriate.",
+        "Please approve the draft schedule by Friday.",
+        "Please deal with this soon."
+      ],
+      "a": 1,
+      "why": "The action, object and deadline are explicit."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Which sentence is neutral and factual?",
+      "options": [
+        "The supplier has ruined everything again.",
+        "This situation is completely unacceptable.",
+        "Delivery is two days late; the cause is under investigation."
+      ],
+      "a": 2,
+      "why": "A factual report separates observed facts from judgment."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "40 of 50 requests were processed on time. What proportion?",
+      "options": [
+        "80%",
+        "20%",
+        "90%"
+      ],
+      "a": 0,
+      "why": "Divide 40 by 50 and multiply by 100."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "Complaints fell from 20 to 15. Which statement is supported?",
+      "options": [
+        "Service quality rose by 25%.",
+        "The number fell by 25%.",
+        "The number fell by 5%."
+      ],
+      "a": 1,
+      "why": "The relative change is 5 divided by 20; causation is not established."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Which requirement is testable?",
+      "options": [
+        "The system must be modern.",
+        "The interface must feel amazing.",
+        "After saving, the system displays a unique request ID."
+      ],
+      "a": 2,
+      "why": "The observable result can be verified."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Which statement specifies an exception?",
+      "options": [
+        "If the file exceeds 10 MB, reject it and display an error.",
+        "File uploads should be easy.",
+        "The screen should look professional."
+      ],
+      "a": 0,
+      "why": "An exception specifies a condition and expected response."
+    }
+  ],
+  "uz": [
+    {
+      "cat": "Грамотность",
+      "q": "To‘g‘ri yozilgan so‘zni tanlang.",
+      "options": [
+        "etibor",
+        "e’tiborr",
+        "e’tibor"
+      ],
+      "a": 2,
+      "why": "E’tibor so‘zida tutuq belgisi bor."
+    },
+    {
+      "cat": "Грамотность",
+      "q": "To‘g‘ri shaklni tanlang: «Hisobot ___ tayyorlandi».",
+      "options": [
+        "talabga muvofiq",
+        "talabni muvofiq",
+        "talabdan muvofiq"
+      ],
+      "a": 0,
+      "why": "Muvofiq ko‘makchisi jo‘nalish kelishigi bilan ishlatiladi."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Mos birikmani tanlang.",
+      "options": [
+        "muddatdan rioya qilish",
+        "muddatga rioya qilish",
+        "muddatni rioya qilish"
+      ],
+      "a": 1,
+      "why": "Rioya qilish jo‘nalish kelishigini talab qiladi."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Aniq fe’lni tanlang: «Mutaxassis ikki variantni ___».",
+      "options": [
+        "qildi",
+        "bo‘ldi",
+        "taqqosladi"
+      ],
+      "a": 2,
+      "why": "Taqqoslash o‘xshash va farqli jihatlarni aniqlashdir."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Qaysi gap muammoni aniq ifodalaydi?",
+      "options": [
+        "Xodimlar bir xil ma’lumotni ikki tizimga kiritadi.",
+        "Tizim yaxshi bo‘lishi kerak.",
+        "Ishni yaxshilash zarur."
+      ],
+      "a": 0,
+      "why": "Aniq muammo kuzatiladigan holatni ifodalaydi."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Qaysi maqsadni o‘lchash mumkin?",
+      "options": [
+        "Eng yaxshi bo‘lim bo‘lish.",
+        "Arizani ko‘rib chiqish vaqtini 4 kundan 2 kunga qisqartirish.",
+        "Xizmatni yaxshilash."
+      ],
+      "a": 1,
+      "why": "Maqsadda ko‘rsatkich va kutilgan natija bor."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Qaysi gap dalil keltiradi?",
+      "options": [
+        "Menga tizim yoqadi.",
+        "Hamma tizimdan foydalanishi kerak.",
+        "Sinovda takroriy yozuvlar haftasiga 30 tadan 10 taga kamaydi."
+      ],
+      "a": 2,
+      "why": "Sinov natijasi fikrni asoslashga xizmat qiladi."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Sinovda 10 xodimdan 8 nafari A variantini tanladi. To‘g‘ri xulosa?",
+      "options": [
+        "Sinov ishtirokchilarining aksariyati A variantini tanladi.",
+        "Barcha xodimlar A variantini tanlaydi.",
+        "A varianti har jihatdan eng yaxshi."
+      ],
+      "a": 0,
+      "why": "Xulosa sinov doirasi bilan cheklanishi kerak."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Qaysi murojaat aniq?",
+      "options": [
+        "Barcha masalalarni ko‘rib chiqing.",
+        "Jadval loyihasini juma kunigacha tasdiqlashingizni so‘raymiz.",
+        "Masalani tezroq hal qilishingizni so‘raymiz."
+      ],
+      "a": 1,
+      "why": "Harakat, obyekt va muddat ko‘rsatilgan."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Qaysi gap xolis?",
+      "options": [
+        "Yetkazib beruvchi hamma ishni buzdi.",
+        "Vaziyat juda yomon.",
+        "Yetkazib berish ikki kunga kechikdi, sababi aniqlanmoqda."
+      ],
+      "a": 2,
+      "why": "Xolis matn faktni bahodan ajratadi."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "50 ta arizadan 40 tasi o‘z vaqtida ko‘rib chiqildi. Ulushi qancha?",
+      "options": [
+        "80%",
+        "20%",
+        "90%"
+      ],
+      "a": 0,
+      "why": "40 ni 50 ga bo‘lib, 100 ga ko‘paytiramiz."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "Shikoyatlar soni 20 tadan 15 taga tushdi. Xulosa?",
+      "options": [
+        "Xizmat sifati 25% ga oshdi.",
+        "Shikoyatlar soni 25% ga kamaydi.",
+        "Shikoyatlar soni 5% ga kamaydi."
+      ],
+      "a": 1,
+      "why": "5 / 20 = 25%; xizmat sifati alohida o‘lchanadi."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Qaysi talabni tekshirish mumkin?",
+      "options": [
+        "Tizim zamonaviy bo‘lishi kerak.",
+        "Interfeys juda qulay bo‘lishi kerak.",
+        "Ariza saqlangach, tizim uning noyob raqamini ko‘rsatadi."
+      ],
+      "a": 2,
+      "why": "Natijani kuzatish va tekshirish mumkin."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Qaysi gap istisno holatini belgilaydi?",
+      "options": [
+        "Fayl 10 MB dan katta bo‘lsa, tizim yuklashni rad etadi va xabar chiqaradi.",
+        "Fayl yuklash qulay bo‘lishi kerak.",
+        "Interfeys chiroyli bo‘lishi kerak."
+      ],
+      "a": 0,
+      "why": "Shart va tizimning javobi aniq."
+    }
+  ],
+  "uzc": [
+    {
+      "cat": "Грамотность",
+      "q": "Тўғри ёзилган сўзни танланг.",
+      "options": [
+        "этибор",
+        "эътиборр",
+        "эътибор"
+      ],
+      "a": 2,
+      "why": "Эътибор сўзида ъ белгиси ёзилади."
+    },
+    {
+      "cat": "Грамотность",
+      "q": "Тўғри шаклни танланг: «Ҳисобот ___ тайёрланди».",
+      "options": [
+        "талабга мувофиқ",
+        "талабни мувофиқ",
+        "талабдан мувофиқ"
+      ],
+      "a": 0,
+      "why": "Мувофиқ кўмакчиси жўналиш келишиги билан ишлатилади."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Мос бирикмани танланг.",
+      "options": [
+        "муддатдан риоя қилиш",
+        "муддатга риоя қилиш",
+        "муддатни риоя қилиш"
+      ],
+      "a": 1,
+      "why": "Риоя қилиш жўналиш келишигини талаб қилади."
+    },
+    {
+      "cat": "Лексика",
+      "q": "Аниқ феълни танланг: «Мутахассис икки вариантни ___».",
+      "options": [
+        "қилди",
+        "бўлди",
+        "таққослади"
+      ],
+      "a": 2,
+      "why": "Таққослаш ўхшаш ва фарқли жиҳатларни аниқлашдир."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Қайси гап муаммони аниқ ифодалайди?",
+      "options": [
+        "Ходимлар бир хил маълумотни икки тизимга киритади.",
+        "Тизим яхши бўлиши керак.",
+        "Ишни яхшилаш зарур."
+      ],
+      "a": 0,
+      "why": "Аниқ муаммо кузатиладиган ҳолатни ифодалайди."
+    },
+    {
+      "cat": "Мышление",
+      "q": "Қайси мақсадни ўлчаш мумкин?",
+      "options": [
+        "Энг яхши бўлим бўлиш.",
+        "Аризани кўриб чиқиш вақтини 4 кундан 2 кунга қисқартириш.",
+        "Хизматни яхшилаш."
+      ],
+      "a": 1,
+      "why": "Мақсадда кўрсаткич ва кутилган натижа бор."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Қайси гап далил келтиради?",
+      "options": [
+        "Менга тизим ёқади.",
+        "Ҳамма тизимдан фойдаланиши керак.",
+        "Синовда такрорий ёзувлар ҳафтасига 30 тадан 10 тага камайди."
+      ],
+      "a": 2,
+      "why": "Синов натижаси фикрни асослашга хизмат қилади."
+    },
+    {
+      "cat": "Аргументация",
+      "q": "Синовда 10 ходимдан 8 нафари А вариантини танлади. Тўғри хулоса?",
+      "options": [
+        "Синов иштирокчиларининг аксарияти А вариантини танлади.",
+        "Барча ходимлар А вариантини танлайди.",
+        "А варианти ҳар жиҳатдан энг яхши."
+      ],
+      "a": 0,
+      "why": "Хулоса синов доираси билан чекланиши керак."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Қайси мурожаат аниқ?",
+      "options": [
+        "Барча масалаларни кўриб чиқинг.",
+        "Жадвал лойиҳасини жума кунигача тасдиқлашингизни сўраймиз.",
+        "Масалани тезроқ ҳал қилишингизни сўраймиз."
+      ],
+      "a": 1,
+      "why": "Ҳаракат, объект ва муддат кўрсатилган."
+    },
+    {
+      "cat": "Деловое письмо",
+      "q": "Қайси гап холис?",
+      "options": [
+        "Етказиб берувчи ҳамма ишни бузди.",
+        "Вазият жуда ёмон.",
+        "Етказиб бериш икки кунга кечикди, сабаби аниқланмоқда."
+      ],
+      "a": 2,
+      "why": "Холис матн фактни баҳолашдан ажратади."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "50 та аризадан 40 таси ўз вақтида кўриб чиқилди. Улуши қанча?",
+      "options": [
+        "80%",
+        "20%",
+        "90%"
+      ],
+      "a": 0,
+      "why": "40 ни 50 га бўлиб, 100 га кўпайтирамиз."
+    },
+    {
+      "cat": "Аналитика",
+      "q": "Шикоятлар сони 20 тадан 15 тага тушди. Хулоса?",
+      "options": [
+        "Хизмат сифати 25% га ошди.",
+        "Шикоятлар сони 25% га камайди.",
+        "Шикоятлар сони 5% га камайди."
+      ],
+      "a": 1,
+      "why": "5 / 20 = 25%; хизмат сифати алоҳида ўлчанади."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Қайси талабни текшириш мумкин?",
+      "options": [
+        "Тизим замонавий бўлиши керак.",
+        "Интерфейс жуда қулай бўлиши керак.",
+        "Ариза сақлангач, тизим унинг ноёб рақамини кўрсатади."
+      ],
+      "a": 2,
+      "why": "Натижани кузатиш ва текшириш мумкин."
+    },
+    {
+      "cat": "Technical Writing",
+      "q": "Қайси гап истисно ҳолатини белгилайди?",
+      "options": [
+        "Файл 10 MB дан катта бўлса, тизим юклашни рад этади ва хабар чиқаради.",
+        "Файл юклаш қулай бўлиши керак.",
+        "Интерфейс чиройли бўлиши керак."
+      ],
+      "a": 0,
+      "why": "Шарт ва тизимнинг жавоби аниқ."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ENGLISH-2.4-Grammar-complete.zip",
+  "bytes": 60037542,
+  "sha256": "87d9a92b4fba1f28bbb6c49fea07f622dc4fd266f7904f05ce1727054efaf478",
+  "chunks": [
+    {
+      "path": "baseline/.english24-parts/part-01.bin",
+      "bytes": 30408704,
+      "sha256": "1b564e8e816d175bbc57cfd8d1e487e31b69c63f6844fd1b4a3f20585a21f261"
+    },
+    {
+      "path": "baseline/.english24-parts/part-02.bin",
+      "bytes": 29628838,
+      "sha256": "568912999115e36981cdfc0c5913399cce37d333e61a44d2debad1abcbe3ff72"
+    }
+  ]
+}

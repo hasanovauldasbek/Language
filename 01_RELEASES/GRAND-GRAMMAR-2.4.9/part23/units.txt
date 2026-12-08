@@ -1,0 +1,370 @@
+# Negative inversion|Инверсия после отрицательных наречий
+R|В формальном английском начальные never, rarely, seldom, little, not until, only after вызывают инверсию в главной части: вспомогательный глагол перед подлежащим. Если вспомогательного нет, добавьте do/does/did и V1. После only + подлежащее инверсия не нужна. Используйте этот приём для акцента, а не для каждого предложения.
+C|Never have I seen such a result.|Never I have seen such a result.|Have стоит перед подлежащим.
+C|Rarely does she miss a deadline.|Rarely she does miss a deadline.|Do-support; далее V1.
+C|Only after the audit did we identify the issue.|Only after the audit we did identify the issue.|Инверсия в главной части.
+V|Never have I|seen such a result.|Have стоит перед подлежащим.
+V|Rarely does she|miss a deadline.|Do-support; далее V1.
+V|Only after the audit|did we identify the issue.|Инверсия в главной части.
+F|Never ___ seen such a result. (have I/I have)|have I|Have стоит перед подлежащим.
+F|Rarely ___ miss a deadline. (she does/does she)|does she|Do-support; далее V1.
+F|Only after the audit ___ identify the issue. (did we/we did)|did we|Инверсия в главной части.
+F|Little ___ know about the delay. (he did/did he)|did he|Начальное little с отрицательным смыслом.
+F|Only Nora ___ the password. (knows/does knows)|knows|Only относится к подлежащему.
+B|Rarely does the team examine archived files.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Only after a second review did it identify a discrepancy.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Nora recorded the discrepancy in the register.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Never before had the department faced this particular issue.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Начните с Never: I have never seen this before.|Never have I seen this before.|Have + subject.
+T|Начните с Rarely: She rarely works late.|Rarely does she work late.|Does + V1.
+T|Начните с Only after the call: We understood the problem only after the call.|Only after the call did we understand the problem.|Did + V1.
+T|Восстановите нейтральный порядок: Never had he been so busy.|He had never been so busy.|Подлежащее перед had.
+E|Never [I have] seen such a result. — замените только форму в скобках.|have I|Have стоит перед подлежащим.
+E|Rarely [she does] miss a deadline. — замените только форму в скобках.|does she|Do-support; далее V1.
+E|Only after the audit [we did] identify the issue. — замените только форму в скобках.|did we|Инверсия в главной части.
+READ|An unusual audit|Rarely does the team examine archived files. Only after a second review did it identify a discrepancy. Nora recorded the discrepancy in the register. Never before had the department faced this particular issue.
+RQ|What does the team rarely examine?|archived files|Ответ по первому предложению текста.
+RQ|When did it identify a discrepancy?|after a second review|Ответ по предложению 2 текста.
+RQ|Where did Nora record it?|in the register|Ответ по предложению 3 текста.
+L|Rarely do we receive urgent requests on Sunday. Only after lunch did the technician arrive. He found a loose connection.
+LQ|When do we rarely receive urgent requests?|on Sunday|Ответ по предложению 1 аудио.
+LQ|When did the technician arrive?|after lunch|Ответ по предложению 2 аудио.
+LQ|What did he find?|a loose connection|Ответ по предложению 3 аудио.
+S|Расскажите о редком событии, употребив never или rarely в начале.|Rarely do we change the schedule. Never have I seen so many requests in one day.
+W|Напишите заметку об обнаружении ошибки; используйте only after и нейтральное предложение.|Only after the second review did we identify the discrepancy. We corrected the record and informed the manager.
+X|Seldom ___ request an extension. (do they/they do)|do they|Начальное seldom.
+X|Not until Monday ___ receive the file. (we did/did we)|did we|Инверсия после not until.
+X|Never ___ encountered this error before. (had she/she had)|had she|Had перед подлежащим.
+# Emphasis and cleft sentences|Эмфаза и расщеплённые предложения
+R|It is/was X that/who ... выделяет конкретный элемент; what ... is/was X выделяет содержание мысли. Эмфатическое do/does/did усиливает утверждение, после него используется V1. Не превращайте каждую фразу в cleft: избыток акцента ухудшает ясность.
+C|It was Nora who signed the form.|It was Nora which signed the form.|Who относится к человеку.
+C|What we need is more time.|What we need are needing more time.|What-clause как подлежащее.
+C|I do understand your concern.|I do understands your concern.|Do + V1.
+V|It was Nora|who signed the form.|Who относится к человеку.
+V|What we need|is more time.|What-clause как подлежащее.
+V|I do|understand your concern.|Do + V1.
+F|It was Nora ___ signed the form. (who/which)|who|Who относится к человеку.
+F|What we need ___ more time. (are needing/is)|is|What-clause как подлежащее.
+F|I do ___ your concern. (understand/understands)|understand|Do + V1.
+F|It was on Monday ___ we received the file. (what/that)|that|It-cleft выделяет время.
+F|What matters most ___ accuracy. (is/are)|is|Единственная основная мысль.
+B|It was the finance team that approved the payment.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|What the manager needed was a written confirmation.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Nora sent the confirmation at noon.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|She did check the amount before sending it.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Выделите Nora через It was ... who: Nora called the client.|It was Nora who called the client.|Акцент на исполнителе.
+T|Выделите время: We met on Friday.|It was on Friday that we met.|It was + time + that.
+T|Усильте утверждение через did: I sent the file.|I did send the file.|Did + V1.
+T|Начните с What we need: We need a clear plan.|What we need is a clear plan.|What-cleft.
+E|It was Nora [which] signed the form. — замените только форму в скобках.|who|Who относится к человеку.
+E|What we need [are needing] more time. — замените только форму в скобках.|is|What-clause как подлежащее.
+E|I do [understands] your concern. — замените только форму в скобках.|understand|Do + V1.
+READ|Clarifying responsibility|It was the finance team that approved the payment. What the manager needed was a written confirmation. Nora sent the confirmation at noon. She did check the amount before sending it.
+RQ|Who approved the payment?|the finance team|Ответ по первому предложению текста.
+RQ|What did the manager need?|a written confirmation|Ответ по предложению 2 текста.
+RQ|When did Nora send it?|at noon|Ответ по предложению 3 текста.
+L|It was the supplier who requested a change. What we need now is a revised schedule. We did receive the original file yesterday.
+LQ|Who requested a change?|the supplier|Ответ по предложению 1 аудио.
+LQ|What do we need now?|a revised schedule|Ответ по предложению 2 аудио.
+LQ|When did we receive it?|yesterday|Ответ по предложению 3 аудио.
+S|Уточните, кто выполнил поручение и что нужно сейчас.|It was Ben who called. What we need now is a confirmation.
+W|Напишите ответ на ошибочное предположение о сроке; используйте cleft и emphatic do.|It was on Tuesday that we agreed on the deadline. We did send the notice to all participants.
+X|It was the budget ___ caused the delay. (that/what)|that|It-cleft.
+X|She did ___ the client. (called/call)|call|Did + V1.
+X|What I want is ___ the deadline. (to clarify/clarify to)|to clarify|Инфинитив после what-clause.
+# Ellipsis and substitution|Эллипсис и замещение
+R|В разговоре и связном тексте можно опускать повторяемый материал, если смысл восстанавливается: I can, she hasn't, so do I, neither do I. One/ones заменяют исчисляемое существительное; do so заменяет действие, когда это естественно. Не опускайте сведения, нужные для однозначности.
+C|Nora can attend, and so can Ben.|Nora can attend, and so does Ben.|Повторяем modal.
+C|I haven't finished, and neither has she.|I haven't finished, and neither does she.|Neither + auxiliary + subject.
+C|This pen is broken. Take the blue one.|This pen is broken. Take the blue it one.|One заменяет pen.
+V|Nora can attend,|and so can Ben.|Повторяем modal.
+V|I haven't finished,|and neither has she.|Neither + auxiliary + subject.
+V|This pen is broken.|Take the blue one.|One заменяет pen.
+F|Nora can attend, and so ___ Ben. (can/does)|can|Повторяем modal.
+F|I haven't finished, and neither ___ she. (does/has)|has|Neither + auxiliary + subject.
+F|This pen is broken. Take the blue ___. (one/it one)|one|One заменяет pen.
+F|They promised to reply, and they ___. (did it so/did so)|did so|Do so заменяет действие.
+F|She likes tea, and so ___ I. (do/am)|do|Do соответствует likes.
+B|Nora had two old forms and needed new ones.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Ben could print them, and so could Sara.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Nora asked Ben to print them, and he did so.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Neither Nora nor Sara had access to the printer.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Уберите повтор через so: I can swim. Ben can swim too.|I can swim, and so can Ben.|So + modal + subject.
+T|Замените повтор через one: I prefer the red pen to the blue pen.|I prefer the red pen to the blue one.|One заменяет pen.
+T|Используйте neither: I am not tired. Nora is not tired either.|I am not tired, and neither is Nora.|Neither + be + subject.
+T|Ответьте кратко утвердительно: Have you checked the file?|Yes, I have.|Have сохраняется.
+E|Nora can attend, and so [does] Ben. — замените только форму в скобках.|can|Повторяем modal.
+E|I haven't finished, and neither [does] she. — замените только форму в скобках.|has|Neither + auxiliary + subject.
+E|This pen is broken. Take the blue [it one]. — замените только форму в скобках.|one|One заменяет pen.
+READ|Choosing documents|Nora had two old forms and needed new ones. Ben could print them, and so could Sara. Nora asked Ben to print them, and he did so. Neither Nora nor Sara had access to the printer.
+RQ|What did Nora need?|new forms|Ответ по первому предложению текста.
+RQ|Who else could print them?|Sara|Ответ по предложению 2 текста.
+RQ|Who printed the forms?|Ben|Ответ по предложению 3 текста.
+L|I can join the meeting, and so can my colleague. We need two chairs, not the broken ones. Ben promised to reserve the room, and he did so.
+LQ|Who else can join?|my colleague|Ответ по предложению 1 аудио.
+LQ|What do we need?|two chairs|Ответ по предложению 2 аудио.
+LQ|What did Ben reserve?|the room|Ответ по предложению 3 аудио.
+S|Составьте короткий диалог о планах с so и neither.|I can attend on Monday. So can I. I cannot attend on Friday. Neither can I.
+W|Отредактируйте письмо с повторами; используйте one/ones и do so.|The old forms are invalid. Please use the new ones. All staff should update their records and do so by Friday.
+X|I won't attend, and neither ___ Ben. (will/do)|will|Повторяем will.
+X|These forms are outdated. Use the new ___. (one/ones)|ones|Множественное число.
+X|Have you finished? Yes, I ___. (have/do)|have|Краткий ответ с have.
+# Nominalisation|Номинализация
+R|Номинализация превращает действие или качество в существительное: evaluate → evaluation, decide → decision, improve → improvement. Она удобна для тематических связей и заголовков, но может скрывать исполнителя и утяжелять текст. Сохраняйте явного исполнителя, когда важна ответственность.
+C|The evaluation of the pilot took a week.|The evaluate of the pilot took a week.|После артикля нужен noun.
+C|We made a decision yesterday.|We made a decide yesterday.|Make a decision.
+C|The reduction in costs was significant.|The reduce in costs was significant.|Reduction — существительное.
+V|The evaluation of the|pilot took a week.|После артикля нужен noun.
+V|We made|a decision yesterday.|Make a decision.
+V|The reduction in|costs was significant.|Reduction — существительное.
+F|The ___ of the pilot took a week. (evaluation/evaluate)|evaluation|После артикля нужен noun.
+F|We made a ___ yesterday. (decide/decision)|decision|Make a decision.
+F|The ___ in costs was significant. (reduction/reduce)|reduction|Reduction — существительное.
+F|Their ___ is required. (approve/approval)|approval|Притяжательное + noun.
+F|The team ___ the changes. (implemented/implementation)|implemented|Нужно сказуемое.
+B|The evaluation of the pilot lasted two weeks.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team recommended a reduction in waiting time.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The director approved the proposal on Friday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Implementation will begin after training.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Номинализируйте evaluate: We evaluated the project. The ___ of the project was useful.|The evaluation of the project was useful.|Evaluate → evaluation.
+T|Перепишите с активным глаголом и исполнителем: Approval was given by Nora.|Nora approved it.|Явное действие и исполнитель.
+T|Заполните целое предложение с reduction: Costs fell. A ___ in costs was recorded.|A reduction in costs was recorded.|Reduce → reduction.
+T|Перепишите с decide: The team made a decision to wait.|The team decided to wait.|Глагол делает текст короче.
+E|The [evaluate] of the pilot took a week. — замените только форму в скобках.|evaluation|После артикля нужен noun.
+E|We made a [decide] yesterday. — замените только форму в скобках.|decision|Make a decision.
+E|The [reduce] in costs was significant. — замените только форму в скобках.|reduction|Reduction — существительное.
+READ|A pilot review|The evaluation of the pilot lasted two weeks. The team recommended a reduction in waiting time. The director approved the proposal on Friday. Implementation will begin after training.
+RQ|How long did the evaluation last?|two weeks|Ответ по первому предложению текста.
+RQ|What did the team recommend?|a reduction in waiting time|Ответ по предложению 2 текста.
+RQ|When did the director approve it?|on Friday|Ответ по предложению 3 текста.
+L|The assessment of the site is complete. The engineer recommended an improvement in ventilation. The manager accepted the recommendation.
+LQ|What is complete?|the assessment of the site|Ответ по предложению 1 аудио.
+LQ|What did the engineer recommend improving?|ventilation|Ответ по предложению 2 аудио.
+LQ|Who accepted it?|the manager|Ответ по предложению 3 аудио.
+S|Объясните, кто принял решение и как его реализуют.|The manager decided to revise the plan. Implementation will start next week.
+W|Напишите абзац с двумя номинализациями, затем сохраните ясного исполнителя.|The evaluation revealed several gaps. The team proposed a revision of the schedule. Nora will implement the changes.
+X|The ___ of the network is planned. (expansion/expand)|expansion|Noun после the.
+X|We need to ___ the risk. (assessment/assess)|assess|To + V1.
+X|The ___ of testing took two days. (completion/complete)|completion|Completion — процесс завершения.
+# Non-finite clauses|Неличные формы и причастные обороты
+R|Participle clauses с -ing обычно выражают одновременное действие или причину, having + V3 — предшествующее действие, V3 — пассивное значение. Подразумеваемое подлежащее оборота должно быть тем же, что у главной части; иначе возникает dangling modifier. Не используйте сокращение, когда исполнитель неясен.
+C|Having checked the figures, Nora sent the report.|Having check the figures, Nora sent the report.|Having + V3.
+C|Written in plain English, the guide is easy to follow.|Writing in plain English, the guide is easy to follow.|Пассивное значение.
+C|Working late, Ben completed the review.|Worked late, Ben completed the review.|Активный оборот.
+V|Having checked the figures,|Nora sent the report.|Having + V3.
+V|Written in plain English, the|guide is easy to follow.|Пассивное значение.
+V|Working late, Ben|completed the review.|Активный оборот.
+F|___ the figures, Nora sent the report. (Having checked/Having check)|Having checked|Having + V3.
+F|___ in plain English, the guide is easy to follow. (Writing/Written)|Written|Пассивное значение.
+F|___ late, Ben completed the review. (Working/Worked)|Working|Активный оборот.
+F|Having ___ the request, we replied. (receive/received)|received|Предшествующее действие.
+F|After reviewing the file, ___ found an error. (Nora/the report)|Nora|Nora выполняет оба действия.
+B|Having received the request, Nora checked the address.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Finding an error, she contacted the applicant.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The corrected form arrived on Tuesday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Written clearly, the new form was easier to process.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сократите через having: After Nora checked the report, she sent it.|Having checked the report, Nora sent it.|Одинаковое подлежащее.
+T|Сократите через V3: The guide which was written in simple language is useful.|The guide written in simple language is useful.|Пассивный модификатор; в задании используйте defining phrase.
+T|Исправьте dangling modifier: While checking the report, an error was found by Ben.|While checking the report, Ben found an error.|Ben проверял.
+T|Разверните: Having finished the task, she left. Начните с After she had.|After she had finished the task, she left.|Явное подлежащее.
+E|[Having check] the figures, Nora sent the report. — замените только форму в скобках.|Having checked|Having + V3.
+E|[Writing] in plain English, the guide is easy to follow. — замените только форму в скобках.|Written|Пассивное значение.
+E|[Worked] late, Ben completed the review. — замените только форму в скобках.|Working|Активный оборот.
+READ|Reviewing an application|Having received the request, Nora checked the address. Finding an error, she contacted the applicant. The corrected form arrived on Tuesday. Written clearly, the new form was easier to process.
+RQ|What did Nora check?|the address|Ответ по первому предложению текста.
+RQ|Who did she contact?|the applicant|Ответ по предложению 2 текста.
+RQ|When did it arrive?|on Tuesday|Ответ по предложению 3 текста.
+L|Having read the agenda, Ben prepared two questions. Waiting for the meeting, he checked his notes. The meeting began at noon.
+LQ|How many questions did Ben prepare?|two|Ответ по предложению 1 аудио.
+LQ|What did he check?|his notes|Ответ по предложению 2 аудио.
+LQ|When did the meeting begin?|at noon|Ответ по предложению 3 аудио.
+S|Опишите порядок проверки с having + V3.|Having checked the list, I called the client. Finding a mismatch, I requested a correction.
+W|Напишите мини-отчёт с одним активным и одним пассивным причастным оборотом.|Having reviewed the draft, we sent feedback. Written in plain language, the revised guide was easier to use.
+X|___ the audit, we left. (Having finished/Having finishing)|Having finished|Having + V3.
+X|___ for beginners, the course uses simple examples. (Designing/Designed)|Designed|Пассивная характеристика.
+X|Walking into the office, ___ noticed a strange sound. (I/the lights)|I|Подлежащее выполняет walking.
+# Advanced relative clauses|Продвинутые относительные конструкции
+R|Предлог может стоять перед whom/which в формальном стиле: the person to whom I spoke. После quantifier + of используются whom/which. Non-defining clauses отделяются запятыми; that в них не употребляется. Which иногда относится ко всему предыдущему высказыванию. Проверяйте, к какому элементу относится придаточное.
+C|The person to whom I wrote replied.|The person to that I wrote replied.|После предлога whom.
+C|We reviewed three bids, two of which were incomplete.|We reviewed three bids, two of that were incomplete.|Of which относится к bids.
+C|The manager, who joined yesterday, led the meeting.|The manager, that joined yesterday, led the meeting.|Non-defining clause.
+V|The person to|whom I wrote replied.|После предлога whom.
+V|We reviewed three bids,|two of which were incomplete.|Of which относится к bids.
+V|The manager, who joined|yesterday, led the meeting.|Non-defining clause.
+F|The person to ___ I wrote replied. (whom/that)|whom|После предлога whom.
+F|We reviewed three bids, two of ___ were incomplete. (that/which)|which|Of which относится к bids.
+F|The manager, ___ joined yesterday, led the meeting. (who/that)|who|Non-defining clause.
+F|The tool with ___ we measured the distance was accurate. (what/which)|which|Предлог + which.
+F|The file was missing, ___ delayed the review. (which/that)|which|Which относится к целому факту.
+B|We received three bids, two of which met the criteria.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The consultant to whom we sent the bids replied.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team selected the cheaper bid.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The supplier, whose office is nearby, agreed to meet.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Соедините с two of which: We received three reports. Two were incomplete.|We received three reports, two of which were incomplete.|Quantifier + of which.
+T|Перестройте формально: The person I spoke to was helpful.|The person to whom I spoke was helpful.|Предлог перед whom.
+T|Соедините с whose: Nora attended. Her report was ready.|Nora, whose report was ready, attended.|Non-defining.
+T|Соедините с which, относящимся к факту: The server failed. This delayed the test.|The server failed, which delayed the test.|Which относится к факту.
+E|The person to [that] I wrote replied. — замените только форму в скобках.|whom|После предлога whom.
+E|We reviewed three bids, two of [that] were incomplete. — замените только форму в скобках.|which|Of which относится к bids.
+E|The manager, [that] joined yesterday, led the meeting. — замените только форму в скобках.|who|Non-defining clause.
+READ|Three bids|We received three bids, two of which met the criteria. The consultant to whom we sent the bids replied. The team selected the cheaper bid. The supplier, whose office is nearby, agreed to meet.
+RQ|How many met the criteria?|two|Ответ по первому предложению текста.
+RQ|Who replied?|the consultant|Ответ по предложению 2 текста.
+RQ|Which bid did the team select?|the cheaper bid|Ответ по предложению 3 текста.
+L|We invited five applicants, three of whom attended. The panel, which included two engineers, interviewed them. The interview finished at four.
+LQ|How many attended?|three|Ответ по предложению 1 аудио.
+LQ|How many engineers were on the panel?|two|Ответ по предложению 2 аудио.
+LQ|When did it finish?|at four|Ответ по предложению 3 аудио.
+S|Опишите три предложения поставщиков, используя two of which.|We received three bids, two of which were affordable. The supplier to whom we wrote answered quickly.
+W|Напишите абзац о проверке заявок, используя два разных относительных оборота.|We reviewed six applications, four of which were complete. The consultant, whose comments were useful, recommended further checks.
+X|The people, some of ___ were new, attended. (whom/that)|whom|Of whom.
+X|The rule under ___ we operate is clear. (that/which)|which|Предлог + which.
+X|Nora, ___ report was ready, left early. (whose/who)|whose|Whose обозначает принадлежность.
+# Advanced conditional inversion|Инверсия в условиях
+R|Формальные условия могут опускать if: Should you need..., Were we to..., Had we known.... Should обозначает возможное событие, were to — гипотезу, had + V3 — альтернативное прошлое. Не добавляйте if к инвертированной форме. Это стилистический вариант, не обязательная замена.
+C|Should you need help, contact us.|If should you need help, contact us.|Should + subject + V1.
+C|Had we known, we would have acted.|Had if we known, we would have acted.|Had + subject + V3.
+C|Were the plan to fail, we would revise it.|Were the plan fail to, we would revise it.|Were + subject + to-infinitive.
+V|Should you need|help, contact us.|Should + subject + V1.
+V|Had we known,|we would have acted.|Had + subject + V3.
+V|Were the plan to|fail, we would revise it.|Were + subject + to-infinitive.
+F|___ you need help, contact us. (Should/If should)|Should|Should + subject + V1.
+F|___ we known, we would have acted. (Had if/Had)|Had|Had + subject + V3.
+F|Were the plan ___, we would revise it. (to fail/fail to)|to fail|Were + subject + to-infinitive.
+F|Had she ___ the notice, she would have replied. (saw/seen)|seen|Had + V3.
+F|Should the client ___, we can proceed. (agree/agrees)|agree|Should + V1.
+B|Should the printer fail, staff can use the spare unit.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Were both units to fail, the team would contact IT.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The spare unit is in room six.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|Had the earlier warning been noticed, repairs could have started sooner.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Инвертируйте: If you should need help, contact us.|Should you need help, contact us.|Should + subject + V1.
+T|Инвертируйте: If we had known, we would have waited.|Had we known, we would have waited.|Убираем if.
+T|Инвертируйте: If the plan were to fail, we would revise it.|Were the plan to fail, we would revise it.|Were + subject.
+T|Верните if: Had she arrived earlier, she would have met Ben.|If she had arrived earlier, she would have met Ben.|Прямой порядок.
+E|[If should] you need help, contact us. — замените только форму в скобках.|Should|Should + subject + V1.
+E|[Had if] we known, we would have acted. — замените только форму в скобках.|Had|Had + subject + V3.
+E|Were the plan [fail to], we would revise it. — замените только форму в скобках.|to fail|Were + subject + to-infinitive.
+READ|A contingency note|Should the printer fail, staff can use the spare unit. Were both units to fail, the team would contact IT. The spare unit is in room six. Had the earlier warning been noticed, repairs could have started sooner.
+RQ|What can staff use?|the spare unit|Ответ по первому предложению текста.
+RQ|Who would the team contact?|IT|Ответ по предложению 2 текста.
+RQ|Where is the spare unit?|in room six|Ответ по предложению 3 текста.
+L|Should the client call, please take a message. Were the meeting to move online, we would send a link. The meeting is scheduled for Thursday.
+LQ|What should you take?|a message|Ответ по предложению 1 аудио.
+LQ|What would we send?|a link|Ответ по предложению 2 аудио.
+LQ|When is the meeting scheduled?|Thursday|Ответ по предложению 3 аудио.
+S|Опишите два резервных сценария через should и were to.|Should the supplier call, we will respond. Were the delivery to fail, we would use our reserve stock.
+W|Составьте формальное уведомление о возможной проблеме и резервной мере.|Should you encounter any issue, contact support. Were the system to become unavailable, we would switch to the backup process.
+X|___ we to change the date, costs would rise. (Were/Would were)|Were|Were to inversion.
+X|Had they ___ earlier, they could have joined. (arrive/arrived)|arrived|V3.
+X|Should you ___ assistance, call us. (require/requires)|require|Modal + V1.
+# Hedging and stance|Осторожная оценка и позиция автора
+R|Hedging помогает не выдавать гипотезу за установленный факт: may/might, appears to, suggests that, is likely to. Указывайте основание и ограничение вывода. Modals требуют V1; appear/seem требуют to-infinitive. Не смягчайте достоверные факты без причины.
+C|The results suggest that costs may fall.|The results suggests that costs may fall.|Множественное подлежащее.
+C|The method appears to work well.|The method appears working to well.|Appear + to-infinitive.
+C|The delay may reflect a supply issue.|The delay may reflects a supply issue.|Modal + V1.
+V|The results suggest|that costs may fall.|Множественное подлежащее.
+V|The method appears|to work well.|Appear + to-infinitive.
+V|The delay may|reflect a supply issue.|Modal + V1.
+F|The results ___ that costs may fall. (suggest/suggests)|suggest|Множественное подлежащее.
+F|The method appears ___ well. (working to/to work)|to work|Appear + to-infinitive.
+F|The delay may ___ a supply issue. (reflect/reflects)|reflect|Modal + V1.
+F|The outcome is likely ___. (improve to/to improve)|to improve|Likely to + V1.
+F|There is ___ evidence of a change. (some/a many)|some|Evidence неисчисляемое.
+B|The results suggest that the new process may save time.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The study involved only twelve participants.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team recommended a larger trial.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The findings do not establish a causal relationship.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Смягчите утверждение через may: The change reduces costs.|The change may reduce costs.|May + V1.
+T|Используйте appears to: The tool works well.|The tool appears to work well.|Appear + to.
+T|Смягчите через likely: The process will improve.|The process is likely to improve.|Likely to + V1.
+T|Исправьте: The results suggests a change.|The results suggest a change.|Согласование.
+E|The results [suggests] that costs may fall. — замените только форму в скобках.|suggest|Множественное подлежащее.
+E|The method appears [working to] well. — замените только форму в скобках.|to work|Appear + to-infinitive.
+E|The delay may [reflects] a supply issue. — замените только форму в скобках.|reflect|Modal + V1.
+READ|A preliminary study|The results suggest that the new process may save time. The study involved only twelve participants. The team recommended a larger trial. The findings do not establish a causal relationship.
+RQ|What may the process save?|time|Ответ по первому предложению текста.
+RQ|How many participants were involved?|twelve|Ответ по предложению 2 текста.
+RQ|What did the team recommend?|a larger trial|Ответ по предложению 3 текста.
+L|The delay may reflect a network issue. The technician has not confirmed the cause. A further test is planned for Monday.
+LQ|What may the delay reflect?|a network issue|Ответ по предложению 1 аудио.
+LQ|Who has not confirmed the cause?|the technician|Ответ по предложению 2 аудио.
+LQ|When is the further test planned?|Monday|Ответ по предложению 3 аудио.
+S|Объясните гипотезу, не выдавая её за факт.|The results suggest a possible improvement, but the sample is small. Further testing is needed.
+W|Напишите вывод с may, suggests и одним ограничением.|The survey suggests that the service may be more accessible. However, the sample is limited. Further evaluation is required.
+X|The estimate ___ too high. (may be/may is)|may be|May + be.
+X|The data appear ___ the claim. (supporting to/to support)|to support|Appear + to.
+X|This finding ___ causation. (does not prove/does not proves)|does not prove|Does not + V1.
+# Agreement and information structure|Согласование и информационная структура
+R|Глагол согласуется с главным словом группы, а не с ближайшим существительным: the list of items is. A number of + plural обычно требует множественного, the number of + plural — единственного. There is/are согласуется с последующей группой в нейтральном письменном стиле. Размещайте известное до нового, если это делает текст яснее.
+C|The list of requirements is ready.|The list of requirements are ready.|Главное слово list.
+C|A number of requests remain open.|A number of requests remains open.|A number of + plural.
+C|The number of requests has increased.|The number of requests have increased.|The number — singular.
+V|The list of|requirements is ready.|Главное слово list.
+V|A number of|requests remain open.|A number of + plural.
+V|The number of|requests has increased.|The number — singular.
+F|The list of requirements ___ ready. (is/are)|is|Главное слово list.
+F|A number of requests ___ open. (remains/remain)|remain|A number of + plural.
+F|The number of requests ___ increased. (has/have)|has|The number — singular.
+F|There ___ two reasons for the delay. (is/are)|are|Plural reasons.
+F|Each of the forms ___ a signature. (needs/need)|needs|Each — singular.
+B|The list of devices is complete.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|A number of chargers remain missing.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team ordered four replacement chargers.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The number of available chargers will be recorded tomorrow.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Исправьте: The list of documents are ready.|The list of documents is ready.|Главное слово list.
+T|Перепишите с a number of: Several applications remain open.|A number of applications remain open.|Plural verb.
+T|Исправьте: The number of applicants have risen.|The number of applicants has risen.|Number singular.
+T|Начните с There: Two options are available.|There are two options available.|There are + plural.
+E|The list of requirements [are] ready. — замените только форму в скобках.|is|Главное слово list.
+E|A number of requests [remains] open. — замените только форму в скобках.|remain|A number of + plural.
+E|The number of requests [have] increased. — замените только форму в скобках.|has|The number — singular.
+READ|An inventory note|The list of devices is complete. A number of chargers remain missing. The team ordered four replacement chargers. The number of available chargers will be recorded tomorrow.
+RQ|What is complete?|the list of devices|Ответ по первому предложению текста.
+RQ|What remains missing?|chargers|Ответ по предложению 2 текста.
+RQ|How many replacements did it order?|four|Ответ по предложению 3 текста.
+L|The number of participants has increased. There are two available rooms. Each room needs a projector.
+LQ|What has increased?|the number of participants|Ответ по предложению 1 аудио.
+LQ|How many rooms are available?|two|Ответ по предложению 2 аудио.
+LQ|What does each room need?|a projector|Ответ по предложению 3 аудио.
+S|Расскажите о ресурсах, используя a number of и the number of.|A number of laptops are available. The number of requests has increased.
+W|Составьте отчёт о заявках с тремя типами согласования.|The list of applicants is ready. A number of files remain incomplete. The number of missing signatures has fallen.
+X|The quality of the results ___ important. (is/are)|is|Quality — singular.
+X|A number of devices ___ replaced. (was/were)|were|Plural devices.
+X|The number of devices ___ recorded. (was/were)|was|Number — singular.
+# Advanced editing and register|Продвинутая редактура и регистр
+R|Редактура проверяет смысл, грамматику, референты, согласование, параллелизм и регистр. Сложность оправдана лишь тогда, когда она передаёт смысл точнее. В деловом тексте предпочтительны ясный исполнитель, логичная связь и конкретный срок. Избегайте избыточных номинализаций и категоричных выводов без доказательств.
+C|The team aims to reduce costs and improve quality.|The team aims to reduce costs and improving quality.|Параллельные инфинитивы.
+C|Although the task was complex, we finished it.|Despite the task was complex, we finished it.|Although + clause.
+C|The manager asked whether we could attend.|The manager asked that whether we could attend.|Whether вводит косвенный вопрос.
+V|The team aims to|reduce costs and improve quality.|Параллельные инфинитивы.
+V|Although the task was|complex, we finished it.|Although + clause.
+V|The manager asked|whether we could attend.|Whether вводит косвенный вопрос.
+F|The team aims to reduce costs and ___ quality. (improve/improving)|improve|Параллельные инфинитивы.
+F|___ the task was complex, we finished it. (Despite/Although)|Although|Although + clause.
+F|The manager asked ___ we could attend. (whether/that whether)|whether|Whether вводит косвенный вопрос.
+F|The proposal was approved ___ the committee. (with/by)|by|By — исполнитель.
+F|The results suggest that the change may ___. (help/helps)|help|Modal + V1.
+B|The draft contained two unclear references.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Nora replaced them with specific department names.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|She also added a deadline of Friday.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The revised report made responsibility clearer.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Упростите с active voice: The revision of the document was performed by Nora.|Nora revised the document.|Ясный исполнитель.
+T|Исправьте параллелизм: We aim to check files and improving accuracy.|We aim to check files and improve accuracy.|Одинаковая форма.
+T|Добавьте осторожность через may: The new method saves time.|The new method may save time.|Необоснованный категоричный вывод заменён гипотезой.
+T|Соедините с although: Time was limited. We completed the review.|Although time was limited, we completed the review.|Уступка.
+E|The team aims to reduce costs and [improving] quality. — замените только форму в скобках.|improve|Параллельные инфинитивы.
+E|[Despite] the task was complex, we finished it. — замените только форму в скобках.|Although|Although + clause.
+E|The manager asked [that whether] we could attend. — замените только форму в скобках.|whether|Whether вводит косвенный вопрос.
+READ|An editorial review|The draft contained two unclear references. Nora replaced them with specific department names. She also added a deadline of Friday. The revised report made responsibility clearer.
+RQ|How many unclear references were there?|two|Ответ по первому предложению текста.
+RQ|What did Nora use instead?|specific department names|Ответ по предложению 2 текста.
+RQ|What was the deadline?|Friday|Ответ по предложению 3 текста.
+L|The initial draft omitted the deadline. Ben added a date and named the responsible team. The final version was sent on Thursday.
+LQ|What did the draft omit?|the deadline|Ответ по предложению 1 аудио.
+LQ|Who added the date?|Ben|Ответ по предложению 2 аудио.
+LQ|When was it sent?|Thursday|Ответ по предложению 3 аудио.
+S|Объясните три улучшения редактору отчёта.|I named the responsible team, clarified the deadline and removed an unnecessary phrase.
+W|Напишите четыре предложения о результатах проверки: факт, ограничение, рекомендация, ответственный.|The review identified two issues. Although the sample was limited, the findings suggest that the process may need revision. We recommend collecting more data. Nora will coordinate the next review.
+X|Having reviewed the file, ___ identified an error. (we/the file)|we|Общее подлежащее.
+X|The list of tasks ___ complete. (are/is)|is|Главное слово list.
+X|We recommend ___ the schedule. (revising/to revising)|revising|Recommend + -ing.

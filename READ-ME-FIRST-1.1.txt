@@ -1,0 +1,4 @@
+LINGUA STUDIO MASTER 1.1
+Откройте START-1.1.html. START.html — оригинальный каталог 1.0.
+Новый релиз: 01_RELEASES/LINGUA-07-EN/release.
+Исторические файлы и старый манифест SHA256 не изменены.

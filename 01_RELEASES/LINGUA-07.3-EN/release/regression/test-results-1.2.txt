@@ -1,0 +1,90 @@
+PASS release opens
+PASS previous 19 sections retained among 25
+PASS view home
+PASS view diagnostic
+PASS view lesson
+PASS view typing
+PASS view hand
+PASS view dictation
+PASS view review
+PASS view writing
+PASS view roadmap
+PASS view settings
+PASS view phon
+PASS view diag2
+PASS view recall2
+PASS view backup2
+PASS view vocab3
+PASS view freq3
+PASS view vdiag3
+PASS view vrecall3
+PASS view vbackup3
+PASS 20 lesson options
+PASS 10 study rows
+PASS empty work cannot pass
+PASS empty recall blocked
+PASS wrong answer recorded
+PASS review due immediately
+PASS answer locked after attempt
+PASS recall item 1 marked correct
+PASS recall item 2 marked correct
+PASS recall item 3 marked correct
+PASS recall item 4 marked correct
+PASS recall item 5 marked correct
+PASS recall item 6 marked correct
+PASS recall item 7 marked correct
+PASS recall item 8 marked correct
+PASS recall item 9 marked correct
+PASS recall item 10 marked correct
+PASS context item 1 marked correct
+PASS context item 2 marked correct
+PASS context item 3 marked correct
+PASS context item 4 marked correct
+PASS context item 5 marked correct
+PASS context item 6 marked correct
+PASS context item 7 marked correct
+PASS context item 8 marked correct
+PASS context item 9 marked correct
+PASS context item 10 marked correct
+PASS 10 active words both modes
+PASS correct recall and context scheduled
+PASS lesson passes after all prerequisites
+PASS spaced retrieval advances
+PASS failed review resets interval and lesson pass
+PASS frequency count 10000
+PASS pagination 50 rows
+PASS prefix search correct
+PASS range filter exact 2000
+PASS page two starts rank 1051
+PASS empty results
+PASS diagnostic blank blocked
+PASS diagnostic skip recorded
+PASS diagnostic result 29/30
+PASS diagnostic persists
+PASS diagnostic recommends failed lesson
+PASS valid progress
+PASS reject malformed words
+PASS reject malformed diagnostic
+PASS export three profiles
+PASS restore full bundle
+PASS import old bundle preserves Level 03
+PASS import original preserves Level 03
+PASS invalid bundle rejected without changes
+PASS storage restoration
+PASS three state keys isolated
+PASS mobile vocabulary no overflow
+PASS mobile frequency no overflow
+PASS no browser errors
+PASS 20 lessons, 200 unique target words
+PASS 200 unique ids
+PASS 200 contexts have single target and translation
+PASS 30 separate diagnostic prompts
+PASS 10000 consecutive ranks
+PASS frequency descending, tie alphabetical
+PASS 191 taught words within top 10000
+PASS CSV matches JSON
+PASS 100 PDF pages
+PASS all PDF text bounds
+PASS no replacement characters
+PASS every lesson appears on five pages
+89 checks passed. Chromium set_content; localStorage/download simulated. Real TTS, printer, file:// not verified.

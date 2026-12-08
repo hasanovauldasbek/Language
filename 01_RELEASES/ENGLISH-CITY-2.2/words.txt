@@ -1,0 +1,209 @@
+avenue|проспект|The museum is on this avenue.
+square|площадь|We meet in the square.
+bridge|мост|Cross the bridge.
+river|река|The river is wide.
+building|здание|That building is tall.
+entrance|вход|The entrance is on the left.
+exit|выход|Follow the exit sign.
+pavement|тротуар|Walk on the pavement.
+crossing|переход|Use the crossing.
+traffic|дорожное движение|Traffic is heavy today.
+light|светофор (traffic light)|Wait at the traffic light.
+block|квартал|Walk one block.
+route|маршрут|This route is shorter.
+distance|расстояние|The distance is two kilometres.
+kilometre|километр|It is one kilometre away.
+landmark|ориентир|The tower is a landmark.
+tower|башня|You can see the tower.
+roundabout|круговой перекрёсток|Turn at the roundabout.
+path|тропинка|Follow the path.
+location|местоположение|Send me the location.
+---
+museum|музей|The museum opens at ten.
+library|библиотека|I borrow books from the library.
+theatre|театр|The theatre is near the square.
+gallery|галерея|The gallery is upstairs.
+exhibition|выставка|The exhibition ends on Sunday.
+visitor|посетитель|Every visitor needs a ticket.
+guide|гид|The guide speaks English.
+admission|входная плата|Admission is free today.
+entrance fee|плата за вход|The entrance fee is five pounds.
+opening|открытие|The opening is at nine.
+closing|закрытие|Closing time is six.
+floor|этаж|The café is on the first floor.
+stairs|лестница|Take the stairs.
+lift|лифт|The lift is over there.
+upstairs|наверх, наверху|Go upstairs.
+downstairs|вниз, внизу|The toilets are downstairs.
+toilet|туалет|Where is the toilet?
+accessible|доступный|The entrance is accessible.
+quiet|тихий|Please be quiet in the library.
+borrow|брать взаймы|Can I borrow this book?
+---
+underground|метро|We take the underground.
+tram|трамвай|The tram is coming.
+coach|междугородний автобус|The coach leaves at noon.
+taxi|такси|Let's book a taxi.
+fare|стоимость проезда|The fare is two pounds.
+service|рейс, обслуживание|The next service is at ten.
+connection|пересадка, соединение|We have a connection at Central.
+transfer|пересадка|Allow time for the transfer.
+single|билет в одну сторону|A single, please.
+return ticket|билет туда и обратно|I need a return ticket.
+queue|очередь|Join the queue.
+seat|сиденье|Is this seat free?
+conductor|кондуктор|Ask the conductor.
+timetable|расписание|Check the timetable.
+delay|задержка|There is a ten-minute delay.
+cancel|отменять|They may cancel the service.
+departure|отправление|Departure is at eight.
+arrival|прибытие|Arrival is at nine.
+board|садиться в транспорт|Board the train now.
+validate|валидировать билет|Validate your ticket before boarding.
+---
+luggage|багаж|Keep your luggage with you.
+suitcase|чемодан|This suitcase is heavy.
+backpack|рюкзак|My backpack is small.
+passport|паспорт|Show your passport.
+visa|виза|Check whether you need a visa.
+terminal|терминал|We need Terminal Two.
+gate|выход на посадку|Go to Gate Twelve.
+boarding|посадка|Boarding begins at seven.
+security|служба безопасности|We go through security.
+customs|таможня|Follow the signs to customs.
+check-in|регистрация|Check-in closes at six.
+baggage|багаж|Where is baggage reclaim?
+belt|лента, ремень|The bags are on belt three.
+domestic|внутренний|This is a domestic flight.
+international|международный|It is an international flight.
+destination|пункт назначения|What is your destination?
+abroad|за границей|She works abroad.
+land|приземляться|We land at noon.
+depart|отправляться|We depart at eight.
+miss|пропускать|Do not miss your flight.
+---
+hotel|гостиница|The hotel is near the station.
+reception|стойка регистрации|Ask at reception.
+reservation|бронирование|I have a reservation.
+confirm|подтвердить|Please confirm the booking.
+booking|бронирование|Your booking is for two nights.
+guest|гость|The guest needs a key.
+hostel|хостел|The hostel has a kitchen.
+accommodation|жильё|We need accommodation.
+double|двухместный|We booked a double room.
+available|доступный, свободный|Is a room available?
+included|включённый|Is breakfast included?
+deposit|залог|A deposit is required.
+charge|плата|There is an extra charge.
+bill|счёт|Could I have the bill?
+checkout|выезд|Checkout is at eleven.
+towel rail|держатель полотенца|The towel rail is broken.
+blanket|одеяло|Could I have a blanket?
+pillow|подушка|I need another pillow.
+noisy|шумный|The room is noisy.
+comfortable|удобный|The bed is comfortable.
+---
+post|почта|I send the letter by post.
+parcel|посылка|I need to send a parcel.
+envelope|конверт|Put the letter in the envelope.
+stamp|марка|I need a stamp.
+delivery|доставка|Delivery takes two days.
+collect|забирать|Collect your parcel here.
+counter|стойка|Go to counter four.
+clerk|служащий|Ask the clerk for help.
+weigh|взвешивать|Please weigh this parcel.
+weight|вес|What is the weight?
+package|упаковка, посылка|The package is sealed.
+tracking|отслеживание|Here is the tracking number.
+signature|подпись|We need your signature.
+sign|подписывать|Sign here, please.
+postcode|почтовый индекс|Write the postcode clearly.
+sender|отправитель|The sender lives in London.
+recipient|получатель|The recipient signs for the parcel.
+label|этикетка|Put the label on the box.
+fragile|хрупкий|The contents are fragile.
+insured|застрахованный|Is the parcel insured?
+---
+account|счёт|I need to open an account.
+balance|остаток|Check your balance.
+withdraw|снимать деньги|I want to withdraw cash.
+exchange|обменивать|Where can I exchange money?
+currency|валюта|What currency do you use?
+rate|курс|What is the exchange rate?
+fee|комиссия|There is a small fee.
+amount|сумма|Enter the amount.
+payment|платёж|The payment is complete.
+machine|автомат|Use the ticket machine.
+PIN|ПИН-код|Never share your PIN.
+transaction|операция|The transaction is complete.
+statement|выписка|I need a bank statement.
+branch|отделение|This branch opens at nine.
+refund|возврат денег|Can I get a refund?
+contactless|бесконтактный|Can I pay contactless?
+total|итоговая сумма|The total is twelve pounds.
+receipt number|номер квитанции|Keep the receipt number.
+secure|безопасный|Use a secure connection.
+limit|лимит|What is the daily limit?
+---
+clinic|клиника|The clinic opens at nine.
+dentist|стоматолог|I need to see a dentist.
+emergency|экстренная ситуация|Call for help in an emergency.
+ambulance|скорая помощь|An ambulance is on its way.
+police|полиция|Ask the police for help.
+officer|сотрудник, офицер|The officer asks for my name.
+lost|потерянный|My bag is lost.
+stolen|украденный|My bicycle was stolen.
+describe|описывать|Can you describe the bag?
+details|подробности|Write down the details.
+contact|контакт|Give us a contact number.
+safe|безопасный|Stay in a safe place.
+danger|опасность|Keep away from danger.
+injury|травма|Tell the nurse about the injury.
+accident|несчастный случай|There was an accident.
+assistance|помощь|I need assistance.
+report number|номер заявления|Keep the report number.
+witness|свидетель|A witness saw the accident.
+identify|опознать|Can you identify the suitcase?
+missing|пропавший|My wallet is missing.
+---
+institution|учреждение|This institution serves the public.
+authority|орган власти|Contact the local authority.
+council|муниципальный совет|The council provides local services.
+department|отдел|Which department handles requests?
+public|общественный|This is a public service.
+citizen|гражданин|Every citizen can ask for information.
+resident|житель|Residents can use this service.
+application|заявление|Complete the application.
+applicant|заявитель|The applicant needs identification.
+request|запрос|Submit a request online.
+submit|подавать|Submit the form by Friday.
+required|необходимый|A signature is required.
+copy of ID|копия удостоверения|Bring a copy of ID.
+identification|удостоверение личности|Please bring identification.
+certificate|справка, сертификат|I need a certificate.
+permit|разрешение|Apply for a parking permit.
+deadline|крайний срок|The deadline is Friday.
+process|процесс, обрабатывать|The process takes five days.
+status|статус|Check the application status.
+outcome|результат|We will explain the outcome.
+---
+complaint|жалоба|I want to make a complaint.
+issue|вопрос, проблема|Please explain the issue.
+fault|неисправность|There is a fault with the lift.
+repair|ремонтировать|They will repair the lift.
+replace|заменять|Can you replace this item?
+damaged|повреждённый|The package is damaged.
+incorrect|неверный|The address is incorrect.
+solution|решение проблемы|We need a solution.
+resolve|решать проблему|We will resolve the issue.
+apologise|извиняться|We apologise for the delay.
+inconvenience|неудобство|Sorry for the inconvenience.
+arrange|организовать|We can arrange a repair.
+follow-up|последующее обращение|Send a follow-up message.
+reference|ссылочный номер|Quote your reference number.
+evidence|доказательство|Keep the evidence of payment.
+update|обновление|Please send an update.
+expected|ожидаемый|What is the expected date?
+response|ответ|We await your response.
+escalate|передавать на более высокий уровень|Please escalate the issue if necessary.
+satisfaction|удовлетворённость|We measure customer satisfaction.

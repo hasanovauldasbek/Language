@@ -1,0 +1,370 @@
+# Habits and facts|Привычки и факты
+R|Present Simple выражает регулярные действия, общие факты и относительно устойчивые ситуации. I/you/we/they + базовая форма, he/she/it + -s/-es. После согласной y меняется на -ies. Вопросы и отрицания требуют do/does, а основной глагол возвращается к базовой форме. Be имеет собственные формы.
+C|She checks the calendar every morning.|She check the calendar every morning.|She требует -s.
+C|They work in the same department.|They works in the same department.|They + базовая форма.
+C|The bus leaves at seven every day.|The bus leave at seven every day.|Bus в единственном числе.
+V|She checks the|calendar every morning.|She требует -s.
+V|They work in|the same department.|They + базовая форма.
+V|The bus leaves|at seven every day.|Bus в единственном числе.
+F|She ___ the calendar every morning. (checks/check)|checks|She требует -s.
+F|They ___ in the same department. (works/work)|work|They + базовая форма.
+F|The bus ___ at seven every day. (leaves/leave)|leaves|Bus в единственном числе.
+F|He ___ English after work. (studys/studies)|studies|Согласная + y → ies.
+F|Our office ___ at six. (closes/close)|closes|Office требует -s.
+B|Maya checks the mailbox at eight.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Her team meets on Mondays.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|They review three tasks each morning.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The office closes at five.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Maya checks the mailbox at eight.|Maya does not check the mailbox at eight.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Her team meets on Mondays.|Does her team meet on Mondays?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: They review three tasks each morning.|They do not review three tasks each morning.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The office closes at five.|Does the office close at five?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|She [check] the calendar every morning. — замените только форму в скобках.|checks|She требует -s.
+E|They [works] in the same department. — замените только форму в скобках.|work|They + базовая форма.
+E|The bus [leave] at seven every day. — замените только форму в скобках.|leaves|Bus в единственном числе.
+READ|A regular working day|Maya checks the mailbox at eight. Her team meets on Mondays. They review three tasks each morning. The office closes at five.
+RQ|When does Maya check the mailbox?|at eight|Ответ по первому предложению текста.
+RQ|When does the team meet?|on Mondays|Ответ по предложению 2 текста.
+RQ|How many tasks do they review?|three tasks|Ответ по предложению 3 текста.
+L|Omar walks to work. He starts at nine. He writes a short summary every evening.
+LQ|How does Omar get to work?|on foot|Ответ по предложению 1 аудио.
+LQ|When does he start?|at nine|Ответ по предложению 2 аудио.
+LQ|What does he write?|a short summary|Ответ по предложению 3 аудио.
+S|Опишите обычный день: пять действий, включая действия коллеги.|I arrive at nine. My colleague checks the orders. We discuss tasks. I answer emails. She leaves at five.
+W|Напишите пять предложений о рабочем распорядке отдела.|Our team meets every morning. The manager sets priorities. We check requests. Lina updates the schedule. The office closes at six.
+X|The engineer ___ machines. (fixes/fixs)|fixes|После x добавляем -es.
+X|We ___ more chairs. (needs/need)|need|We + V1.
+X|My sister ___ maths. (teaches/teach)|teaches|После ch добавляем -es.
+# Present Simple negatives and questions|Вопросы и отрицания
+R|Do/does используются перед подлежащим в вопросах и перед not в отрицаниях. Does уже несёт показатель третьего лица, поэтому смысловой глагол без -s. В специальных вопросах вопросительное слово обычно перед do/does. В вопросе к подлежащему who often works? вспомогательный do не нужен.
+C|Does he know the address?|Does he knows the address?|После does — V1.
+C|She doesn't drive to work.|She don't drive to work.|She + doesn't.
+C|Do your colleagues speak English?|Does your colleagues speak English?|Множественное число требует do.
+V|Does he|know the address?|После does — V1.
+V|She doesn't|drive to work.|She + doesn't.
+V|Do your|colleagues speak English?|Множественное число требует do.
+F|Does he ___ the address? (know/knows)|know|После does — V1.
+F|She ___ drive to work. (don't/doesn't)|doesn't|She + doesn't.
+F|___ your colleagues speak English? (Do/Does)|Do|Множественное число требует do.
+F|Where ___ the manager work? (do/does)|does|Manager — единственное число.
+F|Who ___ the calls? (handles/does handles)|handles|Who — подлежащее.
+B|The clerk asks whether the customer has an account.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The customer does not have an account.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The clerk explains the registration process.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|She asks for an email address.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The clerk asks whether the customer has an account.|The clerk does not ask whether the customer has an account.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The clerk explains the registration process.|Does the clerk explain the registration process?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: She asks for an email address.|She does not ask for an email address.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: My bank sends emails instead.|Does my bank send emails instead?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|Does he [knows] the address? — замените только форму в скобках.|know|После does — V1.
+E|She [don't] drive to work. — замените только форму в скобках.|doesn't|She + doesn't.
+E|[Does] your colleagues speak English? — замените только форму в скобках.|Do|Множественное число требует do.
+READ|A customer enquiry|The clerk asks whether the customer has an account. The customer does not have an account. The clerk explains the registration process. She asks for an email address.
+RQ|What does the clerk ask about?|an account|Ответ по первому предложению текста.
+RQ|Does the customer have an account?|no|Ответ по предложению 2 текста.
+RQ|What does the clerk explain?|the registration process|Ответ по предложению 3 текста.
+L|Do you receive monthly statements? I don't receive paper copies. My bank sends emails instead.
+LQ|What kind of statements does the speaker mention?|monthly statements|Ответ по предложению 1 аудио.
+LQ|Does the speaker receive paper copies?|no|Ответ по предложению 2 аудио.
+LQ|What does the bank send?|emails|Ответ по предложению 3 аудио.
+S|Задайте пять вопросов о привычках коллеги, затем ответьте отрицательно на два.|Do you travel by bus? Does your team meet daily? I don't drive. We don't meet daily.
+W|Составьте короткий опрос о рабочем процессе из пяти вопросов.|Do you check the calendar? Does your manager approve requests? Where do you keep files? What does your team need? Who handles calls?
+X|Does the printer ___ now? (work/works)|work|Does + V1.
+X|I ___ use that password. (doesn't/don't)|don't|I + don't.
+X|What ___ they need? (do/does)|do|They + do.
+# Be and present states|Глагол be и состояния
+R|Am/is/are связывают подлежащее с характеристикой, местом или идентичностью. В вопросе be переносится перед подлежащим; отрицание образуется с not без do. There is/are вводит наличие. Согласование зависит от подлежащего или вводимой именной группы.
+C|I am ready.|I is ready.|I + am.
+C|The documents are complete.|The documents is complete.|Множественное число + are.
+C|Is the office open?|Does the office open?|Open здесь прилагательное.
+V|I|am ready.|I + am.
+V|The documents|are complete.|Множественное число + are.
+V|Is the|office open?|Open здесь прилагательное.
+F|I ___ ready. (am/is)|am|I + am.
+F|The documents ___ complete. (is/are)|are|Множественное число + are.
+F|___ the office open? (Is/Does)|Is|Open здесь прилагательное.
+F|There ___ two empty seats. (is/are)|are|Two seats + are.
+F|She ___ available. (isn't/doesn't)|isn't|Отрицание be.
+B|The main room is on the second floor.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|There are twelve chairs inside.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The projector is not ready.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The technician is nearby.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The main room is on the second floor.|The main room is not on the second floor.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: There are twelve chairs inside.|Are there twelve chairs inside?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The technician is nearby.|The technician is not nearby.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: I am at reception.|Am I at reception?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I [is] ready. — замените только форму в скобках.|am|I + am.
+E|The documents [is] complete. — замените только форму в скобках.|are|Множественное число + are.
+E|[Does] the office open? — замените только форму в скобках.|Is|Open здесь прилагательное.
+READ|The meeting room|The main room is on the second floor. There are twelve chairs inside. The projector is not ready. The technician is nearby.
+RQ|Where is the main room?|on the second floor|Ответ по первому предложению текста.
+RQ|How many chairs are inside?|twelve|Ответ по предложению 2 текста.
+RQ|Is the projector ready?|no|Ответ по предложению 3 текста.
+L|I am at reception. The manager is busy. There are two visitors waiting.
+LQ|Where is the speaker?|at reception|Ответ по предложению 1 аудио.
+LQ|Is the manager available?|no|Ответ по предложению 2 аудио.
+LQ|How many visitors are waiting?|two|Ответ по предложению 3 аудио.
+S|Опишите помещение и состояние оборудования с be и there is/are.|The room is clean. There are six chairs. The screen is ready.
+W|Напишите сообщение о готовности помещения.|The room is available. There are eight seats. The microphone is not ready. The technician is here.
+X|Where ___ the keys? (are/do)|are|Вопрос о местоположении с be.
+X|There ___ a problem. (are/is)|is|A problem — единственное число.
+X|We ___ responsible for this task. (are/am)|are|We + are.
+# Present Continuous: now|Действие в процессе
+R|Present Continuous: am/is/are + -ing. Выражает действие в процессе около момента речи; необязательно в эту секунду. При добавлении -ing конечное немое e обычно исчезает, а у некоторых коротких глаголов удваивается согласная. В вопросе переставляется be, не добавляется do.
+C|She is writing a report now.|She is write a report now.|Be + V-ing.
+C|They are discussing the plan.|They is discussing the plan.|They + are.
+C|I am sitting near the door.|I am siting near the door.|Sit → sitting.
+V|She is writing|a report now.|Be + V-ing.
+V|They are|discussing the plan.|They + are.
+V|I am sitting|near the door.|Sit → sitting.
+F|She is ___ a report now. (writing/write)|writing|Be + V-ing.
+F|They ___ discussing the plan. (is/are)|are|They + are.
+F|I am ___ near the door. (sitting/siting)|sitting|Sit → sitting.
+F|___ you waiting for a reply right now? (Do/Are)|Are|Вопрос с be.
+F|He is ___ today. (not working/not work)|not working|Not + V-ing после be.
+B|Nora is answering calls.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|Ali is checking the figures.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Two visitors are waiting outside.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager is speaking to a client.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Nora is answering calls.|Nora is not answering calls.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: Ali is checking the figures.|Is Ali checking the figures?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: Two visitors are waiting outside.|Two visitors are not waiting outside.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The manager is speaking to a client.|Is the manager speaking to a client?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|She is [write] a report now. — замените только форму в скобках.|writing|Be + V-ing.
+E|They [is] discussing the plan. — замените только форму в скобках.|are|They + are.
+E|I am [siting] near the door. — замените только форму в скобках.|sitting|Sit → sitting.
+READ|A busy morning|Nora is answering calls. Ali is checking the figures. Two visitors are waiting outside. The manager is speaking to a client.
+RQ|What is Nora doing?|answering calls|Ответ по первому предложению текста.
+RQ|What is Ali checking?|the figures|Ответ по предложению 2 текста.
+RQ|Where are the visitors waiting?|outside|Ответ по предложению 3 текста.
+L|I am printing the agenda. Mina is preparing coffee. The guests are arriving now.
+LQ|What is the speaker printing?|the agenda|Ответ по предложению 1 аудио.
+LQ|What is Mina preparing?|coffee|Ответ по предложению 2 аудио.
+LQ|Who is arriving?|the guests|Ответ по предложению 3 аудио.
+S|Опишите пять действий, происходящих вокруг вас сейчас.|I am studying. My colleague is reading. People are walking outside.
+W|Напишите краткий статус о происходящей подготовке к встрече.|We are preparing the room. Lina is testing the microphone. The guests are arriving. I am printing the agenda.
+X|The team is ___ a video. (making/makeing)|making|Make теряет e.
+X|We ___ the room now. (prepareing/are preparing)|are preparing|Be + V-ing.
+X|Why is she ___ to the bus? (running/runing)|running|Run → running.
+# Temporary situations|Временная ситуация
+R|Continuous описывает временную ситуацию вокруг настоящего; Simple — обычную или устойчивую. This week и currently могут сигнализировать временность, но сами по себе не определяют форму. Уточняйте смысл. Live, work, study допускают обе формы в разных контекстах.
+C|I usually work here, but this week I am working at home temporarily.|I usually work here, but this week I work at home temporarily.|Явная временность.
+C|She lives in Tashkent permanently.|She is living in Tashkent permanently.|Постоянное место жительства.
+C|He is staying with friends until his flat is ready.|He stays with friends until his flat is ready.|Временное проживание.
+V|I usually work here, but this|week I am working at home temporarily.|Явная временность.
+V|She lives|in Tashkent permanently.|Постоянное место жительства.
+V|He is staying with friends|until his flat is ready.|Временное проживание.
+F|I usually work here, but this week I ___ at home temporarily. (am working/work)|am working|Явная временность.
+F|She ___ in Tashkent permanently. (is living/lives)|lives|Постоянное место жительства.
+F|He ___ with friends until his flat is ready. (is staying/stays)|is staying|Временное проживание.
+F|We ___ this system every day as our standard process. (are using/use)|use|Обычный процесс.
+F|The main printer broke, so we ___ a spare one for now. (are using/use)|are using|Временная замена.
+B|Our team usually works in the main building.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|This week we are using a smaller office.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The main building is undergoing repairs.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We expect to return next week.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The main building is undergoing repairs.|The main building is not undergoing repairs.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We expect to return next week.|Do we expect to return next week?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: I am meeting a client at noon.|I am not meeting a client at noon.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Перепишите целиком, исправив выделенную форму: We [are using] this system every day as our standard process.|We use this system every day as our standard process.|Обычный процесс.
+E|I usually work here, but this week I [work] at home temporarily. — замените только форму в скобках.|am working|Явная временность.
+E|She [is living] in Tashkent permanently. — замените только форму в скобках.|lives|Постоянное место жительства.
+E|He [stays] with friends until his flat is ready. — замените только форму в скобках.|is staying|Временное проживание.
+READ|A temporary office|Our team usually works in the main building. This week we are using a smaller office. The main building is undergoing repairs. We expect to return next week.
+RQ|Where does the team usually work?|in the main building|Ответ по первому предложению текста.
+RQ|What are they using this week?|a smaller office|Ответ по предложению 2 текста.
+RQ|Why is the change necessary?|repairs|Ответ по предложению 3 текста.
+L|I normally take the train. Today I am taking a taxi because the train is cancelled. I am meeting a client at noon.
+LQ|How does the speaker normally travel?|by train|Ответ по предложению 1 аудио.
+LQ|How is the speaker travelling today?|by taxi|Ответ по предложению 2 аудио.
+LQ|When is the meeting?|at noon|Ответ по предложению 3 аудио.
+S|Сравните свой обычный распорядок и временное изменение на этой неделе.|I usually study at home. This week I am studying at the library.
+W|Объясните коллегам временное изменение рабочего процесса.|We normally use the main office. This week we are working online because the office is closed. We expect to return on Monday.
+X|For this month only, I ___ the evening shift. (am taking/take)|am taking|Ограниченный период.
+X|My father ___ as a doctor by profession. (is working/works)|works|Устойчивая профессия.
+X|Our regular office is closed, so we ___ online for now. (are meeting/meet)|are meeting|Временная ситуация.
+# State verbs|Глаголы состояния
+R|Know, believe, understand, own, need и belong обычно описывают состояния и употребляются в Simple. Некоторые глаголы меняют значение: think = считать или обдумывать; have = владеть или участвовать в действии; see = понимать или встречаться. Continuous возможен в динамическом значении.
+C|I know the answer.|I am knowing the answer.|Know — состояние знания.
+C|She owns this apartment.|She is owning this apartment.|Владение.
+C|We are having lunch right now.|We have lunch right now.|Have lunch — действие в процессе.
+V|I know|the answer.|Know — состояние знания.
+V|She owns|this apartment.|Владение.
+V|We are having|lunch right now.|Have lunch — действие в процессе.
+F|I ___ the answer. (know/am knowing)|know|Know — состояние знания.
+F|She ___ this apartment. (is owning/owns)|owns|Владение.
+F|We ___ lunch right now. (are having/have)|are having|Have lunch — действие в процессе.
+F|I ___ the plan is reasonable. (мнение) (am thinking/think)|think|Think — мнение.
+F|He ___ about the offer right now. (обдумывает) (is thinking/thinks)|is thinking|Динамическое значение.
+B|We know two reliable suppliers.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are considering a third option.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager believes the first offer is fair.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We need more information before deciding.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: We know two reliable suppliers.|We do not know two reliable suppliers.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are considering a third option.|Are we considering a third option?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The manager believes the first offer is fair.|The manager does not believe the first offer is fair.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We need more information before deciding.|Do we need more information before deciding?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|I [am knowing] the answer. — замените только форму в скобках.|know|Know — состояние знания.
+E|She [is owning] this apartment. — замените только форму в скобках.|owns|Владение.
+E|We [have] lunch right now. — замените только форму в скобках.|are having|Have lunch — действие в процессе.
+READ|Choosing a supplier|We know two reliable suppliers. We are considering a third option. The manager believes the first offer is fair. We need more information before deciding.
+RQ|How many suppliers do they know?|two|Ответ по первому предложению текста.
+RQ|What are they considering?|a third option|Ответ по предложению 2 текста.
+RQ|Which offer does the manager believe is fair?|the first offer|Ответ по предложению 3 текста.
+L|I understand the problem. I am thinking about a solution. We need a little more time.
+LQ|Does the speaker understand the problem?|yes|Ответ по предложению 1 аудио.
+LQ|What is the speaker thinking about?|a solution|Ответ по предложению 2 аудио.
+LQ|What do they need?|more time|Ответ по предложению 3 аудио.
+S|Выразите мнение, потребность и текущее обдумывание решения.|I believe the plan is useful. I need more data. I am thinking about the risks.
+W|Напишите статус решения с know, need, believe и think about.|We know the main problem. We need more evidence. I believe the first option is practical. We are thinking about alternatives.
+X|This bag ___ to Nora. (belongs/is belonging)|belongs|Принадлежность.
+X|I ___ the rule now. (am understanding/understand)|understand|Состояние понимания.
+X|She ___ a client at the moment. (is seeing/sees)|is seeing|See — встречаться.
+# Frequency and ongoing behaviour|Частотность и повторяющиеся действия
+R|Present Simple с usually/often/always описывает обычные привычки. Continuous с always может выражать повторяющееся поведение, часто раздражение или эмоциональную оценку. Наречие обычно перед смысловым глаголом, после be. Значение определяется контекстом.
+C|She usually arrives early. (привычка)|She usually is arriving early. (привычка)|Simple для привычки.
+C|He is always losing his keys! (эмоциональная жалоба, continuous)|He always loses his keys! (эмоциональная жалоба, continuous)|Continuous с always.
+C|They often meet after work.|They meet oftenly after work.|Often — наречие частоты.
+V|She usually|arrives early.|Simple для привычки.
+V|He is always|losing his keys!|Continuous с always.
+V|They often|meet after work.|Often — наречие частоты.
+F|She usually ___ early. (привычка) (arrives/is arriving)|arrives|Simple для привычки.
+F|He ___ his keys! (эмоциональная жалоба, continuous) (always loses/is always losing)|is always losing|Continuous с always.
+F|They ___ after work. (often meet/meet oftenly)|often meet|Often — наречие частоты.
+F|I ___ at home at six. (нейтральный порядок) (usually am/am usually)|am usually|После be.
+F|She ___ appointments. (never forgets/never forget)|never forgets|She + -s.
+B|Our team usually starts at nine.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We often check messages before meetings.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|Ben is always leaving his notes at home.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are helping him organise his work.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Ben is always leaving his notes at home.|Ben is not always leaving his notes at home.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are helping him organise his work.|Are we helping him organise his work?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: She is always reminding us about meetings.|She is not always reminding us about meetings.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Перепишите целиком, исправив выделенную форму: I [usually am] at home at six. (нейтральный порядок)|I am usually at home at six.|После be.
+E|She usually [is arriving] early. (привычка) — замените только форму в скобках.|arrives|Simple для привычки.
+E|He [always loses] his keys! (эмоциональная жалоба, continuous) — замените только форму в скобках.|is always losing|Continuous с always.
+E|They [meet oftenly] after work. — замените только форму в скобках.|often meet|Often — наречие частоты.
+READ|A reliable routine|Our team usually starts at nine. We often check messages before meetings. Ben is always leaving his notes at home. We are helping him organise his work.
+RQ|When does the team usually start?|at nine|Ответ по первому предложению текста.
+RQ|What do they often check?|messages|Ответ по предложению 2 текста.
+RQ|What does Ben keep leaving at home?|his notes|Ответ по предложению 3 текста.
+L|Maya rarely misses a deadline. She usually checks the schedule at lunch. She is always reminding us about meetings.
+LQ|How often does Maya miss a deadline?|rarely|Ответ по предложению 1 аудио.
+LQ|When does she check the schedule?|at lunch|Ответ по предложению 2 аудио.
+LQ|What does she remind them about?|meetings|Ответ по предложению 3 аудио.
+S|Опишите три привычки и одно повторяющееся действие, которое вас раздражает.|I usually arrive early. I often read. My colleague is always interrupting me.
+W|Составьте нейтральный отзыв о рабочих привычках коллеги.|Lina usually finishes tasks on time. She often checks the details. She rarely misses meetings.
+X|We ___ out. (rarely eat/rarely eats)|rarely eat|We + V1.
+X|He ___ me! (continuous) (always interrupt/is always interrupting)|is always interrupting|Be + always + V-ing.
+X|The train ___ late. (often arrives/often arrive)|often arrives|Train + -s.
+# Present for schedules and arrangements|Расписание и договорённости
+R|Present Simple может описывать будущее событие по расписанию: The train leaves at six. Present Continuous обозначает уже организованную будущую договорённость: We are meeting at six. Обе формы требуют ясного контекста будущего; выбор определяется характером события.
+C|According to the timetable, the train leaves at six. (Simple)|According to the timetable, the train is leaving at six. (Simple)|Расписание.
+C|We are meeting the client tomorrow. (согласованная встреча, continuous)|We meet the client tomorrow. (согласованная встреча, continuous)|Личная договорённость.
+C|The course starts on Monday according to the calendar.|The course start on Monday according to the calendar.|Simple по расписанию.
+V|According to the timetable,|the train leaves at six.|Расписание.
+V|We are meeting|the client tomorrow.|Личная договорённость.
+V|The course starts on|Monday according to the calendar.|Simple по расписанию.
+F|According to the timetable, the train ___ at six. (Simple) (leaves/is leaving)|leaves|Расписание.
+F|We ___ the client tomorrow. (согласованная встреча, continuous) (meet/are meeting)|are meeting|Личная договорённость.
+F|The course ___ on Monday according to the calendar. (starts/start)|starts|Simple по расписанию.
+F|I ___ to Samarkand tomorrow. (билет куплен, continuous) (fly/am flying)|am flying|Запланированная поездка.
+F|What time ___ the exhibition open? (does/do)|does|Exhibition + does.
+B|The conference starts at ten tomorrow.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are meeting the speakers at nine.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The first session ends at eleven.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are having lunch with the visitors.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The conference starts at ten tomorrow.|The conference does not start at ten tomorrow.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are meeting the speakers at nine.|Are we meeting the speakers at nine?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The first session ends at eleven.|The first session does not end at eleven.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: We are having lunch with the visitors.|Are we having lunch with the visitors?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|According to the timetable, the train [is leaving] at six. (Simple) — замените только форму в скобках.|leaves|Расписание.
+E|We [meet] the client tomorrow. (согласованная встреча, continuous) — замените только форму в скобках.|are meeting|Личная договорённость.
+E|The course [start] on Monday according to the calendar. — замените только форму в скобках.|starts|Simple по расписанию.
+READ|A conference schedule|The conference starts at ten tomorrow. We are meeting the speakers at nine. The first session ends at eleven. We are having lunch with the visitors.
+RQ|When does the conference start?|at ten tomorrow|Ответ по первому предложению текста.
+RQ|Who are they meeting?|the speakers|Ответ по предложению 2 текста.
+RQ|When does the first session end?|at eleven|Ответ по предложению 3 текста.
+L|The flight departs at eight tomorrow. I am meeting a colleague at the airport. The shuttle leaves every thirty minutes.
+LQ|When does the flight depart?|at eight tomorrow|Ответ по предложению 1 аудио.
+LQ|Who is the speaker meeting?|a colleague|Ответ по предложению 2 аудио.
+LQ|How often does the shuttle leave?|every thirty minutes|Ответ по предложению 3 аудио.
+S|Расскажите о расписании транспорта и двух личных договорённостях на завтра.|The train leaves at eight. I am meeting Ali at ten. We are having lunch at noon.
+W|Напишите уведомление о конференции, различая официальное расписание и личные встречи.|The conference starts at nine. We are meeting the guests at eight. The closing session ends at five.
+X|Our booked appointment ___ place tomorrow. (continuous) (is taking/take)|is taking|Be + V-ing.
+X|The bus ___ at ten according to the timetable. (arrive/arrives)|arrives|Расписание.
+X|They ___ dinner with us tonight. (договорились) (are having/haves)|are having|Continuous.
+# Current trends|Изменения и тенденции
+R|Continuous описывает развивающиеся изменения: costs are rising. Simple сообщает устойчивые факты, регулярные измерения и общие закономерности. При описании тенденции уточняйте показатель, период и направление. Не используйте continuous автоматически только из-за now: know now остаётся Simple.
+C|Demand is rising at the moment.|Demand rise at the moment.|Текущая тенденция.
+C|Water boils at 100 degrees Celsius at standard pressure. (факт)|Water is boiling at 100 degrees Celsius at standard pressure. (факт)|Общий факт.
+C|The number of requests is increasing this month.|The number of requests are increasing this month.|Главное слово number — единственное число.
+V|Demand is rising|at the moment.|Текущая тенденция.
+V|Water boils at 100|degrees Celsius at standard pressure.|Общий факт.
+V|The number of requests|is increasing this month.|Главное слово number — единственное число.
+F|Demand ___ at the moment. (is rising/rise)|is rising|Текущая тенденция.
+F|Water ___ at 100 degrees Celsius at standard pressure. (факт) (is boiling/boils)|boils|Общий факт.
+F|The number of requests ___ this month. (is increasing/are increasing)|is increasing|Главное слово number — единственное число.
+F|Our system ___ each transaction automatically. (record/records)|records|Регулярная функция.
+F|The situation ___ gradually. (is improving/improve)|is improving|Развивающийся процесс.
+B|The number of online requests is rising.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|The average response time is falling.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The dashboard records results every day.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|The team is testing a new process.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: The number of online requests is rising.|The number of online requests is not rising.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The average response time is falling.|Is the average response time falling?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: The dashboard records results every day.|The dashboard does not record results every day.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The team is testing a new process.|Is the team testing a new process?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|Demand [rise] at the moment. — замените только форму в скобках.|is rising|Текущая тенденция.
+E|Water [is boiling] at 100 degrees Celsius at standard pressure. (факт) — замените только форму в скобках.|boils|Общий факт.
+E|The number of requests [are increasing] this month. — замените только форму в скобках.|is increasing|Главное слово number — единственное число.
+READ|A service dashboard|The number of online requests is rising. The average response time is falling. The dashboard records results every day. The team is testing a new process.
+RQ|What is rising?|the number of online requests|Ответ по первому предложению текста.
+RQ|What is falling?|the average response time|Ответ по предложению 2 текста.
+RQ|How often does the dashboard record results?|every day|Ответ по предложению 3 текста.
+L|Customer satisfaction is improving. The survey measures satisfaction every week. The team is collecting more feedback.
+LQ|What is improving?|customer satisfaction|Ответ по предложению 1 аудио.
+LQ|How often is it measured?|every week|Ответ по предложению 2 аудио.
+LQ|What is the team collecting?|more feedback|Ответ по предложению 3 аудио.
+S|Опишите две воображаемые тенденции и одну постоянную функцию системы.|Demand is rising. Costs are falling. The system records transactions.
+W|Напишите короткий учебный отчёт о текущих изменениях без выдуманной фактической статистики.|In this example, demand is increasing. Response times are falling. The system records daily totals. We are monitoring the changes.
+X|Prices ___ this week. (are falling/is falling)|are falling|Prices + are.
+X|The chart ___ monthly totals. (show/shows)|shows|Описание содержания графика.
+X|The team ___ more efficient. (is becoming/becoming)|is becoming|Be + becoming.
+# Present integration|Настоящее время в рабочем контексте
+R|Выбирайте Simple для фактов, привычек и состояний; Continuous — для текущих действий, временных ситуаций и развивающихся изменений. Сначала определите значение, затем форму и согласование. В рабочих статусах полезно отделять постоянные обязанности от текущих задач.
+C|My role involves preparing reports. (постоянная обязанность)|My role is involving preparing reports. (постоянная обязанность)|Устойчивая характеристика.
+C|Right now I am checking the latest figures.|Right now I check the latest figures.|Текущее действие.
+C|We need approval before sending the letter.|We are needing approval before sending the letter.|Need — состояние.
+V|My role|involves preparing reports.|Устойчивая характеристика.
+V|Right now I am|checking the latest figures.|Текущее действие.
+V|We need approval|before sending the letter.|Need — состояние.
+F|My role ___ preparing reports. (постоянная обязанность) (involves/is involving)|involves|Устойчивая характеристика.
+F|Right now I ___ the latest figures. (check/am checking)|am checking|Текущее действие.
+F|We ___ approval before sending the letter. (need/are needing)|need|Need — состояние.
+F|The team ___ a temporary solution this week. (test/is testing)|is testing|Временный процесс.
+F|Our director ___ reports every Friday. (reviews/review)|reviews|Регулярное действие.
+B|Our department manages public enquiries.|Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.
+B|This week we are improving the online form.|Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.
+B|The manager needs a progress report.|Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.
+B|We are preparing it now.|Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.
+T|Сделайте отрицание без сокращений: Our department manages public enquiries.|Our department does not manage public enquiries.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: The manager needs a progress report.|Does the manager need a progress report?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте отрицание без сокращений: We are preparing it now.|We are not preparing it now.|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+T|Сделайте общий вопрос: My colleague knows the latest figures.|Does my colleague know the latest figures?|Сохраните время; вспомогательный глагол выражает вопрос или отрицание.
+E|My role [is involving] preparing reports. (постоянная обязанность) — замените только форму в скобках.|involves|Устойчивая характеристика.
+E|Right now I [check] the latest figures. — замените только форму в скобках.|am checking|Текущее действие.
+E|We [are needing] approval before sending the letter. — замените только форму в скобках.|need|Need — состояние.
+READ|A project status|Our department manages public enquiries. This week we are improving the online form. The manager needs a progress report. We are preparing it now.
+RQ|What does the department manage?|public enquiries|Ответ по первому предложению текста.
+RQ|What are they improving?|the online form|Ответ по предложению 2 текста.
+RQ|What does the manager need?|a progress report|Ответ по предложению 3 текста.
+L|I usually prepare weekly summaries. Today I am writing a special report. My colleague knows the latest figures.
+LQ|What does the speaker usually prepare?|weekly summaries|Ответ по предложению 1 аудио.
+LQ|What is the speaker writing today?|a special report|Ответ по предложению 2 аудио.
+LQ|Who knows the figures?|my colleague|Ответ по предложению 3 аудио.
+S|Расскажите о постоянных обязанностях и текущих задачах.|I manage the calendar. I am preparing a meeting. My team needs approval.
+W|Составьте статус проекта: две постоянные функции, две текущие задачи, одна потребность.|Our team handles requests and maintains records. We are testing a form and checking results. We need approval.
+X|I ___ to a client at the moment. (am replying/replying)|am replying|Be + V-ing.
+X|The document ___ five sections. (is containing/contains)|contains|Contains — устойчивое содержание.
+X|Does she ___ the calendar? (manage/manages)|manage|После does V1.

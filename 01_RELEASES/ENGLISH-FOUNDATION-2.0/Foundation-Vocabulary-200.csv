@@ -1,0 +1,201 @@
+﻿unit,id,word,meaning_ru,example
+1,u01w01,name,имя,My name is Ali.
+1,u01w02,live,жить,I live in Tashkent.
+1,u01w03,work,работать,I work in an office.
+1,u01w04,study,учиться,I study English.
+1,u01w05,meet,встречать,I meet my friend.
+1,u01w06,ask,спрашивать,I ask a question.
+1,u01w07,answer,отвечать,Please answer me.
+1,u01w08,need,нуждаться,I need a pen.
+1,u01w09,help,помогать,Can you help me?
+1,u01w10,speak,говорить,I speak Uzbek.
+1,u01w11,read,читать,I read a book.
+1,u01w12,write,писать,I write my name.
+1,u01w13,listen,слушать,Listen to me.
+1,u01w14,learn,изучать,I learn new words.
+1,u01w15,time,время,What time is it?
+1,u01w16,day,день,I study every day.
+1,u01w17,friend,друг,My friend is here.
+1,u01w18,office,офис,The office is open.
+1,u01w19,question,вопрос,I have a question.
+1,u01w20,today,сегодня,We meet today.
+2,u02w01,I,я,I am a student.
+2,u02w02,you,ты; вы,You are my friend.
+2,u02w03,he,он,He is here.
+2,u02w04,she,она,She is a teacher.
+2,u02w05,we,мы,We are ready.
+2,u02w06,they,они,They are students.
+2,u02w07,it,это; оно,It is a book.
+2,u02w08,be,быть,I want to be a teacher.
+2,u02w09,my,мой,My bag is here.
+2,u02w10,your,твой; ваш,Your name is on the list.
+2,u02w11,his,его,His name is Tom.
+2,u02w12,her,её,Her bag is blue.
+2,u02w13,our,наш,Our class is small.
+2,u02w14,their,их,Their teacher is here.
+2,u02w15,student,учащийся,I am a student.
+2,u02w16,teacher,учитель,Our teacher is kind.
+2,u02w17,country,страна,Uzbekistan is my country.
+2,u02w18,city,город,Tashkent is a city.
+2,u02w19,from,из,I am from Uzbekistan.
+2,u02w20,hello,привет,"Hello, my name is Anna."
+3,u03w01,book,книга,This is a book.
+3,u03w02,pen,ручка,This is a pen.
+3,u03w03,pencil,карандаш,I have a pencil.
+3,u03w04,paper,бумага,I need some paper.
+3,u03w05,bag,сумка,My bag is black.
+3,u03w06,desk,парта; стол,The book is on my desk.
+3,u03w07,chair,стул,This chair is small.
+3,u03w08,phone,телефон,My phone is here.
+3,u03w09,computer,компьютер,That is a computer.
+3,u03w10,notebook,тетрадь,Open your notebook.
+3,u03w11,key,ключ,I have a key.
+3,u03w12,card,карточка,This is my card.
+3,u03w13,room,комната,The room is small.
+3,u03w14,door,дверь,Close the door.
+3,u03w15,window,окно,Open the window.
+3,u03w16,this,это; этот,This is my pen.
+3,u03w17,that,то; тот,That is your bag.
+3,u03w18,these,эти,These are my books.
+3,u03w19,those,те,Those are your pens.
+3,u03w20,thing,вещь,What is this thing?
+4,u04w01,one,один,I have one book.
+4,u04w02,two,два,I have two pens.
+4,u04w03,three,три,Three students are here.
+4,u04w04,four,четыре,There are four chairs.
+4,u04w05,five,пять,We have five books.
+4,u04w06,six,шесть,I need six cards.
+4,u04w07,seven,семь,There are seven days in a week.
+4,u04w08,eight,восемь,The class starts at eight.
+4,u04w09,nine,девять,We meet at nine.
+4,u04w10,ten,десять,I have ten pencils.
+4,u04w11,number,число; номер,Write your phone number.
+4,u04w12,minute,минута,Wait one minute.
+4,u04w13,hour,час,The class lasts one hour.
+4,u04w14,week,неделя,I work five days a week.
+4,u04w15,morning,утро,Good morning!
+4,u04w16,afternoon,день после полудня,We meet in the afternoon.
+4,u04w17,evening,вечер,I read in the evening.
+4,u04w18,night,ночь,Good night!
+4,u04w19,start,начинать,We start at nine.
+4,u04w20,finish,заканчивать,I finish at five.
+5,u05w01,family,семья,This is my family.
+5,u05w02,mother,мать,My mother is a teacher.
+5,u05w03,father,отец,My father works here.
+5,u05w04,sister,сестра,My sister is a student.
+5,u05w05,brother,брат,My brother is ten.
+5,u05w06,child,ребёнок,The child has a book.
+5,u05w07,parent,родитель,A parent is here.
+5,u05w08,son,сын,Her son is seven.
+5,u05w09,daughter,дочь,His daughter is at school.
+5,u05w10,home,дом,I am at home.
+5,u05w11,house,дом (здание),This is our house.
+5,u05w12,people,люди,Three people are in the room.
+5,u05w13,man,мужчина,The man is my father.
+5,u05w14,woman,женщина,The woman is my teacher.
+5,u05w15,old,старый; лет,I am twenty years old.
+5,u05w16,young,молодой,He is young.
+5,u05w17,kind,добрый,My teacher is kind.
+5,u05w18,happy,счастливый,We are happy.
+5,u05w19,small,маленький,Our house is small.
+5,u05w20,big,большой,Their house is big.
+6,u06w01,water,вода,I drink water.
+6,u06w02,tea,чай,I like tea.
+6,u06w03,coffee,кофе,She drinks coffee.
+6,u06w04,milk,молоко,He likes milk.
+6,u06w05,bread,хлеб,We need bread.
+6,u06w06,rice,рис,I eat rice.
+6,u06w07,fruit,фрукты,I like fruit.
+6,u06w08,apple,яблоко,This is an apple.
+6,u06w09,banana,банан,I have a banana.
+6,u06w10,egg,яйцо,She eats an egg.
+6,u06w11,food,еда,The food is good.
+6,u06w12,breakfast,завтрак,I eat breakfast at seven.
+6,u06w13,lunch,обед,We have lunch at one.
+6,u06w14,dinner,ужин,They eat dinner at home.
+6,u06w15,eat,есть,I eat an apple.
+6,u06w16,drink,пить,We drink tea.
+6,u06w17,like,нравиться,I like coffee.
+6,u06w18,want,хотеть,I want some water.
+6,u06w19,have,иметь,I have a cup of tea.
+6,u06w20,cup,чашка,This is my cup.
+7,u07w01,go,идти; ехать,I go to school.
+7,u07w02,come,приходить,Please come here.
+7,u07w03,get,получать,I get a message.
+7,u07w04,make,делать; создавать,I make tea.
+7,u07w05,take,брать,I take my bag.
+7,u07w06,give,давать,"Give me the pen, please."
+7,u07w07,open,открывать,Open the book.
+7,u07w08,close,закрывать,Close the window.
+7,u07w09,sit,сидеть,Please sit here.
+7,u07w10,stand,стоять,Stand near the door.
+7,u07w11,walk,идти пешком,I walk to work.
+7,u07w12,run,бежать,The children run.
+7,u07w13,play,играть,We play a game.
+7,u07w14,watch,смотреть,I watch TV.
+7,u07w15,look,смотреть,Look at the picture.
+7,u07w16,see,видеть,I see a bus.
+7,u07w17,hear,слышать,I hear your voice.
+7,u07w18,use,использовать,I use a computer.
+7,u07w19,put,класть,Put the pen on the desk.
+7,u07w20,find,находить,I can find my key.
+8,u08w01,school,школа,My school is near my home.
+8,u08w02,shop,магазин,The shop is open.
+8,u08w03,market,рынок,We go to the market.
+8,u08w04,bank,банк,The bank is near the shop.
+8,u08w05,park,парк,I walk in the park.
+8,u08w06,street,улица,This street is long.
+8,u08w07,bus,автобус,I go by bus.
+8,u08w08,car,машина,That is my car.
+8,u08w09,station,станция,The station is near here.
+8,u08w10,place,место,This is a nice place.
+8,u08w11,map,карта,I have a map.
+8,u08w12,left,налево; левый,Turn left.
+8,u08w13,right,направо; правый,Turn right.
+8,u08w14,near,рядом с,The shop is near the bank.
+8,u08w15,in,в,The pen is in the bag.
+8,u08w16,on,на,The book is on the desk.
+8,u08w17,under,под,The bag is under the chair.
+8,u08w18,here,здесь,Please sit here.
+8,u08w19,there,там,The bus is over there.
+8,u08w20,where,где,Where is the bank?
+9,u09w01,can,мочь,I can read English.
+9,u09w02,please,пожалуйста,Please open the door.
+9,u09w03,thanks,спасибо,Thanks for your help.
+9,u09w04,sorry,извините,"Sorry, I am late."
+9,u09w05,yes,да,"Yes, I can help."
+9,u09w06,no,нет,"No, I am not ready."
+9,u09w07,good,хороший,This is a good book.
+9,u09w08,bad,плохой,The weather is bad.
+9,u09w09,new,новый,I have a new phone.
+9,u09w10,easy,лёгкий,This question is easy.
+9,u09w11,hard,трудный,This word is hard.
+9,u09w12,ready,готовый,We are ready.
+9,u09w13,late,поздно; опоздавший,I am late for class.
+9,u09w14,early,рано,I get up early.
+9,u09w15,what,что; какой,What is your name?
+9,u09w16,who,кто,Who is your teacher?
+9,u09w17,when,когда,When is the class?
+9,u09w18,how,как,How are you?
+9,u09w19,why,почему,Why are you here?
+9,u09w20,which,который,Which book is yours?
+10,u10w01,class,занятие; класс,Our class starts at nine.
+10,u10w02,lesson,урок,This lesson is easy.
+10,u10w03,word,слово,Write the new word.
+10,u10w04,letter,буква; письмо,This letter is A.
+10,u10w05,sentence,предложение,Read this sentence.
+10,u10w06,text,текст,The text is short.
+10,u10w07,English,английский язык,I study English.
+10,u10w08,language,язык,English is a language.
+10,u10w09,practice,практика,I need more practice.
+10,u10w10,repeat,повторять,"Repeat the word, please."
+10,u10w11,check,проверять,Check your answer.
+10,u10w12,correct,правильный,Your answer is correct.
+10,u10w13,wrong,неправильный,This answer is wrong.
+10,u10w14,message,сообщение,I have a new message.
+10,u10w15,email,электронное письмо,I write an email.
+10,u10w16,form,анкета; форма,Fill in this form.
+10,u10w17,address,адрес,Write your address.
+10,u10w18,plan,план,We have a plan.
+10,u10w19,short,короткий,Write a short text.
+10,u10w20,long,длинный,This sentence is long.

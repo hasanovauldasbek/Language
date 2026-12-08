@@ -1,0 +1,89 @@
+{
+  "input": {
+    "verified": 26,
+    "missing": [
+      "00-CODEX-CORE.zip"
+    ],
+    "original_masters": [
+      "LINGUA-STUDIO-MASTER-1.8.zip"
+    ]
+  },
+  "master": {
+    "expected": 5486,
+    "verified": 5472,
+    "missing": {
+      "READ-ME-FIRST-1.12.txt": "fb6feb7d99dec9ae095d4854948375a5632d8716eb2a50e91c24254b16f0611a",
+      "START-1.10.html": "6a03f6945cf928881053eb0ab5daf9ba4d99b1efd0edced104049d65a080f57c",
+      "START-1.11.html": "a2a2c43030cd0f2026f54b46f5fc3579fb0a92020c7178167c8371680802f1e1",
+      "START-1.12.html": "af4aee4c2a4e27c673000e63a3a882a549384b1e7fe1e37c86f8c413a977c224",
+      "START-1.13.html": "59c3f864a6a4a34ad2856c71f8c4f00924274829508b83dbc22ef5d4772fc01d",
+      "START-1.14.html": "d0e5f88c5430f6acbb755b64ee89d8ac19344220ff168abfeed5e205a0d83d8a",
+      "START-1.15.html": "9f2d139786239c0ac746bf79341593cffe6d0d19b8e64d7cc6b102c63d7cd2df",
+      "START-1.16.html": "04cba7f384b02f7f578ae8d993e036d86448f73634fd815ab780a4b4f0a1cc88",
+      "START-1.17.html": "2edc7f4afada30778fc5d15276a3925456d8f37db21948e0694949fa327f9a7f",
+      "START-1.18.html": "9beddd5a491e19caf8d8f97294ff826fd6cd3f4461b5d273b01691be356033b8",
+      "START-1.19.html": "ea037adf098a4be7cf8b3cef6fef3191d6cbe9c972ec5d04ac1d49d047705509",
+      "START-1.20.html": "2063166c8270b58b5d3ff63390949a097cd316e8d04626b5c5f2b69eb33dd1b4",
+      "START-1.21.html": "f67f1416363d0706c35bdbc4f9ee3bcb3fe5aa772a3fcfcd94ec90857dac7c1f",
+      "START-1.9.html": "762211e9a49602aa9afb4b3cc42b6dfccda86c349e79253ba3d854457d02752a"
+    }
+  },
+  "handoff": {
+    "missing": {
+      ".gitignore": "c896e414622837f349f26c721a3cb10def086468e4a1038c442e83a21d74aabf",
+      "AGENTS.md": "0fd31258b4145c720d25be915c4d8b38b6458d4f031c6c95e0b7a26c67394858",
+      "PLANS.md": "9406da95d6bc8b70657787285e190c82894e95e0aee13a1d8a3dbc3282f9858f",
+      "PREPARE-ORIGINAL-ARCHIVE.bat": "929071a6af998e3b85905f50d48576710e77fd400f83b0ad5c5bb746c8bdf26e",
+      "PREPARE-WORKSPACE.bat": "d829ddd876938db5cfeb4a5dc2662f81e262e0f1b49722256a8201c64cbe5429",
+      "README-CODEX.md": "924e3fb24af28d78cf58a91f1497acef84185f3e8358fa9514751125314abc1f",
+      "START-ALL-LANGUAGES.html": "d4b16fd65d39dcf8d2b3cb3175d1228eb1a12a8721eacb188fbbbaac5a8664be",
+      "START-CODEX.md": "330944de49dac9ed46bdb5dc908994085c42b4691b062157f8123f0729dd275c",
+      "START-GRAMMAR.bat": "7c0ab6b94ba19a3f9556e99aff435ff8c9f5085efedd16af29a8d9fb9d517cd4",
+      "STATUS.md": "4914764d7254ae853c90949fdd106590474b88ff8dd4f00616851627994a7e38",
+      "docs/01-HISTORY.md": "645b12669010cb6fda785b23e6b659b17bfb7fc391be421349f7c74d5c5eceb1",
+      "docs/02-AS-IS.md": "d3edc66f217092b90c7521311a94b09b3113609eabd2aa861063d9316f7f339b",
+      "docs/03-TARGET-ARCHITECTURE.md": "e69ddafb3d6d20d8c47773065fc1d35b7846f87db184fca25789a0c53e42af4f",
+      "docs/04-ROADMAP-20.md": "ec840f8579b5f09554312dc873d86a412363e1afcbc89682d16b5643a0c88ac6",
+      "docs/05-CONTENT-STANDARD.md": "63e416a9c18225ef9fbfb673107c8cf375c4983a5e25a6283cef2e5f315133c1",
+      "docs/06-TEST-RELEASE.md": "0999fe074f9054f04f497126b40cc60c1fb26b6d8bd179aeaf5790bb42431cee",
+      "docs/07-DESIGN-UX.md": "a6ec686b0108707e7ad4efbaeed21e56ef10d823d35c1f66ce5b3e3faa510f10",
+      "docs/08-DATA-MIGRATION.md": "861ffd838bd62431cb23f27d7b9672e72ef01feb6cdad36146be99b718ee798a",
+      "docs/09-ENGLISH-2.5-SPEC.md": "c4d296d3b5b6122675e0cf512611045a32171f11045d3455cf475488bf1359fd",
+      "docs/10-BACKLOG-RISKS.md": "2f33a628d1d052d8936af02eba45b33bc4de6af8edffcc5f755f861ae9ca5004",
+      "docs/11-SOURCES.md": "f1972771b68afc0c9c5be33e6d4ad05a4dc409c5c29c7d99a26b640c2114b5fc",
+      "evidence/GRAMMAR-CATALOG.tsv": "8e42da78b7cda766696a1e13814d88c83bdc1f48a42e756a5f8650a549fee6a1",
+      "evidence/HANDOFF-AUDIT.txt": "eb02babd09f0a1ae942b4da5d30b72aa875c0fd9237d6d16d380478ac8727a21",
+      "evidence/PRIOR-MASTER-VALIDATION.txt": "7247c338c7ddc5b0821f546a9704119d643051558a7b2932e6aadf56ffed211e",
+      "evidence/RELEASE-INVENTORY.tsv": "b62becaddb663b0458ed027c27dc7ca78a3ee63e165ea9ce0110e9abb33dda0f",
+      "tools/restore_snapshot.py": "7ab8ad7e87c89e7c97553af2ede8a7f34747fdb9840721e2ffdd714c4ec9d4ec"
+    }
+  },
+  "workspace": 1180,
+  "originals": {
+    "loose": 596,
+    "missing": {
+      "recovered_originals/folders/grammar2410/MASTER-VALIDATION.txt": "7247c338c7ddc5b0821f546a9704119d643051558a7b2932e6aadf56ffed211e",
+      "recovered_originals/folders/lingua-codex-handoff/docs/01-HISTORY.md": "645b12669010cb6fda785b23e6b659b17bfb7fc391be421349f7c74d5c5eceb1",
+      "recovered_originals/folders/lingua-codex-handoff/docs/02-AS-IS.md": "d3edc66f217092b90c7521311a94b09b3113609eabd2aa861063d9316f7f339b",
+      "recovered_originals/folders/lingua-codex-handoff/docs/03-TARGET-ARCHITECTURE.md": "e69ddafb3d6d20d8c47773065fc1d35b7846f87db184fca25789a0c53e42af4f",
+      "recovered_originals/folders/lingua-codex-handoff/docs/04-ROADMAP-20.md": "ec840f8579b5f09554312dc873d86a412363e1afcbc89682d16b5643a0c88ac6",
+      "recovered_originals/folders/lingua-codex-handoff/docs/05-CONTENT-STANDARD.md": "63e416a9c18225ef9fbfb673107c8cf375c4983a5e25a6283cef2e5f315133c1",
+      "recovered_originals/folders/lingua-codex-handoff/docs/06-TEST-RELEASE.md": "0999fe074f9054f04f497126b40cc60c1fb26b6d8bd179aeaf5790bb42431cee",
+      "recovered_originals/folders/lingua-codex-handoff/docs/07-DESIGN-UX.md": "a6ec686b0108707e7ad4efbaeed21e56ef10d823d35c1f66ce5b3e3faa510f10",
+      "recovered_originals/folders/lingua-codex-handoff/docs/08-DATA-MIGRATION.md": "861ffd838bd62431cb23f27d7b9672e72ef01feb6cdad36146be99b718ee798a",
+      "recovered_originals/folders/lingua-codex-handoff/docs/09-ENGLISH-2.5-SPEC.md": "c4d296d3b5b6122675e0cf512611045a32171f11045d3455cf475488bf1359fd",
+      "recovered_originals/folders/lingua-codex-handoff/docs/10-BACKLOG-RISKS.md": "2f33a628d1d052d8936af02eba45b33bc4de6af8edffcc5f755f861ae9ca5004",
+      "recovered_originals/folders/lingua-codex-handoff/docs/11-SOURCES.md": "f1972771b68afc0c9c5be33e6d4ad05a4dc409c5c29c7d99a26b640c2114b5fc",
+      "recovered_originals/folders/lingua-codex-handoff/evidence/HANDOFF-AUDIT.txt": "eb02babd09f0a1ae942b4da5d30b72aa875c0fd9237d6d16d380478ac8727a21"
+    },
+    "standalone": 30,
+    "exact_zips": 16,
+    "entries": 5261
+  },
+  "attachments": 370,
+  "snapshots": 22,
+  "workbooks": {
+    "unique": 257,
+    "pages": 15846
+  }
+}

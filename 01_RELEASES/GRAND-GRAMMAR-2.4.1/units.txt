@@ -1,0 +1,370 @@
+# Subject & verb | Подлежащее и сказуемое
+R|В обычном английском утверждении подлежащее называет того, о ком говорится, а сказуемое сообщает действие или состояние. В русском порядок слов свободнее; в английском начинаем с нейтральной модели S + V. Не пропускайте подлежащее в обычном утверждении. В повелительных предложениях you обычно подразумевается. It в It rains — грамматическое подлежащее, а не предмет.
+V|The train|arrives.|Подлежащее: The train; сказуемое: arrives.
+V|My colleagues|work.|Подлежащее может состоять из нескольких слов.
+V|It|rains.|Для погоды употребляется формальное it.
+C|The phone rings.|Rings the phone.|В нейтральном утверждении подлежащее перед глаголом.
+C|It rains.|Rains.|В обычном английском утверждении о погоде нужно it.
+C|Please sit down.|You sit down.|В обычной инструкции подлежащее you можно не произносить; второй вариант возможен как подчёркнутый приказ.
+F|The bus ___ at nine. (arrive/arrives)|arrives|Bus — единственное число, Present Simple.
+F|___ rains in spring. (It/They)|It|Формальное подлежащее при описании погоды.
+F|My friends ___ nearby. (live/lives)|live|Friends — множественное число.
+F|The baby ___ at night. (cry/cries)|cries|В третьем лице единственного числа cry → cries.
+F|We ___ every morning. (walk/walks)|walk|После we базовая форма.
+B|The lift stops.|Лифт останавливается.
+B|Our neighbours work nearby.|Наши соседи работают поблизости.
+B|It snows in winter.|Зимой идёт снег.
+B|The meeting starts at ten.|Совещание начинается в десять.
+T|The student reads. → two students|The students read.|При множественном числе reads → read.
+T|They wait. → she|She waits.|В третьем лице добавляем -s.
+T|We arrive early. → my brother|My brother arrives early.|Подлежащее в единственном числе.
+T|Rains every afternoon. → complete statement|It rains every afternoon.|Добавляем it.
+E|My sister work here.|My sister works here.|Согласуем глагол с подлежащим.
+E|Lives near the station.|He lives near the station.|Добавьте подлежащее; здесь по условию «он».
+E|The children plays outside.|The children play outside.|Children — множественное число.
+READ|A morning at the library|The library opens at nine. A guard waits near the door. Students arrive in small groups. One librarian works at the desk. The computers start at nine too. The building closes at six.
+RQ|When does the library open? (write the number)|nine|Первое предложение.
+RQ|Who waits near the door? (a guard/a student)|a guard|Второе предложение.
+RQ|Find the subject in “The computers start at nine too.”|The computers|Группа существительного перед start.
+L|A train arrives at eight. Two passengers wait on the platform. It rains, but the train leaves on time.
+LQ|When does the train arrive? (eight/nine)|eight|В аудио названо eight.
+LQ|How many passengers wait? (two/three)|two|В аудио названо two.
+LQ|Complete: ___ rains.|It|Формальное подлежащее.
+S|Расскажите о начале рабочего дня: кто приходит, кто работает, когда начинается встреча. Используйте 4 утверждения, хотя бы одно с множественным подлежащим.|My colleague arrives at nine. Two assistants work in the office. The meeting starts at ten. We wait near the door.
+W|Напишите четыре предложения о своём учебном дне. Подчеркните подлежащие и глаголы. Затем измените два подлежащих на множественные.|My class starts at nine. My friend studies here. I read every day. Our teacher arrives early. My classes start at nine. My friends study here.
+X|The office ___ at seven. (open/opens)|opens|Office — третье лицо единственного числа.
+X|___ snows in December. (It/We)|It|Формальное it.
+X|Build: arrive / the guests / early|The guests arrive early.|Нейтральный порядок S + V.
+# Be & identity | Глагол be и состояние
+R|Am, is, are — формы be в настоящем времени. Be связывает подлежащее с именем, профессией, признаком или местом. В русском «я сотрудник» часто без глагола, но английское I am an employee требует am. Смысловой глагол в простой форме не нуждается в be: I work, не I am work. Сокращения I'm, she's, they're допустимы в обычной речи.
+V|I|am ready.|I + am.
+V|The document|is complete.|Единственное число + is.
+V|The rooms|are empty.|Множественное число + are.
+C|I am a student.|I a student.|Be обязателен при описании личности.
+C|She works here.|She is work here.|Для привычного действия нужен works, не is work.
+C|They are busy.|They is busy.|They сочетается с are.
+F|I ___ at home. (am/is)|am|I + am.
+F|The key ___ on the desk. (is/are)|is|Key — единственное число.
+F|Our offices ___ open. (is/are)|are|Offices — множественное число.
+F|You ___ right. (am/are)|are|You + are.
+F|My name ___ Sam. (is/am)|is|Подлежащее my name.
+B|I am an assistant.|Я помощник.
+B|The files are ready.|Файлы готовы.
+B|Her office is upstairs.|Её офис наверху.
+B|We are at the station.|Мы на станции.
+T|He is ready. → they|They are ready.|They + are.
+T|The rooms are clean. → the room|The room is clean.|Room + is.
+T|I am tired. → she|She is tired.|She + is.
+T|We are at work. → I|I am at work.|I + am.
+E|He a doctor.|He is a doctor.|Добавляем is.
+E|I is busy.|I am busy.|I + am.
+E|The team members is here.|The team members are here.|Members — множественное число.
+READ|A new employee|Mia is a new assistant. Her desk is near the window. Her colleagues are friendly. The office is quiet today. Two meeting rooms are free. Mia is ready for her first task.
+RQ|What is Mia's job? (an assistant/a driver)|an assistant|Первое предложение.
+RQ|How many meeting rooms are free? (one/two)|two|Пятое предложение.
+RQ|Complete: Her colleagues ___ friendly.|are|Colleagues — множественное число.
+L|Hello, I am Leo. My office is on the second floor. The documents are on my desk. We are ready for the meeting.
+LQ|What is his name? (Leo/Sam)|Leo|Имя в первом предложении.
+LQ|Which floor? (first/second)|second|Second floor.
+LQ|Complete: The documents ___ on my desk.|are|Множественное число.
+S|Представьтесь новому коллеге. Назовите имя, должность, место и состояние готовности. Используйте am, is, are.|I am Alex. I am an assistant. My desk is near the door. The documents are ready.
+W|Составьте краткую карточку офиса: где находится офис, где файлы, кто готов, какие комнаты свободны. Затем проверьте все формы be.|Our office is on the first floor. The files are on the desk. I am ready. Two rooms are free.
+X|The information ___ useful. (is/are)|is|Information — неисчисляемое существительное.
+X|You ___ welcome. (is/are)|are|You + are.
+X|Build: ready / the report / is|The report is ready.|S + be + complement.
+# Subject–verb–object | Действие и объект
+R|В модели S + V + O подлежащее выполняет действие, а дополнение сообщает, кого или что оно затрагивает. Некоторые глаголы употребляются без объекта (arrive, sleep). Другие в данном значении требуют объекта (need a key, open a door). Не вставляйте предлог между обычным переходным глаголом и прямым дополнением. При замене объекта местоимением используйте me, him, her, us, them, it.
+V|The manager|checks the report.|The report — прямое дополнение.
+V|The children|sleep.|Объект не нужен.
+V|I|know her.|Her — объектное местоимение.
+C|We discuss the plan.|We discuss about the plan.|Discuss принимает прямое дополнение.
+C|She needs a key.|She needs.|В этом значении нужен объект (если он не восстанавливается из контекста).
+C|He helps me.|He helps I.|После глагола нужна объектная форма me.
+F|The clerk ___ the form. (checks/check)|checks|Clerk — третье лицо единственного числа.
+F|We discuss ___ budget. (the/about the)|the|Discuss + прямое дополнение.
+F|I know ___. (she/her)|her|Her — объект.
+F|They need ___ receipt. (a/to)|a|Need + существительное.
+F|She reads ___. (books/at books)|books|Read + прямое дополнение.
+B|The assistant sends an email.|Помощник отправляет письмо.
+B|We check the figures.|Мы проверяем цифры.
+B|The customer needs a receipt.|Покупателю нужен чек.
+B|I understand them.|Я понимаю их.
+T|We check the report. → replace the report with it|We check it.|It — объект.
+T|She knows the students. → replace the students with them|She knows them.|Them — объект.
+T|I read emails. → he|He reads emails.|Reads после he.
+T|The driver opens the door. → two drivers|The drivers open the door.|Множественное подлежащее.
+E|We discuss about the schedule.|We discuss the schedule.|Discuss без about перед прямым объектом.
+E|She calls he.|She calls him.|Объектная форма him.
+E|The manager the report checks.|The manager checks the report.|S + V + O.
+READ|A short office routine|Nora checks the inbox every morning. She reads new messages and prints important forms. Her manager reviews the documents. Nora helps him with simple tasks. At noon, the team discusses the schedule.
+RQ|What does Nora check? (the inbox/the calendar)|the inbox|Первое предложение.
+RQ|Who reviews the documents? (her manager/Nora)|her manager|Третье предложение.
+RQ|Replace her manager with an object pronoun in “Nora helps her manager.” (him)|him|В тексте указан him.
+L|The clerk checks my passport. I sign the form. She prints a receipt and gives it to me. I thank her.
+LQ|What does the clerk check? (passport/ticket)|passport|Passport названо в начале.
+LQ|What do I sign? (the form/the receipt)|the form|I sign the form.
+LQ|Complete: I thank ___.|her|Объектное местоимение.
+S|Опишите три действия помощника и два действия руководителя. Используйте глаголы check, send, review, need.|I check the calendar and send an email. My manager reviews the report. She needs the final figures. I help her.
+W|Напишите пять предложений о выполнении задачи. Используйте минимум три разных прямых дополнения; два замените местоимениями.|I open the document. I check the figures. I send the report. My manager reads it. I help her.
+X|They discuss ___ proposal. (the/about the)|the|Discuss + прямой объект.
+X|Please call ___. (he/him)|him|Объектная форма.
+X|Build: the request / reviews / the officer|The officer reviews the request.|S + V + O.
+# Complements & adjuncts | Признак и обстоятельство
+R|Дополнение (object) обозначает участника действия. Предикативное дополнение (complement) описывает подлежащее после be, seem, become, look в значении «выглядеть». Обстоятельство (adjunct) уточняет время, место или способ. В некоторых конструкциях место обязательно для смысла: put the bag on the chair. Поэтому не всякое выражение места можно удалить. Прилагательное после be описывает подлежащее, наречие после смыслового глагола часто описывает способ действия.
+V|The room|is quiet.|Quiet описывает room.
+V|The clerk|works carefully.|Carefully описывает действие.
+V|The manager|seems tired.|Tired — признак manager.
+C|The plan looks good.|The plan looks well.|Good — оценка качества плана; well обычно про здоровье или способ действия.
+C|She speaks clearly.|She speaks clear.|Clearly описывает действие speaks.
+C|He is careful.|He is carefully.|Careful описывает человека после be.
+F|The office seems ___. (quiet/quietly)|quiet|После seems — прилагательное.
+F|She works ___. (careful/carefully)|carefully|Наречие описывает действие.
+F|The report is ___. (complete/completely)|complete|Признак после be.
+F|He speaks ___. (slow/slowly)|slowly|Способ действия.
+F|The room becomes ___. (warm/warmly)|warm|Become + признак.
+B|The instructions are clear.|Инструкции понятны.
+B|He answers politely.|Он отвечает вежливо.
+B|The manager looks tired.|Руководитель выглядит уставшим.
+B|The office stays open.|Офис остаётся открытым.
+T|She is a careful driver. → She drives ...|She drives carefully.|Прилагательное → наречие действия.
+T|He is a quick reader. → He reads ...|He reads quickly.|Наречие описывает reads.
+T|The room is quiet. → the rooms|The rooms are quiet.|Согласование be.
+T|The assistant is polite. → The assistant answers ...|The assistant answers politely.|Наречие politely.
+E|The plan seems reasonably goodly.|The plan seems reasonably good.|Good — прилагательное; goodly не является обычным наречием good.
+E|She speaks polite.|She speaks politely.|Наречие.
+E|He is carefully.|He is careful.|Прилагательное после be.
+READ|A service desk|The service desk is busy. The receptionist speaks clearly and listens carefully. The waiting area looks clean. One visitor seems worried. The receptionist answers politely. Soon the visitor feels better.
+RQ|How does the receptionist speak? (clearly/loudly)|clearly|Второе предложение.
+RQ|How does the waiting area look? (clean/dirty)|clean|Третье предложение.
+RQ|Find the adjective after seems.|worried|One visitor seems worried.
+L|The room is ready. The projector works well. The presenter speaks slowly. The instructions seem clear.
+LQ|What works well? (the projector/the printer)|the projector|Второе предложение.
+LQ|How does the presenter speak? (slowly/quickly)|slowly|Третье предложение.
+LQ|Complete: The instructions seem ___.|clear|Прилагательное после seem.
+S|Опишите рабочую обстановку, используя два признака после be/seem и два наречия действия.|The office is quiet. The plan seems clear. I speak slowly. My colleague works carefully.
+W|Сравните два способа обслуживания посетителей. Напишите 5 предложений с be, seem и наречиями. Проверьте различие good/well.|The first desk is busy. The second desk is quiet. Both assistants speak politely. The new system works well. The instructions seem clear.
+X|The answer sounds ___. (reasonable/reasonably)|reasonable|После sounds в значении «звучит» — признак.
+X|They work ___. (efficient/efficiently)|efficiently|Наречие действия.
+X|Build: the / seems / task / difficult|The task seems difficult.|S + linking verb + complement.
+# Two objects & recipients | Получатель и объект
+R|Некоторые глаголы (give, send, show, tell) допускают модель S + V + получатель + предмет или S + V + предмет + to + получатель. Buy и make могут использовать for при выражении выгоды. Но не все глаголы допускают обе модели: explain the rule to me, не explain me the rule. Когда предмет — местоимение it, нейтрально и естественно give it to me. В данном курсе отрабатываем базовые нейтральные варианты.
+V|She|gives me a key.|Me — получатель, a key — предмет.
+V|She|gives a key to me.|Альтернативная конструкция с to.
+V|He|buys a ticket for us.|For — для кого.
+C|Please explain the rule to me.|Please explain me the rule.|Explain + предмет + to + получатель.
+C|She sent it to him.|She sent him it.|Вторая модель встречается, но первая — нейтральный вариант с it.
+C|I bought a gift for her.|I bought a gift to her.|Для выгоды употребляется for.
+F|Please send the file ___ Anna. (to/for)|to|Send to — адресат.
+F|He buys lunch ___ his colleague. (for/to)|for|Buy for — для кого.
+F|She explains the task ___ me. (to/at)|to|Explain to someone.
+F|Show ___ the plan. (us/we)|us|Us — получатель.
+F|Give it ___ him. (to/for)|to|Give it to someone.
+B|She gives him a form.|Она даёт ему бланк.
+B|I send the file to Anna.|Я отправляю файл Анне.
+B|He makes tea for us.|Он готовит нам чай.
+B|Please explain the rule to me.|Пожалуйста, объясните мне правило.
+T|She gives me a receipt. → use to|She gives a receipt to me.|Предмет + to + получатель.
+T|He sends a note to her. → recipient first|He sends her a note.|Получатель перед предметом.
+T|I buy my friend a ticket. → use for|I buy a ticket for my friend.|Buy for.
+T|She shows me the chart. → replace the chart with it, use to|She shows it to me.|Нейтральный порядок с it.
+E|Explain me the problem.|Explain the problem to me.|Explain + object + to.
+E|Please send to me it.|Please send it to me.|Предмет перед to.
+E|He buys flowers to his mother.|He buys flowers for his mother.|Buy for.
+READ|A document delivery|The assistant sends a draft to the manager. The manager gives her a list of changes. She explains the changes to a colleague. The colleague makes a new chart for her. She sends it to the manager before lunch.
+RQ|What does the assistant send first? (a draft/a chart)|a draft|Первое предложение.
+RQ|Who makes a new chart? (the colleague/the manager)|the colleague|Четвёртое предложение.
+RQ|Complete: She explains the changes ___ a colleague.|to|Explain to.
+L|I give the visitor a form. My colleague shows him the waiting room. The visitor sends a message to his wife. I print a copy for him.
+LQ|What do I give the visitor? (a form/a ticket)|a form|Первое предложение.
+LQ|Who receives a message? (his wife/my colleague)|his wife|Третье предложение.
+LQ|Complete: I print a copy ___ him.|for|Print for someone.
+S|Разыграйте передачу документов: попросите коллегу отправить файл, показать диаграмму, объяснить правило и распечатать копию.|Please send the file to me. Show me the chart. Explain the rule to me. Print a copy for me, please.
+W|Напишите короткий список поручений для команды, используя give, send, show, explain, make. В двух случаях измените порядок слов без изменения смысла.|Send the report to me. Give Anna a copy. Show the chart to Leo. Explain the results to us. Make a list for the team. Give a copy to Anna. Show Leo the chart.
+X|Please explain the result ___ us. (to/for)|to|Explain to.
+X|She makes coffee ___ her guest. (for/to)|for|Make for.
+X|Build: to / send / it / me|Send it to me.|Повелительная форма + объект + to.
+# Noun phrase & modifiers | Группа существительного
+R|В английской именной группе определитель обычно стоит перед прилагательным, а прилагательное перед существительным: a new report, my old phone. Прилагательное не согласуется по числу: two new reports. После be прилагательное может стоять отдельно: the report is new. В сочетании нескольких признаков обычно оценка предшествует размеру и материалу, но порядок зависит от смысла. Не ставьте a/an вместе с my/this перед одним существительным.
+V|A new report|is ready.|A + adjective + noun.
+V|Two small rooms|are free.|Число + adjective + plural noun.
+V|My old phone|works.|Possessive + adjective + noun.
+C|A useful tool.|An useful tool.|Useful начинается с /j/, поэтому a.
+C|Two blue folders.|Two blues folders.|Прилагательное не меняется по числу.
+C|My new phone.|A my new phone.|My занимает место определителя.
+F|We need ___ useful tool. (a/an)|a|Первый звук /j/.
+F|I have two ___ books. (new/news)|new|Прилагательное не изменяется.
+F|___ report is ready. (My/A my)|My|Один определитель.
+F|She buys a ___ bag. (small/smalls)|small|Прилагательное перед существительным.
+F|They have ___ red folders. (three/a three)|three|Числительное без a.
+B|The new document is ready.|Новый документ готов.
+B|She has two small notebooks.|У неё две маленькие тетради.
+B|My old laptop works well.|Мой старый ноутбук хорошо работает.
+B|We need a useful guide.|Нам нужен полезный справочник.
+T|A red folder. → three|Three red folders.|Прилагательное неизменно; plural folders.
+T|The report is new. → noun phrase with the|The new report.|The + adjective + noun.
+T|A small office. → my|My small office.|My вместо a.
+T|One clear instruction. → two|Two clear instructions.|Множественное число существительного.
+E|We need an new printer.|We need a new printer.|New начинается с согласного звука.
+E|Two importants documents are ready.|Two important documents are ready.|Прилагательное не получает -s.
+E|A my colleague works here.|My colleague works here.|Не соединяем a и my.
+READ|A small equipment list|Our team needs a new printer and two black folders. The old printer is slow. A small white table stands near the door. My blue notebook is on the table. The new equipment is useful.
+RQ|What colour are the folders? (black/blue)|black|Первое предложение.
+RQ|What stands near the door? (a table/a printer)|a table|Третье предложение.
+RQ|Find the adjective in “My blue notebook”.|blue|Blue описывает notebook.
+L|We have three new chairs and one large table. My black bag is on a chair. The new office is bright.
+LQ|How many chairs? (three/two)|three|Первое предложение.
+LQ|What colour is the bag? (black/white)|black|Второе предложение.
+LQ|Complete: The ___ office is bright. (new/old)|new|Прилагательное перед office.
+S|Опишите пять предметов в комнате. Укажите принадлежность, количество и признаки. Не добавляйте -s к прилагательным.|My small desk is clean. Two blue folders are on it. A new laptop works well. One large chair is near the door. My black bag is ready.
+W|Составьте перечень оборудования из пяти предложений. Включите a/an, my, two, the и описательные прилагательные.|We need a new printer. Two black folders are ready. My old laptop is slow. The large table is free. An expensive monitor is not necessary.
+X|She has two ___ bags. (green/greens)|green|Прилагательное неизменно.
+X|___ useful book is on the desk. (A/An)|A|Начальный звук /j/.
+X|Build: ready / files / the / new / are|The new files are ready.|Определитель + признак + существительное + be.
+# Place, time & frequency | Место, время и частотность
+R|Обстоятельства уточняют, где, когда и как часто происходит действие. В нейтральной модели S + V + O + место + время: I read reports at work every day. Наречия частоты usually, often, always обычно стоят перед смысловым глаголом, но после be. Время можно вынести в начало для связи с контекстом. Не разрывайте без необходимости глагол и прямое дополнение. At используется с временем на часах, on с днями, in с месяцами.
+V|We|usually meet at nine.|Usually перед смысловым глаголом.
+V|She|is always early.|Always после be.
+V|I|read reports at work every day.|Объект, место, время.
+C|He often checks the inbox.|He checks often the inbox.|Нейтральная позиция often перед глаголом.
+C|She is usually ready.|She usually is ready.|Вторая форма возможна для акцента; нейтрально после be.
+C|We meet on Monday.|We meet in Monday.|On с днями недели.
+F|She ___ checks her email. (usually/is)|usually|Наречие частоты перед checks.
+F|The office is ___ open at nine. (always/at)|always|Частотность после be.
+F|The meeting starts ___ eight. (at/on)|at|At с временем на часах.
+F|We meet ___ Friday. (on/in)|on|On с днём недели.
+F|They travel ___ July. (in/at)|in|In с месяцем.
+B|I often read reports at home.|Я часто читаю отчёты дома.
+B|She is usually early.|Она обычно приходит рано.
+B|We meet in the office on Monday.|Мы встречаемся в офисе в понедельник.
+B|The train leaves at eight.|Поезд отправляется в восемь.
+T|She checks the calendar. → add usually|She usually checks the calendar.|Перед смысловым глаголом.
+T|The rooms are free. → add often|The rooms are often free.|После be.
+T|We meet in the office. → add on Tuesday at the end|We meet in the office on Tuesday.|Место перед временем.
+T|I work at home. → add every day at the end|I work at home every day.|Время в конце.
+E|We meet at Monday.|We meet on Monday.|On + день.
+E|The assistant always is ready. → neutral order|The assistant is always ready.|Нейтральный порядок после be.
+E|I read usually messages.|I usually read messages.|Usually перед read.
+READ|A weekly schedule|Our team usually meets on Monday. We meet in room five at ten. The manager is often early. On Wednesday, I check the calendar at home. Our office closes at six every day.
+RQ|When does the team usually meet? (Monday/Friday)|Monday|Первое предложение.
+RQ|Where do they meet? (room five/room six)|room five|Второе предложение.
+RQ|Complete: The manager is ___ early.|often|Наречие частотности после be.
+L|I usually arrive at eight. My colleague is often early. We meet in the main office on Thursday. The meeting starts at nine.
+LQ|When do I usually arrive? (eight/nine)|eight|Первое предложение.
+LQ|Which day is the meeting? (Thursday/Tuesday)|Thursday|Третье предложение.
+LQ|Complete: My colleague is ___ early.|often|После be.
+S|Расскажите свой недельный график. Назовите день, место, время и частоту. Используйте often и usually.|I usually work at home on Monday. I often meet my team on Tuesday. My colleague is usually early. We meet at nine.
+W|Напишите план трёх рабочих встреч, затем два предложения о привычках. Проверьте at/on/in и положение наречия.|We meet in room two on Monday at nine. I meet Anna on Wednesday. We have a meeting in July. I usually check the calendar. My manager is always ready.
+X|We have a meeting ___ Tuesday. (at/on)|on|День недели.
+X|He is ___ late. (often/on)|often|Наречие после be.
+X|Build: usually / the figures / checks / she|She usually checks the figures.|Frequency before lexical verb.
+# Questions with be | Вопросы и отрицания с be
+R|Чтобы задать общий вопрос с be, переместите am/is/are перед подлежащим: Are you ready? Для отрицания добавьте not после be: The room is not free. В специальном вопросе вопросительное слово стоит перед be: Where is the office? Краткий ответ повторяет форму be: Yes, it is; No, it isn't. Не добавляйте do к be в таких вопросах. При вопросе о подлежащем Who is here? обычная инверсия не нужна.
+V|You are ready.|Are you ready?|Be перед подлежащим.
+V|The room is free.|The room is not free.|Not после be.
+V|The office is upstairs.|Where is the office?|Where + is + subject.
+C|Is the report ready?|Does the report be ready?|Для be в настоящем не нужен does.
+C|Where are the keys?|Where the keys are?|В прямом вопросе be перед subject.
+C|Yes, she is.|Yes, she does.|В ответе повторяем be.
+F|___ you ready? (Are/Do)|Are|Вопрос с be.
+F|Where ___ the files? (is/are)|are|Files — множественное число.
+F|The room ___ not free. (is/does)|is|Be + not.
+F|Is he here? Yes, he ___. (is/does)|is|Краткий ответ с be.
+F|___ is your office? (Where/Do)|Where|Вопрос о месте.
+B|Are the documents ready?|Документы готовы?
+B|Where is the meeting room?|Где переговорная?
+B|The lift is not working. |Лифт не работает (состояние/процесс).
+B|Is your manager here?|Ваш руководитель здесь?
+T|The office is open. → yes/no question|Is the office open?|Be перед subject.
+T|The rooms are ready. → negative, no contraction|The rooms are not ready.|Not после are.
+T|She is at home. → where question|Where is she?|Where + is + she.
+T|You are late. → question|Are you late?|Are перед you.
+E|Do you are ready?|Are you ready?|Be не требует do.
+E|Where the office is?|Where is the office?|Порядок прямого вопроса.
+E|The files not are ready.|The files are not ready.|Not после are.
+READ|At reception|A visitor asks, “Is the manager here?” The receptionist says, “No, she isn't. She is in a meeting.” The visitor asks, “Where is the meeting room?” The receptionist answers, “It is on the second floor. The waiting area is free.”
+RQ|Is the manager at reception? (yes/no)|no|She is in a meeting.
+RQ|Which floor is the meeting room on? (first/second)|second|Последний ответ.
+RQ|Complete: ___ the manager here?|Is|Вопрос с be.
+L|Are you ready for the meeting? Yes, I am. Is the projector on? No, it is not. Where are the cables? They are in the bag.
+LQ|Is the speaker ready? (yes/no)|yes|Yes, I am.
+LQ|Is the projector on? (yes/no)|no|No, it is not.
+LQ|Where are the cables? (in the bag/on the table)|in the bag|Последнее предложение.
+S|Разыграйте диалог на ресепшене: спросите, готова ли переговорная, где коллега и свободны ли места. Дайте короткие ответы.|Is the room ready? Yes, it is. Where is Anna? She is upstairs. Are the seats free? No, they are not.
+W|Составьте шесть реплик о подготовке встречи: два вопроса с be, два отрицания и два коротких ответа.|Is the room ready? Yes, it is. Are the files here? No, they are not. The projector is not on. The guests are not late.
+X|___ the guests here? (Are/Do)|Are|Be + subject.
+X|Where ___ your desk? (is/does)|is|Where + be.
+X|Build: the / are / ready / forms / not|The forms are not ready.|S + be + not + complement.
+# Do/does & negatives | Вопросы и отрицания с do
+R|С обычным смысловым глаголом в Present Simple общий вопрос начинается с do или does. Does используется с he/she/it, а смысловой глагол возвращается к базовой форме: Does she work? Для отрицания используйте do not/does not + базовую форму. Специальный вопрос: Where does she work? Вопросы к подлежащему часто не требуют do: Who works here? Не используйте do с be в рассматриваемой модели.
+V|She works here.|Does she work here?|Does несёт показатель третьего лица.
+V|They read reports.|They do not read reports.|Do + not + base verb.
+V|He lives nearby.|Where does he live?|Where + does + S + V1.
+C|Does she need help?|Does she needs help?|После does базовая форма.
+C|He doesn't work here.|He don't work here.|He + doesn't.
+C|Who works here?|Who does work here?|Первый вариант нейтрален; второй возможен для эмфазы.
+F|___ you need help? (Do/Does)|Do|You + do.
+F|___ he work here? (Does/Do)|Does|He + does.
+F|She doesn't ___ coffee. (drink/drinks)|drink|После doesn't базовая форма.
+F|Where do they ___? (live/lives)|live|После do базовая форма.
+F|Who ___ here? (works/work)|works|Who как подлежащее в нейтральном вопросе.
+B|Do you need a receipt?|Вам нужен чек?
+B|Does she check the figures?|Она проверяет цифры?
+B|We do not work on Sunday.|Мы не работаем по воскресеньям.
+B|Where does he live?|Где он живёт?
+T|She reads reports. → yes/no question|Does she read reports?|Does + base verb.
+T|We need help. → negative, no contraction|We do not need help.|Do not + need.
+T|He lives in town. → where question|Where does he live?|Where + does + subject + V1.
+T|They work on Monday. → yes/no question|Do they work on Monday?|Do + they + base verb.
+E|Does he works here?|Does he work here?|После does — work.
+E|She don't like tea.|She doesn't like tea.|She + doesn't.
+E|Where she works?|Where does she work?|Для прямого вопроса со смысловым глаголом нужен does.
+READ|A customer survey|A clerk asks, “Do you use the online service?” A customer replies, “Yes, I do, but my brother doesn't use it.” The clerk asks, “Why doesn't he use it?” The customer says, “He prefers paper forms. He doesn't have a computer.”
+RQ|Does the customer use the online service? (yes/no)|yes|Yes, I do.
+RQ|What does the brother prefer? (paper forms/online forms)|paper forms|He prefers paper forms.
+RQ|Complete: Why ___ he use it? (doesn't/don't)|doesn't|He + doesn't.
+L|Do you work on Fridays? Yes, I do. Does Anna work on Fridays? No, she does not. She works on Saturdays. Where does she work? At the library.
+LQ|Does Anna work on Fridays? (yes/no)|no|No, she does not.
+LQ|When does Anna work? (Saturdays/Mondays)|Saturdays|She works on Saturdays.
+LQ|Where does she work? (at the library/at home)|at the library|Последняя реплика.
+S|Проведите мини-интервью: спросите о месте работы, графике, привычках и потребностях. Дайте ответы от имени собеседника.|Where do you work? I work at a library. Do you work on Sundays? No, I don't. Does your colleague need help? Yes, she does.
+W|Напишите шесть вопросов для нового сотрудника и четыре кратких ответа. Используйте do/does, where/when и отрицания.|Where do you work? When do you arrive? Do you need a key? Does your colleague work here? Do you use email? Does the office open early? I arrive at nine. Yes, I do. No, she doesn't. Yes, it does.
+X|Does she ___ the calendar? (check/checks)|check|После does базовая форма.
+X|They ___ need a copy. (don't/doesn't)|don't|They + don't.
+X|Build: work / where / he / does|Where does he work?|Wh + does + S + V1.
+# Connect & punctuate | Связь предложений и пунктуация
+R|And соединяет однородные идеи, but выражает контраст, because вводит причину, so вводит следствие. Придаточное с because обычно зависит от главной части. Избегайте двойного союза because ... so в простой конструкции. Два самостоятельных утверждения нельзя соединять только запятой в стандартном английском письме: используйте точку, союз или подходящую точку с запятой. Начинайте предложение с заглавной буквы, вопрос завершайте знаком вопроса.
+V|We need a copy,|so I print one.|So вводит результат.
+V|I print a copy|because we need one.|Because вводит причину.
+V|The report is short,|but it is useful.|But выражает контраст.
+C|I am busy, so I need help.|Because I am busy, so I need help.|В нейтральной конструкции выбираем один связующий способ.
+C|The room is free. We can meet there.|The room is free, we can meet there.|Самостоятельные части не соединяем одной запятой.
+C|I need a pen and a notebook.|I need a pen but a notebook.|Здесь добавление, не контраст.
+F|I am tired, ___ I go home. (so/because)|so|Вторая часть — следствие.
+F|We stay inside ___ it rains. (because/but)|because|Причина.
+F|The form is short, ___ it is difficult. (but/and then)|but|Контраст.
+F|I need a pen ___ a folder. (and/so)|and|Добавление.
+F|Which mark ends a direct question? (?/.)|?|Вопросительный знак.
+B|I check the report because it is important.|Я проверяю отчёт, потому что он важен.
+B|The office is closed, so we wait.|Офис закрыт, поэтому мы ждём.
+B|The task is simple, but it takes time.|Задача простая, но требует времени.
+B|We need a key and a map.|Нам нужны ключ и карта.
+T|The room is cold. We close the window. → join with so|The room is cold, so we close the window.|Причина → следствие.
+T|I stay home. I am ill. → join with because|I stay home because I am ill.|Главная часть + причина.
+T|The report is short. It is useful. → join with but|The report is short, but it is useful.|Контраст.
+T|the office is open. → correct capitalization|The office is open.|Заглавная буква.
+E|Because I am late, so I call my manager.|Because I am late, I call my manager.|Не дублируем союз следствия.
+E|The room is ready, we can start.|The room is ready. We can start.|Разделяем самостоятельные предложения точкой (по условию).
+E|where is the office.|Where is the office?|Заглавная буква и вопросительный знак.
+READ|A short service update|The office is busy today, but the team is ready. We have a new form, so visitors wait less. The assistant checks each form because accuracy is important. The manager reviews the daily figures and writes a short update.
+RQ|Why does the assistant check each form? (accuracy is important/the office is closed)|accuracy is important|Because вводит причину.
+RQ|What does the manager write? (a short update/a long report)|a short update|Последнее предложение.
+RQ|Which word introduces a contrast in the first sentence?|but|But соединяет контрастные мысли.
+L|The printer is slow, but it works. We need three copies, so I ask for help. Anna prints them because the meeting starts soon.
+LQ|Does the printer work? (yes/no)|yes|But it works.
+LQ|How many copies? (three/five)|three|Второе предложение.
+LQ|Complete: Anna prints them ___ the meeting starts soon.|because|Причина.
+S|Объясните коллеге проблему и решение: что случилось, почему это важно, что вы делаете. Используйте and, but, because, so.|The printer is slow, but it works. We need three copies, so I ask for help. Anna prints them because the meeting starts soon. I check the files and call the manager.
+W|Напишите мини-отчёт из 6 предложений о подготовке совещания. Используйте четыре союза, затем проверьте границы предложений и заглавные буквы.|The meeting starts at ten. The room is ready, but the projector is off. I check the cables because the presentation is important. We need two copies, so Anna prints them. I send the report and update the calendar. The team is ready.
+X|We need more time, ___ we ask for help. (so/because)|so|Вторая часть — результат.
+X|The room is small, ___ it is comfortable. (but/so)|but|Контраст.
+X|Build: because / I / tired / am / rest / I|I rest because I am tired.|Main clause + because + reason.

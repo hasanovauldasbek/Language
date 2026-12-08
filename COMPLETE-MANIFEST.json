@@ -1,0 +1,170 @@
+{
+  "project": "LINGUA STUDIO only",
+  "baseline": "MASTER 1.21 / ENGLISH 2.4.10",
+  "original_master_files": 5486,
+  "editable_workspace_files": 1180,
+  "loose_original_files": 609,
+  "standalone_release_archives": 30,
+  "standalone_entries": 5261,
+  "historical_snapshots": 22,
+  "archives": [
+    {
+      "name": "00-CODEX-CORE.zip",
+      "bytes": 7438526,
+      "sha256": "6675740f6829ea1b010117edbb6ce3e896a45ab60e8210cc6d4daef3f950b728",
+      "files": 199
+    },
+    {
+      "name": "01-RUSSIAN-5.zip",
+      "bytes": 8407571,
+      "sha256": "5db0affd1fa795a928cdc8dfaee72a9da731d4bfe53442c1df209d3ac8035b6c",
+      "files": 44
+    },
+    {
+      "name": "02-UZBEK-6.zip",
+      "bytes": 20630761,
+      "sha256": "d61d7342e8a90a6fba9a3b1e71acd273a6f43355dc78df8e7e9ea2c69013164c",
+      "files": 79
+    },
+    {
+      "name": "03-DAVLAT-PRO.zip",
+      "bytes": 15991626,
+      "sha256": "e429d29b2a7662f8140af74bcf5bacdeb7430a2e33bdc335555c9ec8e751c5d9",
+      "files": 228
+    },
+    {
+      "name": "04-ENGLISH-01.zip",
+      "bytes": 28114251,
+      "sha256": "ae172df67cd13c9a01901afaf3bf89699c63f6a3573d8420a429c3ed51245dc5",
+      "files": 636
+    },
+    {
+      "name": "04-ENGLISH-02.zip",
+      "bytes": 5996798,
+      "sha256": "f8257f81777ffb0364e8a6dfbb0ca722584250c832907d27777c6fa07a61109f",
+      "files": 256
+    },
+    {
+      "name": "05-ENGLISH-01.zip",
+      "bytes": 28077691,
+      "sha256": "7c9ffe1297153951f936cac17296eebd80a5a4fee56444305b31aa0942703fc4",
+      "files": 290
+    },
+    {
+      "name": "05-ENGLISH-02.zip",
+      "bytes": 19554224,
+      "sha256": "8ec21b682d1a20cb32f842417223f5b083b7a9a2f5d9aeeda5e160978b17f155",
+      "files": 308
+    },
+    {
+      "name": "06-HISTORY-01.zip",
+      "bytes": 27688325,
+      "sha256": "30e4a3e760bf3f001731c29128a81d9f2c85b916d9c31d91252eee438fc3b09c",
+      "files": 361
+    },
+    {
+      "name": "06-HISTORY-02.zip",
+      "bytes": 19643466,
+      "sha256": "ed832081a46dd9dd523aeaa92bfd763a04cea9ee23cf9f3f5d3da51ec5dc1c32",
+      "files": 291
+    },
+    {
+      "name": "07-GRAMMAR-HISTORY-2.4.6.zip",
+      "bytes": 25831404,
+      "sha256": "f21beb4b69c6f8f4f1d6b1b5803ee297a3947bcb132ea2dd43cf01649efe7263",
+      "files": 403
+    },
+    {
+      "name": "08-HISTORY-01.zip",
+      "bytes": 28064009,
+      "sha256": "784b26af095e0262dbbe1f2c7361674edde32f0adff79b583c5ea518a7ed8082",
+      "files": 405
+    },
+    {
+      "name": "08-HISTORY-02.zip",
+      "bytes": 4061207,
+      "sha256": "98ee38066336fb111e35cb85c70204e0a060b049f3ec9ada08305d3b9a87cd2c",
+      "files": 85
+    },
+    {
+      "name": "09-HISTORY-01.zip",
+      "bytes": 28052423,
+      "sha256": "82a6e140a78d2ac439765c0154d5dc8f69c6bf9ee0a5c7f0db96b263b14f2a80",
+      "files": 377
+    },
+    {
+      "name": "09-HISTORY-02.zip",
+      "bytes": 10035163,
+      "sha256": "ce4cc9299414f4191f5723ebd4aea8a4b382dc6a832452910b13ec73d5c00362",
+      "files": 199
+    },
+    {
+      "name": "10-HISTORY-01.zip",
+      "bytes": 28087287,
+      "sha256": "9da44c92f5a0382cf1939df4ed262441f2733594a643f9187c022b5a8a5dcc3c",
+      "files": 391
+    },
+    {
+      "name": "10-HISTORY-02.zip",
+      "bytes": 16577762,
+      "sha256": "41f9bdc5e0aa73504d1ee92707512f89dcc8276cf0a1df3fb71f3bc5d018937a",
+      "files": 283
+    },
+    {
+      "name": "11-GRAMMAR-2.4.10-PARTS-01-13.zip",
+      "bytes": 20683438,
+      "sha256": "44e6a78876168d71301a4f4138a065be9a17577a63ef453b1c66f1ad51ce750b",
+      "files": 304
+    },
+    {
+      "name": "12-GRAMMAR-01.zip",
+      "bytes": 24008546,
+      "sha256": "231049fb582428d94cdd481f3d7799ccfb329507dbf0c09791db0734714a063c",
+      "files": 370
+    },
+    {
+      "name": "12-GRAMMAR-02.zip",
+      "bytes": 14416965,
+      "sha256": "5cb08d40d8412647f07fc3555e86a7c16cf9db4bb5da50f5e3a2e4f3da850ce4",
+      "files": 23
+    },
+    {
+      "name": "ENGLISH-24-ORIGINAL-01.zip",
+      "bytes": 30410777,
+      "sha256": "65f58c74516719c8bc20d242912553ece88504b98029724c115fafbd3c5c6fc2",
+      "files": 3
+    },
+    {
+      "name": "ENGLISH-24-ORIGINAL-02.zip",
+      "bytes": 29629010,
+      "sha256": "aefe4853c351e7b57f09505b6c3cbfb4aaea14bf2a511cd11088fd8f859f8d09",
+      "files": 1
+    },
+    {
+      "name": "LINGUA-RECOVERY-SCRIPTS.zip",
+      "bytes": 1051734,
+      "sha256": "3974405b03cb180b100592f52bfdc772b5f31fbd976936bb792ff47b055b2bda",
+      "files": 16
+    },
+    {
+      "name": "13-ORIGINAL-WORK-FOLDERS.zip",
+      "bytes": 11519233,
+      "sha256": "edc813a8c9aebd939657a25990847df698ae9cafe2c9a4490ee6a4e5804116a1",
+      "files": 77
+    }
+  ],
+  "total_bytes": 453972197,
+  "max_bytes": 30410777,
+  "missing_priority": [
+    "12-GRAMMAR-02.zip",
+    "06-HISTORY-01.zip",
+    "06-HISTORY-02.zip",
+    "07-GRAMMAR-HISTORY-2.4.6.zip",
+    "08-HISTORY-01.zip",
+    "08-HISTORY-02.zip",
+    "09-HISTORY-01.zip",
+    "09-HISTORY-02.zip",
+    "10-HISTORY-01.zip",
+    "10-HISTORY-02.zip"
+  ]
+}

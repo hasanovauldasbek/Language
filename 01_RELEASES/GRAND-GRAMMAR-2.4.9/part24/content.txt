@@ -1,0 +1,230 @@
+# Formal correspondence|Официальная переписка
+R|В деловом письме используйте ясную цель, вежливый запрос и конкретный следующий шаг. I am writing to + V1 обозначает цель, would appreciate it if + clause — просьбу, look forward to + -ing — ожидание. Степень формальности зависит от адресата; не усложняйте письмо канцеляризмами.
+F|I am writing [to request/requesting to] an update.|Инфинитив цели.
+F|Could you [confirm/confirms] the delivery date?|Modal + V1.
+F|We look forward to [receiving/receive] your reply.|To — предлог.
+F|I would appreciate it [if/that if] you could reply today.|Условная вежливая просьба.
+F|Please let me [know/to know] if you need help.|Let + object + V1.
+X|I am contacting you [to clarify/clarify to] the schedule.|Инфинитив цели.
+X|Would you mind [sending/send] the attachment?|Mind + -ing.
+X|Thank you for [confirming/confirm] the date.|For + -ing.
+READ|A request for confirmation|Nora is writing to request confirmation of the delivery date.|What does Nora request?|confirmation of the delivery date
+R2|She would appreciate a reply by Thursday.|When does she need a reply?|by Thursday
+R2|She attached the purchase order to the email.|What did she attach?|the purchase order
+R4|She looks forward to receiving an update.
+L|I am writing to ask about your training programme.|What is the enquiry about?|your training programme
+L2|Could you confirm the cost by Monday?|When is confirmation requested?|by Monday
+L2|Please send the reply to the training department.|Where should the reply be sent?|the training department
+T|Сделайте вежливую просьбу с Could you: Confirm the date.|Could you confirm the date?|Modal + V1.
+T|Начните с I am writing to: I want to request a copy.|I am writing to request a copy.|Цель письма.
+T|Исправьте: We look forward to receive your response.|We look forward to receiving your response.|To + -ing.
+T|Начните с Would you mind: Send the file.|Would you mind sending the file?|Mind + -ing.
+S|Устно запросите дату, стоимость и подтверждение.|Could you confirm the date and cost? I would appreciate a written reply by Friday.
+W|Напишите письмо поставщику о сроке поставки с целью, просьбой и сроком ответа.|Dear team, I am writing to request an update on our order. Could you confirm the delivery date by Friday? Thank you for your assistance. Kind regards, Nora
+# Task assignment and accountability|Поручения и ответственность
+R|Поручение должно содержать исполнителя, действие, объект, срок и критерий результата. Assign X to Y, ask/tell/instruct someone to do, be responsible for + noun/-ing. Must указывает обязательство, should — рекомендацию, by — крайний срок. Не скрывайте ответственного пассивом, если он известен.
+F|Nora is responsible for [preparing/prepare] the minutes.|For + -ing.
+F|The director instructed Ben [to verify/verify to] the figures.|Instruct + object + to-infinitive.
+F|Submit the report [by/until] Friday. (крайний срок)|By — deadline.
+F|The task was assigned [to/at] Sara.|Assign to.
+F|Ben must [confirm/confirms] receipt.|Modal + V1.
+X|She asked me [to call/calling to] the supplier.|Ask + object + to.
+X|The team is responsible [for/of] testing.|Responsible for.
+X|The owner must [update/updates] the register.|Must + V1.
+READ|An action register|The director assigned the budget review to Ben.|Who owns the budget review?|Ben
+R2|Ben must submit the verified figures by Wednesday.|When must Ben submit the figures?|by Wednesday
+R2|Nora is responsible for preparing the minutes.|What is Nora responsible for preparing?|the minutes
+R4|Both staff members must confirm completion in the register.
+L|The manager instructed Sara to contact the supplier.|Who must contact the supplier?|Sara
+L2|Sara must confirm the delivery date by noon.|When must she confirm the date?|by noon
+L2|Ben will update the action register.|What will Ben update?|the action register
+T|Используйте instructed: The manager said to Ben, Verify the figures.|The manager instructed Ben to verify the figures.|Object + to.
+T|Укажите владельца: The minutes must be prepared by Nora. Начните с Nora.|Nora must prepare the minutes.|Активный залог.
+T|Исправьте: Sara is responsible to checking the data.|Sara is responsible for checking the data.|For + -ing.
+T|Обозначьте крайний срок: Submit the report until Friday.|Submit the report by Friday.|By для результата.
+S|Дайте три чётких поручения с владельцами и сроками.|Ben must check the figures by noon. Sara should contact the supplier. Nora must update the register by Friday.
+W|Составьте реестр из трёх поручений полными предложениями с критериями результата.|Ben must verify all five figures by Wednesday. Sara must obtain written confirmation by Thursday. Nora must send the final minutes by Friday.
+# Technical requirements|Техническое задание и требования
+R|В ТЗ отделяйте обязательные требования от рекомендаций и описания текущего состояния. The system must + V1; should — предпочтение; may — разрешённая возможность. Shall допустим в формализованных спецификациях, если его значение заранее определено. Формулируйте наблюдаемое поведение и критерий проверки.
+F|The system must [validate/validates] each request.|Must + V1.
+F|Invalid files must [be rejected/be rejecting] by the system.|Modal passive.
+F|Users should be able [to export/export to] a report.|Able to.
+F|The service must respond [within/until] two seconds.|Within — в пределах интервала.
+F|If validation fails, the system [must display/must displays] an error.|Условие + обязательное поведение.
+X|All records must [be stored/be storing] securely.|Modal passive.
+X|The interface should [support/supports] keyboard navigation.|Modal + V1.
+X|The system must allow users [to cancel/cancel to] a request.|Allow + object + to.
+READ|A file upload requirement|The system must accept PDF files up to ten megabytes.|What is the maximum file size?|ten megabytes
+R2|Invalid files must be rejected before storage.|When must invalid files be rejected?|before storage
+R2|The interface must display an error message.|What must the interface display?|an error message
+R4|The test team will verify all three requirements.
+L|The service must return a result within two seconds.|What is the maximum response time?|two seconds
+L2|Users should be able to cancel a request.|What should users be able to cancel?|a request
+L2|The test team will check both behaviours.|Who will check both behaviours?|the test team
+T|Сделайте обязательным: The system validates every file.|The system must validate every file.|Must + V1.
+T|Перепишите в пассиве: The system must reject invalid files.|Invalid files must be rejected by the system.|Modal passive.
+T|Исправьте: The app allows users export a report.|The app allows users to export a report.|Allow + object + to.
+T|Соедините с if: Validation fails. The system must display an error.|If validation fails, the system must display an error.|Условие и реакция.
+S|Объясните два обязательных требования и одно предпочтение.|The app must validate each file. It must display an error for invalid files. It should support keyboard navigation.
+W|Напишите три проверяемых требования к электронному реестру.|The register must store each task ID. Users must be able to export records in CSV format. If a required field is empty, the system must display an error.
+# Status reporting|Отчёты о статусе
+R|Present Simple — функция, Past Simple — датированное событие, Present Perfect — текущий результат, Present Continuous — незавершённый процесс, future forms — дальнейшие действия. В отчёте не смешивайте выполненное и запланированное; укажите дату отсечения.
+F|We [received/have received] the request yesterday.|Завершённое прошлое с yesterday.
+F|We have already [checked/check] the figures.|Have + V3.
+F|The team is currently [reviewing/review] the draft.|Be + -ing.
+F|The department [handles/is handles] applications every day.|Регулярная функция.
+F|By Friday, we will have [completed/complete] the review.|Future Perfect.
+X|The supplier [confirmed/has confirmed] the date last Monday.|Past Simple с завершённой датой.
+X|The report is being [revised/revise] now.|Continuous passive.
+X|We have not [received/receive] the attachment yet.|Present Perfect.
+READ|Weekly progress|The team received twelve applications on Monday.|How many applications did it receive?|twelve
+R2|It has checked ten of them so far.|How many has it checked?|ten
+R2|Nora is reviewing the remaining two files.|Who is reviewing the remaining files?|Nora
+R4|The team expects to complete the review by Friday.
+L|We completed the first test yesterday.|When did we complete it?|yesterday
+L2|We have not received the final approval yet.|What is still missing?|the final approval
+L2|Ben is preparing a revised schedule.|What is Ben preparing?|a revised schedule
+T|Используйте Past Simple и yesterday: We have checked the file.|We checked the file yesterday.|Завершённая дата.
+T|Подчеркните текущий результат через already: We checked the figures.|We have already checked the figures.|Present Perfect.
+T|Опишите процесс now: The team reviews the draft.|The team is reviewing the draft now.|Present Continuous.
+T|Выразите результат к Friday с Future Perfect: We will complete the review.|By Friday, we will have completed the review.|Will have + V3.
+S|Доложите о выполненном, текущем и следующем шаге.|We received the request yesterday. We have checked the data. We are drafting a response and will send it tomorrow.
+W|Напишите статус-отчёт из четырёх предложений с точкой отсечения.|As of Thursday, we have checked ten files. We received two additional requests yesterday. Nora is reviewing them. We expect to finish by Friday.
+# Meeting minutes|Протокол совещания
+R|Протокол отделяет обсуждение, решение, поручение и открытый вопрос. Reporting verbs: agreed to, decided to, suggested -ing, asked whether, instructed someone to. В косвенной речи меняйте местоимения и время по контексту; не приписывайте участнику решение, если он лишь предложил его.
+F|The panel agreed [to postpone/postponing to] the vote.|Agree + to-infinitive.
+F|Sara suggested [reviewing/to reviewing] the figures.|Suggest + -ing.
+F|The chair asked [whether/that whether] the file was ready.|Whether + clause.
+F|Ben was instructed [to prepare/preparing to] a draft.|Passive instruct + to.
+F|The committee decided [to proceed/proceeding to] with the pilot.|Decide + to.
+X|Nora offered [to revise/revising to] the minutes.|Offer + to.
+X|The director asked when the report [would be/be would] ready.|Косвенный вопрос.
+X|The team recommended [testing/to testing] the new process.|Recommend + -ing.
+READ|Minutes of a review|The committee agreed to extend the pilot by two weeks.|How long was the extension?|two weeks
+R2|Nora suggested reviewing the data every Friday.|When did Nora suggest reviewing the data?|every Friday
+R2|The chair instructed Ben to update the schedule.|Who must update the schedule?|Ben
+R4|The budget decision remains open.
+L|The panel decided to meet again on Tuesday.|When will the panel meet again?|Tuesday
+L2|Sara offered to prepare the agenda.|Who offered to prepare the agenda?|Sara
+L2|The chair asked whether the budget was ready.|What did the chair ask about?|the budget
+T|Передайте решение: The panel said, We will extend the pilot. Используйте decided.|The panel decided to extend the pilot.|Decide + to.
+T|Передайте предложение: Nora said, Let's review the data.|Nora suggested reviewing the data.|Suggest + -ing.
+T|Передайте вопрос: The chair asked, Is the budget ready?|The chair asked whether the budget was ready.|Whether + direct order.
+T|Передайте поручение: The chair said to Ben, Update the schedule.|The chair instructed Ben to update the schedule.|Instruct + object + to.
+S|Перескажите совещание, разделяя предложение и решение.|Sara suggested a delay. The panel decided to continue. Ben was instructed to update the schedule.
+W|Напишите протокол из четырёх предложений: предложение, решение, поручение, открытый вопрос.|Sara suggested revising the plan. The committee decided to continue the pilot. Ben must submit an updated schedule by Friday. The budget remains under review.
+# Analytical findings and evidence|Аналитическая записка
+R|Разделяйте наблюдение, интерпретацию и рекомендацию. The data show + факт; suggest/may/appear — осторожная интерпретация; recommend + -ing — рекомендация. Although обозначает ограничение, therefore — следствие. Не делайте причинный вывод только из сопутствующего изменения.
+F|The data [suggest/suggests] that waiting time may fall.|Plural data в выбранном академическом регистре.
+F|The change may [reflect/reflects] better training.|Modal + V1.
+F|[Although/Despite] the sample was small, the trend was clear.|Although + clause.
+F|We recommend [collecting/to collecting] more evidence.|Recommend + -ing.
+F|The findings do not [establish/establishes] causation.|Do not + V1.
+X|The method appears [to reduce/reduce to] costs.|Appear + to.
+X|Further analysis is [needed/need] before a decision.|Пассивная конструкция.
+X|The sample was limited. [Therefore/For instance] further testing is needed.|Логическое следствие.
+READ|A preliminary note|Average waiting time fell during the pilot.|What fell?|average waiting time
+R2|The sample included only twenty cases.|How many cases were included?|twenty
+R2|The analyst recommended collecting more data.|What did the analyst recommend collecting?|more data
+R4|The findings do not establish that the pilot caused the change.
+L|The number of errors fell last month.|What fell?|the number of errors
+L2|The team changed two procedures at the same time.|How many procedures changed?|two
+L2|The analyst proposed a separate test.|What did the analyst propose?|a separate test
+T|Смягчите через may: The method improves accuracy.|The method may improve accuracy.|Гипотеза.
+T|Используйте although: The sample was small. The trend was clear.|Although the sample was small, the trend was clear.|Уступка.
+T|Исправьте: We recommend to collecting more data.|We recommend collecting more data.|Recommend + -ing.
+T|Соедините с therefore через точку: The data are incomplete. We need more evidence.|The data are incomplete. Therefore, we need more evidence.|Ясное следствие.
+S|Доложите один факт, одну гипотезу и ограничение.|Waiting time fell. The new process may have helped, but the sample is small.
+W|Напишите записку с наблюдением, ограничением и рекомендацией.|Waiting time fell during the pilot. Although the sample is limited, the finding suggests a possible improvement. We recommend collecting more data before expanding the service.
+# Data comparison and trends|Сравнение показателей
+R|Use rose from A to B для начального и конечного значения; rose by X для абсолютного изменения. Percentage points — разница процентных долей. Fewer + plural count nouns, less + mass nouns. Укажите единицы и период; не путайте проценты и процентные пункты.
+F|The rate rose [from/by] 20% to 25%.|From вводит начальное значение.
+F|The rate rose [by/to] five percentage points. (изменение)|By выражает величину изменения.
+F|We received [fewer/less] complaints.|Count noun.
+F|The process took [less/fewer] time.|Uncountable time.
+F|The figure remained relatively [stable/stably].|После remain — adjective.
+X|Costs fell [by/from] ten dollars. (величина снижения)|By — разница.
+X|Output increased [to/by] 120 units. (конечное значение)|To — конечное значение.
+X|The number of errors fell [sharply/sharp].|Наречие характеризует fell.
+READ|A service dashboard|The completion rate rose from 60 percent to 70 percent.|What was the final rate?|70 percent
+R2|The number of complaints fell from twelve to eight.|How many complaints remained?|eight
+R2|Average processing time remained stable.|What remained stable?|average processing time
+R4|The report compares two consecutive months.
+L|Output increased from eighty to one hundred units.|What was the final output?|one hundred units
+L2|Costs fell by ten dollars per unit.|By how much did unit costs fall?|ten dollars
+L2|The team recorded fewer defects in June.|When did the team record fewer defects?|June
+T|Выразите изменение by: The rate rose from 20% to 25%.|The rate rose by five percentage points.|Разность процентных долей.
+T|Выразите конечное значение to: Output rose from 80 to 100 units.|Output rose to 100 units.|Конечное значение.
+T|Исправьте: We received less complaints.|We received fewer complaints.|Countable plural.
+T|Исправьте: Costs fell sharp.|Costs fell sharply.|Adverb.
+S|Опишите изменение вымышленных показателей 10 → 15 и 40% → 45%.|The number rose from ten to fifteen. The rate increased by five percentage points.
+W|Напишите три предложения о сравнении двух учебных периодов с единицами и базой сравнения.|In June, output rose from 80 to 100 units. The completion rate increased by five percentage points. Average processing time remained stable.
+# Presentations and briefings|Презентации и доклады
+R|Для устного доклада полезны signposting: first, next, finally; Let me explain + noun/clause; I'd like to highlight; As shown in the chart; What matters is. Короткие грамматически завершённые фразы помогают слушателю. Согласуйте времена с периодом графика.
+F|Let me [explain/to explain] the main finding.|Let + object + V1.
+F|I would like [to highlight/highlighting to] two points.|Would like + to.
+F|As [shown/showing] in the chart, costs fell.|Сокращённая пассивная конструкция.
+F|What matters [is/are] the final result.|What-clause.
+F|We will now [turn/turns] to the next topic.|Will + V1.
+X|Let us [consider/to consider] the risks.|Let + object + V1.
+X|I would like to [summarise/summarising] the findings.|To + V1.
+X|The next slide [shows/show] the results.|Singular subject.
+READ|A briefing plan|Nora will first explain the project objective.|What will she explain first?|the project objective
+R2|Next, she will highlight two risks.|How many risks will she highlight?|two
+R2|The final slide shows the next steps.|What does the final slide show?|the next steps
+R4|She will then invite questions.
+L|Let me explain the main finding.|What will the speaker explain?|the main finding
+L2|The next chart shows a reduction in costs.|What does the chart show?|a reduction in costs
+L2|Finally, I will describe the next steps.|What will the speaker describe finally?|the next steps
+T|Начните с Let me: I will explain the issue.|Let me explain the issue.|Let + object + V1.
+T|Начните с I'd like to: I want to highlight two risks.|I'd like to highlight two risks.|Вежливое введение.
+T|Начните с As shown: The chart shows that costs fell.|As shown in the chart, costs fell.|Сокращённый пассив.
+T|Выделите результат через What matters: The final result matters.|What matters is the final result.|What-cleft.
+S|Дайте минутный доклад: цель, результат, риск, следующий шаг.|First, let me explain the objective. The pilot reduced waiting time. However, the sample is small. Finally, we propose a larger trial.
+W|Напишите текст выступления на четыре слайда с переходами.|First, I would like to outline the objective. Next, let me explain the findings. We will now consider the main risk. Finally, I will describe the next steps.
+# Negotiations and risk scenarios|Переговоры и сценарии риска
+R|Условия помогают обсуждать варианты без ложных обещаний: if + present для открытого условия, if + past / would для гипотезы, provided that — условие согласия. Could/might смягчают предложение. Различайте must (обязательно), may (возможно) и can (способность/возможность).
+F|If the client agrees, we [can proceed/can proceeds].|Modal + V1.
+F|We could accept the offer [provided that/despite that of] delivery is guaranteed.|Provided that вводит условие.
+F|If we had more time, we [would revise/will revised] the plan.|Гипотетическая ситуация.
+F|Could you [offer/offers] an alternative date?|Could + V1.
+F|Unless the supplier confirms, we [will wait/will waited].|Unless — if not.
+X|We might [consider/considers] a smaller order.|Might + V1.
+X|If the price falls, we [will review/will reviewing] the offer.|Открытое условие.
+X|If we were to delay, costs [would rise/would rises].|Were to + would.
+READ|A supplier negotiation|The buyer could accept the offer provided that delivery is guaranteed.|What must be guaranteed?|delivery
+R2|The supplier proposed a two-week delay.|How long was the proposed delay?|two weeks
+R2|The buyer requested a written guarantee.|What did the buyer request?|a written guarantee
+R4|No agreement has been signed yet.
+L|If the price falls, we will review the offer.|What will we review?|the offer
+L2|The supplier might offer a discount on larger orders.|On what might the supplier offer a discount?|larger orders
+L2|We need written confirmation by Friday.|When do we need confirmation?|by Friday
+T|Соедините с provided that: We can proceed. The client approves.|We can proceed provided that the client approves.|Условие.
+T|Смягчите просьбу с Could: Offer an alternative date.|Could you offer an alternative date?|Вежливая просьба.
+T|Выразите гипотезу: If we have more time, we will revise the plan.|If we had more time, we would revise the plan.|Second Conditional.
+T|Замените If ... not на unless: If the supplier does not reply, we will wait.|Unless the supplier replies, we will wait.|Unless + positive clause.
+S|Предложите альтернативу с условием и уточните риск.|We could accept the offer if delivery is guaranteed. If it is delayed, we may need another supplier.
+W|Напишите условное предложение о сотрудничестве, не выдавая его за договорённость.|We could proceed provided that the delivery date is confirmed. If the proposed deadline cannot be met, we would consider an alternative schedule. Please confirm the terms in writing.
+# Professional document revision|Комплексная редактура документов
+R|Проверьте цель документа, адресата, исполнителей, сроки и доказательства. Устраняйте двусмысленные местоимения, неясные требования, разрывы логики и несогласованные формы. Сохраняйте исходные факты; редактура не должна превращать предложение в решение или гипотезу в факт.
+F|The list of tasks [is/are] attached.|Главное слово list.
+F|The manager asked me [to revise/revise to] the draft.|Ask + object + to.
+F|We aim to improve accuracy and [reduce/reducing] delays.|Параллелизм.
+F|The team must submit its report [by/until] Friday. (крайний срок)|By — deadline.
+F|The results may [indicate/indicates] a problem.|Modal + V1.
+X|Having reviewed the file, [Nora/the file] corrected the error.|Nora выполняет оба действия.
+X|The director asked where the file [was/was it] stored.|Косвенный вопрос.
+X|The revised document must [be approved/be approving] before publication.|Modal passive.
+READ|A revision checklist|The draft did not name the task owner.|What was missing?|the task owner
+R2|Nora assigned the review to Ben.|Who owns the review?|Ben
+R2|She added a deadline of Wednesday.|What deadline did she add?|Wednesday
+R4|The revised version distinguishes recommendations from requirements.
+L|The first draft contained an unclear deadline.|What was unclear?|the deadline
+L2|The editor replaced it with a specific date.|What did the editor add?|a specific date
+L2|The manager approved the revised document.|Who approved it?|the manager
+T|Укажите исполнителя в активе: The file was checked by Nora.|Nora checked the file.|Ясная ответственность.
+T|Исправьте: We aim to reduce delays and improving quality.|We aim to reduce delays and improve quality.|Параллелизм.
+T|Исправьте: The team must submit the report until Friday.|The team must submit the report by Friday.|Крайний срок.
+T|Смягчите через may: The data prove that the change will help. Используйте suggest.|The data suggest that the change may help.|Осторожная интерпретация.
+S|Объясните, что исправили в документе и почему.|I clarified the deadline, named the responsible person and separated findings from recommendations.
+W|Подготовьте короткую служебную записку: факт, открытый вопрос, поручение, срок.|The review identified two incomplete records. The cause remains unclear. Ben must verify both records and submit the corrected register by Wednesday.

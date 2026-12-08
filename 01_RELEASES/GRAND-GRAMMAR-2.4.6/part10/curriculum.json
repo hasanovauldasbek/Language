@@ -1,0 +1,2914 @@
+[
+  {
+    "en": "Past Simple: be",
+    "ru": "Прошедшее состояние",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "I ___ at work yesterday. (was/were)",
+        "a": "was",
+        "why": "I + was.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "They ___ at the meeting. (was/were)",
+        "a": "were",
+        "why": "They + were.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "___ the office open yesterday? (open — прилагательное) (Was/Did)",
+        "a": "Was",
+        "why": "Be без do.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "There ___ three visitors. (was/were)",
+        "a": "were",
+        "why": "Множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "The printer ___ ready. (wasn't/weren't)",
+        "a": "wasn't",
+        "why": "Printer + was.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting was in Room Two.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Two.",
+          "meeting",
+          "in",
+          "The",
+          "was",
+          "Room"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "There were six participants.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "six",
+          "were",
+          "There",
+          "participants."
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The screen was ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "ready.",
+          "was",
+          "screen"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The discussion was useful.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "useful.",
+          "The",
+          "was",
+          "discussion"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The meeting was in Room Two.",
+        "a": "The meeting was not in Room Two.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: There were six participants.",
+        "a": "Were there six participants?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The screen was ready.",
+        "a": "The screen was not ready.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The discussion was useful.",
+        "a": "Was the discussion useful?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "I [were] at work yesterday. — замените только форму в скобках.",
+        "a": "was",
+        "why": "I + was.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "They [was] at the meeting. — замените только форму в скобках.",
+        "a": "were",
+        "why": "They + were.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "[Did] the office open yesterday? (open — прилагательное) — замените только форму в скобках.",
+        "a": "Was",
+        "why": "Be без do.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "Where was the meeting?",
+        "a": "in Room Two",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "How many participants were there?",
+        "a": "six",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Was the screen ready?",
+        "a": "yes",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "Was the office open?",
+        "a": "no",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "How many guards were there?",
+        "a": "two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "Where were the visitors?",
+        "a": "outside",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "Where ___ you last night? (were/was)",
+        "a": "were",
+        "why": "You + were.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "There ___ one empty seat. (were/was)",
+        "a": "was",
+        "why": "Единственное число.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The instructions ___ clear. (were/was)",
+        "a": "were",
+        "why": "Множественное число.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The office was closed yesterday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I was",
+        "at work yesterday.",
+        "I + was."
+      ],
+      [
+        "They were",
+        "at the meeting.",
+        "They + were."
+      ],
+      [
+        "Was the",
+        "office open yesterday?",
+        "Be без do."
+      ]
+    ],
+    "contrast": [
+      [
+        "I was at work yesterday.",
+        "I were at work yesterday.",
+        "I + was."
+      ],
+      [
+        "They were at the meeting.",
+        "They was at the meeting.",
+        "They + were."
+      ],
+      [
+        "Was the office open yesterday? (open — прилагательное)",
+        "Did the office open yesterday? (open — прилагательное)",
+        "Be без do."
+      ]
+    ],
+    "rule": "Was употребляется с I/he/she/it, were — с you/we/they. В вопросе was/were ставится перед подлежащим; отрицание was not/were not. There was/there were вводят наличие в прошлом. Условное were рассматривается позднее.",
+    "reading": [
+      "Yesterday's meeting",
+      "The meeting was in Room Two. There were six participants. The screen was ready. The discussion was useful."
+    ],
+    "listening": "The office was closed yesterday. Two guards were at the entrance. The visitors were outside.",
+    "S": [
+      "Опишите вчерашнее состояние офиса и людей.",
+      "The room was ready. The visitors were early. I was busy."
+    ],
+    "W": [
+      "Составьте заметку о готовности помещения вчера.",
+      "The main room was available. There were ten chairs. The microphone was not ready."
+    ]
+  },
+  {
+    "en": "Regular past verbs",
+    "ru": "Правильные глаголы",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "She ___ the report yesterday. (checked/check)",
+        "a": "checked",
+        "why": "Завершённое действие.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "We ___ the visit last week. (planed/planned)",
+        "a": "planned",
+        "why": "Plan → planned.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "He ___ English last night. (studied/studyed)",
+        "a": "studied",
+        "why": "Study → studied.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "They ___ the shop at six. (closeed/closed)",
+        "a": "closed",
+        "why": "После e добавляем d.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "I ___ the office on Monday. (visited/visit)",
+        "a": "visited",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Sara checked the figures on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "checked",
+          "the",
+          "Sara",
+          "Monday.",
+          "figures"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She printed two copies.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "two",
+          "printed",
+          "copies.",
+          "She"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Her manager approved the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Her",
+          "approved",
+          "manager",
+          "report."
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Sara emailed the final version.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "version.",
+          "final",
+          "Sara",
+          "emailed",
+          "the"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Sara checked the figures on Monday.",
+        "a": "Sara did not check the figures on Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She printed two copies.",
+        "a": "Did she print two copies?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Her manager approved the report.",
+        "a": "Her manager did not approve the report.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We booked a room yesterday.",
+        "a": "Did we book a room yesterday?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "She [check] the report yesterday. — замените только форму в скобках.",
+        "a": "checked",
+        "why": "Завершённое действие.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "We [planed] the visit last week. — замените только форму в скобках.",
+        "a": "planned",
+        "why": "Plan → planned.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "He [studyed] English last night. — замените только форму в скобках.",
+        "a": "studied",
+        "why": "Study → studied.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "When did Sara check the figures?",
+        "a": "on Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "How many copies did she print?",
+        "a": "two",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Who approved the report?",
+        "a": "her manager",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What did they book?",
+        "a": "a room",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "How many guests did they invite?",
+        "a": "twelve",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When did they arrive?",
+        "a": "at ten",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "The bus ___ at the gate. (stopped/stoped)",
+        "a": "stopped",
+        "why": "Удвоение p.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "We ___ yesterday. (agreeed/agreed)",
+        "a": "agreed",
+        "why": "Agree → agreed.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "She ___ the box. (carried/carryed)",
+        "a": "carried",
+        "why": "Carry → carried.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We booked a room yesterday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She checked",
+        "the report yesterday.",
+        "Завершённое действие."
+      ],
+      [
+        "We planned the",
+        "visit last week.",
+        "Plan → planned."
+      ],
+      [
+        "He studied",
+        "English last night.",
+        "Study → studied."
+      ]
+    ],
+    "contrast": [
+      [
+        "She checked the report yesterday.",
+        "She check the report yesterday.",
+        "Завершённое действие."
+      ],
+      [
+        "We planned the visit last week.",
+        "We planed the visit last week.",
+        "Plan → planned."
+      ],
+      [
+        "He studied English last night.",
+        "He studyed English last night.",
+        "Study → studied."
+      ]
+    ],
+    "rule": "Past Simple с -ed описывает завершённые действия в прошлом. После e добавляется d, после согласной + y — ied; у некоторых коротких глаголов удваивается согласная. Окончание произносится /t/, /d/ или /ɪd/ в зависимости от последнего звука основы.",
+    "reading": [
+      "A completed task",
+      "Sara checked the figures on Monday. She printed two copies. Her manager approved the report. Sara emailed the final version."
+    ],
+    "listening": "We booked a room yesterday. We invited twelve guests. They arrived at ten.",
+    "S": [
+      "Расскажите о пяти завершённых делах вчера.",
+      "I checked messages. I planned a visit. I called a client."
+    ],
+    "W": [
+      "Напишите краткий отчёт о выполненных действиях с правильными глаголами.",
+      "We checked the application, printed a copy and emailed the result. The client replied."
+    ]
+  },
+  {
+    "en": "Irregular past verbs",
+    "ru": "Неправильные глаголы",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "I ___ to the bank yesterday. (went/gone)",
+        "a": "went",
+        "why": "Go → went.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "She ___ a letter last night. (written/wrote)",
+        "a": "wrote",
+        "why": "Write → wrote.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "They ___ the train. (took/taken)",
+        "a": "took",
+        "why": "Take → took.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "We ___ the invitation. (sended/sent)",
+        "a": "sent",
+        "why": "Send → sent.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "He ___ a ticket. (bought/buyed)",
+        "a": "bought",
+        "why": "Buy → bought.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Ben took the bus yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Ben",
+          "yesterday.",
+          "the",
+          "bus",
+          "took"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He met his colleague at the entrance.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "He",
+          "entrance.",
+          "his",
+          "met",
+          "at",
+          "colleague"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They wrote a new plan.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "They",
+          "wrote",
+          "new",
+          "a",
+          "plan."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He sent it before lunch.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "He",
+          "it",
+          "before",
+          "lunch.",
+          "sent"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Ben took the bus yesterday.",
+        "a": "Ben did not take the bus yesterday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: He met his colleague at the entrance.",
+        "a": "Did he meet his colleague at the entrance?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: They wrote a new plan.",
+        "a": "They did not write a new plan.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: He sent it before lunch.",
+        "a": "Did he send it before lunch?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "I [gone] to the bank yesterday. — замените только форму в скобках.",
+        "a": "went",
+        "why": "Go → went.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "She [written] a letter last night. — замените только форму в скобках.",
+        "a": "wrote",
+        "why": "Write → wrote.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "They [taken] the train. — замените только форму в скобках.",
+        "a": "took",
+        "why": "Take → took.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "How did Ben travel?",
+        "a": "by bus",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "Who did he meet?",
+        "a": "his colleague",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What did they write?",
+        "a": "a new plan",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "How many tickets did the speaker buy?",
+        "a": "two",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "Where did they go?",
+        "a": "to the museum",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What did they see?",
+        "a": "a new exhibition",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "I ___ the message yesterday. (saw/seen)",
+        "a": "saw",
+        "why": "See → saw.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "She ___ the key. (finded/found)",
+        "a": "found",
+        "why": "Find → found.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "We ___ a decision. (made/maked)",
+        "a": "made",
+        "why": "Make → made.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I bought two tickets.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I went to",
+        "the bank yesterday.",
+        "Go → went."
+      ],
+      [
+        "She wrote a",
+        "letter last night.",
+        "Write → wrote."
+      ],
+      [
+        "They took",
+        "the train.",
+        "Take → took."
+      ]
+    ],
+    "contrast": [
+      [
+        "I went to the bank yesterday.",
+        "I gone to the bank yesterday.",
+        "Go → went."
+      ],
+      [
+        "She wrote a letter last night.",
+        "She written a letter last night.",
+        "Write → wrote."
+      ],
+      [
+        "They took the train.",
+        "They taken the train.",
+        "Take → took."
+      ]
+    ],
+    "rule": "Неправильные глаголы требуют запоминания второй формы: go–went, take–took, write–wrote, send–sent, buy–bought. Форма Past Simple одинакова для всех лиц, кроме be. Не смешивайте V2 и V3: went, а не gone после подлежащего без вспомогательного.",
+    "reading": [
+      "A trip to the office",
+      "Ben took the bus yesterday. He met his colleague at the entrance. They wrote a new plan. He sent it before lunch."
+    ],
+    "listening": "I bought two tickets. We went to the museum. We saw a new exhibition.",
+    "S": [
+      "Расскажите о поездке, используя пять неправильных глаголов.",
+      "I went to town. I took a bus. I met a friend. We saw a museum."
+    ],
+    "W": [
+      "Опишите выполненные действия: went, met, wrote, sent, made.",
+      "I went to the office and met the team. We made a plan, wrote a summary and sent it."
+    ]
+  },
+  {
+    "en": "Past questions and negatives",
+    "ru": "Вопросы и отрицания в прошлом",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "Did she ___ the email? (send/sent)",
+        "a": "send",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "They ___ to the meeting. (didn't went/didn't go)",
+        "a": "didn't go",
+        "why": "После didn't V1.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "Where did you ___ the ticket? (buy/bought)",
+        "a": "buy",
+        "why": "Did + buy.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "Who ___ you yesterday? (did called/called)",
+        "a": "called",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "___ the office closed? (состояние) (Was/Did)",
+        "a": "Was",
+        "why": "Be + adjective.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant did not receive the file.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "receive",
+          "did",
+          "file.",
+          "not",
+          "assistant",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She called the sender at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "called",
+          "the",
+          "at",
+          "noon.",
+          "sender"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He sent another copy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "copy.",
+          "another",
+          "sent",
+          "He"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant received it later.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "assistant",
+          "The",
+          "later.",
+          "received",
+          "it"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: She called the sender at noon.",
+        "a": "She did not call the sender at noon.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: He sent another copy.",
+        "a": "Did he send another copy?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The assistant received it later.",
+        "a": "The assistant did not receive it later.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I called the office instead.",
+        "a": "Did I call the office instead?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "Did she [sent] the email? — замените только форму в скобках.",
+        "a": "send",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "They [didn't went] to the meeting. — замените только форму в скобках.",
+        "a": "didn't go",
+        "why": "После didn't V1.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "Where did you [bought] the ticket? — замените только форму в скобках.",
+        "a": "buy",
+        "why": "Did + buy.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Did the assistant receive the file?",
+        "a": "no",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "When did she call?",
+        "a": "at noon",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What did he send?",
+        "a": "another copy",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What does the speaker ask about checking?",
+        "a": "the inbox",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Did the speaker find the message?",
+        "a": "no",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "What did the speaker call?",
+        "a": "the office",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "Did he ___ the report? (see/saw)",
+        "a": "see",
+        "why": "Did + see.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "We ___ the parcel. (didn't received/didn't receive)",
+        "a": "didn't receive",
+        "why": "V1.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "When ___ you leave yesterday? (did/do)",
+        "a": "did",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Did you check the inbox?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Did she",
+        "send the email?",
+        "Did + V1."
+      ],
+      [
+        "They didn't go",
+        "to the meeting.",
+        "После didn't V1."
+      ],
+      [
+        "Where did you",
+        "buy the ticket?",
+        "Did + buy."
+      ]
+    ],
+    "contrast": [
+      [
+        "Did she send the email?",
+        "Did she sent the email?",
+        "Did + V1."
+      ],
+      [
+        "They didn't go to the meeting.",
+        "They didn't went to the meeting.",
+        "После didn't V1."
+      ],
+      [
+        "Where did you buy the ticket?",
+        "Where did you bought the ticket?",
+        "Did + buy."
+      ]
+    ],
+    "rule": "Did + подлежащее + V1 образует вопрос; did not + V1 — отрицание. Did уже выражает прошлое, поэтому did went неверно. В вопросе к подлежащему Who sent it? did обычно не требуется. Be образует вопросы без did.",
+    "reading": [
+      "A missing document",
+      "The assistant did not receive the file. She called the sender at noon. He sent another copy. The assistant received it later."
+    ],
+    "listening": "Did you check the inbox? I did not find your message. I called the office instead.",
+    "S": [
+      "Проведите короткое интервью о вчерашних событиях.",
+      "Did you send the report? Where did you go? I didn't see the message."
+    ],
+    "W": [
+      "Напишите запрос о пропавшем документе с тремя вопросами в прошлом.",
+      "Did you send the file yesterday? When did you send it? Which address did you use?"
+    ]
+  },
+  {
+    "en": "Past Continuous",
+    "ru": "Действие в процессе в прошлом",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "At eight I ___ the report. (was reading/were reading)",
+        "a": "was reading",
+        "why": "I + was.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "They ___ outside. (was waiting/were waiting)",
+        "a": "were waiting",
+        "why": "They + were.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "___ she working at noon? (Was/Did)",
+        "a": "Was",
+        "why": "Was + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "He was ___ when I arrived. (write/writing)",
+        "a": "writing",
+        "why": "V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "We ___ at ten. (weren't sleeping/weren't sleep)",
+        "a": "weren't sleeping",
+        "why": "Were not + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "At nine, I was reviewing the schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "At",
+          "was",
+          "schedule.",
+          "reviewing",
+          "the",
+          "I",
+          "nine,"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "My colleague was calling a client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "My",
+          "colleague",
+          "a",
+          "client.",
+          "was",
+          "calling"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Two visitors were waiting at reception.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "Two",
+          "reception.",
+          "visitors",
+          "at",
+          "waiting"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager was reading a report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "manager",
+          "was",
+          "The",
+          "report.",
+          "reading",
+          "a"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: My colleague was calling a client.",
+        "a": "My colleague was not calling a client.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: Two visitors were waiting at reception.",
+        "a": "Were two visitors waiting at reception?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The manager was reading a report.",
+        "a": "The manager was not reading a report.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: My sister was reading a book.",
+        "a": "Was my sister reading a book?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "At eight I [were reading] the report. — замените только форму в скобках.",
+        "a": "was reading",
+        "why": "I + was.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "They [was waiting] outside. — замените только форму в скобках.",
+        "a": "were waiting",
+        "why": "They + were.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "[Did] she working at noon? — замените только форму в скобках.",
+        "a": "Was",
+        "why": "Was + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What was the speaker reviewing?",
+        "a": "the schedule",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "Who was the colleague calling?",
+        "a": "a client",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "Where were they waiting?",
+        "a": "at reception",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What was the speaker doing?",
+        "a": "cooking dinner",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What was the sister reading?",
+        "a": "a book",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "Where were the children playing?",
+        "a": "outside",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "At six the team ___ the plan. (was discussing/discussing)",
+        "a": "was discussing",
+        "why": "Was + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "You ___ at noon. (was driving/were driving)",
+        "a": "were driving",
+        "why": "You + were.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "What ___ they doing at eight? (were/did)",
+        "a": "were",
+        "why": "Were + doing.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "At seven I was cooking dinner.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "At eight I",
+        "was reading the report.",
+        "I + was."
+      ],
+      [
+        "They were",
+        "waiting outside.",
+        "They + were."
+      ],
+      [
+        "Was she",
+        "working at noon?",
+        "Was + V-ing."
+      ]
+    ],
+    "contrast": [
+      [
+        "At eight I was reading the report.",
+        "At eight I were reading the report.",
+        "I + was."
+      ],
+      [
+        "They were waiting outside.",
+        "They was waiting outside.",
+        "They + were."
+      ],
+      [
+        "Was she working at noon?",
+        "Did she working at noon?",
+        "Was + V-ing."
+      ]
+    ],
+    "rule": "Was/were + V-ing описывает процесс около определённого момента в прошлом. Он не обязательно завершился. Вопрос: Was she working? Отрицание: She wasn't working. Past Simple обычно показывает событие как целое.",
+    "reading": [
+      "At nine yesterday",
+      "At nine, I was reviewing the schedule. My colleague was calling a client. Two visitors were waiting at reception. The manager was reading a report."
+    ],
+    "listening": "At seven I was cooking dinner. My sister was reading a book. The children were playing outside.",
+    "S": [
+      "Опишите, что происходило вчера в определённое время.",
+      "At eight I was travelling. My colleague was checking messages."
+    ],
+    "W": [
+      "Напишите краткую сцену: что делали три человека в 10 утра.",
+      "At ten, I was reading the agenda. Lina was answering calls. Two visitors were waiting."
+    ]
+  },
+  {
+    "en": "Interrupted actions",
+    "ru": "Фон и прерывающее событие",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "I was reading when the phone ___. (rang/ringed)",
+        "a": "rang",
+        "why": "Короткое событие.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "While she ___, it started to rain. (was drive/was driving)",
+        "a": "was driving",
+        "why": "Фоновый процесс.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "They were talking when the manager ___. (arrived/arrive)",
+        "a": "arrived",
+        "why": "Событие в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "At the moment the lights went out, we ___. (were work/were working)",
+        "a": "were working",
+        "why": "Действие в процессе.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "He ___ the cup while he was walking. (dropped/drop)",
+        "a": "dropped",
+        "why": "Отдельное событие.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We were discussing the schedule when the lights went out.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "schedule",
+          "when",
+          "the",
+          "were",
+          "out.",
+          "went",
+          "We",
+          "lights",
+          "the",
+          "discussing"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician arrived a minute later.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "minute",
+          "technician",
+          "a",
+          "arrived",
+          "The",
+          "later."
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitors were waiting in the corridor.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "in",
+          "waiting",
+          "visitors",
+          "corridor.",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting resumed at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "at",
+          "resumed",
+          "noon.",
+          "meeting"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We were discussing the schedule when the lights went out.",
+        "a": "We were not discussing the schedule when the lights went out.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The technician arrived a minute later.",
+        "a": "Did the technician arrive a minute later?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The visitors were waiting in the corridor.",
+        "a": "The visitors were not waiting in the corridor.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I was writing an email when my phone rang.",
+        "a": "Was I writing an email when my phone rang?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "I was reading when the phone [ringed]. — замените только форму в скобках.",
+        "a": "rang",
+        "why": "Короткое событие.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "While she [was drive], it started to rain. — замените только форму в скобках.",
+        "a": "was driving",
+        "why": "Фоновый процесс.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "They were talking when the manager [arrive]. — замените только форму в скобках.",
+        "a": "arrived",
+        "why": "Событие в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What were they discussing?",
+        "a": "the schedule",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "When did the technician arrive?",
+        "a": "a minute later",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Where were the visitors waiting?",
+        "a": "in the corridor",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What was the speaker writing?",
+        "a": "an email",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "What did the manager ask for?",
+        "a": "a file",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "When did the speaker send it?",
+        "a": "immediately",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "The bell ___ while we were eating. (rang/ringed)",
+        "a": "rang",
+        "why": "Ring → rang.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "I was ___ the figures when she called. (check/checking)",
+        "a": "checking",
+        "why": "V-ing.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "While they were waiting, the bus ___. (came/come)",
+        "a": "came",
+        "why": "Come → came.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I was writing an email when my phone rang.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I was reading",
+        "when the phone rang.",
+        "Короткое событие."
+      ],
+      [
+        "While she was driving,",
+        "it started to rain.",
+        "Фоновый процесс."
+      ],
+      [
+        "They were talking",
+        "when the manager arrived.",
+        "Событие в прошлом."
+      ]
+    ],
+    "contrast": [
+      [
+        "I was reading when the phone rang.",
+        "I was reading when the phone ringed.",
+        "Короткое событие."
+      ],
+      [
+        "While she was driving, it started to rain.",
+        "While she was drive, it started to rain.",
+        "Фоновый процесс."
+      ],
+      [
+        "They were talking when the manager arrived.",
+        "They were talking when the manager arrive.",
+        "Событие в прошлом."
+      ]
+    ],
+    "rule": "Past Continuous задаёт фон, Past Simple — отдельное событие внутри процесса: I was reading when the phone rang. While часто вводит длительный процесс, when — событие, но союзы не жёстко привязаны ко времени. Определяйте отношение событий.",
+    "reading": [
+      "An interrupted meeting",
+      "We were discussing the schedule when the lights went out. The technician arrived a minute later. The visitors were waiting in the corridor. The meeting resumed at noon."
+    ],
+    "listening": "I was writing an email when my phone rang. My manager asked for a file. I sent it immediately.",
+    "S": [
+      "Опишите прерванное действие с when и while.",
+      "I was reading when the phone rang. While I was talking, the bus arrived."
+    ],
+    "W": [
+      "Напишите учебный отчёт об инциденте: фон, событие, реакция.",
+      "We were testing the system when the screen froze. The technician arrived and restarted it."
+    ]
+  },
+  {
+    "en": "Parallel actions and sequences",
+    "ru": "Параллельность и последовательность",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "While I was writing, she ___ the data. (was checking/was check)",
+        "a": "was checking",
+        "why": "Два процесса.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "He opened the door and ___ down. (sitted/sat)",
+        "a": "sat",
+        "why": "Последовательность.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "The team ___ the task and then left. (finished/finish)",
+        "a": "finished",
+        "why": "Завершённые события.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "At noon, we were eating while they ___. (was travelling/were travelling)",
+        "a": "were travelling",
+        "why": "Параллельные процессы.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "She read the message and ___ immediately. (replied/replyed)",
+        "a": "replied",
+        "why": "Reply → replied.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Mina checked the file and printed it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "and",
+          "file",
+          "checked",
+          "printed",
+          "Mina",
+          "the",
+          "it."
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "While she was printing, Ali was calling a client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "was",
+          "she",
+          "calling",
+          "printing,",
+          "was",
+          "client.",
+          "While",
+          "a",
+          "Ali"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They met at two and discussed the plan.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "met",
+          "plan.",
+          "the",
+          "two",
+          "at",
+          "discussed",
+          "and",
+          "They"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "After that, they wrote a summary.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "wrote",
+          "that,",
+          "summary.",
+          "a",
+          "they",
+          "After"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Mina checked the file and printed it.",
+        "a": "Mina did not check the file or print it.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They met at two and discussed the plan.",
+        "a": "Did they meet at two and discuss the plan?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I opened the email and downloaded the attachment.",
+        "a": "I did not open the email or download the attachment.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We sent the final version at five.",
+        "a": "Did we send the final version at five?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "While I was writing, she [was check] the data. — замените только форму в скобках.",
+        "a": "was checking",
+        "why": "Два процесса.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "He opened the door and [sitted] down. — замените только форму в скобках.",
+        "a": "sat",
+        "why": "Последовательность.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "The team [finish] the task and then left. — замените только форму в скобках.",
+        "a": "finished",
+        "why": "Завершённые события.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What did Mina print?",
+        "a": "the file",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "Who was Ali calling?",
+        "a": "a client",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "When did they meet?",
+        "a": "at two",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What did the speaker download?",
+        "a": "the attachment",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "What was the colleague preparing?",
+        "a": "slides",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "When did they send it?",
+        "a": "at five",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "We packed the boxes and ___ them out. (carried/carryed)",
+        "a": "carried",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "While he was speaking, I ___ notes. (was take/was taking)",
+        "a": "was taking",
+        "why": "Параллельность.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "They ___ the contract and went home. (signed/sign)",
+        "a": "signed",
+        "why": "Последовательность.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I opened the email and downloaded the attachment.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "While I was writing,",
+        "she was checking the data.",
+        "Два процесса."
+      ],
+      [
+        "He opened the",
+        "door and sat down.",
+        "Последовательность."
+      ],
+      [
+        "The team finished the",
+        "task and then left.",
+        "Завершённые события."
+      ]
+    ],
+    "contrast": [
+      [
+        "While I was writing, she was checking the data.",
+        "While I was writing, she was check the data.",
+        "Два процесса."
+      ],
+      [
+        "He opened the door and sat down.",
+        "He opened the door and sitted down.",
+        "Последовательность."
+      ],
+      [
+        "The team finished the task and then left.",
+        "The team finish the task and then left.",
+        "Завершённые события."
+      ]
+    ],
+    "rule": "Два Continuous могут описывать одновременно идущие процессы. Несколько Past Simple обычно выражают последовательность завершённых событий. While помогает показать одновременность; then/after that — последовательность. Выбирайте форму по тому, как автор рассматривает события.",
+    "reading": [
+      "An afternoon at work",
+      "Mina checked the file and printed it. While she was printing, Ali was calling a client. They met at two and discussed the plan. After that, they wrote a summary."
+    ],
+    "listening": "I opened the email and downloaded the attachment. While I was reading, my colleague was preparing slides. We sent the final version at five.",
+    "S": [
+      "Расскажите последовательность трёх событий и два параллельных процесса.",
+      "I arrived, opened the file and checked it. While I was reading, she was taking notes."
+    ],
+    "W": [
+      "Опишите рабочий эпизод с then и while.",
+      "We opened the report and checked the figures. While I was editing it, my colleague was preparing slides. Then we sent it."
+    ]
+  },
+  {
+    "en": "Used to and past habits",
+    "ru": "Привычки в прошлом",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "I ___ walk to school. (раньше) (used to/use to)",
+        "a": "used to",
+        "why": "Used to в утверждении.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "Did you ___ live here? (used to/use to)",
+        "a": "use to",
+        "why": "После did use to.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "She didn't ___ drive. (use to/used to)",
+        "a": "use to",
+        "why": "После didn't use to.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "I am used to ___ early. (привык) (work/working)",
+        "a": "working",
+        "why": "Be used to + -ing.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "He ___ everyone here. (прежнее состояние) (used to know/would know)",
+        "a": "used to know",
+        "why": "Used to для состояния.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We used to work in a small office.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "work",
+          "in",
+          "small",
+          "a",
+          "to",
+          "We",
+          "used",
+          "office."
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Our manager used to write notes by hand.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "by",
+          "manager",
+          "to",
+          "notes",
+          "used",
+          "write",
+          "Our",
+          "hand."
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Now we use a digital system.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "system.",
+          "a",
+          "digital",
+          "we",
+          "Now",
+          "use"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We are used to working online.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "We",
+          "working",
+          "online.",
+          "to",
+          "used"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We used to work in a small office.",
+        "a": "We did not use to work in a small office.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: Our manager used to write notes by hand.",
+        "a": "Did our manager use to write notes by hand?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We are used to working online.",
+        "a": "We are not used to working online.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I used to travel by bus.",
+        "a": "Did I use to travel by bus?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "I [use to] walk to school. (раньше) — замените только форму в скобках.",
+        "a": "used to",
+        "why": "Used to в утверждении.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "Did you [used to] live here? — замените только форму в скобках.",
+        "a": "use to",
+        "why": "После did use to.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "She didn't [used to] drive. — замените только форму в скобках.",
+        "a": "use to",
+        "why": "После didn't use to.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "Where did they use to work?",
+        "a": "in a small office",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "How did the manager write notes?",
+        "a": "by hand",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What do they use now?",
+        "a": "a digital system",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "How did the speaker use to travel?",
+        "a": "by bus",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "How does the speaker travel now?",
+        "a": "on foot",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What is the speaker used to?",
+        "a": "the new route",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "We ___ outside. (used to play/used to played)",
+        "a": "used to play",
+        "why": "Used to + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "Did they ___ us? (used to visit/use to visit)",
+        "a": "use to visit",
+        "why": "Did + use to.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "She is used to ___. (the noise/hear the noise)",
+        "a": "the noise",
+        "why": "Be used to + noun.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I used to travel by bus.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I used to",
+        "walk to school.",
+        "Used to в утверждении."
+      ],
+      [
+        "Did you use",
+        "to live here?",
+        "После did use to."
+      ],
+      [
+        "She didn't",
+        "use to drive.",
+        "После didn't use to."
+      ]
+    ],
+    "contrast": [
+      [
+        "I used to walk to school. (раньше)",
+        "I use to walk to school. (раньше)",
+        "Used to в утверждении."
+      ],
+      [
+        "Did you use to live here?",
+        "Did you used to live here?",
+        "После did use to."
+      ],
+      [
+        "She didn't use to drive.",
+        "She didn't used to drive.",
+        "После didn't use to."
+      ]
+    ],
+    "rule": "Used to + V1 описывает прежнюю привычку или состояние, часто уже изменившееся. В нейтральной письменной норме did not use to / did you use to. Would может описывать повторявшиеся действия в установленном прошлом контексте, но не обычно состояния. Be used to + noun/-ing означает привыкнуть к чему-либо.",
+    "reading": [
+      "An old routine",
+      "We used to work in a small office. Our manager used to write notes by hand. Now we use a digital system. We are used to working online."
+    ],
+    "listening": "I used to travel by bus. Now I walk to work. I am used to the new route.",
+    "S": [
+      "Сравните старые и новые привычки с used to и now.",
+      "I used to study at night. Now I study in the morning."
+    ],
+    "W": [
+      "Напишите сравнение старого и нового рабочего процесса.",
+      "We used to print every form. Now we use digital forms. We are used to working online."
+    ]
+  },
+  {
+    "en": "Narrative time markers",
+    "ru": "Временные маркеры рассказа",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "I called her two days ___. (ago/since)",
+        "a": "ago",
+        "why": "Ago — назад.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "We ___ the office last week. (visit/visited)",
+        "a": "visited",
+        "why": "Завершённый период.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "She sent the email ___ lunch. (до обеда) (before/while)",
+        "a": "before",
+        "why": "Before.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "He arrived ___ the meeting ended. (после) (since/after)",
+        "a": "after",
+        "why": "After.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "They ___ the shop in 2022. (opened/have opened)",
+        "a": "opened",
+        "why": "Завершённый прошлый период.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team met on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "team",
+          "on",
+          "Monday.",
+          "met"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They reviewed the contract two days later.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "contract",
+          "reviewed",
+          "later.",
+          "days",
+          "two",
+          "the",
+          "They"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They signed it on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "it",
+          "signed",
+          "Friday.",
+          "They",
+          "on"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "After that, they informed the client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "that,",
+          "they",
+          "the",
+          "informed",
+          "After",
+          "client."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The team met on Monday.",
+        "a": "The team did not meet on Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They reviewed the contract two days later.",
+        "a": "Did they review the contract two days later?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The office opened in 2020.",
+        "a": "The office did not open in 2020.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: It moved to a new building last year.",
+        "a": "Did it move to a new building last year?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "I called her two days [since]. — замените только форму в скобках.",
+        "a": "ago",
+        "why": "Ago — назад.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "We [visit] the office last week. — замените только форму в скобках.",
+        "a": "visited",
+        "why": "Завершённый период.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "She sent the email [while] lunch. (до обеда) — замените только форму в скобках.",
+        "a": "before",
+        "why": "Before.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "When did the team meet?",
+        "a": "on Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "When did they review it?",
+        "a": "two days later",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "When did they sign it?",
+        "a": "on Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "When did the office open?",
+        "a": "in 2020",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "When did it move?",
+        "a": "last year",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "When did the team celebrate?",
+        "a": "last Friday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "I ___ the message yesterday. (received/receive)",
+        "a": "received",
+        "why": "Yesterday.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "We met three years ___. (for/ago)",
+        "a": "ago",
+        "why": "Ago.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "She ___ at noon last Friday. (left/leave)",
+        "a": "left",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The office opened in 2020.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I called her",
+        "two days ago.",
+        "Ago — назад."
+      ],
+      [
+        "We visited the",
+        "office last week.",
+        "Завершённый период."
+      ],
+      [
+        "She sent the",
+        "email before lunch.",
+        "Before."
+      ]
+    ],
+    "contrast": [
+      [
+        "I called her two days ago.",
+        "I called her two days since.",
+        "Ago — назад."
+      ],
+      [
+        "We visited the office last week.",
+        "We visit the office last week.",
+        "Завершённый период."
+      ],
+      [
+        "She sent the email before lunch. (до обеда)",
+        "She sent the email while lunch. (до обеда)",
+        "Before."
+      ]
+    ],
+    "rule": "Yesterday, last week, ago и in 2022 обычно задают завершённое прошлое. Ago отсчитывает время назад от момента речи. Before/after/then помогают упорядочить события. Не смешивайте ago с since; finished past time естественно сочетается с Past Simple.",
+    "reading": [
+      "A brief timeline",
+      "The team met on Monday. They reviewed the contract two days later. They signed it on Friday. After that, they informed the client."
+    ],
+    "listening": "The office opened in 2020. It moved to a new building last year. The team celebrated last Friday.",
+    "S": [
+      "Расскажите историю с тремя временными маркерами.",
+      "I arrived yesterday. Two hours later I met the team. After that I sent a report."
+    ],
+    "W": [
+      "Составьте хронологию трёх выполненных действий с датами.",
+      "We received the request on Monday. We checked it on Tuesday. We sent the reply on Friday."
+    ]
+  },
+  {
+    "en": "Past integration and reporting",
+    "ru": "Отчёт о прошлом",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "We ___ the review last Friday. (completed/complete)",
+        "a": "completed",
+        "why": "Завершённое действие.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "At the time of the call, I ___ the figures. (was check/was checking)",
+        "a": "was checking",
+        "why": "Фоновый процесс.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The manager ___ the draft yesterday. (did not approve/did not approved)",
+        "a": "did not approve",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "Our team ___ on paper forms. (used to relied/used to rely)",
+        "a": "used to rely",
+        "why": "Used to + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The technician ___ the fault. (found/finded)",
+        "a": "found",
+        "why": "Find → found.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team reviewed the process last week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "team",
+          "reviewed",
+          "last",
+          "process",
+          "week.",
+          "the"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They found two errors.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "found",
+          "errors.",
+          "They",
+          "two"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician corrected both errors on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "corrected",
+          "on",
+          "both",
+          "technician",
+          "errors",
+          "The",
+          "Friday."
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team sent a summary to the manager.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "team",
+          "a",
+          "the",
+          "summary",
+          "to",
+          "The",
+          "sent",
+          "manager."
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The team reviewed the process last week.",
+        "a": "The team did not review the process last week.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They found two errors.",
+        "a": "Did they find two errors?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The technician corrected both errors on Friday.",
+        "a": "The technician did not correct both errors on Friday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The team sent a summary to the manager.",
+        "a": "Did the team send a summary to the manager?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "We [complete] the review last Friday. — замените только форму в скобках.",
+        "a": "completed",
+        "why": "Завершённое действие.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "At the time of the call, I [was check] the figures. — замените только форму в скобках.",
+        "a": "was checking",
+        "why": "Фоновый процесс.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The manager [did not approved] the draft yesterday. — замените только форму в скобках.",
+        "a": "did not approve",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "When did the team review the process?",
+        "a": "last week",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "How many errors did they find?",
+        "a": "two",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "Who corrected the errors?",
+        "a": "the technician",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What did they check?",
+        "a": "the application",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "What was missing?",
+        "a": "one page",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "When did the applicant send it?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "The meeting ___ productive. (was/were)",
+        "a": "was",
+        "why": "Meeting + was.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "Did they ___ the audit? (finished/finish)",
+        "a": "finish",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "While we were testing, the system ___. (stopped/stoped)",
+        "a": "stopped",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We checked the application yesterday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We completed the",
+        "review last Friday.",
+        "Завершённое действие."
+      ],
+      [
+        "At the time of the",
+        "call, I was checking the figures.",
+        "Фоновый процесс."
+      ],
+      [
+        "The manager did not",
+        "approve the draft yesterday.",
+        "Did + V1."
+      ]
+    ],
+    "contrast": [
+      [
+        "We completed the review last Friday.",
+        "We complete the review last Friday.",
+        "Завершённое действие."
+      ],
+      [
+        "At the time of the call, I was checking the figures.",
+        "At the time of the call, I was check the figures.",
+        "Фоновый процесс."
+      ],
+      [
+        "The manager did not approve the draft yesterday.",
+        "The manager did not approved the draft yesterday.",
+        "Did + V1."
+      ]
+    ],
+    "rule": "В отчёте Past Simple сообщает завершённые действия и результаты; Past Continuous описывает обстоятельства на момент события; used to — прежний регулярный процесс. Уточняйте даты и порядок событий. Не добавляйте непроверенные причины или показатели.",
+    "reading": [
+      "A completed review",
+      "The team reviewed the process last week. They found two errors. The technician corrected both errors on Friday. The team sent a summary to the manager."
+    ],
+    "listening": "We checked the application yesterday. One page was missing. The applicant sent it at noon.",
+    "S": [
+      "Доложите о завершённом поручении и обстоятельствах одного события.",
+      "We checked the form. A page was missing. The client sent it while we were reviewing the file."
+    ],
+    "W": [
+      "Напишите отчёт о выполненной работе из пяти предложений.",
+      "We reviewed the process on Monday. We found two errors. The technician fixed them. We tested the system. We sent a summary."
+    ]
+  }
+]

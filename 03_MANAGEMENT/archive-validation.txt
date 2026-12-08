@@ -1,0 +1,5 @@
+9 releases; 10 original ZIP CRC and SHA-256 checks passed.
+126 local catalog links resolve to files.
+78 byte-distinct PDFs: 6654 summed pages, includes variants and excerpts.
+Six different overlapping PDF copies retained.
+Historical application runtime tests were not rerun.

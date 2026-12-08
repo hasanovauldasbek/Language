@@ -1,0 +1,2889 @@
+[
+  {
+    "en": "Manner and form",
+    "ru": "Образ действия и форма",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "She answered ___. (politely/polite)",
+        "a": "politely",
+        "why": "Наречие характеризует ответ.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "He drives ___. (careful/carefully)",
+        "a": "carefully",
+        "why": "Образ действия.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "The machine runs ___. (well/good)",
+        "a": "well",
+        "why": "Well после глагола действия.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "The train moves ___. (fastly/fast)",
+        "a": "fast",
+        "why": "Fast не требует -ly.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "They completed the task ___. (easily/easyly)",
+        "a": "easily",
+        "why": "Y → i + ly.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The trainer spoke clearly.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "trainer",
+          "The",
+          "clearly.",
+          "spoke"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The students listened carefully.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "listened",
+          "students",
+          "The",
+          "carefully."
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "One student answered politely.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "One",
+          "politely.",
+          "answered",
+          "student"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The group completed the exercise easily.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "exercise",
+          "easily.",
+          "completed",
+          "the",
+          "The",
+          "group"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "She is a careful driver. (drives)",
+        "a": "She drives carefully.",
+        "why": "Adjective → adverb.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "He is a good singer. (sings)",
+        "a": "He sings well.",
+        "why": "Good → well.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "They are polite speakers. (speak)",
+        "a": "They speak politely.",
+        "why": "Образ действия.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "The team made a quick response. (responded)",
+        "a": "The team responded quickly.",
+        "why": "Quick → quickly.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "She answered [polite]. — замените форму в скобках согласно условию.",
+        "a": "politely",
+        "why": "Наречие характеризует ответ.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "He drives [careful]. — замените форму в скобках согласно условию.",
+        "a": "carefully",
+        "why": "Образ действия.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "The machine runs [good]. — замените форму в скобках согласно условию.",
+        "a": "well",
+        "why": "Well после глагола действия.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "How did the trainer speak?",
+        "a": "clearly",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "How did they listen?",
+        "a": "carefully",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "How did the student answer?",
+        "a": "politely",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "How did the driver stop?",
+        "a": "safely",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "How did they wait?",
+        "a": "quietly",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "How did the guide explain?",
+        "a": "clearly",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "Please speak ___. (clearly/clearful)",
+        "a": "clearly",
+        "why": "Clearly.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "The staff worked ___ to finish on time. (усердно) (hardly/hard)",
+        "a": "hard",
+        "why": "Hard.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "The door closed ___. (quietly/quiet)",
+        "a": "quietly",
+        "why": "Quietly описывает действие.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The driver stopped safely.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "a",
+        "careful worker",
+        "Прилагательное описывает человека, наречие — действие."
+      ],
+      [
+        "He",
+        "speaks well.",
+        "Well — наречие; good — прилагательное."
+      ],
+      [
+        "They",
+        "work hard.",
+        "Hard — усердно; hardly — почти не."
+      ]
+    ],
+    "contrast": [
+      [
+        "a careful worker",
+        "She works carefully.",
+        "Прилагательное описывает человека, наречие — действие."
+      ],
+      [
+        "He speaks well.",
+        "He is a good speaker.",
+        "Well — наречие; good — прилагательное."
+      ],
+      [
+        "They work hard.",
+        "They hardly work.",
+        "Hard — усердно; hardly — почти не."
+      ]
+    ],
+    "rule": "Наречие образа действия уточняет, как происходит действие. Многие образуются от прилагательных с -ly: careful → carefully, easy → easily. Good соответствует well, fast и hard могут быть наречиями без -ly. После связочного глагола обычно прилагательное: The plan looks good. Наречие образа действия часто следует за дополнением, а не между глаголом и коротким дополнением.",
+    "reading": [
+      "A useful demonstration",
+      "The trainer spoke clearly. The students listened carefully. One student answered politely. The group completed the exercise easily."
+    ],
+    "listening": "The driver stopped safely. The passengers waited quietly. The guide explained the route clearly.",
+    "S": [
+      "Опишите, как выполняете три рабочих действия.",
+      "I check figures carefully. I reply politely. I explain tasks clearly."
+    ],
+    "W": [
+      "Напишите инструкцию с четырьмя наречиями образа действия.",
+      "Read the form carefully. Enter the details accurately. Speak clearly. Close the file safely."
+    ]
+  },
+  {
+    "en": "Frequency",
+    "ru": "Частотность",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "He ___ the figures. (нейтрально) (usually checks/checks usually)",
+        "a": "usually checks",
+        "why": "Перед глаголом.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "She ___ ready. (нейтрально) (always is/is always)",
+        "a": "is always",
+        "why": "После be.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "We have ___ this error. (never seen/seen never)",
+        "a": "never seen",
+        "why": "После первого вспомогательного.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "They meet ___. (every Fridays/every Friday)",
+        "a": "every Friday",
+        "why": "Every + singular.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "I ___ my badge. (never forget/don't never forget)",
+        "a": "never forget",
+        "why": "Never без not.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "I usually arrive at nine.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "usually",
+          "I",
+          "arrive",
+          "nine.",
+          "at"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "My colleague often checks the mail first.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "checks",
+          "the",
+          "mail",
+          "colleague",
+          "often",
+          "first.",
+          "My"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We meet twice a week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "We",
+          "twice",
+          "meet",
+          "week."
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The office is rarely quiet in the afternoon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "in",
+          "rarely",
+          "is",
+          "The",
+          "office",
+          "afternoon.",
+          "quiet"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "She checks the calendar. (insert usually)",
+        "a": "She usually checks the calendar.",
+        "why": "Позиция.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "He is late. (insert rarely)",
+        "a": "He is rarely late.",
+        "why": "После be.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "They have visited the site. (insert never)",
+        "a": "They have never visited the site.",
+        "why": "После have.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "I do not miss calls. (use never)",
+        "a": "I never miss calls.",
+        "why": "Отрицание через never.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "He [checks usually] the figures. (нейтрально) — замените форму в скобках согласно условию.",
+        "a": "usually checks",
+        "why": "Перед глаголом.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "She [always is] ready. (нейтрально) — замените форму в скобках согласно условию.",
+        "a": "is always",
+        "why": "После be.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "We have [seen never] this error. — замените форму в скобках согласно условию.",
+        "a": "never seen",
+        "why": "После первого вспомогательного.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "When does the speaker usually arrive?",
+        "a": "at nine",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What does the colleague often check?",
+        "a": "the mail",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "How often do we meet?",
+        "a": "twice a week",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "What is always checked?",
+        "a": "the calendar",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "When do we rarely meet?",
+        "a": "on Fridays",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When does the team report?",
+        "a": "every Monday",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "He ___ from home. (нейтрально) (often works/works often)",
+        "a": "often works",
+        "why": "Перед смысловым.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "The office ___ empty. (нейтрально) (rarely is/is rarely)",
+        "a": "is rarely",
+        "why": "После be.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "We check the register ___. (twice a week/twice week)",
+        "a": "twice a week",
+        "why": "Частота.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I always check the calendar before work.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She usually",
+        "arrives early.",
+        "Перед смысловым, после be."
+      ],
+      [
+        "I never",
+        "miss a meeting.",
+        "Never уже отрицательное."
+      ],
+      [
+        "We often",
+        "check the list.",
+        "Нечёткая и точная частота."
+      ]
+    ],
+    "contrast": [
+      [
+        "She usually arrives early.",
+        "She is usually early.",
+        "Перед смысловым, после be."
+      ],
+      [
+        "I never miss a meeting.",
+        "I don't never miss a meeting. (нестандартное двойное отрицание)",
+        "Never уже отрицательное."
+      ],
+      [
+        "We often check the list.",
+        "We check the list twice a week.",
+        "Нечёткая и точная частота."
+      ]
+    ],
+    "rule": "Always, usually, often, sometimes, rarely, never показывают частоту. В нейтральном порядке они стоят перед смысловым глаголом, после be и обычно после первого вспомогательного. Sometimes может стоять в начале. Never уже выражает отрицание; не добавляйте обычное not. Точные выражения every day, twice a week часто стоят в конце.",
+    "reading": [
+      "An office routine",
+      "I usually arrive at nine. My colleague often checks the mail first. We meet twice a week. The office is rarely quiet in the afternoon."
+    ],
+    "listening": "I always check the calendar before work. We rarely meet on Fridays. Our team reports every Monday.",
+    "S": [
+      "Опишите рабочую неделю с usually, rarely, always и точной частотой.",
+      "I usually arrive early. I rarely work on Sunday. I always check my tasks. We meet twice a week."
+    ],
+    "W": [
+      "Напишите распорядок отдела с четырьмя показателями частоты.",
+      "We usually review tasks on Monday. The manager is always available at ten. We rarely change the agenda. We publish updates every Friday."
+    ]
+  },
+  {
+    "en": "Time and sequence",
+    "ru": "Время и последовательность",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "We haven't finished ___. (ещё не) (yet/already)",
+        "a": "yet",
+        "why": "Yet в конце.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "She has ___ sent it. (уже) (yet/already)",
+        "a": "already",
+        "why": "Already.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "He ___ lives here. (по-прежнему) (still/yet)",
+        "a": "still",
+        "why": "Still.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "___, switch on the computer. (первый шаг) (Finally/First)",
+        "a": "First",
+        "why": "First.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "The meeting ended ___. (вчера) (yesterday/soon)",
+        "a": "yesterday",
+        "why": "Yesterday.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "First, I checked the figures.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "First,",
+          "figures.",
+          "checked",
+          "the",
+          "I"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Then I updated the table.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "updated",
+          "Then",
+          "table.",
+          "I",
+          "the"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Finally, I sent the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Finally,",
+          "I",
+          "the",
+          "sent",
+          "report."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager has already replied.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "has",
+          "already",
+          "replied.",
+          "manager"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "She sent it before now. (has already)",
+        "a": "She has already sent it.",
+        "why": "Связь с настоящим.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "The work is not complete. (hasn't finished yet, subject we)",
+        "a": "We haven't finished yet.",
+        "why": "Ещё не.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "He continues to work here. (still)",
+        "a": "He still works here.",
+        "why": "Продолжение.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "The last step is to save the file. (finally)",
+        "a": "Finally, save the file.",
+        "why": "Последовательность.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "We haven't finished [already]. (ещё не) — замените форму в скобках согласно условию.",
+        "a": "yet",
+        "why": "Yet в конце.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "She has [yet] sent it. (уже) — замените форму в скобках согласно условию.",
+        "a": "already",
+        "why": "Already.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "He [yet] lives here. (по-прежнему) — замените форму в скобках согласно условию.",
+        "a": "still",
+        "why": "Still.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What was the first step?",
+        "a": "checked the figures",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What did the speaker update?",
+        "a": "the table",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What was sent?",
+        "a": "the report",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "What is incomplete?",
+        "a": "the form",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What has been printed?",
+        "a": "the guide",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "Who has not signed it?",
+        "a": "the director",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "Have you paid ___? (уже?) (yet/still)",
+        "a": "yet",
+        "why": "Yet.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "The file is ___ open. (всё ещё) (yet/still)",
+        "a": "still",
+        "why": "Still.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "___, close the program. (последний шаг) (Finally/First)",
+        "a": "Finally",
+        "why": "Finally.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The form is still incomplete.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She has",
+        "already arrived.",
+        "Уже и ещё не."
+      ],
+      [
+        "He still",
+        "works here.",
+        "Продолжение или прекращение."
+      ],
+      [
+        "First, open",
+        "the file.",
+        "Начало и конец последовательности."
+      ]
+    ],
+    "contrast": [
+      [
+        "She has already arrived.",
+        "She hasn't arrived yet.",
+        "Уже и ещё не."
+      ],
+      [
+        "He still works here.",
+        "He no longer works here.",
+        "Продолжение или прекращение."
+      ],
+      [
+        "First, open the file.",
+        "Finally, save the file.",
+        "Начало и конец последовательности."
+      ]
+    ],
+    "rule": "Наречия времени отвечают на вопрос when: now, soon, yesterday, recently. Already показывает, что действие произошло к моменту отсчёта; yet в вопросах и отрицаниях часто ставится в конце. Still обозначает продолжение. First, next, then, finally организуют последовательность. Позиция может зависеть от фокуса и контекста.",
+    "reading": [
+      "Preparing a document",
+      "First, I checked the figures. Then I updated the table. Finally, I sent the report. The manager has already replied."
+    ],
+    "listening": "The form is still incomplete. We have already printed the guide. The director has not signed it yet.",
+    "S": [
+      "Объясните последовательность подготовки отчёта.",
+      "First, I collect the data. Then I check the figures. Finally, I send the report."
+    ],
+    "W": [
+      "Составьте статус задач с already, yet, still и finally.",
+      "We have already collected the data. We have not checked the figures yet. The table is still incomplete. Finally, we will send the report."
+    ]
+  },
+  {
+    "en": "Place and direction",
+    "ru": "Место и направление",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "Come ___. (here/to here)",
+        "a": "here",
+        "why": "Без to.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "They went ___. (to home/home)",
+        "a": "home",
+        "why": "Home как направление.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "The printer is ___. (upstairs/to upstairs)",
+        "a": "upstairs",
+        "why": "Положение.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "We waited ___. (outside ofly/outside)",
+        "a": "outside",
+        "why": "Наречие места.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "A café is ___. (nearby/nearby to)",
+        "a": "nearby",
+        "why": "Nearby без объекта.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The reception desk is downstairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "downstairs.",
+          "is",
+          "desk",
+          "reception",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting room is upstairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "room",
+          "meeting",
+          "upstairs.",
+          "is"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A café is nearby.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "nearby.",
+          "is",
+          "café",
+          "A"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Visitors can wait inside.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "wait",
+          "Visitors",
+          "can",
+          "inside."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Return to your home. (go home)",
+        "a": "Go home.",
+        "why": "Home без to.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Come to this place. (here)",
+        "a": "Come here.",
+        "why": "Дейктическое место.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Wait in the area outside. (outside)",
+        "a": "Wait outside.",
+        "why": "Наречие.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "She lives a short distance away. (nearby)",
+        "a": "She lives nearby.",
+        "why": "Близость.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "Come [to here]. — замените форму в скобках согласно условию.",
+        "a": "here",
+        "why": "Без to.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "They went [to home]. — замените форму в скобках согласно условию.",
+        "a": "home",
+        "why": "Home как направление.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "The printer is [to upstairs]. — замените форму в скобках согласно условию.",
+        "a": "upstairs",
+        "why": "Положение.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Where is the reception desk?",
+        "a": "downstairs",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "Where is the meeting room?",
+        "a": "upstairs",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What is nearby?",
+        "a": "a café",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "Where should you wait?",
+        "a": "here",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Where is the lift?",
+        "a": "upstairs",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Where is the taxi?",
+        "a": "outside",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "Please sit ___. (there/to there)",
+        "a": "there",
+        "why": "There.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "The children ran ___. (to inside/inside)",
+        "a": "inside",
+        "why": "Inside как наречие.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "I left my bag ___. (downstairs/to downstairs)",
+        "a": "downstairs",
+        "why": "Место.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Please wait here.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Go",
+        "home.",
+        "Home как наречие без to; office требует предлога."
+      ],
+      [
+        "Wait",
+        "here.",
+        "Разные ориентиры."
+      ],
+      [
+        "She",
+        "lives nearby.",
+        "Nearby без объекта; near + объект."
+      ]
+    ],
+    "contrast": [
+      [
+        "Go home.",
+        "Go to the office.",
+        "Home как наречие без to; office требует предлога."
+      ],
+      [
+        "Wait here.",
+        "Wait there.",
+        "Разные ориентиры."
+      ],
+      [
+        "She lives nearby.",
+        "She lives near the station.",
+        "Nearby без объекта; near + объект."
+      ]
+    ],
+    "rule": "Here, there, upstairs, downstairs, inside, outside, nearby, away часто выступают наречиями места. После go home и come here не требуется to. Слово there может указывать на место, а в there is выполняет другую грамматическую функцию. Nearby как наречие не требует объекта; near может быть предлогом. Место обычно следует за глаголом или дополнением.",
+    "reading": [
+      "Finding the office",
+      "The reception desk is downstairs. The meeting room is upstairs. A café is nearby. Visitors can wait inside."
+    ],
+    "listening": "Please wait here. The lift is upstairs. The taxi is outside.",
+    "S": [
+      "Объясните посетителю, где ждать и куда идти, без лишних to.",
+      "Please wait here. The office is upstairs. Your taxi is outside."
+    ],
+    "W": [
+      "Напишите короткие указания для гостей здания.",
+      "Come inside and wait here. The meeting room is upstairs. There is a café nearby."
+    ]
+  },
+  {
+    "en": "Degree",
+    "ru": "Степень и интенсивность",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "The new method works ___ better. (much/very)",
+        "a": "much",
+        "why": "Much + comparative.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "Speak slowly ___ for everyone to follow. (very enough/enough)",
+        "a": "enough",
+        "why": "Enough после adverb.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "The file is ___ ready, but one page is missing. (almost/entirely)",
+        "a": "almost",
+        "why": "Почти.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "The room is ___ warmer than before. (немного) (completely/slightly)",
+        "a": "slightly",
+        "why": "Slightly.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "The machine runs ___ quietly. (обычный усилитель) (very/very much)",
+        "a": "very",
+        "why": "Very + adverb.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The new system works much faster.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "works",
+          "faster.",
+          "much",
+          "system",
+          "new"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The interface is slightly clearer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "clearer.",
+          "interface",
+          "is",
+          "slightly"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The update is almost complete.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "The",
+          "complete.",
+          "update",
+          "almost"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will check the last screen tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "check",
+          "We",
+          "tomorrow.",
+          "the",
+          "screen",
+          "last"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "The new method is considerably faster. (much)",
+        "a": "The new method is much faster.",
+        "why": "Усиление сравнения.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "The report is nearly complete. (almost)",
+        "a": "The report is almost complete.",
+        "why": "Близость к пределу.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "She spoke sufficiently loudly. (enough)",
+        "a": "She spoke loudly enough.",
+        "why": "Позиция enough.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "The room is a little warmer. (slightly)",
+        "a": "The room is slightly warmer.",
+        "why": "Небольшое различие.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "The new method works [very] better. — замените форму в скобках согласно условию.",
+        "a": "much",
+        "why": "Much + comparative.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "Speak slowly [very enough] for everyone to follow. — замените форму в скобках согласно условию.",
+        "a": "enough",
+        "why": "Enough после adverb.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "The file is [entirely] ready, but one page is missing. — замените форму в скобках согласно условию.",
+        "a": "almost",
+        "why": "Почти.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "How does the new system work?",
+        "a": "much faster",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What is slightly clearer?",
+        "a": "the interface",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "Is the update completely finished?",
+        "a": "no",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "How quiet is the room?",
+        "a": "extremely quiet",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What is more comfortable?",
+        "a": "the new chair",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "Is the task completely finished?",
+        "a": "no",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "This route is ___ shorter. (far/very)",
+        "a": "far",
+        "why": "Far + comparative.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "The task is ___ done; one step remains. (completely/almost)",
+        "a": "almost",
+        "why": "Almost.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "He speaks ___ slowly. (extremely/extremeness)",
+        "a": "extremely",
+        "why": "Наречие степени.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The room is extremely quiet.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "very",
+        "fast",
+        "Very с базовой формой, much с comparative."
+      ],
+      [
+        "almost",
+        "finished",
+        "Почти и полностью."
+      ],
+      [
+        "too",
+        "slowly",
+        "Разная оценка относительно цели."
+      ]
+    ],
+    "contrast": [
+      [
+        "very fast",
+        "much faster",
+        "Very с базовой формой, much с comparative."
+      ],
+      [
+        "almost finished",
+        "completely finished",
+        "Почти и полностью."
+      ],
+      [
+        "too slowly",
+        "slowly enough (достаточно медленно)",
+        "Разная оценка относительно цели."
+      ]
+    ],
+    "rule": "Very, quite, rather, fairly, extremely, slightly усиливают или ослабляют признак. Too указывает на избыточность, enough — достаточность. Very обычно не усиливает сравнительную степень; используйте much, far, a little: much faster. Enough после прилагательного или наречия. Almost обозначает близость к пределу, а не завершение.",
+    "reading": [
+      "Testing a new system",
+      "The new system works much faster. The interface is slightly clearer. The update is almost complete. We will check the last screen tomorrow."
+    ],
+    "listening": "The room is extremely quiet. The new chair is much more comfortable. The task is almost finished.",
+    "S": [
+      "Сравните две версии программы, указав степень изменений.",
+      "The new version is much faster. The menu is slightly clearer. The update is almost complete."
+    ],
+    "W": [
+      "Напишите краткий отчёт о тестировании, избегая неточных преувеличений.",
+      "The new process runs much faster in our test. The screen is slightly brighter. The setup is almost complete; one check remains."
+    ]
+  },
+  {
+    "en": "Focus and scope",
+    "ru": "Фокус и область действия",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "___ Anna can approve it. (никто другой) (Only/Also)",
+        "a": "Only",
+        "why": "Фокус на Anna.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "Anna invited ___ Ben. (никого больше) (even/only)",
+        "a": "only",
+        "why": "Ограничение объекта.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "She ___ the list. (нейтрально) (also checks/checks also)",
+        "a": "also checks",
+        "why": "Also перед смысловым.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "He is ___ a trainer. (too also/also)",
+        "a": "also",
+        "why": "Also после be.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "I need a copy ___. (too/even also)",
+        "a": "too",
+        "why": "Too в конце.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Only the manager can edit the file.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "file.",
+          "manager",
+          "Only",
+          "the",
+          "can",
+          "edit",
+          "the"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant can also view it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "view",
+          "assistant",
+          "also",
+          "can",
+          "The",
+          "it."
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We share it only with staff.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "it",
+          "share",
+          "only",
+          "with",
+          "We",
+          "staff."
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Even the director uses the same rules.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Even",
+          "the",
+          "director",
+          "uses",
+          "rules.",
+          "same",
+          "the"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Nobody except Sam called. (only)",
+        "a": "Only Sam called.",
+        "why": "Ограничение субъекта.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Sam called nobody except Mia. (only)",
+        "a": "Sam called only Mia.",
+        "why": "Ограничение объекта.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "She checks the list and the invoice. (also checks the invoice)",
+        "a": "She also checks the invoice.",
+        "why": "Дополнительное действие.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "The manager agreed, surprisingly. (even the manager)",
+        "a": "Even the manager agreed.",
+        "why": "Неожиданность.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "[Also] Anna can approve it. (никто другой) — замените форму в скобках согласно условию.",
+        "a": "Only",
+        "why": "Фокус на Anna.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "Anna invited [even] Ben. (никого больше) — замените форму в скобках согласно условию.",
+        "a": "only",
+        "why": "Ограничение объекта.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "She [checks also] the list. (нейтрально) — замените форму в скобках согласно условию.",
+        "a": "also checks",
+        "why": "Also перед смысловым.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "Who can edit the file?",
+        "a": "the manager",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Who can also view the file?",
+        "a": "the assistant",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Who can receive the file?",
+        "a": "staff",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "Who has the key?",
+        "a": "Nora",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "Who can also open the folder?",
+        "a": "Sam",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "What else is needed?",
+        "a": "the password",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "___ the director was surprised. (даже) (Even/Only)",
+        "a": "Even",
+        "why": "Even.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "Only the team leader ___ changes. (can approving/can approve)",
+        "a": "can approve",
+        "why": "Ограничение лица; modal + verb.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "We have ___ a note. (нейтрально) (also added/added also)",
+        "a": "also added",
+        "why": "После вспомогательного.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Only Nora has the key.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Only",
+        "Sam called.",
+        "Ограничивается подлежащее или объект."
+      ],
+      [
+        "She also",
+        "checks invoices.",
+        "Дополнение к уже названному действию."
+      ],
+      [
+        "Even the",
+        "manager agreed.",
+        "Неожиданность и ограничение."
+      ]
+    ],
+    "contrast": [
+      [
+        "Only Sam called.",
+        "Sam called only Mia.",
+        "Ограничивается подлежащее или объект."
+      ],
+      [
+        "She also checks invoices.",
+        "She checks invoices too.",
+        "Дополнение к уже названному действию."
+      ],
+      [
+        "Even the manager agreed.",
+        "The manager only agreed. (не сделал другого)",
+        "Неожиданность и ограничение."
+      ]
+    ],
+    "rule": "Only, even, also, just особенно чувствительны к позиции: Only Anna called — никто другой; Anna called only Ben — никому другому. Only часто стоит перед элементом фокуса, но разговорная позиция перед глаголом может быть неоднозначной. Also обычно перед смысловым глаголом или после be; too и as well часто в конце. Even подчёркивает неожиданность. В инструкциях делайте область действия явной.",
+    "reading": [
+      "Access to a file",
+      "Only the manager can edit the file. The assistant can also view it. We share it only with staff. Even the director uses the same rules."
+    ],
+    "listening": "Only Nora has the key. Sam can also open the folder. We need the password too.",
+    "S": [
+      "Объясните, кто может просматривать и редактировать учебный файл.",
+      "Only the manager can edit it. The assistant can also view it. We need the password too."
+    ],
+    "W": [
+      "Напишите инструкцию доступа так, чтобы only не создавало двусмысленность.",
+      "Only authorised staff can open the file. They may share it only with the project team. The manager can also edit it."
+    ]
+  },
+  {
+    "en": "Flat adverbs and lookalikes",
+    "ru": "Похожие формы с разным смыслом",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "We worked ___ all day. (усердно) (hard/hardly)",
+        "a": "hard",
+        "why": "Hard.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "I can ___ hear you. (почти не) (hard/hardly)",
+        "a": "hardly",
+        "why": "Hardly.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "She arrived ___ at the meeting. (поздно) (late/lately)",
+        "a": "late",
+        "why": "Late.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "I haven't heard from him ___. (в последнее время) (late/lately)",
+        "a": "lately",
+        "why": "Lately.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "The job is ___ finished. (почти) (nearly/near)",
+        "a": "nearly",
+        "why": "Nearly.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We arrived early.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "early.",
+          "We",
+          "arrived"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team worked hard.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "team",
+          "hard.",
+          "worked"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We nearly finished the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "report.",
+          "nearly",
+          "the",
+          "finished",
+          "We"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The director arrived late.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "late.",
+          "director",
+          "arrived",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "We almost finished. (nearly)",
+        "a": "We nearly finished.",
+        "why": "Почти.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "I can barely see it. (hardly)",
+        "a": "I can hardly see it.",
+        "why": "Почти не.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "He arrived after the expected time. (late)",
+        "a": "He arrived late.",
+        "why": "Поздно.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "She has been busy recently. (lately)",
+        "a": "She has been busy lately.",
+        "why": "Недавний период.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "We worked [hardly] all day. (усердно) — замените форму в скобках согласно условию.",
+        "a": "hard",
+        "why": "Hard.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "I can [hard] hear you. (почти не) — замените форму в скобках согласно условию.",
+        "a": "hardly",
+        "why": "Hardly.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "She arrived [lately] at the meeting. (поздно) — замените форму в скобках согласно условию.",
+        "a": "late",
+        "why": "Late.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "When did we arrive?",
+        "a": "early",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "How did the team work?",
+        "a": "hard",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Did we completely finish?",
+        "a": "no",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "Can the listener hear clearly?",
+        "a": "no",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "When did it start?",
+        "a": "late",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "When has the team been busy?",
+        "a": "lately",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "The train travels ___. (fast/fastly)",
+        "a": "fast",
+        "why": "Fast.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "Go ___ ahead. (straightly/straight)",
+        "a": "straight",
+        "why": "Straight.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "We left ___. (early/earlyly)",
+        "a": "early",
+        "why": "Early.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I can hardly hear the speaker.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "They",
+        "worked hard.",
+        "Усердно и почти не."
+      ],
+      [
+        "He",
+        "arrived late.",
+        "Поздно и в последнее время."
+      ],
+      [
+        "The car",
+        "nearly stopped.",
+        "Почти и близко."
+      ]
+    ],
+    "contrast": [
+      [
+        "They worked hard.",
+        "They hardly worked.",
+        "Усердно и почти не."
+      ],
+      [
+        "He arrived late.",
+        "I haven't seen him lately.",
+        "Поздно и в последнее время."
+      ],
+      [
+        "The car nearly stopped.",
+        "The car stopped near the gate.",
+        "Почти и близко."
+      ]
+    ],
+    "rule": "Hard/hardly, late/lately, near/nearly имеют разные значения. Hard — усердно или сильно, hardly — почти не; late — поздно, lately — в последнее время; near — близко, nearly — почти. Fast, straight, early могут функционировать как наречия без -ly. Не добавляйте -ly автоматически: это может изменить значение.",
+    "reading": [
+      "A busy morning",
+      "We arrived early. The team worked hard. We nearly finished the report. The director arrived late."
+    ],
+    "listening": "I can hardly hear the speaker. The meeting started late. We have been very busy lately.",
+    "S": [
+      "Расскажите о дне, употребив hard, hardly, late и nearly.",
+      "We worked hard. I could hardly hear the call. I arrived late. We nearly finished the task."
+    ],
+    "W": [
+      "Составьте сообщение о задержке, отличая late от lately и nearly от near.",
+      "The train arrived late. We have had several delays lately. The work is nearly complete."
+    ]
+  },
+  {
+    "en": "Sentence adverbs",
+    "ru": "Наречия комментария",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "___, the meeting was cancelled. (Unfortunately/Fortunate)",
+        "a": "Unfortunately",
+        "why": "Комментарий.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "She will ___ soon. (нейтрально) (arrive probably/probably arrive)",
+        "a": "probably arrive",
+        "why": "После will.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "___, I prefer the first option. (Personally/Personal)",
+        "a": "Personally",
+        "why": "Личное мнение.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "___, the file was deleted. (по имеющимся сведениям) (Absolute/Apparently)",
+        "a": "Apparently",
+        "why": "Оговорка.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "___, everyone arrived safely. (Fortunately/Fortunate)",
+        "a": "Fortunately",
+        "why": "Наречие.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Unfortunately, the printer stopped working.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "printer",
+          "working.",
+          "Unfortunately,",
+          "the",
+          "stopped"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Apparently, the cable is damaged.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "damaged.",
+          "the",
+          "cable",
+          "Apparently,",
+          "is"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician will probably arrive at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "noon.",
+          "probably",
+          "arrive",
+          "technician",
+          "The",
+          "at",
+          "will"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Fortunately, another printer is available.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Fortunately,",
+          "another",
+          "available.",
+          "is",
+          "printer"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "It is likely that she will come. (probably)",
+        "a": "She will probably come.",
+        "why": "Вероятность.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "It is unfortunate that we missed the bus. (unfortunately)",
+        "a": "Unfortunately, we missed the bus.",
+        "why": "Комментарий.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "In my personal opinion, this is useful. (personally)",
+        "a": "Personally, I think this is useful.",
+        "why": "Мнение.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "It seems that the file is missing. (apparently)",
+        "a": "Apparently, the file is missing.",
+        "why": "Оговорка.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "[Fortunate], the meeting was cancelled. — замените форму в скобках согласно условию.",
+        "a": "Unfortunately",
+        "why": "Комментарий.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "She will [arrive probably] soon. (нейтрально) — замените форму в скобках согласно условию.",
+        "a": "probably arrive",
+        "why": "После will.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "[Personal], I prefer the first option. — замените форму в скобках согласно условию.",
+        "a": "Personally",
+        "why": "Личное мнение.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What stopped working?",
+        "a": "the printer",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "What appears to be damaged?",
+        "a": "the cable",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "When will the technician probably arrive?",
+        "a": "at noon",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "What is cancelled?",
+        "a": "the train",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "When will the bus probably arrive?",
+        "a": "soon",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What do we have?",
+        "a": "a spare ticket",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "He is ___ at home. (probably/probable)",
+        "a": "probably",
+        "why": "Probably после be.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "___, I do not know. (Honest/Honestly)",
+        "a": "Honestly",
+        "why": "Комментарий.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "The result is ___ inaccurate. (possibly/possibility)",
+        "a": "possibly",
+        "why": "Possibly.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Unfortunately, the train is cancelled.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Fortunately, nobody",
+        "was hurt.",
+        "Комментарий ко всему событию."
+      ],
+      [
+        "She will",
+        "probably come.",
+        "Разная уверенность."
+      ],
+      [
+        "Apparently, the",
+        "file is missing.",
+        "Сообщение с оговоркой и без неё."
+      ]
+    ],
+    "contrast": [
+      [
+        "Fortunately, nobody was hurt.",
+        "Nobody was hurt fortunately. (иной акцент)",
+        "Комментарий ко всему событию."
+      ],
+      [
+        "She will probably come.",
+        "She will certainly come.",
+        "Разная уверенность."
+      ],
+      [
+        "Apparently, the file is missing.",
+        "The file is missing.",
+        "Сообщение с оговоркой и без неё."
+      ]
+    ],
+    "rule": "Sentence adverbs выражают отношение автора ко всему высказыванию: fortunately, unfortunately, probably, apparently, personally. В начале предложения комментарий часто отделяется запятой. Probably обычно перед смысловым глаголом или после первого вспомогательного. Apparently указывает на сведения или видимость, а не установленный факт. В отчётах различайте наблюдение, предположение и оценку.",
+    "reading": [
+      "Reporting an issue",
+      "Unfortunately, the printer stopped working. Apparently, the cable is damaged. The technician will probably arrive at noon. Fortunately, another printer is available."
+    ],
+    "listening": "Unfortunately, the train is cancelled. The next bus will probably arrive soon. Fortunately, we have a spare ticket.",
+    "S": [
+      "Сообщите о проблеме, различая факт, предположение и оценку.",
+      "Unfortunately, the file is missing. Apparently, the folder was moved. We will probably find it soon."
+    ],
+    "W": [
+      "Напишите статус инцидента с оговорками о неопределённости.",
+      "Unfortunately, the printer is unavailable. Apparently, the cable is damaged, but we have not confirmed this. The technician will probably arrive at noon."
+    ]
+  },
+  {
+    "en": "Comparative adverbs",
+    "ru": "Сравнение способов действия",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The new printer runs ___. (faster/more faster)",
+        "a": "faster",
+        "why": "Fast → faster.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "She checks figures ___. (carefullier/more carefully)",
+        "a": "more carefully",
+        "why": "More + -ly.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "He speaks ___ than before. (better/more well)",
+        "a": "better",
+        "why": "Well → better.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "We arrived ___. (more earlier/earlier)",
+        "a": "earlier",
+        "why": "Early → earlier.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "She works as ___ as he does. (quickly/quicker)",
+        "a": "quickly",
+        "why": "Базовое наречие.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The new process runs faster.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "new",
+          "runs",
+          "faster.",
+          "process"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The staff check details more carefully.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "details",
+          "staff",
+          "carefully.",
+          "more",
+          "check",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team communicates better than before.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "communicates",
+          "team",
+          "than",
+          "The",
+          "better",
+          "before."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will measure the results again.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "measure",
+          "results",
+          "the",
+          "We",
+          "again."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "She works quickly, more than before. (more quickly)",
+        "a": "She works more quickly than before.",
+        "why": "Сравнение.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "He sings well, more than his brother. (better)",
+        "a": "He sings better than his brother.",
+        "why": "Irregular.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "We arrived before them. (earlier)",
+        "a": "We arrived earlier than they did.",
+        "why": "Время.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Both teams work equally efficiently. (as ... as)",
+        "a": "One team works as efficiently as the other.",
+        "why": "Равенство.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "The new printer runs [more faster]. — замените форму в скобках согласно условию.",
+        "a": "faster",
+        "why": "Fast → faster.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "She checks figures [carefullier]. — замените форму в скобках согласно условию.",
+        "a": "more carefully",
+        "why": "More + -ly.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "He speaks [more well] than before. — замените форму в скобках согласно условию.",
+        "a": "better",
+        "why": "Well → better.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "Which process runs faster?",
+        "a": "the new process",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "How do the staff check details now?",
+        "a": "more carefully",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "How does the team communicate now?",
+        "a": "better",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "Who types faster?",
+        "a": "Nora",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "Who checks figures more carefully?",
+        "a": "Sam",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "Do they work equally well in meetings?",
+        "a": "yes",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "The machine performs ___ than expected. (irregular form) (worse/more badly)",
+        "a": "worse",
+        "why": "Badly → worse.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "Please read ___. (slowlier/more slowly)",
+        "a": "more slowly",
+        "why": "More + -ly.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "They worked ___. (harder/more harder)",
+        "a": "harder",
+        "why": "Hard → harder.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora types faster than Sam.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She",
+        "works faster.",
+        "Сравнение действия и признака человека."
+      ],
+      [
+        "He drives",
+        "more carefully.",
+        "More + -ly."
+      ],
+      [
+        "She",
+        "sings better.",
+        "Well → better."
+      ]
+    ],
+    "contrast": [
+      [
+        "She works faster.",
+        "She is faster.",
+        "Сравнение действия и признака человека."
+      ],
+      [
+        "He drives more carefully.",
+        "He drives carefullier.",
+        "More + -ly."
+      ],
+      [
+        "She sings better.",
+        "She sings more well.",
+        "Well → better."
+      ]
+    ],
+    "rule": "Fast, hard, early обычно образуют сравнительную степень с -er: faster, harder, earlier. Наречия на -ly чаще требуют more: more carefully. Well → better, badly → worse. As + adverb + as выражает равенство. Не смешивайте формы сравнения с прилагательными, если описывается действие.",
+    "reading": [
+      "Comparing two processes",
+      "The new process runs faster. The staff check details more carefully. The team communicates better than before. We will measure the results again."
+    ],
+    "listening": "Nora types faster than Sam. Sam checks figures more carefully. Both work equally well in meetings.",
+    "S": [
+      "Сравните выполнение двух задач, употребив faster, better и more carefully.",
+      "I type faster now. I check figures more carefully. I communicate better than before."
+    ],
+    "W": [
+      "Напишите оценку процесса по трём наблюдаемым критериям.",
+      "The team responds faster than before. Staff check documents more carefully. The new system performs better in our trial."
+    ]
+  },
+  {
+    "en": "Adverbs in reports",
+    "ru": "Наречия в аналитике",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The total was ___ 100. (около) (approximately/exactly)",
+        "a": "approximately",
+        "why": "Приближение.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "The number increased ___ over six months. (gradual/gradually)",
+        "a": "gradually",
+        "why": "Наречие изменения.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "Costs fell ___ in May. (sharply/sharpness)",
+        "a": "sharply",
+        "why": "Наречие.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The team responded ___. (promptness/promptly)",
+        "a": "promptly",
+        "why": "Образ действия.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "There were ___ twelve cases. (exactly/exactness)",
+        "a": "exactly",
+        "why": "Точное число.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The number of requests rose gradually in April.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "number",
+          "of",
+          "gradually",
+          "rose",
+          "requests",
+          "in",
+          "April."
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Processing time fell sharply in May.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "May.",
+          "in",
+          "sharply",
+          "time",
+          "Processing",
+          "fell"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Approximately fifty cases were closed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cases",
+          "closed.",
+          "were",
+          "fifty",
+          "Approximately"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will verify the figures next week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "next",
+          "week.",
+          "We",
+          "verify",
+          "the",
+          "figures"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "The increase was gradual. (increased)",
+        "a": "The number increased gradually.",
+        "why": "Adjective → adverb.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "The fall was sharp. (fell)",
+        "a": "The number fell sharply.",
+        "why": "Динамика.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "The total was about fifty. (approximately)",
+        "a": "The total was approximately fifty.",
+        "why": "Приближение.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "The checks were independent. (checked independently, subject we)",
+        "a": "We checked the figures independently.",
+        "why": "Метод проверки.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "The total was [exactly] 100. (около) — замените форму в скобках согласно условию.",
+        "a": "approximately",
+        "why": "Приближение.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "The number increased [gradual] over six months. — замените форму в скобках согласно условию.",
+        "a": "gradually",
+        "why": "Наречие изменения.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "Costs fell [sharpness] in May. — замените форму в скобках согласно условию.",
+        "a": "sharply",
+        "why": "Наречие.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "When did requests rise gradually?",
+        "a": "in April",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "What fell sharply?",
+        "a": "processing time",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "How many cases were closed?",
+        "a": "approximately fifty",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "When did costs fall?",
+        "a": "in June",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "How many requests were received?",
+        "a": "twenty",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "How were the figures checked?",
+        "a": "independently",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "Output grew ___ over the year. (steadily/steady)",
+        "a": "steadily",
+        "why": "Наречие динамики.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The figures were checked ___. (independent/independently)",
+        "a": "independently",
+        "why": "Образ действия.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The estimate is ___ fifty units. (approximately/approximation)",
+        "a": "approximately",
+        "why": "Приближение.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Costs fell gradually in June.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Sales",
+        "rose gradually.",
+        "Медленная динамика или резкое изменение."
+      ],
+      [
+        "approximately",
+        "ten cases",
+        "Приближение и точное число."
+      ],
+      [
+        "The number",
+        "remained stable.",
+        "Стабильный уровень и устойчивый рост."
+      ]
+    ],
+    "contrast": [
+      [
+        "Sales rose gradually.",
+        "Sales rose sharply.",
+        "Медленная динамика или резкое изменение."
+      ],
+      [
+        "approximately ten cases",
+        "exactly ten cases",
+        "Приближение и точное число."
+      ],
+      [
+        "The number remained stable.",
+        "The number grew steadily.",
+        "Стабильный уровень и устойчивый рост."
+      ]
+    ],
+    "rule": "В аналитике значительно, постепенно, резко и стабильно выражаются словами significantly, gradually, sharply, steadily. Они характеризуют изменение, а не его причину. Approximately обозначает приближение; exactly — точность. Clearly и obviously не заменяют доказательства. Significantly в научном тексте может означать статистическую значимость, поэтому не используйте его в этом смысле без анализа. Указывайте числа и период.",
+    "reading": [
+      "A sample monthly report",
+      "The number of requests rose gradually in April. Processing time fell sharply in May. Approximately fifty cases were closed. We will verify the figures next week."
+    ],
+    "listening": "Costs fell gradually in June. Exactly twenty requests were received. The figures were checked independently.",
+    "S": [
+      "Опишите учебный график с постепенным ростом и резким снижением.",
+      "Requests rose gradually in April and fell sharply in May. Approximately fifty cases were closed."
+    ],
+    "W": [
+      "Составьте абзац об учебных данных, назовите период, число и степень изменения.",
+      "Output rose gradually from 40 to 45 units in April. It fell sharply to 30 units in May. These figures are based on the sample register."
+    ]
+  }
+]

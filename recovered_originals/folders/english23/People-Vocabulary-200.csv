@@ -1,0 +1,201 @@
+﻿unit,id,word,meaning_ru,example
+1,l04u01w01,neighbour,сосед,Our neighbour is friendly.
+1,l04u01w02,adult,взрослый,Every adult can join.
+1,l04u01w03,teenager,подросток,The teenager is reading.
+1,l04u01w04,relative,родственник,A relative is staying with us.
+1,l04u01w05,cousin,двоюродный брат или сестра,My cousin lives nearby.
+1,l04u01w06,uncle,дядя,My uncle is visiting us.
+1,l04u01w07,aunt,тётя,Her aunt is a nurse.
+1,l04u01w08,nephew,племянник,His nephew is eight.
+1,l04u01w09,niece,племянница,My niece loves music.
+1,l04u01w10,grandparent,бабушка или дедушка,A grandparent is coming to dinner.
+1,l04u01w11,grandson,внук,Their grandson is at school.
+1,l04u01w12,granddaughter,внучка,Their granddaughter is drawing.
+1,l04u01w13,partner,партнёр,Her partner works here.
+1,l04u01w14,couple,пара,The couple is moving house.
+1,l04u01w15,stranger,незнакомец,A stranger is asking for directions.
+1,l04u01w16,friendship,дружба,Their friendship is strong.
+1,l04u01w17,relationship,отношения,We have a good relationship.
+1,l04u01w18,familiar,знакомый,That voice sounds familiar.
+1,l04u01w19,friendly,дружелюбный,Our new colleague is friendly.
+1,l04u01w20,sociable,общительный,He is sociable and kind.
+2,l04u02w01,tall,высокий,Her brother is tall.
+2,l04u02w02,slim,стройный,The man in the photo is slim.
+2,l04u02w03,curly,кудрявый,She has curly hair.
+2,l04u02w04,blond,светловолосый,He has blond hair.
+2,l04u02w05,beard,борода,My uncle has a beard.
+2,l04u02w06,moustache,усы,The driver has a moustache.
+2,l04u02w07,glasses,очки,She is wearing glasses.
+2,l04u02w08,appearance,внешность,Describe the person's appearance.
+2,l04u02w09,personality,характер,He has a calm personality.
+2,l04u02w10,cheerful,жизнерадостный,Our neighbour is cheerful.
+2,l04u02w11,shy,застенчивый,The child is shy at first.
+2,l04u02w12,polite,вежливый,Please be polite to visitors.
+2,l04u02w13,honest,честный,She is honest about her mistakes.
+2,l04u02w14,patient,терпеливый,He is patient with children.
+2,l04u02w15,helpful,отзывчивый,The new clerk is helpful.
+2,l04u02w16,generous,щедрый,My aunt is generous.
+2,l04u02w17,serious,серьёзный,He looks serious today.
+2,l04u02w18,calm,спокойный,Stay calm during the meeting.
+2,l04u02w19,confident,уверенный,She sounds confident.
+2,l04u02w20,careful,внимательный,Be careful with the details.
+3,l04u03w01,conversation,разговор,We are having a conversation.
+3,l04u03w02,discussion,обсуждение,The discussion is about travel.
+3,l04u03w03,chat,непринуждённая беседа,We had a chat after class.
+3,l04u03w04,introduce,представлять,Let me introduce my cousin.
+3,l04u03w05,greet,приветствовать,Greet the guests politely.
+3,l04u03w06,welcome,приветствовать,We welcome new members.
+3,l04u03w07,mention,упоминать,Please mention the date.
+3,l04u03w08,suggest,предлагать,I suggest a short break.
+3,l04u03w09,agree,соглашаться,I agree with your idea.
+3,l04u03w10,disagree,не соглашаться,We disagree about the time.
+3,l04u03w11,opinion,мнение,What is your opinion?
+3,l04u03w12,point,"мысль, довод",That is a useful point.
+3,l04u03w13,topic,тема,Choose a topic for the discussion.
+3,l04u03w14,interrupt,перебивать,Try not to interrupt the speaker.
+3,l04u03w15,clarify,уточнять,Could you clarify the question?
+3,l04u03w16,pronounce,произносить,How do you pronounce this word?
+3,l04u03w17,accent,акцент,She speaks with a different accent.
+3,l04u03w18,voice,голос,Speak in a clear voice.
+3,l04u03w19,aloud,вслух,Read the message aloud.
+3,l04u03w20,expression,выражение,Learn this polite expression.
+4,l04u04w01,invitation,приглашение,Thank you for the invitation.
+4,l04u04w02,occasion,"событие, повод",This is a special occasion.
+4,l04u04w03,celebration,празднование,The celebration is on Sunday.
+4,l04u04w04,ceremony,церемония,The ceremony starts at noon.
+4,l04u04w05,festival,фестиваль,We are going to a festival.
+4,l04u04w06,event,мероприятие,The event is in May.
+4,l04u04w07,host,хозяин мероприятия,The host welcomes everyone.
+4,l04u04w08,attend,посещать,Can you attend the event?
+4,l04u04w09,join,присоединяться,Would you like to join us?
+4,l04u04w10,accept,принимать,I accept your invitation.
+4,l04u04w11,decline,отклонять,She must decline the invitation.
+4,l04u04w12,excuse,причина для отказа,He gives an excuse for leaving early.
+4,l04u04w13,promise,обещать,I promise to reply tomorrow.
+4,l04u04w14,bring,приносить,Please bring a small gift.
+4,l04u04w15,share,делиться,We share a meal.
+4,l04u04w16,surprise,сюрприз,The party is a surprise.
+4,l04u04w17,celebrate,праздновать,We are celebrating her birthday.
+4,l04u04w18,decorate,украшать,They are decorating the room.
+4,l04u04w19,gather,собираться,We gather at six.
+4,l04u04w20,cheerful greeting,радостное приветствие,She gives everyone a cheerful greeting.
+5,l04u05w01,schedule,график,Check your schedule for next week.
+5,l04u05w02,agenda,повестка,The agenda has three items.
+5,l04u05w03,arrangement,договорённость,We have an arrangement for Monday.
+5,l04u05w04,organise,организовывать,I am going to organise the meeting.
+5,l04u05w05,reschedule,переносить на другое время,Could we reschedule the call?
+5,l04u05w06,postpone,откладывать,We need to postpone the event.
+5,l04u05w07,remind,напоминать,Please remind me on Friday.
+5,l04u05w08,reminder,напоминание,I set a reminder for noon.
+5,l04u05w09,slot,временной интервал,The morning slot is free.
+5,l04u05w10,flexible,гибкий,My schedule is flexible.
+5,l04u05w11,convenient,удобный,Is Tuesday convenient for you?
+5,l04u05w12,suitable,подходящий,Find a suitable time.
+5,l04u05w13,alternative,альтернатива,Thursday is an alternative.
+5,l04u05w14,option,вариант,We have another option.
+5,l04u05w15,priority,приоритет,This meeting is our priority.
+5,l04u05w16,postpone until,отложить до,Can we postpone until Friday?
+5,l04u05w17,ahead,заранее,We need to think ahead.
+5,l04u05w18,later,позже,I will call you later.
+5,l04u05w19,meanwhile,тем временем,"Meanwhile, I will read the agenda."
+5,l04u05w20,eventually,в конце концов,We eventually agree on a date.
+6,l04u06w01,feeling,чувство,Describe your feeling in one sentence.
+6,l04u06w02,emotion,эмоция,Fear is an emotion.
+6,l04u06w03,worried,обеспокоенный,She is worried about the exam.
+6,l04u06w04,nervous,нервничающий,I feel nervous before the talk.
+6,l04u06w05,excited,взволнованный в хорошем смысле,They are excited about the trip.
+6,l04u06w06,pleased,довольный,I am pleased with the result.
+6,l04u06w07,proud,гордый,She is proud of her progress.
+6,l04u06w08,upset,расстроенный,He is upset about the delay.
+6,l04u06w09,disappointed,разочарованный,We are disappointed with the result.
+6,l04u06w10,embarrassed,смущённый,I feel embarrassed about my mistake.
+6,l04u06w11,bored,скучающий,The children are bored.
+6,l04u06w12,boring,скучный,The speech is boring.
+6,l04u06w13,interested,заинтересованный,I am interested in the course.
+6,l04u06w14,interesting,интересный,It is an interesting topic.
+6,l04u06w15,surprised,удивлённый,She is surprised by the news.
+6,l04u06w16,surprising,удивительный,That is a surprising result.
+6,l04u06w17,relaxed,расслабленный,I feel relaxed after a walk.
+6,l04u06w18,relaxing,расслабляющий,The music is relaxing.
+6,l04u06w19,uncomfortable,неуютный,This chair is uncomfortable.
+6,l04u06w20,grateful,благодарный,I am grateful for your help.
+7,l04u07w01,advice,совет,Thank you for your advice.
+7,l04u07w02,advise,советовать,I advise you to check the date.
+7,l04u07w03,recommend,рекомендовать,I recommend this course.
+7,l04u07w04,proposal,предложение,We are discussing a proposal.
+7,l04u07w05,propose,предлагать,I propose a different time.
+7,l04u07w06,decision,решение,We need to make a decision.
+7,l04u07w07,decide,решать,Let's decide together.
+7,l04u07w08,choice,выбор,This is a difficult choice.
+7,l04u07w09,compare,сравнивать,Compare the two options.
+7,l04u07w10,advantage,преимущество,The main advantage is the price.
+7,l04u07w11,disadvantage,недостаток,The disadvantage is the distance.
+7,l04u07w12,benefit,польза,The course has a clear benefit.
+7,l04u07w13,concern,опасение,I have one concern about the plan.
+7,l04u07w14,risk,риск,We need to discuss the risk.
+7,l04u07w15,compromise,компромисс,We can reach a compromise.
+7,l04u07w16,negotiate,вести переговоры,They are learning to negotiate.
+7,l04u07w17,offer,предлагать,I can offer another time.
+7,l04u07w18,consider,рассматривать,Please consider this option.
+7,l04u07w19,select,выбирать,Select the best date.
+7,l04u07w20,settle,урегулировать,Let's settle the question today.
+8,l04u08w01,online,онлайн,The meeting is online.
+8,l04u08w02,offline,офлайн,The course works offline.
+8,l04u08w03,screen,экран,Can you see my screen?
+8,l04u08w04,keyboard,клавиатура,Use the keyboard to type.
+8,l04u08w05,microphone,микрофон,Check your microphone.
+8,l04u08w06,camera,камера,Please turn on your camera.
+8,l04u08w07,speaker,динамик,The speaker is not working.
+8,l04u08w08,volume,громкость,Turn down the volume.
+8,l04u08w09,mute,выключить звук,Please mute your microphone.
+8,l04u08w10,unmute,включить звук,Unmute when you speak.
+8,l04u08w11,link,ссылка,I will send the link.
+8,l04u08w12,attachment,вложение,The attachment contains the agenda.
+8,l04u08w13,attach,прикреплять,Please attach the document.
+8,l04u08w14,download,скачивать,Download the file before class.
+8,l04u08w15,upload,загружать,Upload your answer here.
+8,l04u08w16,password,пароль,Do not share your password.
+8,l04u08w17,username,имя пользователя,Enter your username.
+8,l04u08w18,access,доступ,I need access to the file.
+8,l04u08w19,connect,подключаться,Connect to the meeting.
+8,l04u08w20,disconnect,отключаться,Do not disconnect yet.
+9,l04u09w01,future,будущее,We are discussing the future.
+9,l04u09w02,intend,намереваться,I intend to study abroad.
+9,l04u09w03,intention,намерение,My intention is to learn English.
+9,l04u09w04,hope,надеяться,I hope to see you soon.
+9,l04u09w05,expect,ожидать,We expect ten guests.
+9,l04u09w06,predict,предсказывать,It is hard to predict the weather.
+9,l04u09w07,prediction,прогноз,Her prediction is surprising.
+9,l04u09w08,possibility,возможность,There is a possibility of rain.
+9,l04u09w09,possible,возможный,Is a later meeting possible?
+9,l04u09w10,probably,вероятно,I will probably attend.
+9,l04u09w11,perhaps,возможно,Perhaps we can meet online.
+9,l04u09w12,certainly,безусловно,I will certainly help.
+9,l04u09w13,aim,стремиться,We aim to finish on Monday.
+9,l04u09w14,objective,цель,Our objective is clear.
+9,l04u09w15,progress,прогресс,We are making progress.
+9,l04u09w16,improve,улучшать,I want to improve my speaking.
+9,l04u09w17,develop,развивать,We are going to develop a course.
+9,l04u09w18,achieve,достигать,She wants to achieve her goal.
+9,l04u09w19,effort,усилие,Learning takes effort.
+9,l04u09w20,opportunity,возможность,This is a good opportunity to practise.
+10,l04u10w01,responsibility,ответственность,Each member has a responsibility.
+10,l04u10w02,responsible,ответственный,Who is responsible for the agenda?
+10,l04u10w03,participant,участник,Every participant gets a link.
+10,l04u10w04,member,член группы,Each member has a task.
+10,l04u10w05,leader,руководитель,The leader opens the meeting.
+10,l04u10w06,coordinate,координировать,I will coordinate the arrangements.
+10,l04u10w07,cooperation,сотрудничество,Good cooperation saves time.
+10,l04u10w08,support,поддерживать,We support the new plan.
+10,l04u10w09,assist,помогать,Can you assist the organiser?
+10,l04u10w10,organiser,организатор,The organiser sends the invitation.
+10,l04u10w11,assign,назначать,The leader will assign the tasks.
+10,l04u10w12,accept responsibility,принять ответственность,I accept responsibility for the report.
+10,l04u10w13,action,действие,We need to take action.
+10,l04u10w14,follow through,довести до конца,We must follow through on the plan.
+10,l04u10w15,check progress,проверять ход работы,We check progress every Friday.
+10,l04u10w16,record,записывать,Please record the decisions.
+10,l04u10w17,summary,краткое изложение,Send a short summary after the call.
+10,l04u10w18,summarise,обобщать,Could you summarise the discussion?
+10,l04u10w19,feedback,обратная связь,We welcome your feedback.
+10,l04u10w20,achievement,достижение,Finishing the course is an achievement.

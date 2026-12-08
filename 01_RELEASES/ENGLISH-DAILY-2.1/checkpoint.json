@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "unit": 1,
+    "q": "Choose the natural sentence.",
+    "options": [
+      "She usually leaves at eight.",
+      "She leaves usually at eight.",
+      "She usually leave at eight."
+    ],
+    "answer": 0,
+    "why": "Usually stands before the main verb; she leaves."
+  },
+  {
+    "id": 2,
+    "unit": 1,
+    "q": "I wash my face and then ___ my teeth.",
+    "options": [
+      "wear",
+      "brush",
+      "send"
+    ],
+    "answer": 1,
+    "why": "Brush your teeth is a common expression."
+  },
+  {
+    "id": 3,
+    "unit": 2,
+    "q": "We have an appointment ___ Monday.",
+    "options": [
+      "at",
+      "in",
+      "on"
+    ],
+    "answer": 2,
+    "why": "Use on with days."
+  },
+  {
+    "id": 4,
+    "unit": 2,
+    "q": "The class is on Wednesday at 9:00. Which reply is correct?",
+    "options": [
+      "See you on Wednesday at nine.",
+      "See you at Wednesday on nine.",
+      "See you in Wednesday at nine."
+    ],
+    "answer": 0,
+    "why": "On + day, at + time."
+  },
+  {
+    "id": 5,
+    "unit": 3,
+    "q": "___ these shoes cost?",
+    "options": [
+      "How much does",
+      "How much do",
+      "How many does"
+    ],
+    "answer": 1,
+    "why": "These shoes are plural: do."
+  },
+  {
+    "id": 6,
+    "unit": 3,
+    "q": "A bag costs £12. You pay £20 in cash. What do you get back?",
+    "options": [
+      "A receipt for £20 only.",
+      "A new bag for £20.",
+      "£8 change."
+    ],
+    "answer": 2,
+    "why": "Change is the money returned after paying."
+  },
+  {
+    "id": 7,
+    "unit": 4,
+    "q": "We don't have ___ tomatoes.",
+    "options": [
+      "any",
+      "some",
+      "an"
+    ],
+    "answer": 0,
+    "why": "Any is usual in negative statements."
+  },
+  {
+    "id": 8,
+    "unit": 4,
+    "q": "Which ingredient is normally uncountable in English?",
+    "options": [
+      "a carrot",
+      "rice",
+      "an onion"
+    ],
+    "answer": 1,
+    "why": "Rice is usually uncountable."
+  },
+  {
+    "id": 9,
+    "unit": 5,
+    "q": "The sign says: Train to York, 10:15, platform 4. Where do you go?",
+    "options": [
+      "Platform ten.",
+      "The bus stop.",
+      "Platform four."
+    ],
+    "answer": 2,
+    "why": "The platform number is four, not the time."
+  },
+  {
+    "id": 10,
+    "unit": 5,
+    "q": "I go to the station ___ foot.",
+    "options": [
+      "on",
+      "by",
+      "in"
+    ],
+    "answer": 0,
+    "why": "On foot is the fixed expression."
+  },
+  {
+    "id": 11,
+    "unit": 6,
+    "q": "It's cold, ___ I wear a warm jacket.",
+    "options": [
+      "because",
+      "so",
+      "but"
+    ],
+    "answer": 1,
+    "why": "So introduces the result."
+  },
+  {
+    "id": 12,
+    "unit": 6,
+    "q": "Which describes the presence of snow?",
+    "options": [
+      "It is snow on the road.",
+      "There are snow on the road.",
+      "There is snow on the road."
+    ],
+    "answer": 2,
+    "why": "Snow is uncountable, so use there is."
+  },
+  {
+    "id": 13,
+    "unit": 7,
+    "q": "Please ___ the report before noon.",
+    "options": [
+      "send",
+      "sends",
+      "sending"
+    ],
+    "answer": 0,
+    "why": "An instruction begins with the base form."
+  },
+  {
+    "id": 14,
+    "unit": 7,
+    "q": "The manager says: Send the file before two. What is the deadline?",
+    "options": [
+      "After two.",
+      "Before two.",
+      "Tomorrow morning."
+    ],
+    "answer": 1,
+    "why": "Before two states the deadline."
+  },
+  {
+    "id": 15,
+    "unit": 8,
+    "q": "My ear ___.",
+    "options": [
+      "hurt",
+      "hurting",
+      "hurts"
+    ],
+    "answer": 2,
+    "why": "A singular subject takes hurts in Present Simple."
+  },
+  {
+    "id": 16,
+    "unit": 8,
+    "q": "Which sentence politely asks for an appointment?",
+    "options": [
+      "Can I have an appointment, please?",
+      "Can I has an appointment?",
+      "I appointment now."
+    ],
+    "answer": 0,
+    "why": "Can I + base form is a polite request."
+  },
+  {
+    "id": 17,
+    "unit": 9,
+    "q": "She enjoys ___ photos.",
+    "options": [
+      "take",
+      "taking",
+      "to take"
+    ],
+    "answer": 1,
+    "why": "Enjoy + -ing."
+  },
+  {
+    "id": 18,
+    "unit": 9,
+    "q": "Would you like ___ with us?",
+    "options": [
+      "come",
+      "coming",
+      "to come"
+    ],
+    "answer": 2,
+    "why": "Would like + to-infinitive."
+  },
+  {
+    "id": 19,
+    "unit": 10,
+    "q": "I understand the rule, ___ I forget the word.",
+    "options": [
+      "but",
+      "because",
+      "so"
+    ],
+    "answer": 0,
+    "why": "But expresses contrast."
+  },
+  {
+    "id": 20,
+    "unit": 10,
+    "q": "Choose the best explanation of a problem and next action.",
+    "options": [
+      "Words. Problem. Good.",
+      "I forget words, so I will practise every day.",
+      "I practise because so words."
+    ],
+    "answer": 1,
+    "why": "The sentence connects problem and action logically."
+  }
+]

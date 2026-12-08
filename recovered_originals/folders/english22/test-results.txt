@@ -1,0 +1,144 @@
+143 checks passed. Chromium set_content with emulated localStorage. Real microphone and external audio not verified.
+PASS No startup JS errors: []
+PASS Level 03 opens by default
+PASS 10 Level 03 units
+PASS No duplicate DOM IDs
+PASS Unit 1: 20 word cards
+PASS Unit 1: Reading scoring
+PASS Unit 1: Listening scoring
+PASS Unit 1: Grammar scoring
+PASS Unit 1: incomplete mastery blocked
+PASS Unit 2: 20 word cards
+PASS Unit 2: Reading scoring
+PASS Unit 2: Listening scoring
+PASS Unit 2: Grammar scoring
+PASS Unit 2: incomplete mastery blocked
+PASS Unit 3: 20 word cards
+PASS Unit 3: Reading scoring
+PASS Unit 3: Listening scoring
+PASS Unit 3: Grammar scoring
+PASS Unit 3: incomplete mastery blocked
+PASS Unit 4: 20 word cards
+PASS Unit 4: Reading scoring
+PASS Unit 4: Listening scoring
+PASS Unit 4: Grammar scoring
+PASS Unit 4: incomplete mastery blocked
+PASS Unit 5: 20 word cards
+PASS Unit 5: Reading scoring
+PASS Unit 5: Listening scoring
+PASS Unit 5: Grammar scoring
+PASS Unit 5: incomplete mastery blocked
+PASS Unit 6: 20 word cards
+PASS Unit 6: Reading scoring
+PASS Unit 6: Listening scoring
+PASS Unit 6: Grammar scoring
+PASS Unit 6: incomplete mastery blocked
+PASS Unit 7: 20 word cards
+PASS Unit 7: Reading scoring
+PASS Unit 7: Listening scoring
+PASS Unit 7: Grammar scoring
+PASS Unit 7: incomplete mastery blocked
+PASS Unit 8: 20 word cards
+PASS Unit 8: Reading scoring
+PASS Unit 8: Listening scoring
+PASS Unit 8: Grammar scoring
+PASS Unit 8: incomplete mastery blocked
+PASS Unit 9: 20 word cards
+PASS Unit 9: Reading scoring
+PASS Unit 9: Listening scoring
+PASS Unit 9: Grammar scoring
+PASS Unit 9: incomplete mastery blocked
+PASS Unit 10: 20 word cards
+PASS Unit 10: Reading scoring
+PASS Unit 10: Listening scoring
+PASS Unit 10: Grammar scoring
+PASS Unit 10: incomplete mastery blocked
+PASS Recall: avenue
+PASS Recall: square
+PASS Recall: bridge
+PASS Recall: river
+PASS Recall: building
+PASS Recall: entrance
+PASS Recall: exit
+PASS Recall: pavement
+PASS Recall: crossing
+PASS Recall: traffic
+PASS Recall: light
+PASS Recall: block
+PASS Recall: route
+PASS Recall: distance
+PASS Recall: kilometre
+PASS Recall: landmark
+PASS Completed mastery unlocks
+PASS Mastery saved
+PASS AV Level 03 opens
+PASS AV 1: transcript hidden
+PASS AV 1: listening score
+PASS AV 2: transcript hidden
+PASS AV 2: listening score
+PASS AV 3: transcript hidden
+PASS AV 3: listening score
+PASS AV 4: transcript hidden
+PASS AV 4: listening score
+PASS AV 5: transcript hidden
+PASS AV 5: listening score
+PASS AV 6: transcript hidden
+PASS AV 6: listening score
+PASS AV 7: transcript hidden
+PASS AV 7: listening score
+PASS AV 8: transcript hidden
+PASS AV 8: listening score
+PASS AV 9: transcript hidden
+PASS AV 9: listening score
+PASS AV 10: transcript hidden
+PASS AV 10: listening score
+PASS AV stats
+PASS Dialogue MP3 decoded
+PASS Playback rate
+PASS Wrong spelling marked
+PASS Spelling review correct
+PASS Spelling stats
+PASS Review rescheduled
+PASS Speaking self-assessment saved
+PASS Speaking draft restored
+PASS User audio import
+PASS Level 03 AV backup restored
+PASS Malformed backup rejected
+PASS Previous route opens
+PASS Previous daily opens
+PASS Previous words opens
+PASS Previous unit opens
+PASS Previous sources opens
+PASS Previous foundation opens
+PASS Previous daily2 opens
+PASS Previous daily-checkpoint opens
+PASS Previous d2avstudio opens
+PASS Level 01 recall still works
+PASS Level 01 independent stats
+PASS Level 02 recall still works
+PASS Level 02 independent stats
+PASS Level 03 stats unchanged
+PASS 40 independent cumulative questions
+PASS Incomplete exam blocked
+PASS Cumulative exam full score
+PASS All three thresholds passed
+PASS Submission locks answers
+PASS Reset works
+PASS Per-level threshold and remediation
+PASS Mobile no horizontal overflow
+PASS No uncaught JS errors
+PASS 200 unique new entries; no previous 400 entries overlap
+PASS 220 new MP3 files
+PASS All 200 word clips match embedded bytes
+PASS English-International-Level-03-100p.pdf page count
+PASS English-International-Level-03-100p.pdf text bounds
+PASS English-Level-03-Answer-Key-10p.pdf page count
+PASS English-Level-03-Answer-Key-10p.pdf text bounds
+PASS English-Level-03-AV-Practice-30p.pdf page count
+PASS English-Level-03-AV-Practice-30p.pdf text bounds
+PASS English-Level-03-AV-Key-10p.pdf page count
+PASS English-Level-03-AV-Key-10p.pdf text bounds
+PASS English-Levels-01-03-Cumulative-Exam-8p.pdf page count
+PASS English-Levels-01-03-Cumulative-Exam-8p.pdf text bounds
+PASS English-Levels-01-03-Cumulative-Key-4p.pdf page count
+PASS English-Levels-01-03-Cumulative-Key-4p.pdf text bounds

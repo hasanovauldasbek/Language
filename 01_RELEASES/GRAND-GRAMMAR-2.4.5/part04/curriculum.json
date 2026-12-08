@@ -1,0 +1,2884 @@
+[
+  {
+    "en": "Subject and object pronouns",
+    "ru": "Личные и объектные местоимения",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "___ am ready. (I/Me)",
+        "a": "I",
+        "why": "Подлежащее перед am.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "I know Anna. I know ___. (she/her)",
+        "a": "her",
+        "why": "Дополнение после know.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "The boys arrived. ___ are here. (They/Them)",
+        "a": "They",
+        "why": "Подлежащее во множественном числе.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "Please call Tom and me. Call ___. (we/us)",
+        "a": "us",
+        "why": "Tom and me образуют объектную группу.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "Send the file to Mark. Send it to ___. (he/him)",
+        "a": "him",
+        "why": "После to объектная форма.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "T",
+        "q": "Anna checks the list. → замените Anna на местоимение",
+        "a": "She checks the list.",
+        "why": "She заменяет Anna.",
+        "words": []
+      },
+      {
+        "id": "u01-07",
+        "typ": "T",
+        "q": "I see the children. → замените the children",
+        "a": "I see them.",
+        "why": "Them — объектная форма.",
+        "words": []
+      },
+      {
+        "id": "u01-08",
+        "typ": "T",
+        "q": "Tom and I work here. → замените Tom and I",
+        "a": "We work here.",
+        "why": "We — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u01-09",
+        "typ": "T",
+        "q": "The manager thanks Anna and me. → замените Anna and me",
+        "a": "The manager thanks us.",
+        "why": "Us — объектная форма.",
+        "words": []
+      },
+      {
+        "id": "u01-10",
+        "typ": "RQ",
+        "q": "Who greets the visitor? (Lena/Mark)",
+        "a": "Lena",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "RQ",
+        "q": "Who receives a card? (Lena/the visitor)",
+        "a": "Lena",
+        "why": "Her относится к Lena.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "RQ",
+        "q": "What do they discuss? (the appointment/the price)",
+        "a": "the appointment",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "LQ",
+        "q": "Who did I call? (Sam/Ben)",
+        "a": "Sam",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "LQ",
+        "q": "What did he send? (a message/a letter)",
+        "a": "a message",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "LQ",
+        "q": "When did we meet? (at noon/at night)",
+        "a": "at noon",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "X",
+        "q": "Ben and Eva are here. ___ are ready. (They/Them)",
+        "a": "They",
+        "why": "Подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "X",
+        "q": "This gift is for ___. (she/her)",
+        "a": "her",
+        "why": "Объект после предлога.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "X",
+        "q": "I met Alex and Mia. I met ___. (they/them)",
+        "a": "them",
+        "why": "Объектное множественное.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Lena greets a visitor.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "Lena",
+          "visitor.",
+          "greets"
+        ]
+      },
+      {
+        "id": "u01-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "She asks him to wait.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "to",
+          "wait.",
+          "asks",
+          "him"
+        ]
+      },
+      {
+        "id": "u01-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "He gives her a card.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "her",
+          "a",
+          "He",
+          "gives",
+          "card."
+        ]
+      },
+      {
+        "id": "u01-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "They discuss the appointment.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "discuss",
+          "appointment.",
+          "They"
+        ]
+      },
+      {
+        "id": "u01-23",
+        "typ": "E",
+        "q": "[Me] am ready. — замените форму в квадратных скобках.",
+        "a": "I",
+        "why": "Подлежащее перед am.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "E",
+        "q": "I know Anna. I know [she]. — замените форму в квадратных скобках.",
+        "a": "her",
+        "why": "Дополнение после know.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "E",
+        "q": "The boys arrived. [Them] are here. — замените форму в квадратных скобках.",
+        "a": "They",
+        "why": "Подлежащее во множественном числе.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I called Sam.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She",
+        "calls him.",
+        "She выполняет действие; him обозначает получателя звонка."
+      ],
+      [
+        "They",
+        "help us.",
+        "They — подлежащее, us — дополнение."
+      ],
+      [
+        "This is",
+        "for me.",
+        "После for требуется объектная форма."
+      ]
+    ],
+    "contrast": [
+      [
+        "She calls him.",
+        "Her calls he.",
+        "She выполняет действие; him обозначает получателя звонка."
+      ],
+      [
+        "They help us.",
+        "Them help we.",
+        "They — подлежащее, us — дополнение."
+      ],
+      [
+        "This is for me.",
+        "This is for I.",
+        "После for требуется объектная форма."
+      ]
+    ],
+    "rule": "I, you, he, she, it, we, they обозначают подлежащее. Me, you, him, her, it, us, them употребляются как дополнение после глагола или предлога. Не заменяйте подлежащее объектной формой. You и it совпадают по форме в обеих ролях; I всегда пишется с заглавной буквы.",
+    "reading": [
+      "At reception",
+      "Lena greets a visitor. She asks him to wait. He gives her a card. They discuss the appointment."
+    ],
+    "listening": "I called Sam. He sent me a message. We met him at noon.",
+    "S": [
+      "Расскажите, кто работает с вами и кому вы помогаете. Используйте we, they, him или her, us.",
+      "We work together. They send us updates. I help them. My colleague calls me."
+    ],
+    "W": [
+      "Напишите четыре предложения о рабочем контакте; замените повторяющиеся имена местоимениями.",
+      "Mira calls Dan. She asks him a question. He answers her. They agree on a time."
+    ]
+  },
+  {
+    "en": "Possessive determiners",
+    "ru": "Притяжательные определители",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "I have a desk. This is ___ desk. (my/me)",
+        "a": "my",
+        "why": "Определитель перед desk.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "We own a printer. This is ___ printer. (our/us)",
+        "a": "our",
+        "why": "Владелец we.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "Tom has a bike. ___ bike is red. (His/He)",
+        "a": "His",
+        "why": "Принадлежность Tom.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "The laptop has a lid. ___ lid is open. (Its/It's)",
+        "a": "Its",
+        "why": "Притяжательная форма без апострофа.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "They have a room. This is ___ room. (their/them)",
+        "a": "their",
+        "why": "Принадлежность группе.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "T",
+        "q": "The bag belongs to me. → This is ...",
+        "a": "This is my bag.",
+        "why": "My перед bag.",
+        "words": []
+      },
+      {
+        "id": "u02-07",
+        "typ": "T",
+        "q": "The keys belong to Sara. → These are ...",
+        "a": "These are her keys.",
+        "why": "Her перед keys.",
+        "words": []
+      },
+      {
+        "id": "u02-08",
+        "typ": "T",
+        "q": "The plan belongs to us. → This is ...",
+        "a": "This is our plan.",
+        "why": "Our перед plan.",
+        "words": []
+      },
+      {
+        "id": "u02-09",
+        "typ": "T",
+        "q": "The car belongs to them. → This is ...",
+        "a": "This is their car.",
+        "why": "Their перед car.",
+        "words": []
+      },
+      {
+        "id": "u02-10",
+        "typ": "RQ",
+        "q": "Where is my desk? (near the window/near the door)",
+        "a": "near the window",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "RQ",
+        "q": "Whose bag is on the chair? (Sara's/Tom's)",
+        "a": "Sara's",
+        "why": "Her относится к Sara.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "RQ",
+        "q": "What does the team share? (a printer/a phone)",
+        "a": "a printer",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "LQ",
+        "q": "Is our room small or large?",
+        "a": "small",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "LQ",
+        "q": "What colour is my chair? (blue/green)",
+        "a": "blue",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "LQ",
+        "q": "What colour is their table? (white/black)",
+        "a": "white",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "X",
+        "q": "The dog has a bowl. ___ bowl is empty. (Its/It's)",
+        "a": "Its",
+        "why": "Притяжательный определитель.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "X",
+        "q": "You have a ticket. Show ___ ticket. (your/you)",
+        "a": "your",
+        "why": "Перед ticket.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "X",
+        "q": "Mia and I have a project. ___ project is new. (Our/Us)",
+        "a": "Our",
+        "why": "Владелец we.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "My desk is near the window.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "near",
+          "the",
+          "window.",
+          "My",
+          "desk",
+          "is"
+        ]
+      },
+      {
+        "id": "u02-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Sara puts her bag on a chair.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "bag",
+          "puts",
+          "Sara",
+          "her",
+          "chair.",
+          "a"
+        ]
+      },
+      {
+        "id": "u02-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Tom opens his laptop.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "laptop.",
+          "Tom",
+          "his",
+          "opens"
+        ]
+      },
+      {
+        "id": "u02-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Our team shares a printer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "shares",
+          "printer.",
+          "Our",
+          "a",
+          "team"
+        ]
+      },
+      {
+        "id": "u02-23",
+        "typ": "E",
+        "q": "I have a desk. This is [me] desk. — замените форму в квадратных скобках.",
+        "a": "my",
+        "why": "Определитель перед desk.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "E",
+        "q": "We own a printer. This is [us] printer. — замените форму в квадратных скобках.",
+        "a": "our",
+        "why": "Владелец we.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "E",
+        "q": "Tom has a bike. [He] bike is red. — замените форму в квадратных скобках.",
+        "a": "His",
+        "why": "Принадлежность Tom.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Our room is small.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "her",
+        "keys",
+        "Her стоит перед существительным."
+      ],
+      [
+        "their",
+        "office",
+        "Their обозначает принадлежность."
+      ],
+      [
+        "its",
+        "screen",
+        "Its — принадлежность, it's — сокращение."
+      ]
+    ],
+    "contrast": [
+      [
+        "her keys",
+        "she keys",
+        "Her стоит перед существительным."
+      ],
+      [
+        "their office",
+        "them office",
+        "Their обозначает принадлежность."
+      ],
+      [
+        "its screen",
+        "it's screen",
+        "Its — принадлежность, it's — сокращение."
+      ]
+    ],
+    "rule": "My, your, his, her, its, our, their стоят перед существительным: my desk. Они согласуются с владельцем, а не с количеством предметов. His подходит для владельца-мужчины, her — для женщины, its — для животного или предмета без указания пола. Its без апострофа; it's означает it is или it has.",
+    "reading": [
+      "A shared office",
+      "My desk is near the window. Sara puts her bag on a chair. Tom opens his laptop. Our team shares a printer."
+    ],
+    "listening": "Our room is small. My chair is blue. Their table is white.",
+    "S": [
+      "Опишите своё рабочее место и место коллеги. Используйте my, his или her, our, their.",
+      "My desk is clean. Her chair is new. Our office is quiet. Their room is next door."
+    ],
+    "W": [
+      "Составьте сообщение о принадлежности четырёх предметов, затем замените владельца одного предмета.",
+      "My folder is here. Her pen is blue. Our printer works. Their files are ready. His pen is blue."
+    ]
+  },
+  {
+    "en": "Possessive pronouns",
+    "ru": "Самостоятельные притяжательные формы",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "That is my bag. It is ___. (my/mine)",
+        "a": "mine",
+        "why": "Самостоятельная форма.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "Those are your keys. They are ___. (your/yours)",
+        "a": "yours",
+        "why": "Заменяет your keys.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "This is her chair. It is ___. (her/hers)",
+        "a": "hers",
+        "why": "Заменяет her chair.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "These are our tickets. They are ___. (our/ours)",
+        "a": "ours",
+        "why": "Заменяет our tickets.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "That is their car. It is ___. (their/theirs)",
+        "a": "theirs",
+        "why": "Заменяет their car.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "T",
+        "q": "This is my notebook. → This notebook is ...",
+        "a": "This notebook is mine.",
+        "why": "Mine вместо my notebook.",
+        "words": []
+      },
+      {
+        "id": "u03-07",
+        "typ": "T",
+        "q": "These are her shoes. → These shoes are ...",
+        "a": "These shoes are hers.",
+        "why": "Hers вместо her shoes.",
+        "words": []
+      },
+      {
+        "id": "u03-08",
+        "typ": "T",
+        "q": "That is his coat. → That coat is ...",
+        "a": "That coat is his.",
+        "why": "His не изменяется.",
+        "words": []
+      },
+      {
+        "id": "u03-09",
+        "typ": "T",
+        "q": "These are our documents. → These documents are ...",
+        "a": "These documents are ours.",
+        "why": "Ours вместо our documents.",
+        "words": []
+      },
+      {
+        "id": "u03-10",
+        "typ": "RQ",
+        "q": "Which bag is mine? (black/blue)",
+        "a": "black",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "RQ",
+        "q": "What is hers? (the umbrella/the keys)",
+        "a": "the umbrella",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "RQ",
+        "q": "What belongs to them? (the boxes/the bag)",
+        "a": "the boxes",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "LQ",
+        "q": "What colour is your pen? (red/black)",
+        "a": "red",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "LQ",
+        "q": "What is mine? (the notebook/the pen)",
+        "a": "the notebook",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "LQ",
+        "q": "Whose are the other books? (ours/theirs)",
+        "a": "ours",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "X",
+        "q": "These gloves are ___. (her/hers)",
+        "a": "hers",
+        "why": "Самостоятельная форма.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "X",
+        "q": "Is this ___ phone? (yours/your)",
+        "a": "your",
+        "why": "Перед существительным.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "X",
+        "q": "That bicycle is ___. (his/he)",
+        "a": "his",
+        "why": "His заменяет his bicycle.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "This black bag is mine.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "mine.",
+          "bag",
+          "black",
+          "is",
+          "This"
+        ]
+      },
+      {
+        "id": "u03-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The blue umbrella is hers.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "hers.",
+          "umbrella",
+          "The",
+          "blue"
+        ]
+      },
+      {
+        "id": "u03-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "These keys are yours.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "keys",
+          "These",
+          "are",
+          "yours."
+        ]
+      },
+      {
+        "id": "u03-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The brown boxes are theirs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "theirs.",
+          "brown",
+          "The",
+          "are",
+          "boxes"
+        ]
+      },
+      {
+        "id": "u03-23",
+        "typ": "E",
+        "q": "That is my bag. It is [my]. — замените форму в квадратных скобках.",
+        "a": "mine",
+        "why": "Самостоятельная форма.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "E",
+        "q": "Those are your keys. They are [your]. — замените форму в квадратных скобках.",
+        "a": "yours",
+        "why": "Заменяет your keys.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "E",
+        "q": "This is her chair. It is [her]. — замените форму в квадратных скобках.",
+        "a": "hers",
+        "why": "Заменяет her chair.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The red pen is yours.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "This folder",
+        "is mine.",
+        "Mine заменяет my folder."
+      ],
+      [
+        "Her phone",
+        "is new.",
+        "Перед phone нужна her."
+      ],
+      [
+        "These seats",
+        "are theirs.",
+        "Theirs пишется без апострофа."
+      ]
+    ],
+    "contrast": [
+      [
+        "This folder is mine.",
+        "This folder is my.",
+        "Mine заменяет my folder."
+      ],
+      [
+        "Her phone is new.",
+        "Hers phone is new.",
+        "Перед phone нужна her."
+      ],
+      [
+        "These seats are theirs.",
+        "These seats are their's.",
+        "Theirs пишется без апострофа."
+      ]
+    ],
+    "rule": "Mine, yours, his, hers, ours, theirs заменяют целую именную группу: This is my pen → This is mine. Перед существительным нужны my, your, his, her, our, their. У самостоятельных форм hers, ours, theirs нет апострофа. His имеет одну форму в обеих ролях; самостоятельное its редко используется.",
+    "reading": [
+      "Lost property",
+      "This black bag is mine. The blue umbrella is hers. These keys are yours. The brown boxes are theirs."
+    ],
+    "listening": "The red pen is yours. This notebook is mine. The other books are ours.",
+    "S": [
+      "Разыграйте ситуацию в бюро находок. Назовите владельцев четырёх предметов с mine, yours, hers, ours.",
+      "This bag is mine. Is that pen yours? The phone is hers. These books are ours."
+    ],
+    "W": [
+      "Опишите четыре предмета двумя способами: с определителем и самостоятельным местоимением.",
+      "This is my pen. It is mine. That is her bag. It is hers. These are our keys. They are ours. Those are their books. They are theirs."
+    ]
+  },
+  {
+    "en": "Reflexive pronouns",
+    "ru": "Возвратные местоимения",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "I taught ___. (myself/me)",
+        "a": "myself",
+        "why": "Объект совпадает с I.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "She introduced ___. (herself/himself)",
+        "a": "herself",
+        "why": "Подлежащее she.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "The children dressed ___. (themselves/ourselves)",
+        "a": "themselves",
+        "why": "Подлежащее they.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "We did it by ___. (ourselves/ourself)",
+        "a": "ourselves",
+        "why": "Форма для we.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "You two can help ___. (yourselves/yourself)",
+        "a": "yourselves",
+        "why": "Множественное you.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "T",
+        "q": "I made it without help. → use by myself",
+        "a": "I made it by myself.",
+        "why": "By myself = самостоятельно.",
+        "words": []
+      },
+      {
+        "id": "u04-07",
+        "typ": "T",
+        "q": "She completed it without help. → use by herself",
+        "a": "She completed it by herself.",
+        "why": "By herself.",
+        "words": []
+      },
+      {
+        "id": "u04-08",
+        "typ": "T",
+        "q": "We solved it without help. → use by ourselves",
+        "a": "We solved it by ourselves.",
+        "why": "By ourselves.",
+        "words": []
+      },
+      {
+        "id": "u04-09",
+        "typ": "T",
+        "q": "They organised it without help. → use by themselves",
+        "a": "They organised it by themselves.",
+        "why": "By themselves.",
+        "words": []
+      },
+      {
+        "id": "u04-10",
+        "typ": "RQ",
+        "q": "What did I learn? (to type/to cook)",
+        "a": "to type",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "RQ",
+        "q": "What did Nina practise? (speaking/drawing)",
+        "a": "speaking",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "RQ",
+        "q": "What did the children make? (cards/slides)",
+        "a": "cards",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "LQ",
+        "q": "What did I check? (the file/the door)",
+        "a": "the file",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "LQ",
+        "q": "Who introduced himself? (Leo/Tim)",
+        "a": "Leo",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "LQ",
+        "q": "Who finished the work? (we/they)",
+        "a": "we",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "X",
+        "q": "Ben looked at ___ in the mirror. (himself/hisself)",
+        "a": "himself",
+        "why": "Возвратная форма he.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "X",
+        "q": "Please send it to ___. (me/myself)",
+        "a": "me",
+        "why": "Подлежащее просьбы you.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "X",
+        "q": "We enjoyed ___ at the party. (ourselves/ourself)",
+        "a": "ourselves",
+        "why": "Форма для we.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "I taught myself to type.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "taught",
+          "I",
+          "type.",
+          "myself"
+        ]
+      },
+      {
+        "id": "u04-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Nina trained herself to speak clearly.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Nina",
+          "herself",
+          "to",
+          "clearly.",
+          "trained",
+          "speak"
+        ]
+      },
+      {
+        "id": "u04-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "We prepared the slides ourselves.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "ourselves.",
+          "slides",
+          "prepared",
+          "the",
+          "We"
+        ]
+      },
+      {
+        "id": "u04-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The children made cards by themselves.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "cards",
+          "children",
+          "made",
+          "by",
+          "themselves."
+        ]
+      },
+      {
+        "id": "u04-23",
+        "typ": "E",
+        "q": "I taught [me]. — замените форму в квадратных скобках.",
+        "a": "myself",
+        "why": "Объект совпадает с I.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "E",
+        "q": "She introduced [himself]. — замените форму в квадратных скобках.",
+        "a": "herself",
+        "why": "Подлежащее she.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "E",
+        "q": "The children dressed [ourselves]. — замените форму в квадратных скобках.",
+        "a": "themselves",
+        "why": "Подлежащее they.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I checked the file myself.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "He",
+        "hurt himself.",
+        "Нормативная форма himself."
+      ],
+      [
+        "We prepared",
+        "it ourselves.",
+        "Для we используется ourselves."
+      ],
+      [
+        "Please",
+        "contact me.",
+        "Получатель не совпадает с подлежащим you."
+      ]
+    ],
+    "contrast": [
+      [
+        "He hurt himself.",
+        "He hurt hisself.",
+        "Нормативная форма himself."
+      ],
+      [
+        "We prepared it ourselves.",
+        "We prepared it ourself.",
+        "Для we используется ourselves."
+      ],
+      [
+        "Please contact me.",
+        "Please contact myself.",
+        "Получатель не совпадает с подлежащим you."
+      ]
+    ],
+    "rule": "Myself, yourself, himself, herself, itself, ourselves, yourselves, themselves обозначают совпадение подлежащего и объекта: She taught herself. By myself означает без помощи или в одиночку. Возвратная форма может усиливать подлежащее: I did it myself. Не используйте myself вместо обычного me в списке получателей.",
+    "reading": [
+      "Learning independently",
+      "I taught myself to type. Nina trained herself to speak clearly. We prepared the slides ourselves. The children made cards by themselves."
+    ],
+    "listening": "I checked the file myself. Leo introduced himself. We finished the work ourselves.",
+    "S": [
+      "Расскажите, чему вы научились самостоятельно, и что ваша команда сделала без помощи.",
+      "I taught myself to type. We prepared the report ourselves. I checked it myself."
+    ],
+    "W": [
+      "Напишите четыре примера с возвратным местоимением: совпадение объекта, усиление, by + форма, множественное число.",
+      "She introduced herself. I wrote it myself. He works by himself. They taught themselves."
+    ]
+  },
+  {
+    "en": "Demonstratives",
+    "ru": "Указательные формы",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "___ book here is mine. (This/These)",
+        "a": "This",
+        "why": "Близкий предмет в единственном числе.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "___ boxes here are heavy. (This/These)",
+        "a": "These",
+        "why": "Близкие предметы во множественном.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "___ tree over there is tall. (That/Those)",
+        "a": "That",
+        "why": "Один дальний предмет.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "___ seats over there are free. (That/Those)",
+        "a": "Those",
+        "why": "Дальние предметы во множественном.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "___ information here is useful. (This/These)",
+        "a": "This",
+        "why": "Information неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "T",
+        "q": "This ticket is valid. → plural",
+        "a": "These tickets are valid.",
+        "why": "These + plural + are.",
+        "words": []
+      },
+      {
+        "id": "u05-07",
+        "typ": "T",
+        "q": "That folder is closed. → plural",
+        "a": "Those folders are closed.",
+        "why": "Those + plural + are.",
+        "words": []
+      },
+      {
+        "id": "u05-08",
+        "typ": "T",
+        "q": "These phones are new. → singular",
+        "a": "This phone is new.",
+        "why": "This + singular + is.",
+        "words": []
+      },
+      {
+        "id": "u05-09",
+        "typ": "T",
+        "q": "Those boxes are open. → singular",
+        "a": "That box is open.",
+        "why": "That + singular + is.",
+        "words": []
+      },
+      {
+        "id": "u05-10",
+        "typ": "RQ",
+        "q": "What colour is this pen? (blue/red)",
+        "a": "blue",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "RQ",
+        "q": "Are these notebooks cheap or expensive?",
+        "a": "cheap",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "RQ",
+        "q": "Where are those folders? (on the bottom shelf/on the table)",
+        "a": "on the bottom shelf",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "LQ",
+        "q": "What is comfortable? (the chair/the desk)",
+        "a": "the chair",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "LQ",
+        "q": "Are those desks old or new?",
+        "a": "new",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "LQ",
+        "q": "What is bright? (the lamps/the chairs)",
+        "a": "the lamps",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "X",
+        "q": "___ shoes here fit me. (This/These)",
+        "a": "These",
+        "why": "Plural и близость.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "X",
+        "q": "___ water here is cold. (This/These)",
+        "a": "This",
+        "why": "Неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "X",
+        "q": "Those books ___ useful. (is/are)",
+        "a": "are",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "This pen is blue.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "This",
+          "pen",
+          "blue.",
+          "is"
+        ]
+      },
+      {
+        "id": "u05-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "These notebooks are cheap.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "notebooks",
+          "These",
+          "cheap."
+        ]
+      },
+      {
+        "id": "u05-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "That shelf is high.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "shelf",
+          "high.",
+          "That"
+        ]
+      },
+      {
+        "id": "u05-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Those folders are on the bottom shelf.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "bottom",
+          "folders",
+          "the",
+          "are",
+          "shelf.",
+          "Those"
+        ]
+      },
+      {
+        "id": "u05-23",
+        "typ": "E",
+        "q": "[These] book here is mine. — замените форму в квадратных скобках.",
+        "a": "This",
+        "why": "Близкий предмет в единственном числе.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "E",
+        "q": "[This] boxes here are heavy. — замените форму в квадратных скобках.",
+        "a": "These",
+        "why": "Близкие предметы во множественном.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "E",
+        "q": "[Those] tree over there is tall. — замените форму в квадратных скобках.",
+        "a": "That",
+        "why": "Один дальний предмет.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "This chair is comfortable.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "this",
+        "folder",
+        "Единственное число требует this."
+      ],
+      [
+        "those",
+        "chairs",
+        "Множественное число требует those."
+      ],
+      [
+        "These",
+        "are ready.",
+        "These требует are."
+      ]
+    ],
+    "contrast": [
+      [
+        "this folder",
+        "these folder",
+        "Единственное число требует this."
+      ],
+      [
+        "those chairs",
+        "that chairs",
+        "Множественное число требует those."
+      ],
+      [
+        "These are ready.",
+        "These is ready.",
+        "These требует are."
+      ]
+    ],
+    "rule": "This/these обычно обозначают близкие предметы или текущую ситуацию, that/those — более удалённые или ранее упомянутые. This и that сочетаются с единственным числом и неисчисляемыми существительными; these и those — с множественным. Формы работают перед существительным и самостоятельно. Контекст важнее физического расстояния.",
+    "reading": [
+      "Choosing supplies",
+      "This pen is blue. These notebooks are cheap. That shelf is high. Those folders are on the bottom shelf."
+    ],
+    "listening": "This chair is comfortable. Those desks are new. These lamps are bright.",
+    "S": [
+      "Покажите четыре предмета рядом и вдали, используя this, that, these, those.",
+      "This is my desk. These are my notes. That is a door. Those are the chairs."
+    ],
+    "W": [
+      "Опишите помещение четырьмя указательными конструкциями; преобразуйте одну во множественное число.",
+      "This chair is free. That desk is clean. These files are ready. Those lamps are new. These chairs are free."
+    ]
+  },
+  {
+    "en": "Indefinite pronouns",
+    "ru": "Неопределённые местоимения",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "___ is at the door. (Someone/Something)",
+        "a": "Someone",
+        "why": "Речь о человеке.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "Is there ___ in the box? (anything/anyone) (предмет)",
+        "a": "anything",
+        "why": "Неопределённый предмет.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "Everyone ___ here. (is/are)",
+        "a": "is",
+        "why": "Единственное число.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "I need something ___. (useful/use)",
+        "a": "useful",
+        "why": "Прилагательное после something.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "No one ___ the answer. (knows/know)",
+        "a": "knows",
+        "why": "No one + singular.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "T",
+        "q": "I don't see anything. → use nothing without don't",
+        "a": "I see nothing.",
+        "why": "No- уже отрицает.",
+        "words": []
+      },
+      {
+        "id": "u06-07",
+        "typ": "T",
+        "q": "I didn't hear anyone. → use no one without didn't",
+        "a": "I heard no one.",
+        "why": "Одно отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-08",
+        "typ": "T",
+        "q": "All the people are ready. → use everyone",
+        "a": "Everyone is ready.",
+        "why": "Singular verb.",
+        "words": []
+      },
+      {
+        "id": "u06-09",
+        "typ": "T",
+        "q": "All the things are clean. → use everything",
+        "a": "Everything is clean.",
+        "why": "Singular verb.",
+        "words": []
+      },
+      {
+        "id": "u06-10",
+        "typ": "RQ",
+        "q": "What did someone leave? (a note/a key)",
+        "a": "a note",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "RQ",
+        "q": "Where is everyone? (at lunch/at home)",
+        "a": "at lunch",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "RQ",
+        "q": "Is everything ready? (yes/no)",
+        "a": "yes",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "LQ",
+        "q": "When did someone call? (at nine/at ten)",
+        "a": "at nine",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "LQ",
+        "q": "Did anybody answer? (yes/no)",
+        "a": "no",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "LQ",
+        "q": "Is everything fine now? (yes/no)",
+        "a": "yes",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "X",
+        "q": "Something ___ wrong. (is/are)",
+        "a": "is",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "X",
+        "q": "I didn't find ___. (anything/nothing)",
+        "a": "anything",
+        "why": "После didn't нейтральное any-.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "X",
+        "q": "We need someone ___. (reliable/reliably)",
+        "a": "reliable",
+        "why": "Прилагательное после someone.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Someone left a note.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "left",
+          "Someone",
+          "a",
+          "note."
+        ]
+      },
+      {
+        "id": "u06-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Everyone is at lunch.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "lunch.",
+          "at",
+          "Everyone"
+        ]
+      },
+      {
+        "id": "u06-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Nothing is on the desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Nothing",
+          "desk.",
+          "on",
+          "the",
+          "is"
+        ]
+      },
+      {
+        "id": "u06-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Everything is ready for the meeting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Everything",
+          "for",
+          "is",
+          "meeting.",
+          "the",
+          "ready"
+        ]
+      },
+      {
+        "id": "u06-23",
+        "typ": "E",
+        "q": "[Something] is at the door. — замените форму в квадратных скобках.",
+        "a": "Someone",
+        "why": "Речь о человеке.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "E",
+        "q": "Is there [anyone] in the box?  (предмет) — замените форму в квадратных скобках.",
+        "a": "anything",
+        "why": "Неопределённый предмет.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "E",
+        "q": "Everyone [are] here. — замените форму в квадратных скобках.",
+        "a": "is",
+        "why": "Единственное число.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Someone called at nine.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Everyone",
+        "is ready.",
+        "Everyone согласуется с singular verb."
+      ],
+      [
+        "I",
+        "know nothing.",
+        "В стандартном английском не удваиваем отрицание."
+      ],
+      [
+        "something",
+        "useful",
+        "Прилагательное после something."
+      ]
+    ],
+    "contrast": [
+      [
+        "Everyone is ready.",
+        "Everyone are ready.",
+        "Everyone согласуется с singular verb."
+      ],
+      [
+        "I know nothing.",
+        "I don't know nothing.",
+        "В стандартном английском не удваиваем отрицание."
+      ],
+      [
+        "something useful",
+        "useful something",
+        "Прилагательное после something."
+      ]
+    ],
+    "rule": "Someone, anyone, no one, everyone обозначают людей; something, anything, nothing, everything — предметы и явления. Обычно some- используется в утверждениях, any- в нейтральных вопросах и отрицаниях; no- уже несёт отрицание. Эти формы требуют глагола в единственном числе. Прилагательное ставится после: something useful. Singular they может далее обозначать человека неизвестного пола.",
+    "reading": [
+      "A quiet office",
+      "Someone left a note. Everyone is at lunch. Nothing is on the desk. Everything is ready for the meeting."
+    ],
+    "listening": "Someone called at nine. Nobody answered the phone. Everything is fine now.",
+    "S": [
+      "Расскажите о ситуации, когда кто-то оставил сообщение, никто не ответил и всё разрешилось.",
+      "Someone called me. Nobody answered. I found something useful. Everything is fine now."
+    ],
+    "W": [
+      "Напишите четыре фразы о подготовке встречи с someone, anyone, nothing, everyone.",
+      "Someone sent an email. Did anyone read it? Nothing is missing. Everyone is ready."
+    ]
+  },
+  {
+    "en": "Relative pronouns",
+    "ru": "Относительные местоимения",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "The person ___ helped me is here. (who/which)",
+        "a": "who",
+        "why": "Человек.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "The file, ___ is large, is ready. (which/that)",
+        "a": "which",
+        "why": "Запятые исключают that.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "The student ___ bag is lost is here. (whose/who's)",
+        "a": "whose",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "The machine ___ stopped is old. (which/who)",
+        "a": "which",
+        "why": "Предмет.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "My sister, ___ lives in Rome, is visiting. (who/that)",
+        "a": "who",
+        "why": "Уточняющее придаточное.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "T",
+        "q": "The man called. He is my boss. → use who",
+        "a": "The man who called is my boss.",
+        "why": "Who — подлежащее придаточного.",
+        "words": []
+      },
+      {
+        "id": "u07-07",
+        "typ": "T",
+        "q": "The printer broke. It is old. → use which",
+        "a": "The printer which broke is old.",
+        "why": "Which относится к printer.",
+        "words": []
+      },
+      {
+        "id": "u07-08",
+        "typ": "T",
+        "q": "The woman owns the shop. She is here. → use who after The woman",
+        "a": "The woman who owns the shop is here.",
+        "why": "Who связывает предложения.",
+        "words": []
+      },
+      {
+        "id": "u07-09",
+        "typ": "T",
+        "q": "The book is on the desk. I bought it. → use that after The book",
+        "a": "The book that I bought is on the desk.",
+        "why": "That — объект придаточного.",
+        "words": []
+      },
+      {
+        "id": "u07-10",
+        "typ": "RQ",
+        "q": "What is the woman's job? (designer/engineer)",
+        "a": "designer",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "RQ",
+        "q": "Who owns the laptop? (the company/the woman)",
+        "a": "the company",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "RQ",
+        "q": "Is the project small or large?",
+        "a": "small",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "LQ",
+        "q": "What is the man's job? (technician/driver)",
+        "a": "technician",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "LQ",
+        "q": "Is the device ready? (yes/no)",
+        "a": "yes",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "LQ",
+        "q": "Who is waiting? (the customer/the technician)",
+        "a": "the customer",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "X",
+        "q": "The team member ___ wrote this is absent. (who/which)",
+        "a": "who",
+        "why": "Человек.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "X",
+        "q": "The bridge, ___ opened last year, is busy. (which/that)",
+        "a": "which",
+        "why": "Уточнение с запятыми.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "X",
+        "q": "The person ___ ticket is missing is here. (whose/who's)",
+        "a": "whose",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The woman who joined our team is a designer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "designer.",
+          "who",
+          "team",
+          "woman",
+          "is",
+          "a",
+          "joined",
+          "our"
+        ]
+      },
+      {
+        "id": "u07-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "She uses a laptop which belongs to the company.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "to",
+          "laptop",
+          "a",
+          "company.",
+          "the",
+          "belongs",
+          "uses",
+          "which"
+        ]
+      },
+      {
+        "id": "u07-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Her colleague, who is an engineer, helps her.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "her.",
+          "helps",
+          "an",
+          "is",
+          "colleague,",
+          "engineer,",
+          "Her",
+          "who"
+        ]
+      },
+      {
+        "id": "u07-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The project that they manage is small.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "manage",
+          "that",
+          "small.",
+          "they",
+          "is",
+          "project"
+        ]
+      },
+      {
+        "id": "u07-23",
+        "typ": "E",
+        "q": "The person [which] helped me is here. — замените форму в квадратных скобках.",
+        "a": "who",
+        "why": "Человек.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "E",
+        "q": "The file, [that] is large, is ready. — замените форму в квадратных скобках.",
+        "a": "which",
+        "why": "Запятые исключают that.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "E",
+        "q": "The student [who's] bag is lost is here. — замените форму в квадратных скобках.",
+        "a": "whose",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The man who called is a technician.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The woman who",
+        "called is here.",
+        "Who для человека."
+      ],
+      [
+        "The laptop, which",
+        "is new, works.",
+        "В уточняющем придаточном that не используется."
+      ],
+      [
+        "a man whose",
+        "car broke down",
+        "Whose — принадлежность, who's = who is/has."
+      ]
+    ],
+    "contrast": [
+      [
+        "The woman who called is here.",
+        "The woman which called is here.",
+        "Who для человека."
+      ],
+      [
+        "The laptop, which is new, works.",
+        "The laptop, that is new, works.",
+        "В уточняющем придаточном that не используется."
+      ],
+      [
+        "a man whose car broke down",
+        "a man who's car broke down",
+        "Whose — принадлежность, who's = who is/has."
+      ]
+    ],
+    "rule": "Who связывает определительное придаточное с человеком, which — с предметом или животным; that может заменять who/which в ограничительных придаточных. Whose обозначает принадлежность. В уточняющих придаточных с запятыми that не употребляется. Объектное относительное местоимение в ограничительной конструкции иногда опускается, подлежащное — нет.",
+    "reading": [
+      "A new colleague",
+      "The woman who joined our team is a designer. She uses a laptop which belongs to the company. Her colleague, who is an engineer, helps her. The project that they manage is small."
+    ],
+    "listening": "The man who called is a technician. The device that he fixed is ready. The customer whose device broke is waiting.",
+    "S": [
+      "Опишите человека, предмет и владельца с who, which, whose.",
+      "I know a person who speaks French. I use a tool which saves time. I met a woman whose team won."
+    ],
+    "W": [
+      "Соедините четыре пары простых предложений в три-четыре предложения с relative clauses.",
+      "I have a colleague who designs websites. The phone that I use is old. My boss, who lives nearby, walks to work. The man whose bag is lost needs help."
+    ]
+  },
+  {
+    "en": "Interrogative pronouns",
+    "ru": "Вопросительные местоимения",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "___ called you? (Who/Whose)",
+        "a": "Who",
+        "why": "Вопрос о человеке.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "___ is this jacket? (Whose/Who's)",
+        "a": "Whose",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "___ of these two is yours? (Which/Who)",
+        "a": "Which",
+        "why": "Ограниченный выбор предметов.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "___ happened yesterday? (What/Whose)",
+        "a": "What",
+        "why": "Вопрос о событии.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "Who ___ you invite yesterday? (did/do)",
+        "a": "did",
+        "why": "Past Simple, вопрос к объекту.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "T",
+        "q": "Sara called me. → ask about Sara",
+        "a": "Who called me?",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u08-07",
+        "typ": "T",
+        "q": "I called Sara. → ask about Sara",
+        "a": "Who did I call?",
+        "why": "Вопрос к объекту в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u08-08",
+        "typ": "T",
+        "q": "This is Tom's bag. → ask whose bag",
+        "a": "Whose bag is this?",
+        "why": "Whose + noun.",
+        "words": []
+      },
+      {
+        "id": "u08-09",
+        "typ": "T",
+        "q": "The red one is mine. → ask which one",
+        "a": "Which one is mine?",
+        "why": "Which при выборе.",
+        "words": []
+      },
+      {
+        "id": "u08-10",
+        "typ": "RQ",
+        "q": "Which question asks about a person? (Who/What)",
+        "a": "Who",
+        "why": "Первый вопрос.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "RQ",
+        "q": "Which question asks about a price? (What/Whose)",
+        "a": "What",
+        "why": "Второй вопрос.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "RQ",
+        "q": "Which question asks about ownership? (Whose/Which)",
+        "a": "Whose",
+        "why": "Последний вопрос.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "LQ",
+        "q": "What was sent? (the form/the card)",
+        "a": "the form",
+        "why": "Первый вопрос.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "LQ",
+        "q": "What must be correct? (the file/the number)",
+        "a": "the file",
+        "why": "Второй вопрос.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "LQ",
+        "q": "What is ringing? (the phone/the bell)",
+        "a": "the phone",
+        "why": "Последний вопрос.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "X",
+        "q": "___ lives here? (Who/Whom)",
+        "a": "Who",
+        "why": "Вопрос к подлежащему.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "X",
+        "q": "___ keys are these? (Whose/Who's)",
+        "a": "Whose",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "X",
+        "q": "Which of these two ___ you prefer? (do/does)",
+        "a": "do",
+        "why": "You + do.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Who runs the service desk?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Who",
+          "runs",
+          "desk?",
+          "the",
+          "service"
+        ]
+      },
+      {
+        "id": "u08-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "What does the service cost?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cost?",
+          "service",
+          "What",
+          "does",
+          "the"
+        ]
+      },
+      {
+        "id": "u08-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Which form do I need?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Which",
+          "need?",
+          "I",
+          "do",
+          "form"
+        ]
+      },
+      {
+        "id": "u08-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Whose signature is required?",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Whose",
+          "is",
+          "signature",
+          "required?"
+        ]
+      },
+      {
+        "id": "u08-23",
+        "typ": "E",
+        "q": "[Whose] called you? — замените форму в квадратных скобках.",
+        "a": "Who",
+        "why": "Вопрос о человеке.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "E",
+        "q": "[Who's] is this jacket? — замените форму в квадратных скобках.",
+        "a": "Whose",
+        "why": "Принадлежность.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "E",
+        "q": "[Who] of these two is yours? — замените форму в квадратных скобках.",
+        "a": "Which",
+        "why": "Ограниченный выбор предметов.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Who sent the form?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Who",
+        "called you?",
+        "Вопрос к подлежащему без вспомогательного do."
+      ],
+      [
+        "Whose bag",
+        "is this?",
+        "Whose спрашивает о владельце."
+      ],
+      [
+        "What",
+        "happened?",
+        "What является подлежащим; do не нужно."
+      ]
+    ],
+    "contrast": [
+      [
+        "Who called you?",
+        "Who did call you? (нейтральный вопрос)",
+        "Вопрос к подлежащему без вспомогательного do."
+      ],
+      [
+        "Whose bag is this?",
+        "Who's bag is this?",
+        "Whose спрашивает о владельце."
+      ],
+      [
+        "What happened?",
+        "What did happen? (нейтральный вопрос)",
+        "What является подлежащим; do не нужно."
+      ]
+    ],
+    "rule": "Who спрашивает о человеке, what — о предмете или открытом выборе, which — о выборе из ограниченного набора, whose — о принадлежности. Whom — формальная объектная форма; в разговоре обычно who. В вопросе к подлежащему who не требует do/does: Who called? В вопросе к объекту нужен обычный вопросительный порядок: Who did you call?",
+    "reading": [
+      "Asking for help",
+      "Who runs the service desk? What does the service cost? Which form do I need? Whose signature is required?"
+    ],
+    "listening": "Who sent the form? Which file is correct? Whose phone is ringing?",
+    "S": [
+      "Задайте четыре вопроса в офисе: о человеке, предмете, выборе из двух и владельце.",
+      "Who called? What is missing? Which form do we need? Whose bag is this?"
+    ],
+    "W": [
+      "Напишите вопросы к субъекту и объекту, затем два вопроса о выборе и принадлежности.",
+      "Who sent the letter? Who did you call? Which file is correct? Whose name is on it?"
+    ]
+  },
+  {
+    "en": "Reciprocal and substitute forms",
+    "ru": "Взаимные и замещающие формы",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The two friends trust ___. (each other/itself)",
+        "a": "each other",
+        "why": "Взаимное действие.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "I want the green ___. (one/ones) (один блокнот)",
+        "a": "one",
+        "why": "Единственное число.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "Which shoes? The blue ___. (one/ones)",
+        "a": "ones",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "We write to ___. (each other/itself)",
+        "a": "each other",
+        "why": "Взаимное общение.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "This pen is broken. I need a new ___. (one/ones)",
+        "a": "one",
+        "why": "Заменяет pen.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "T",
+        "q": "I want the small bag. → replace bag with one",
+        "a": "I want the small one.",
+        "why": "One заменяет bag.",
+        "words": []
+      },
+      {
+        "id": "u09-07",
+        "typ": "T",
+        "q": "I prefer the red shoes. → replace shoes with ones",
+        "a": "I prefer the red ones.",
+        "why": "Ones заменяет shoes.",
+        "words": []
+      },
+      {
+        "id": "u09-08",
+        "typ": "T",
+        "q": "Anna helps Ben and Ben helps Anna. → They ...",
+        "a": "They help each other.",
+        "why": "Взаимное действие.",
+        "words": []
+      },
+      {
+        "id": "u09-09",
+        "typ": "T",
+        "q": "We call one another every week. → use each other",
+        "a": "We call each other every week.",
+        "why": "Обе взаимные формы допустимы.",
+        "words": []
+      },
+      {
+        "id": "u09-10",
+        "typ": "RQ",
+        "q": "Who helps Dan? (Mira/Leo)",
+        "a": "Mira",
+        "why": "Взаимное действие.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "RQ",
+        "q": "How many laptops? (two/three)",
+        "a": "two",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "RQ",
+        "q": "Which one does Mira prefer? (the small one/the larger one)",
+        "a": "the small one",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "LQ",
+        "q": "Do we know each other? (yes/no)",
+        "a": "yes",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "LQ",
+        "q": "Which colour did I choose? (red/blue)",
+        "a": "red",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "LQ",
+        "q": "Did Sara choose one or more than one? (one/more than one)",
+        "a": "more than one",
+        "why": "Ones — plural.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "X",
+        "q": "The two teams support ___. (each other/itself)",
+        "a": "each other",
+        "why": "Взаимное действие.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "X",
+        "q": "I prefer the cheaper ___. (one/ones) (один билет)",
+        "a": "one",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "X",
+        "q": "These chairs are old. We need new ___. (one/ones)",
+        "a": "ones",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Mira and Dan help each other.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Dan",
+          "and",
+          "each",
+          "Mira",
+          "help",
+          "other."
+        ]
+      },
+      {
+        "id": "u09-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "They compare two laptops.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "laptops.",
+          "They",
+          "compare",
+          "two"
+        ]
+      },
+      {
+        "id": "u09-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Mira prefers the small one.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "small",
+          "Mira",
+          "prefers",
+          "the",
+          "one."
+        ]
+      },
+      {
+        "id": "u09-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Dan likes the larger one.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "larger",
+          "Dan",
+          "likes",
+          "one.",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-23",
+        "typ": "E",
+        "q": "The two friends trust [itself]. — замените форму в квадратных скобках.",
+        "a": "each other",
+        "why": "Взаимное действие.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "E",
+        "q": "I want the green [ones].  (один блокнот) — замените форму в квадратных скобках.",
+        "a": "one",
+        "why": "Единственное число.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "E",
+        "q": "Which shoes? The blue [one]. — замените форму в квадратных скобках.",
+        "a": "ones",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We know each other well.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "They help",
+        "each other.",
+        "В первом случае помогают друг другу, во втором — самим себе."
+      ],
+      [
+        "the",
+        "red one",
+        "One для одного исчисляемого предмета."
+      ],
+      [
+        "the",
+        "small ones",
+        "Ones для нескольких предметов."
+      ]
+    ],
+    "contrast": [
+      [
+        "They help each other.",
+        "They help themselves. (иной смысл)",
+        "В первом случае помогают друг другу, во втором — самим себе."
+      ],
+      [
+        "the red one",
+        "the red ones (один предмет)",
+        "One для одного исчисляемого предмета."
+      ],
+      [
+        "the small ones",
+        "the small one (несколько предметов)",
+        "Ones для нескольких предметов."
+      ]
+    ],
+    "rule": "Each other и one another выражают взаимное действие: They help each other. Themselves означает действие на самих себя, не обязательно друг на друга. One/ones заменяют ранее названное исчисляемое существительное; one — singular, ones — plural. Не заменяйте неисчисляемое information формой one. В формальном тексте повтор существительного иногда яснее местоимения.",
+    "reading": [
+      "Two partners",
+      "Mira and Dan help each other. They compare two laptops. Mira prefers the small one. Dan likes the larger one."
+    ],
+    "listening": "We know each other well. I chose the red one. Sara chose the blue ones.",
+    "S": [
+      "Расскажите о сотрудничестве двух коллег и выборе двух предметов, используя each other, one, ones.",
+      "We help each other. I prefer the small one. My colleague likes the large ones."
+    ],
+    "W": [
+      "Напишите короткий диалог о выборе товаров и взаимопомощи; используйте one, ones, each other.",
+      "We need pens. I prefer the black ones. Which notebook? The blue one. We can help each other choose."
+    ]
+  },
+  {
+    "en": "Reference in professional writing",
+    "ru": "Ясность местоимений в документах",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The printer is broken. ___ needs repair. (It/He)",
+        "a": "It",
+        "why": "Предмет.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "The applicants are waiting. ___ have tickets. (They/It)",
+        "a": "They",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "An applicant called. They ___ a question. (have/has)",
+        "a": "have",
+        "why": "Singular they + have.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "The plan changed. This ___ affects the budget. (change/changed)",
+        "a": "change",
+        "why": "This + noun уточняет событие.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The team sent its report. ___ report is ready. (Its/It's)",
+        "a": "Its",
+        "why": "Притяжательная форма.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "T",
+        "q": "The system failed. It caused a delay. → replace It with This failure",
+        "a": "The system failed. This failure caused a delay.",
+        "why": "Явный референт.",
+        "words": []
+      },
+      {
+        "id": "u10-07",
+        "typ": "T",
+        "q": "The deadline moved. It affects the team. → replace It with This change",
+        "a": "The deadline moved. This change affects the team.",
+        "why": "Уточнение смысла.",
+        "words": []
+      },
+      {
+        "id": "u10-08",
+        "typ": "T",
+        "q": "The applicant has a question. → use They as next sentence subject: need help",
+        "a": "They need help.",
+        "why": "Singular they + base verb.",
+        "words": []
+      },
+      {
+        "id": "u10-09",
+        "typ": "T",
+        "q": "Mira told Lena she would call. → clarify that Mira would call",
+        "a": "Mira told Lena that Mira would call.",
+        "why": "Убираем двусмысленность.",
+        "words": []
+      },
+      {
+        "id": "u10-10",
+        "typ": "RQ",
+        "q": "What does the problem affect? (the website/the printer)",
+        "a": "the website",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "RQ",
+        "q": "Who is checking the website? (the technicians/the customers)",
+        "a": "the technicians",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "RQ",
+        "q": "When will they send an update? (tomorrow/today)",
+        "a": "tomorrow",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "LQ",
+        "q": "What failed? (the application/the printer)",
+        "a": "the application",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "LQ",
+        "q": "What did the failure delay? (the work/the call)",
+        "a": "the work",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "LQ",
+        "q": "Who is fixing it? (the engineer/the visitor)",
+        "a": "the engineer",
+        "why": "Последнее предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "X",
+        "q": "A caller left a message. They ___ a reply. (need/needs)",
+        "a": "need",
+        "why": "Singular they согласуется как they.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "X",
+        "q": "The file is missing. ___ needs to be found. (It/They)",
+        "a": "It",
+        "why": "Singular предмет.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "X",
+        "q": "The figures changed. This ___ affects our plan. (change/changing)",
+        "a": "change",
+        "why": "Явная именная группа.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The team found a problem.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "team",
+          "The",
+          "found",
+          "problem.",
+          "a"
+        ]
+      },
+      {
+        "id": "u10-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "This problem affects the website.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "problem",
+          "the",
+          "website.",
+          "affects",
+          "This"
+        ]
+      },
+      {
+        "id": "u10-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The technicians are checking it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "checking",
+          "are",
+          "technicians",
+          "it.",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "They will send an update tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "an",
+          "They",
+          "send",
+          "will",
+          "tomorrow.",
+          "update"
+        ]
+      },
+      {
+        "id": "u10-23",
+        "typ": "E",
+        "q": "The printer is broken. [He] needs repair. — замените форму в квадратных скобках.",
+        "a": "It",
+        "why": "Предмет.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "E",
+        "q": "The applicants are waiting. [It] have tickets. — замените форму в квадратных скобках.",
+        "a": "They",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "E",
+        "q": "An applicant called. They [has] a question. — замените форму в квадратных скобках.",
+        "a": "have",
+        "why": "Singular they + have.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The application failed.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The delay affected the",
+        "schedule. This delay was unexpected.",
+        "This delay явно указывает на задержку."
+      ],
+      [
+        "Each applicant should",
+        "bring their ID.",
+        "Their — притяжательная форма, they're = they are."
+      ],
+      [
+        "The printer stopped.",
+        "It needs repair.",
+        "It обозначает предмет без персонификации."
+      ]
+    ],
+    "contrast": [
+      [
+        "The delay affected the schedule. This delay was unexpected.",
+        "The delay affected the schedule. It was unexpected. (неясно, что именно)",
+        "This delay явно указывает на задержку."
+      ],
+      [
+        "Each applicant should bring their ID.",
+        "Each applicant should bring they're ID.",
+        "Their — притяжательная форма, they're = they are."
+      ],
+      [
+        "The printer stopped. It needs repair.",
+        "The printer stopped. He needs repair.",
+        "It обозначает предмет без персонификации."
+      ]
+    ],
+    "rule": "Местоимение должно иметь понятный референт. Если рядом два возможных лица или предмета, повторите имя или существительное: Mira told Lena that Mira would call. It используется для предмета, they — для множественного числа и человека неизвестного пола; singular they согласуется с are/have. This + существительное помогает ясно обозначить ранее описанное событие. В официальном тексте избегайте необоснованной двусмысленности.",
+    "reading": [
+      "A project update",
+      "The team found a problem. This problem affects the website. The technicians are checking it. They will send an update tomorrow."
+    ],
+    "listening": "The application failed. This failure delayed the work. The engineer is fixing it.",
+    "S": [
+      "Дайте краткий статус проекта: проблема, её последствия, ответственные, следующее действие. Используйте ясные референты.",
+      "The server failed. This failure delayed the launch. The engineers are fixing it. They will report tomorrow."
+    ],
+    "W": [
+      "Напишите статус из пяти предложений. Проверьте, что каждое it, they, this указывает на однозначный объект.",
+      "The report is ready. It contains three tables. The managers have reviewed it. They requested one change. This change will be made today."
+    ]
+  }
+]

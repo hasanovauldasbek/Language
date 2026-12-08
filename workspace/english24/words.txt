@@ -1,0 +1,209 @@
+article|артикль|An article can change the meaning.
+object|предмет|I found an object on the desk.
+item|единица, предмет|The item is on sale.
+umbrella stand|подставка для зонтов|There is an umbrella stand by the door.
+engineer|инженер|She is an engineer.
+artist|художник|An artist lives here.
+architect|архитектор|We met an architect.
+mechanic|механик|The mechanic fixed the car.
+university|университет|He works at a university.
+European|европейский|It is a European company.
+honour|честь|It is an honour to be here.
+honest person|честный человек|An honest person tells the truth.
+instrument|инструмент|This is a musical instrument.
+appliance|бытовой прибор|The appliance is switched off.
+container|контейнер|I need a container for the parts.
+device|устройство|The device is under the table.
+visitor centre|центр для посетителей|There is a visitor centre near the lake.
+entrance hall|вестибюль|We met in the entrance hall.
+region|регион|The region is growing.
+capital|столица|The capital has a large airport.
+---
+information|информация|We need some information.
+equipment|оборудование|The equipment is new.
+furniture|мебель|There is some furniture in the room.
+transportation|транспортные перевозки|Transportation costs money.
+research|исследовательская деятельность|Research takes time.
+knowledge|знания|Knowledge grows with practice.
+literature|литература|She studies English literature.
+luggage tag|багажная бирка|I need a luggage tag.
+material|материал|This material is strong.
+resource|ресурс|Water is a valuable resource.
+wood|древесина|The table is made of wood.
+metal|металл|The frame is made of metal.
+plastic|пластик|We recycle plastic.
+fabric|ткань|This fabric is soft.
+cloth|ткань, тряпка|Use a clean cloth.
+flour|мука|We need some flour.
+butter|сливочное масло|There is some butter in the fridge.
+chewing gum|жевательная резинка|There is some chewing gum in the packet.
+loaf|буханка|I bought a loaf of bread.
+packet|пакет|She opened a packet of flour.
+---
+quantity|количество|We need a larger quantity.
+portion|порция|I would like a small portion.
+litre|литр|We need a litre of milk.
+gram|грамм|Add one gram of salt.
+kilogram|килограмм|The bag weighs a kilogram.
+percent|процент|Ten percent of the budget is reserved.
+half|половина|Half of the seats are empty.
+quarter|четверть|A quarter of the room is free.
+several|несколько|Several people are waiting.
+fewer|меньше (исчисляемые)|We need fewer chairs.
+less|меньше (неисчисляемые)|We need less sugar.
+plenty|много, в достатке|There is plenty of space.
+enough|достаточно|We have enough food.
+extra|дополнительный|We need an extra table.
+supply|запас, снабжение|The supply of water is limited.
+stock|запас товара|The shop has enough stock.
+shortage|нехватка|There is a shortage of staff.
+surplus|излишек|We have a surplus of paper.
+measure|измерять|Measure the length first.
+capacity|вместимость|The hall has a capacity of fifty.
+---
+mine|мой, моя вещь|The red folder is mine.
+yours|твой, ваш|Is this pencil yours?
+hers|её (принадлежность)|The blue bag is hers.
+ours|наш|The larger room is ours.
+theirs|их|The tickets are theirs.
+myself|сам, себя|I made it myself.
+yourself|сам, себя|Please introduce yourself.
+himself|сам, себя|He hurt himself.
+herself|сама, себя|She wrote it herself.
+ourselves|сами, себя|We prepared it ourselves.
+themselves|сами, себя|They introduced themselves.
+owner|владелец|The owner is waiting outside.
+belong|принадлежать|These keys belong to me.
+property|имущество|This is private property.
+possess|владеть|They possess useful skills.
+shared|общий|This is a shared space.
+private|частный|The garden is private.
+individual|отдельный человек|Each individual has a task.
+each|каждый|Each student has a pen.
+mutual|взаимный|We have mutual respect.
+---
+accurate|точный|The figures are accurate.
+accurately|точно|She measured the table accurately.
+precise|точный, чёткий|Give a precise answer.
+precisely|точно|He explained the rule precisely.
+rapid|быстрый|The city has seen rapid growth.
+rapidly|быстро|The city is growing rapidly.
+slow|медленный|The service is slow today.
+slowly|медленно|Please speak slowly.
+soft|мягкий|The blanket is soft.
+softly|тихо, мягко|She spoke softly.
+clear|ясный|The instructions are clear.
+clearly|ясно|Please speak clearly.
+correctly|правильно|He answered correctly.
+carefully|внимательно|Read the label carefully.
+fluently|бегло|She speaks English fluently.
+fluent|беглый|He is fluent in English.
+quality|качество|The quality is good.
+performance|результативность|We reviewed the team's performance.
+efficient|эффективный|This method is efficient.
+efficiently|эффективно|The team works efficiently.
+---
+wide|широкий|The street is wide.
+narrow|узкий|This path is narrow.
+deep|глубокий|The river is deep.
+shallow|мелкий|The pool is shallow.
+heavy|тяжёлый|The box is heavy.
+lightweight|лёгкий по весу|This bag is lightweight.
+strong|сильный, прочный|The shelf is strong.
+weak|слабый|The signal is weak.
+reliable|надёжный|This machine is reliable.
+practical|практичный|The smaller car is practical.
+useful|полезный|This chart is useful.
+useless|бесполезный|The broken tool is useless.
+modern|современный|The building is modern.
+traditional|традиционный|They make traditional bread.
+simple|простой|The design is simple.
+complex|сложный|The process is complex.
+cheaply|дёшево|We can travel cheaply by bus.
+value|ценность|The second option offers good value.
+feature|характеристика|Safety is an important feature.
+criteria|критерии|We have three criteria for the decision.
+---
+obligation|обязанность|We have an obligation to help.
+permission|разрешение|You need permission to enter.
+prohibition|запрет|The sign shows a prohibition.
+mandatory|обязательный|The safety course is mandatory.
+optional|необязательный|The second activity is optional.
+necessary|необходимый|A helmet is necessary here.
+unnecessary|ненужный|This step is unnecessary.
+allowed|разрешённый|Visitors are allowed inside.
+forbidden|запрещённый|Smoking is forbidden here.
+protect|защищать|Wear gloves to protect your hands.
+helmet|шлем|You must wear a helmet.
+gloves|перчатки|You should wear gloves.
+mask|маска|You need a mask for this task.
+warning|предупреждение|Read the warning carefully.
+instruction|инструкция|Follow the instruction.
+procedure|процедура|The procedure is simple.
+regulation|нормативное правило|We must follow the regulation.
+policy|политика, правило|Read the company policy.
+compulsory|обязательный|Attendance is compulsory.
+permission slip|письменное разрешение|Bring a permission slip.
+---
+enquiry|запрос|I have an enquiry about the course.
+interview|собеседование|The interview begins at noon.
+respond|отвечать|Please respond to the question.
+verify|проверять, подтверждать|We need to verify the details.
+confirmation|подтверждение|We need written confirmation.
+exact|точный|What is the exact date?
+specific|конкретный|Ask a specific question.
+general|общий|This is a general question.
+relevant|относящийся к делу|Is this fact relevant?
+irrelevant|не относящийся к делу|That detail is irrelevant.
+missing detail|недостающая деталь|We need the missing detail.
+source|источник|What is the source of this information?
+fact|факт|Is that a fact?
+proof|доказательство|Do you have proof?
+doubt|сомнение|I have a doubt about the figures.
+assume|предполагать|Do not assume the answer.
+assumption|предположение|The plan rests on an assumption.
+uncertain|неуверенный|I am uncertain about the date.
+certainty|уверенность|We cannot answer with certainty.
+inquiry form|форма запроса|Please fill in the inquiry form.
+---
+above|над|The clock is above the door.
+below|ниже|The label is below the screen.
+beneath|под|The box is beneath the shelf.
+beside|рядом|The chair is beside the window.
+within|в пределах|Finish within an hour.
+beyond|за пределами|The park is beyond the bridge.
+towards|по направлению к|Walk towards the station.
+through|через, сквозь|Walk through the entrance.
+along|вдоль|Walk along the river.
+against|прислонившись к, против|The ladder is against the wall.
+onto|на (движение)|Put the box onto the shelf.
+into|внутрь|Put the documents into the folder.
+out of|из|Take the key out of the bag.
+around|вокруг|Walk around the building.
+during|во время|Do not talk during the test.
+since|с (момента)|The shop has been open since nine.
+until|до|Wait until noon.
+throughout|на протяжении|The office is open throughout the week.
+via|через, посредством|Send the document via email.
+per|на, за единицу|The price is ten dollars per person.
+---
+avoid|избегать|Avoid making the same mistake.
+refuse|отказываться|He refused to sign the form.
+manage|суметь, управлять|She managed to finish on time.
+fail|не суметь|He failed to answer the question.
+offer assistance|предложить помощь|We can offer assistance.
+practise|практиковаться|She practises speaking daily.
+keep|продолжать, хранить|Keep working on the task.
+stop doing|прекратить действие|Please stop doing that.
+continue|продолжать|We can continue working.
+allow|разрешать|They allow visitors to enter.
+prevent|предотвращать|The lock prevents people from entering.
+encourage|поощрять|We encourage students to read.
+persuade|убеждать|She persuaded him to join.
+refuse permission|отказать в разрешении|They may refuse permission.
+intend to|намереваться|I intend to apply next week.
+consider doing|рассматривать возможность|We will consider doing the work ourselves.
+finish doing|закончить действие|Finish doing your homework first.
+worth|стоящий, достойный|The book is worth reading.
+capable|способный|She is capable of leading the team.
+independent|самостоятельный|He is an independent learner.

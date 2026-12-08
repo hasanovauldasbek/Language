@@ -1,0 +1,230 @@
+# Main and subordinate clauses|Главные и придаточные части
+R|Главная часть может стоять самостоятельно; придаточная зависит от другой части. Subordinators because, although, when, if вводят зависимую часть. Если она стоит перед главной, обычно ставится запятая. Не оставляйте придаточную часть отдельным предложением в формальном письме.
+F|We stayed inside [because/because of] it was raining.|Because + clause.
+F|[Although/Despite] it was late, we continued.|Although + clause.
+F|Call me [when/during] you arrive.|When + clause.
+F|[If/In case of] you need help, call us.|If + clause.
+F|We left [after/during] the meeting ended.|After + clause.
+X|[Before/During] you sign, read the terms.|Before + clause.
+X|She waited [until/within] the bus arrived.|Until + clause.
+X|We stopped [because/because of] the road was closed.|Because + finite clause.
+READ|A delayed visit|We waited inside because the rain was heavy.|Why did we wait inside?|because the rain was heavy
+R2|When the bus arrived, we collected our bags.|When did we collect our bags?|when the bus arrived
+R2|Although the journey was long, the driver remained calm.|Who remained calm?|the driver
+R4|We called the host after we arrived.
+L|I checked the agenda before the meeting began.|What did I check?|the agenda
+L2|When the guests arrived, I offered tea.|What did I offer?|tea
+L2|I stayed until the discussion ended.|How long did I stay?|until the discussion ended
+T|Объедините с because: We waited. The room was locked.|We waited because the room was locked.|Причина.
+T|Начните с When: I called her when I arrived.|When I arrived, I called her.|Запятая после начального придаточного.
+T|Соедините фрагменты: Although it was late. We continued.|Although it was late, we continued.|Придаточная требует главной части.
+T|Замените because of на because: We stayed home because of the rain. Используйте it was raining.|We stayed home because it was raining.|Because + clause.
+S|Расскажите о поездке с when, because и although.|When I arrived, I called my friend. We waited because the bus was late. Although it was cold, we stayed outside.
+W|Напишите четыре связанные фразы о задержке и её причинах.|We postponed the visit because the room was unavailable. When the technician arrived, we checked the equipment. Although the delay was inconvenient, the meeting went ahead. We left after it ended.
+# Defining relative clauses|Определительные придаточные
+R|Defining relative clause уточняет, о каком человеке или предмете речь. Who — о людях, which — о предметах, that — в обоих случаях в определительных конструкциях. Запятые не нужны. Если относительное слово является дополнением, его часто можно опустить.
+F|The person [who/which] called is my tutor.|Who относится к человеку.
+F|The file [which/who] contains the figures is on the desk.|Which относится к предмету.
+F|The woman [who/whose] works here is my friend.|Who — подлежащее.
+F|The device that I [bought/bought it] works well.|Не повторяем дополнение.
+F|The man who [lives/live] next door is a doctor.|Согласование с man.
+X|The book [which/who] explains the rule is useful.|Which — предмет.
+X|The student who [needs/need] help is waiting.|Согласование.
+X|The message that she [sent/sent it] was brief.|Относительное слово замещает дополнение.
+READ|Finding the right document|The file that contains the budget is on the server.|Where is the budget file?|on the server
+R2|The analyst who prepared it is on leave.|Who is on leave?|the analyst
+R2|The colleague who checks the invoices can help.|Who can help?|the colleague who checks the invoices
+R4|We need the version that was updated yesterday.
+L|The woman who manages bookings is named Sara.|What is her name?|Sara
+L2|The room which has a projector is available.|What does the room have?|a projector
+L2|The guest who requested the room arrives at ten.|When does the guest arrive?|at ten
+T|Объедините с who: The man is my tutor. He called yesterday.|The man who called yesterday is my tutor.|Who заменяет he.
+T|Объедините с which: The file is ready. It contains the results.|The file which contains the results is ready.|Which — subject.
+T|Уберите относительное слово: The book that I read was useful.|The book I read was useful.|That — object.
+T|Исправьте: The report that I sent it was short.|The report that I sent was short.|Не дублируйте object.
+S|Опишите коллегу, документ и предмет с относительными придаточными.|The colleague who helps me is Nora. The file that I use is on the server. The device which prints labels is new.
+W|Составьте список трёх требований к системе с defining clauses.|We need a system that stores tasks. The employees who use it need training. The report which lists the deadlines must be easy to read.
+# Non-defining relative clauses|Неопределительные придаточные
+R|Non-defining clauses дают дополнительную информацию о уже определённом лице или предмете. Они выделяются запятыми, не допускают that и не допускают опускания относительного слова. Which может относиться ко всей предыдущей ситуации.
+F|Nora, [who/that] works here, is on leave.|Non-defining: who.
+F|The new server, [which/that] arrived yesterday, is ready.|Non-defining: which.
+F|Ben, [whose/who] office is upstairs, will join us.|Whose + noun.
+F|The report was late, [which/that] caused a delay.|Which относится к ситуации.
+F|Sara, whom we [met/met her] yesterday, is a tutor.|Whom заменяет дополнение.
+X|Our office, [which/that] is near the station, is open.|Which после запятой.
+X|Mia, [who/that] is the manager, approved it.|Who, не that.
+X|The printer failed, [which/what] delayed the work.|Which относится к факту.
+READ|A new colleague|Maya, who joined us on Monday, works in finance.|Where does Maya work?|in finance
+R2|Her desk, which is near the window, has a new computer.|Where is her desk?|near the window
+R2|Her tutor, whose name is Ben, checks her work.|What is her tutor's name?|Ben
+R4|She completed her training early, which pleased the manager.
+L|The library, which opens at nine, is near the park.|When does the library open?|at nine
+L2|The librarian, who speaks English, offered help.|Who offered help?|the librarian
+L2|The guide was free, which surprised us.|What was free?|the guide
+T|Объедините с who и запятыми: Nora is my sister. She lives in London.|Nora, who lives in London, is my sister.|Дополнительная информация.
+T|Исправьте: The server, that arrived yesterday, works well.|The server, which arrived yesterday, works well.|Non-defining требует which.
+T|Объедините с which: The printer broke. This delayed the work.|The printer broke, which delayed the work.|Which относится ко всей части.
+T|Добавьте запятые: Ben who is our tutor lives nearby. (Ben уже известен)|Ben, who is our tutor, lives nearby.|Дополнительная информация об известном лице.
+S|Представьте знакомого коллегу и два известных предмета, добавляя информацию.|Sara, who works in finance, is my colleague. Our server, which is new, works well.
+W|Напишите короткое представление проекта с двумя non-defining clauses.|The new platform, which was launched in May, stores requests. Nora, who manages the project, prepares weekly reports.
+# Whose, where, when and prepositions|Относительные связи и предлоги
+R|Whose обозначает принадлежность, where — место, when — время. После предлога в формальном стиле возможны whom и which: the person to whom I spoke. В нейтральной речи предлог часто остаётся в конце: the person I spoke to. Не добавляйте лишнее местоимение there.
+F|The person [whose/who] laptop failed called IT.|Whose + noun.
+F|The office [where/which] we work is small.|Where = in which.
+F|I remember the day [when/where] we met.|When относится ко времени.
+F|The person to [whom/that] I spoke was helpful.|После предлога whom.
+F|This is the room where we [meet/meet there].|Where уже обозначает место.
+X|The colleague [whose/whom] desk is empty is away.|Whose + noun.
+X|The topic about [which/that] we spoke was important.|После предлога which.
+X|The year [when/where] I started was 2020.|When — время.
+READ|An office directory|The room where we hold interviews is upstairs.|Where is the interview room?|upstairs
+R2|The person whose office is next door is the director.|Who is next door?|the director
+R2|The day when the new policy begins is Monday.|When does the policy begin?|Monday
+R4|The colleague to whom we sent the email has replied.
+L|The town where I grew up has a small library.|What does the town have?|a small library
+L2|The teacher whose class I attended was kind.|Who was kind?|the teacher
+L2|The year when I finished school was 2018.|When did I finish school?|2018
+T|Объедините с whose: The woman is here. Her bag is missing.|The woman whose bag is missing is here.|Принадлежность.
+T|Используйте where: This is the room. We meet in this room.|This is the room where we meet.|Where заменяет место.
+T|Перестройте формально: The person I spoke to was kind. Используйте to whom.|The person to whom I spoke was kind.|Предлог + whom.
+T|Исправьте: The room where we meet there is small.|The room where we meet is small.|Уберите лишнее there.
+S|Опишите место работы, день важного события и знакомого с whose.|The office where I work is near the park. I remember the day when I started. The colleague whose desk is next to mine is Ben.
+W|Создайте справочную запись из трёх предложений с where, whose и to whom.|The room where interviews take place is upstairs. The employee whose office is nearby can help. The person to whom requests should be sent is the coordinator.
+# Content clauses|Изъяснительные придаточные
+R|That-clause передаёт содержание мысли, сообщения или факта: I believe that it works. В ряде случаев that можно опустить. Whether/if вводят косвенный общий вопрос; после предлога обычно whether. Встроенный вопрос имеет прямой порядок слов.
+F|I believe [that/to] the plan is feasible.|Believe + that-clause.
+F|She asked [whether/that] the room was free. (yes/no question)|Whether вводит вопрос.
+F|We discussed [whether/that] to postpone the meeting.|Whether + to-infinitive.
+F|I know where the office [is/is it].|Прямой порядок слов.
+F|The decision depends on [whether/if] the budget is approved.|После предлога whether.
+X|He explained [that/to] the device was broken.|Explain + that.
+X|Tell me what you [need/do you need].|Встроенный вопрос.
+X|We must decide [whether/that] to proceed.|Whether + to.
+READ|A decision meeting|The manager believes that the new system is useful.|What does the manager believe?|that the new system is useful
+R2|The team discussed whether to extend the trial.|What did the team discuss?|whether to extend the trial
+R2|Nora explained that the budget was limited.|What did Nora explain?|that the budget was limited
+R4|They agreed to decide after the review.
+L|Ben asked whether the train was late.|What did Ben ask?|whether the train was late
+L2|Mia explained that the timetable had changed.|What had changed?|the timetable
+L2|He wanted to know when the next train left.|What did he want to know?|when the next train left
+T|Объедините с that: I think this. The plan is feasible.|I think that the plan is feasible.|That-clause.
+T|Встроенный вопрос: Where is the room? Начните I know.|I know where the room is.|Прямой порядок.
+T|Передайте дилемму: Should we leave? Начните We must decide whether.|We must decide whether to leave.|Whether + to.
+T|Исправьте: She asked where was the office.|She asked where the office was.|Порядок слов.
+S|Сформулируйте мнение, факт и вопрос с придаточными.|I think that the plan is clear. I know where the room is. I wonder whether the guests have arrived.
+W|Напишите сводку принятия решения, используя that, whether и wh-clause.|The manager believes that the project is feasible. We must decide whether to extend the trial. The analyst will explain how the costs were calculated.
+# Time clauses|Придаточные времени
+R|When, before, after, while, until, as soon as описывают временную связь. В будущих придаточных времени обычно используется Present Simple или Present Perfect, не will. While описывает одновременность; until — продолжение до момента; as soon as — немедленную последовательность.
+F|I will call when I [arrive/will arrive].|Present Simple для будущего ориентира.
+F|Wait until the train [stops/will stop].|Until + present.
+F|[While/During] I was working, she called.|While + clause.
+F|Send the file as soon as it [is/will be] ready.|As soon as + present.
+F|We left after the meeting [ended/end].|Завершённое прошлое.
+X|Before you [leave/will leave], check the door.|Before + present.
+X|I will wait until she [comes/will come].|Until + present.
+X|[When/During] the alarm rang, we left.|When + clause.
+READ|A delivery schedule|We will call the driver when the goods arrive.|When will we call the driver?|when the goods arrive
+R2|Before we unload them, we will check the labels.|What will we check?|the labels
+R2|We will update the records as soon as the check is complete.|When will we update the records?|as soon as the check is complete
+R4|The driver will wait until we sign the form.
+L|I will send the message when I reach the office.|When will I send the message?|when I reach the office
+L2|I will check the address before I send it.|What will I check?|the address
+L2|I will call again as soon as I receive a reply.|When will I call again?|as soon as I receive a reply
+T|Исправьте: I will call when I will arrive.|I will call when I arrive.|Future time clause.
+T|Начните с Before: Check the file before you send it.|Before you send it, check the file.|Запятая после начальной части.
+T|Объедините с while: I was reading. She was writing.|While I was reading, she was writing.|Одновременность.
+T|Объедините с until: I waited. The bus arrived.|I waited until the bus arrived.|Действие до момента.
+S|Опишите последовательность подготовки встречи.|Before I book the room, I will check the schedule. When the guests arrive, I will welcome them. I will send the minutes after the meeting ends.
+W|Составьте инструкцию с четырьмя временными придаточными.|Check the labels before you unload the goods. Call the manager when the goods arrive. Update the system as soon as you finish. Wait until the manager confirms the record.
+# Reason and result clauses|Причина и следствие
+R|Because, since и as могут вводить причину. So соединяет причину и результат; so + adjective/adverb + that и such + noun phrase + that выражают степень с результатом. Because of требует именную группу. Не соединяйте в одной обычной паре because и so.
+F|We stayed home [because/because of] it was snowing.|Because + clause.
+F|The room was [so/such] cold that we left.|So + adjective.
+F|It was [such/so] a difficult task that we asked for help.|Such + noun phrase.
+F|The printer failed, [so/because of] we used another one.|So вводит следствие.
+F|We delayed the visit [because of/because] the storm.|Because of + noun phrase.
+X|He spoke [so/such] quietly that I could not hear.|So + adverb.
+X|It was [such/so] a long queue that we left.|Such + a + adjective + noun.
+X|We cancelled the trip [because/because of] the road was blocked.|Because + clause.
+READ|A printing problem|The printer was so slow that we missed the deadline.|Why did we miss the deadline?|the printer was so slow
+R2|We used another printer because the first one stopped.|Why did we use another printer?|because the first one stopped
+R2|It was such a busy morning that we had no break.|What did we not have?|a break
+R4|We reported the fault, so the technician came.
+L|The hall was so noisy that we moved outside.|Where did we move?|outside
+L2|We arrived late because of the traffic.|Why did we arrive late?|because of the traffic
+L2|The host was busy, so we waited.|What did we do?|waited
+T|Объедините с because: We left. It was noisy.|We left because it was noisy.|Причина.
+T|Объедините с so: The printer failed. We called IT.|The printer failed, so we called IT.|Следствие.
+T|Объедините с so...that: The room was very hot. We opened the window.|The room was so hot that we opened the window.|So + adjective + that.
+T|Исправьте: It was so a difficult task that we stopped.|It was such a difficult task that we stopped.|Such + noun phrase.
+S|Опишите проблему, причину и результат.|We arrived late because the bus broke down. The room was so busy that we waited outside. The host came, so we entered.
+W|Подготовьте краткое объяснение задержки с because, so и so...that.|The delivery was delayed because the road was closed. The delay was so long that we changed the schedule. The supplier confirmed a new date, so we informed the client.
+# Purpose clauses|Придаточные цели
+R|So that + subject + modal/verb выражает цель, особенно если действующие лица различны. In order that — более формальная модель. To + V1 подходит, когда цель относится к субъекту главного действия. So that не следует путать с so...that степени.
+F|I spoke slowly [so that/so much] everyone could understand.|So that + subject.
+F|We sent a map so that the guests [could/could to] find us.|Modal + V1.
+F|She saved a copy [to/for to] keep a backup.|Общий субъект: to.
+F|He opened the door so that we [could/can to] enter.|Could + V1.
+F|We will provide instructions in order [that/to that] users can register.|In order that + clause.
+X|I wrote it down [so that/so many] you could remember.|Purpose clause.
+X|She called [to/for] confirm the date.|To + V1.
+X|Please speak clearly so that everyone [can/can to] hear.|Modal + V1.
+READ|Preparing a workshop|We sent the agenda so that participants could prepare.|Why did we send the agenda?|so that participants could prepare
+R2|We booked a larger room so that everyone could sit comfortably.|Why did we book a larger room?|so that everyone could sit comfortably
+R2|Nora printed a checklist to guide the discussion.|Why did Nora print a checklist?|to guide the discussion
+R4|The facilitator shared examples in order that participants could practise.
+L|I sent a message so that Ben could find the address.|Who needed to find the address?|Ben
+L2|I brought a charger so that he could use his phone.|What did I bring?|a charger
+L2|He arrived early to meet the host.|Why did he arrive early?|to meet the host
+T|Объедините с so that: I printed the notes. The guests could read them.|I printed the notes so that the guests could read them.|Разные субъекты.
+T|Сократите цель: I called so that I could confirm the time. Используйте to.|I called to confirm the time.|Один субъект.
+T|Исправьте: I spoke slowly so that he could to understand.|I spoke slowly so that he could understand.|Modal + V1.
+T|Замените to на so that I could: I saved the file to read it later.|I saved the file so that I could read it later.|Развёрнутая цель.
+S|Объясните, как организуете обучение, используя so that и to.|I print examples so that learners can practise. I check the room to avoid delays.
+W|Напишите план мероприятия, указав цели для разных участников.|We will send reminders so that guests can arrive on time. We will test the projector to avoid interruptions. We will share a summary so that absent colleagues can review the discussion.
+# Concession and contrast clauses|Уступка и противопоставление
+R|Although/even though + clause выражают уступку. Despite/in spite of + noun или -ing. Whereas и while могут противопоставлять факты. Не используйте although и but для соединения одной пары частей. Even if означает гипотетическое условие, а even though — известный факт.
+F|[Although/Despite] the task was difficult, we finished.|Although + clause.
+F|[Despite/Although] the delay, we finished.|Despite + noun.
+F|[Even though/Even if] the system failed yesterday, we recovered the data. (known fact)|Even though — факт.
+F|The first plan is cheap, [whereas/because of] the second is faster.|Whereas — контраст.
+F|[In spite of/Although] being tired, she continued.|In spite of + -ing.
+X|[Although/Despite] it was expensive, we bought it.|Although + clause.
+X|[Despite/Even though] the rain, we went outside.|Despite + noun.
+X|Even [if/though] it rains tomorrow, we will go. (hypothetical)|Even if — гипотеза.
+READ|Two options|Although the first option is cheap, it is slow.|Which option is cheap?|the first option
+R2|The second is faster, whereas the first is easier to install.|Which option is faster?|the second
+R2|Despite the high cost, we prefer the second option.|Which option do we prefer?|the second option
+R4|Even if the price rises, we will review it again.
+L|Although the train was late, we reached the office.|Where did we arrive?|the office
+L2|Despite the traffic, Ben arrived early.|Who arrived early?|Ben
+L2|The bus was cheaper, whereas the taxi was faster.|Which was faster?|the taxi
+T|Объедините с although: It was cold. We went outside.|Although it was cold, we went outside.|Уступка.
+T|Замените although на despite: Although it was raining, we continued. Используйте the rain.|Despite the rain, we continued.|Despite + noun.
+T|Объедините с whereas: Plan A is cheaper. Plan B is faster.|Plan A is cheaper, whereas Plan B is faster.|Контраст.
+T|Исправьте: Although it was late, but we continued.|Although it was late, we continued.|Уберите but.
+S|Сравните два решения с although, whereas и despite.|Although the first is cheap, it takes longer. The second is fast, whereas the first is simple. Despite the cost, I prefer the second.
+W|Подготовьте сравнительную записку из трёх сложных предложений.|Although the current system is reliable, it is slow. The new system is faster, whereas the current one is cheaper. Despite the initial cost, the new system may save time.
+# Clause integration in reports|Придаточные в аналитических текстах
+R|В отчёте выбирайте тип связи по смыслу: relative для уточнения, content для источника или вывода, reason для причины, concession для ограничения, time для хронологии. Не перегружайте предложение несколькими вложениями; отделяйте факты от предположений и выводов.
+F|The report shows [that/to] costs increased.|Content clause.
+F|The figures [which/who] we received are incomplete.|Relative clause.
+F|[Although/Despite] demand increased, revenue fell.|Concession.
+F|We will review the data when the trial [ends/will end].|Time clause.
+F|The team needs more data [because/because of] the sample is small.|Reason clause.
+X|The analyst asked [whether/that] the figures were reliable. (yes/no)|Embedded question.
+X|The server failed, [which/what] delayed the review.|Sentential relative.
+X|We shared the notes so that everyone [could/could to] review them.|Purpose clause.
+READ|A pilot project review|The report shows that the trial reduced waiting time.|What did the trial reduce?|waiting time
+R2|Although demand increased, the system remained stable.|What remained stable?|the system
+R2|The team needs more data because the sample is small.|Why does the team need more data?|because the sample is small
+R4|When the trial ends, the team will prepare a final report.
+L|The analyst explained that two records were missing.|What was missing?|two records
+L2|We contacted the staff who collected the data.|Who did we contact?|the staff who collected the data
+L2|We will update the table when the records arrive.|When will we update the table?|when the records arrive
+T|Объедините с that: The data indicate this. Waiting time fell.|The data indicate that waiting time fell.|Content clause.
+T|Объедините с although: The sample is small. The findings are useful.|Although the sample is small, the findings are useful.|Ограничение.
+T|Объедините с who: We contacted the staff. They collected the data.|We contacted the staff who collected the data.|Defining clause.
+T|Исправьте: We will publish the report when the trial will end.|We will publish the report when the trial ends.|Future time clause.
+S|Доложите о проекте: факт, причина, ограничение и следующий шаг.|The data show that waiting time fell. We need more records because the sample is small. Although the results are encouraging, we will review them when the trial ends.
+W|Напишите аналитический абзац из четырёх предложений с разными типами придаточных.|The review indicates that the trial reduced delays. Although the sample is limited, the initial results are useful. We contacted the staff who gathered the records. We will update the report when the remaining data arrive.

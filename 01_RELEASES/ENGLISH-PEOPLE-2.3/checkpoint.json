@@ -1,0 +1,782 @@
+[
+  {
+    "id": 1,
+    "level": 1,
+    "unit": 1,
+    "q": "Choose the correct introduction.",
+    "options": [
+      "I is a student.",
+      "I am a student.",
+      "I are a student."
+    ],
+    "answer": 1,
+    "why": "Use am with I."
+  },
+  {
+    "id": 2,
+    "level": 1,
+    "unit": 2,
+    "q": "This is Sara. ___ bag is blue.",
+    "options": [
+      "Her",
+      "His",
+      "Their"
+    ],
+    "answer": 0,
+    "why": "Her refers to Sara."
+  },
+  {
+    "id": 3,
+    "level": 1,
+    "unit": 3,
+    "q": "Choose the plural.",
+    "options": [
+      "two chair",
+      "two chair's",
+      "two chairs"
+    ],
+    "answer": 2,
+    "why": "Regular plurals usually take -s."
+  },
+  {
+    "id": 4,
+    "level": 1,
+    "unit": 4,
+    "q": "It is 7:30. What time is it?",
+    "options": [
+      "Half past seven.",
+      "Half past eight.",
+      "Seven past three."
+    ],
+    "answer": 0,
+    "why": "Half past seven means 7:30."
+  },
+  {
+    "id": 5,
+    "level": 1,
+    "unit": 5,
+    "q": "My mother's daughter can be my ___.",
+    "options": [
+      "brother",
+      "sister",
+      "father"
+    ],
+    "answer": 1,
+    "why": "A daughter of your mother can be your sister."
+  },
+  {
+    "id": 6,
+    "level": 1,
+    "unit": 6,
+    "q": "I want ___ apple.",
+    "options": [
+      "a",
+      "the one",
+      "an"
+    ],
+    "answer": 2,
+    "why": "Use an before a vowel sound."
+  },
+  {
+    "id": 7,
+    "level": 1,
+    "unit": 7,
+    "q": "He ___ English every day.",
+    "options": [
+      "study",
+      "studies",
+      "studying"
+    ],
+    "answer": 1,
+    "why": "Third person singular: studies."
+  },
+  {
+    "id": 8,
+    "level": 1,
+    "unit": 8,
+    "q": "The book is below the desk. It is ___ the desk.",
+    "options": [
+      "under",
+      "on",
+      "in"
+    ],
+    "answer": 0,
+    "why": "Under means below."
+  },
+  {
+    "id": 9,
+    "level": 1,
+    "unit": 9,
+    "q": "Choose a polite request.",
+    "options": [
+      "You help now.",
+      "Can you helping me?",
+      "Can you help me, please?"
+    ],
+    "answer": 2,
+    "why": "Can + base form."
+  },
+  {
+    "id": 10,
+    "level": 1,
+    "unit": 10,
+    "q": "Choose a complete sentence.",
+    "options": [
+      "I study English every day.",
+      "Every day English.",
+      "Study I every."
+    ],
+    "answer": 0,
+    "why": "Subject + verb + object + time."
+  },
+  {
+    "id": 11,
+    "level": 2,
+    "unit": 1,
+    "q": "She ___ brushes her teeth before breakfast.",
+    "options": [
+      "usually",
+      "usual",
+      "usuals"
+    ],
+    "answer": 0,
+    "why": "Usually is an adverb of frequency."
+  },
+  {
+    "id": 12,
+    "level": 2,
+    "unit": 2,
+    "q": "The appointment is ___ Friday ___ nine.",
+    "options": [
+      "at / on",
+      "on / at",
+      "in / on"
+    ],
+    "answer": 1,
+    "why": "On for day; at for exact time."
+  },
+  {
+    "id": 13,
+    "level": 2,
+    "unit": 3,
+    "q": "A receipt shows that you ___.",
+    "options": [
+      "are sleeping",
+      "are cooking",
+      "paid"
+    ],
+    "answer": 2,
+    "why": "A receipt is evidence of payment."
+  },
+  {
+    "id": 14,
+    "level": 2,
+    "unit": 4,
+    "q": "We don't have ___ cheese.",
+    "options": [
+      "any",
+      "some",
+      "a"
+    ],
+    "answer": 0,
+    "why": "Use any in a normal negative statement."
+  },
+  {
+    "id": 15,
+    "level": 2,
+    "unit": 5,
+    "q": "She travels to work ___ train.",
+    "options": [
+      "on foot",
+      "by",
+      "at"
+    ],
+    "answer": 1,
+    "why": "By train is a transport expression."
+  },
+  {
+    "id": 16,
+    "level": 2,
+    "unit": 6,
+    "q": "It is raining. What do you need?",
+    "options": [
+      "a towel rail",
+      "a fork",
+      "an umbrella"
+    ],
+    "answer": 2,
+    "why": "An umbrella protects from rain."
+  },
+  {
+    "id": 17,
+    "level": 2,
+    "unit": 7,
+    "q": "I need ___ the report before five.",
+    "options": [
+      "send",
+      "to send",
+      "sending"
+    ],
+    "answer": 1,
+    "why": "Need to + base form."
+  },
+  {
+    "id": 18,
+    "level": 2,
+    "unit": 8,
+    "q": "My head hurts. Which sentence reports the problem?",
+    "options": [
+      "I have a headache.",
+      "I am a head.",
+      "I hurt a doctor."
+    ],
+    "answer": 0,
+    "why": "A headache is pain in the head."
+  },
+  {
+    "id": 19,
+    "level": 2,
+    "unit": 9,
+    "q": "Would you like ___ with us?",
+    "options": [
+      "coming",
+      "come",
+      "to come"
+    ],
+    "answer": 2,
+    "why": "Would like to + verb."
+  },
+  {
+    "id": 20,
+    "level": 2,
+    "unit": 10,
+    "q": "I forgot the word, ___ I looked it up.",
+    "options": [
+      "so",
+      "because",
+      "or"
+    ],
+    "answer": 0,
+    "why": "So introduces the resulting action."
+  },
+  {
+    "id": 21,
+    "level": 3,
+    "unit": 1,
+    "q": "Choose a direction instruction.",
+    "options": [
+      "Crossing the square.",
+      "Cross the square.",
+      "Crosses the square."
+    ],
+    "answer": 1,
+    "why": "The imperative uses the base form."
+  },
+  {
+    "id": 22,
+    "level": 3,
+    "unit": 1,
+    "q": "Which is a place used to cross a road safely?",
+    "options": [
+      "a crossing",
+      "a blanket",
+      "a deposit"
+    ],
+    "answer": 0,
+    "why": "A crossing is a designated place to cross."
+  },
+  {
+    "id": 23,
+    "level": 3,
+    "unit": 2,
+    "q": "There ___ two lifts in the building.",
+    "options": [
+      "is",
+      "be",
+      "are"
+    ],
+    "answer": 2,
+    "why": "There are introduces plural nouns."
+  },
+  {
+    "id": 24,
+    "level": 3,
+    "unit": 2,
+    "q": "What does admission free mean?",
+    "options": [
+      "No entrance fee.",
+      "No opening hours.",
+      "No toilets."
+    ],
+    "answer": 0,
+    "why": "Free admission means no entry charge."
+  },
+  {
+    "id": 25,
+    "level": 3,
+    "unit": 3,
+    "q": "Does the tram ___ here?",
+    "options": [
+      "stops",
+      "stop",
+      "stopping"
+    ],
+    "answer": 1,
+    "why": "After does use the base form."
+  },
+  {
+    "id": 26,
+    "level": 3,
+    "unit": 3,
+    "q": "The tram arrives at 10:20. The next service leaves at 10:35. How much transfer time is there?",
+    "options": [
+      "5 minutes",
+      "25 minutes",
+      "15 minutes"
+    ],
+    "answer": 2,
+    "why": "The difference between 10:35 and 10:20 is 15 minutes."
+  },
+  {
+    "id": 27,
+    "level": 3,
+    "unit": 4,
+    "q": "You must ___ your passport.",
+    "options": [
+      "bring",
+      "bringing",
+      "brings"
+    ],
+    "answer": 0,
+    "why": "Must + base form."
+  },
+  {
+    "id": 28,
+    "level": 3,
+    "unit": 4,
+    "q": "A boarding announcement says Gate Nine. Where should you go?",
+    "options": [
+      "Belt Nine",
+      "Gate Nine",
+      "Counter Seven"
+    ],
+    "answer": 1,
+    "why": "The gate is the boarding location."
+  },
+  {
+    "id": 29,
+    "level": 3,
+    "unit": 5,
+    "q": "Could you ___ my reservation?",
+    "options": [
+      "confirms",
+      "confirmed",
+      "confirm"
+    ],
+    "answer": 2,
+    "why": "Could you + base form."
+  },
+  {
+    "id": 30,
+    "level": 3,
+    "unit": 5,
+    "q": "The room costs 60 pounds and breakfast is included. What does included mean here?",
+    "options": [
+      "Breakfast is part of the price.",
+      "Breakfast is closed.",
+      "Breakfast costs another 60 pounds."
+    ],
+    "answer": 0,
+    "why": "Included means part of the stated offer."
+  },
+  {
+    "id": 31,
+    "level": 3,
+    "unit": 6,
+    "q": "First write the label, ___ hand over the parcel.",
+    "options": [
+      "because",
+      "then",
+      "although"
+    ],
+    "answer": 1,
+    "why": "Then indicates the next step."
+  },
+  {
+    "id": 32,
+    "level": 3,
+    "unit": 6,
+    "q": "Which item helps you follow the delivery progress?",
+    "options": [
+      "a blanket",
+      "a boarding gate",
+      "a tracking number"
+    ],
+    "answer": 2,
+    "why": "Tracking numbers identify a shipment."
+  },
+  {
+    "id": 33,
+    "level": 3,
+    "unit": 7,
+    "q": "How ___ is the transaction fee?",
+    "options": [
+      "much",
+      "many",
+      "few"
+    ],
+    "answer": 0,
+    "why": "How much asks for an amount."
+  },
+  {
+    "id": 34,
+    "level": 3,
+    "unit": 7,
+    "q": "The payment is 30 pounds and the fee is 2 pounds. What is the total?",
+    "options": [
+      "28 pounds",
+      "32 pounds",
+      "60 pounds"
+    ],
+    "answer": 1,
+    "why": "Add the payment and the fee."
+  },
+  {
+    "id": 35,
+    "level": 3,
+    "unit": 8,
+    "q": "The suitcase ___ blue yesterday.",
+    "options": [
+      "were",
+      "are",
+      "was"
+    ],
+    "answer": 2,
+    "why": "Was agrees with the singular suitcase."
+  },
+  {
+    "id": 36,
+    "level": 3,
+    "unit": 8,
+    "q": "Choose a useful description of a lost bag.",
+    "options": [
+      "A black backpack with a green label.",
+      "The bag is nice, I think.",
+      "It is something."
+    ],
+    "answer": 0,
+    "why": "Specific details help identify an item."
+  },
+  {
+    "id": 37,
+    "level": 3,
+    "unit": 9,
+    "q": "Could you tell me where the office ___?",
+    "options": [
+      "is it",
+      "is",
+      "does"
+    ],
+    "answer": 1,
+    "why": "Indirect questions use statement word order."
+  },
+  {
+    "id": 38,
+    "level": 3,
+    "unit": 9,
+    "q": "Which document tells you that an application has been received in this fictional service?",
+    "options": [
+      "A hotel blanket.",
+      "A weather report.",
+      "An acknowledgement with a reference number."
+    ],
+    "answer": 2,
+    "why": "An acknowledgement records receipt."
+  },
+  {
+    "id": 39,
+    "level": 3,
+    "unit": 10,
+    "q": "I ___ the damaged parcel yesterday.",
+    "options": [
+      "received",
+      "receive",
+      "receiving"
+    ],
+    "answer": 0,
+    "why": "Use Past Simple for a completed past event."
+  },
+  {
+    "id": 40,
+    "level": 3,
+    "unit": 10,
+    "q": "Choose the most useful polite complaint.",
+    "options": [
+      "This is bad. Fix everything.",
+      "The item arrived damaged. Could you arrange a replacement?",
+      "Your team is certainly dishonest."
+    ],
+    "answer": 1,
+    "why": "State the known fact and a specific request without unsupported accusations."
+  },
+  {
+    "id": 41,
+    "level": 4,
+    "unit": 1,
+    "q": "Look! My cousins ___ in the garden.",
+    "options": [
+      "play every day",
+      "are playing",
+      "is playing"
+    ],
+    "answer": 1,
+    "why": "For an action happening now, use are + -ing."
+  },
+  {
+    "id": 42,
+    "level": 4,
+    "unit": 1,
+    "q": "She usually ___ her aunt on Sundays.",
+    "options": [
+      "visits",
+      "is visit",
+      "visit"
+    ],
+    "answer": 0,
+    "why": "A regular habit uses Present Simple."
+  },
+  {
+    "id": 43,
+    "level": 4,
+    "unit": 2,
+    "q": "Choose the natural description.",
+    "options": [
+      "He has tall.",
+      "He is glasses.",
+      "He has curly hair."
+    ],
+    "answer": 2,
+    "why": "Has describes hair; is describes a quality."
+  },
+  {
+    "id": 44,
+    "level": 4,
+    "unit": 2,
+    "q": "The new colleague looks ___.",
+    "options": [
+      "friendly",
+      "friend",
+      "friendship"
+    ],
+    "answer": 0,
+    "why": "Look can be followed by an adjective."
+  },
+  {
+    "id": 45,
+    "level": 4,
+    "unit": 3,
+    "q": "___ you discussing the agenda now?",
+    "options": [
+      "Do",
+      "Are",
+      "Is"
+    ],
+    "answer": 1,
+    "why": "Present Continuous questions use am/is/are before the subject."
+  },
+  {
+    "id": 46,
+    "level": 4,
+    "unit": 3,
+    "q": "Choose a polite disagreement.",
+    "options": [
+      "You wrong.",
+      "No, stop talking.",
+      "I see your point, but I have a different opinion."
+    ],
+    "answer": 2,
+    "why": "Acknowledge the point, then express a different view."
+  },
+  {
+    "id": 47,
+    "level": 4,
+    "unit": 4,
+    "q": "Would you like ___ us for dinner?",
+    "options": [
+      "join",
+      "joining",
+      "to join"
+    ],
+    "answer": 2,
+    "why": "Would like to + base verb."
+  },
+  {
+    "id": 48,
+    "level": 4,
+    "unit": 4,
+    "q": "We have agreed on a date. We ___ on Friday.",
+    "options": [
+      "are meeting",
+      "meeting",
+      "is meeting"
+    ],
+    "answer": 0,
+    "why": "Present Continuous with future time describes an arrangement."
+  },
+  {
+    "id": 49,
+    "level": 4,
+    "unit": 5,
+    "q": "Tuesday is difficult. Could we ___ the meeting?",
+    "options": [
+      "interrupt",
+      "reschedule",
+      "introduce"
+    ],
+    "answer": 1,
+    "why": "Reschedule means arrange a different time."
+  },
+  {
+    "id": 50,
+    "level": 4,
+    "unit": 5,
+    "q": "She is going to ___ a reminder.",
+    "options": [
+      "sets",
+      "setting",
+      "set"
+    ],
+    "answer": 2,
+    "why": "Going to is followed by the base form."
+  },
+  {
+    "id": 51,
+    "level": 4,
+    "unit": 6,
+    "q": "The film is ___. I want to watch it.",
+    "options": [
+      "interesting",
+      "interested",
+      "interest"
+    ],
+    "answer": 0,
+    "why": "Interesting describes what causes interest."
+  },
+  {
+    "id": 52,
+    "level": 4,
+    "unit": 6,
+    "q": "He is proud ___ his progress.",
+    "options": [
+      "at",
+      "of",
+      "on"
+    ],
+    "answer": 1,
+    "why": "Proud of is the natural combination."
+  },
+  {
+    "id": 53,
+    "level": 4,
+    "unit": 7,
+    "q": "You should ___ both proposals.",
+    "options": [
+      "compares",
+      "comparing",
+      "compare"
+    ],
+    "answer": 2,
+    "why": "Should + base form."
+  },
+  {
+    "id": 54,
+    "level": 4,
+    "unit": 7,
+    "q": "The evening class is ___ than the morning one.",
+    "options": [
+      "more convenient",
+      "most convenient",
+      "conveniently"
+    ],
+    "answer": 0,
+    "why": "More + longer adjective + than."
+  },
+  {
+    "id": 55,
+    "level": 4,
+    "unit": 8,
+    "q": "We cannot hear you. Please check your ___.",
+    "options": [
+      "attachment",
+      "microphone",
+      "agenda"
+    ],
+    "answer": 1,
+    "why": "A microphone captures your voice."
+  },
+  {
+    "id": 56,
+    "level": 4,
+    "unit": 8,
+    "q": "Could you ___ the document to your email?",
+    "options": [
+      "attaching",
+      "attaches",
+      "attach"
+    ],
+    "answer": 2,
+    "why": "Could you + base form."
+  },
+  {
+    "id": 57,
+    "level": 4,
+    "unit": 9,
+    "q": "I have decided: I ___ practise every morning.",
+    "options": [
+      "am going to",
+      "going",
+      "am go to"
+    ],
+    "answer": 0,
+    "why": "Going to expresses a prior intention."
+  },
+  {
+    "id": 58,
+    "level": 4,
+    "unit": 9,
+    "q": "I think the course ___ be useful.",
+    "options": [
+      "is going",
+      "will",
+      "are"
+    ],
+    "answer": 1,
+    "why": "Will can express a prediction or opinion about the future."
+  },
+  {
+    "id": 59,
+    "level": 4,
+    "unit": 10,
+    "q": "Who is responsible ___ the summary?",
+    "options": [
+      "to",
+      "of",
+      "for"
+    ],
+    "answer": 2,
+    "why": "Responsible for + noun or -ing form."
+  },
+  {
+    "id": 60,
+    "level": 4,
+    "unit": 10,
+    "q": "Which action item is the clearest?",
+    "options": [
+      "Anna will send the report by Friday.",
+      "Send it soon.",
+      "Somebody should do it."
+    ],
+    "answer": 0,
+    "why": "A clear action item has an owner, action and deadline."
+  }
+]

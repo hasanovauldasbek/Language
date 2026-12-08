@@ -1,0 +1,83 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Construction Intelligence Lab</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f2;color:#203833;font:16px/1.5 system-ui,sans-serif}header{background:#173b31;color:white;padding:30px max(20px,calc((100vw - 1040px)/2))}header small,header p{color:#c5dccf}header h1{font-size:clamp(26px,4vw,39px);margin:5px 0}header a{color:#d9f1e2}main{max-width:1080px;margin:auto;padding:20px}button,input,select{font:inherit}button{border:1px solid #a9c3b4;color:#245b45;background:#fff;border-radius:9px;padding:10px 14px;cursor:pointer}button:hover{background:#e5eee6}button:disabled{opacity:.55;cursor:default}.primary,.active{background:#245b45;color:white}.primary:hover,.active:hover{background:#174635}nav,.row,.bank{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.card{border:1px solid #d5e0d8;background:white;border-radius:14px;margin:15px 0;padding:20px}.eyebrow{color:#57766a;font-size:12px;letter-spacing:.09em;font-weight:700}.muted{color:#587266}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}.tile{background:#edf3ed;padding:12px;border-radius:10px}.tile strong{font-size:clamp(19px,3vw,29px);display:block;overflow-wrap:anywhere}label{display:block;font-weight:600;margin:10px 0 4px}input,select{max-width:100%;padding:10px;border:1px solid #a9c3b4;border-radius:8px;color:#203833;background:white}.answer{min-height:60px;border:1px dashed #9bb6a5;border-radius:10px;padding:10px;margin:12px 0}.ok{color:#245b45}.bad{color:#9c493b}.bar{height:8px;background:#d8e6dc;border-radius:8px;overflow:hidden}.bar span{display:block;height:100%;background:#39785f}h2,h3{margin:8px 0 12px}a{color:#245b45}#feedback{margin:14px 0;overflow-wrap:anywhere}.small{font-size:14px}@media(max-width:500px){main{padding:12px}.card{padding:14px}.tiles{gap:5px}.tile{padding:8px}button{padding:9px 11px}}
+</style></head><body><header><small>LINGUA STUDIO / GRAND GRAMMAR ACADEMY / 2.4.6</small><h1>Construction Intelligence Lab</h1><p>Verb forms · Modal meanings · Question architecture</p><a href="START-GRAMMAR.html">← Каталог академии</a></header><main><nav aria-label="Тренажёры"><button data-tab="verbs" class="active">V1 / V2 / V3</button><button data-tab="modals">Модальные значения</button><button data-tab="questions">Конструктор вопросов</button><button data-tab="profile">Профиль</button></nav><div id="stage"></div><p class="muted small">Авторский тренажёр. Оценка относится к целевым формам и заданному порядку слов, а не ко всем возможным вариантам английского языка. Прогресс хранится локально при доступности хранилища.</p></main><script>
+const verbs=`be|was / were|been|быть
+become|became|become|становиться
+begin|began|begun|начинать
+break|broke|broken|ломать
+bring|brought|brought|приносить
+build|built|built|строить
+buy|bought|bought|покупать
+catch|caught|caught|ловить
+choose|chose|chosen|выбирать
+come|came|come|приходить
+cut|cut|cut|резать
+do|did|done|делать
+draw|drew|drawn|рисовать
+drink|drank|drunk|пить
+drive|drove|driven|водить
+eat|ate|eaten|есть
+fall|fell|fallen|падать
+feel|felt|felt|чувствовать
+find|found|found|находить
+forget|forgot|forgotten|забывать
+get|got|got / gotten|получать
+give|gave|given|давать
+go|went|gone|идти
+have|had|had|иметь
+hear|heard|heard|слышать
+keep|kept|kept|хранить
+know|knew|known|знать
+leave|left|left|уходить
+lose|lost|lost|терять
+make|made|made|создавать
+meet|met|met|встречать
+pay|paid|paid|платить
+put|put|put|класть
+read|read|read|читать
+run|ran|run|бежать
+say|said|said|говорить
+see|saw|seen|видеть
+send|sent|sent|отправлять
+sit|sat|sat|сидеть
+speak|spoke|spoken|говорить
+stand|stood|stood|стоять
+take|took|taken|брать
+teach|taught|taught|учить
+think|thought|thought|думать
+understand|understood|understood|понимать
+wear|wore|worn|носить
+win|won|won|побеждать
+write|wrote|written|писать`.split('\n').map(x=>x.split('|'));
+const modals=[
+['Способность','She ___ speak English. (навык сейчас)',['can','can to','cans'],0,'Can + V1. Модальный глагол не принимает -s.','She can speak English.'],
+['Прошлая способность','At age six I ___ swim. (общая способность в прошлом)',['can','could','will'],1,'Could выражает общую способность в прошлом.','I could swim at age six.'],
+['Вежливая просьба','___ you send me the file, please? (просьба с could)',['Do could','Could to','Could'],2,'Could you + V1 — вежливая просьба.','Could you send me the file, please?'],
+['Запрет','Access is prohibited. Visitors ___ enter.',['must not','do not have to','should'],0,'Must not = запрещено; do not have to = необязательно.','Visitors must not enter.'],
+['Отсутствие обязанности','The event is optional. You ___ attend.',['must not','do not have to','must'],1,'Do not have to обозначает отсутствие обязанности.','You do not have to attend.'],
+['Прошлая необходимость','Yesterday we ___ wait for approval.',['must to','have to','had to'],2,'Had to выражает необходимость в прошлом.','We had to wait for approval.'],
+['Совет','You ___ check the figures. (рекомендация с should)',['should','should to','shoulds'],0,'Should + V1.','You should check the figures.'],
+['Неопределённость','The supplier ___ be late. (возможность с might)',['might to','might','mights'],1,'Might + V1 не выражает точной вероятности.','The supplier might be late.'],
+['Вывод','The box is empty. The documents ___ be inside. (сильный отрицательный вывод)',['must','should','cannot'],2,'Cannot выражает отрицательный вывод.','The documents cannot be inside.'],
+['Сожаление','We should have ___ the address.',['checked','check','checking'],0,'Should have + V3 относится к прошлому.','We should have checked the address.'],
+['Предпочтение','I would rather ___ here.',['to wait','wait','waiting'],1,'Would rather + V1.','I would rather wait here.'],
+['Желание','I would like ___ a room.',['book','booking','to book'],2,'Would like + to-infinitive.','I would like to book a room.']];
+const questions=[
+['Сделайте общий вопрос: The room is ready.','Is the room ready?','Be перед подлежащим.'],
+['Сделайте общий вопрос: She works here.','Does she work here?','Does + subject + V1.'],
+['Сделайте общий вопрос: They sent the file.','Did they send the file?','Did + V1.'],
+['Спросите о месте: He works in London.','Where does he work?','Where + does + subject + V1.'],
+['Спросите о подлежащем: Nora wrote the note.','Who wrote the note?','Who заменяет подлежащее.'],
+['Спросите о дополнении: Nora called Omar.','Who did Nora call?','Who + did + subject + V1.'],
+['Сделайте общий вопрос: They have finished.','Have they finished?','Have + subject + V3.'],
+['Сделайте вопрос с can: She can help us.','Can she help us?','Can перед подлежащим.'],
+['Встроенный вопрос: Where is the office? Начните с Could you tell me.','Could you tell me where the office is?','Во встроенной части прямой порядок слов.'],
+['Встроенный вопрос: Is the room free? Начните с Do you know и используйте if.','Do you know if the room is free?','If вводит встроенный общий вопрос.'],
+['Добавьте нейтральный tag: She is ready.','She is ready, isn\'t she?','Положительная основа + отрицательный tag.'],
+['Спросите о количестве: They need five chairs.','How many chairs do they need?','How many + plural noun + do + subject + V1.']];
+const $=id=>document.getElementById(id),stage=$('stage');const KEY='lingua.grandgrammar.constructionlab.v1';let stats={};try{const x=JSON.parse(localStorage.getItem(KEY)||'{}');if(x&&typeof x==='object'&&!Array.isArray(x))stats=x}catch{};let tab='verbs',v=0,vmode='learn',m=0,q=0,selected=[],checked=false;const norm=s=>s.toLowerCase().trim().replace(/[’]/g,"'").replace(/\s+/g,' ');const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');function mark(id,ok){const a=stats[id];stats[id]={first:a?a.first:ok,last:ok,attempts:(a?.attempts||0)+1};try{localStorage.setItem(KEY,JSON.stringify(stats))}catch{}}function feedback(ok,txt){$('feedback').innerHTML=`<strong class="${ok?'ok':'bad'}">${ok?'Верно.':'Не совпало с целевой формой.'}</strong><p>${esc(txt)}</p>`}function move(n,max){return(n+1)%max}function shuffle(a,i){return a.map((w,j)=>({w,j,k:(j*17+i*13+j*j*3)%31})).sort((a,b)=>a.k-b.k||a.j-b.j)}function render(){document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='verbs'){const x=verbs[v];stage.innerHTML=`<section class="card"><div class="eyebrow">VERB FORMS · ${v+1} / ${verbs.length}</div><h2>Неправильные глаголы</h2><div class="row"><button id="learn" class="${vmode==='learn'?'active':''}">Изучить</button><button id="test" class="${vmode==='test'?'active':''}">Проверить себя</button><select id="verb" aria-label="Глагол">${verbs.map((a,i)=>`<option value="${i}" ${i===v?'selected':''}>${a[0]} — ${a[3]}</option>`).join('')}</select></div><p>${x[3]}</p>${vmode==='learn'?`<div class="tiles">${x.slice(0,3).map((w,i)=>`<div class="tile"><small>V${i+1}</small><strong>${w}</strong></div>`).join('')}</div><p>V1 — базовая форма; V2 — Past Simple; V3 — причастие прошедшего времени. ${x[0]==='read'?'Read: V1 /riːd/, V2/V3 /red/.':x[0]==='be'?'Was для I/he/she/it; were для you/we/they.':x[0]==='get'?'Got — британская форма V3; gotten употребляется в американском английском в ряде значений.':''}</p>`:`<div class="tile"><small>V1</small><strong>${x[0]}</strong></div><label for="v2">V2 (одна допустимая форма)</label><input id="v2" autocomplete="off"><label for="v3">V3 (одна допустимая форма)</label><input id="v3" autocomplete="off"><p><button id="check" class="primary">Проверить</button></p><div id="feedback" aria-live="polite"></div>`}<button id="next">Следующий глагол</button></section>`;$('learn').onclick=()=>{vmode='learn';render()};$('test').onclick=()=>{vmode='test';render()};$('verb').onchange=e=>{v=Number(e.target.value);render()};$('next').onclick=()=>{v=move(v,verbs.length);render()};if(vmode==='test')$('check').onclick=()=>{const a=x[1].split(' / '),b=x[2].split(' / '),ok=a.includes(norm($('v2').value))&&b.includes(norm($('v3').value));mark('v'+v,ok);feedback(ok,x.slice(0,3).join(' — '))}}
+else if(tab==='modals'){const x=modals[m];stage.innerHTML=`<section class="card"><div class="eyebrow">MODAL CONTEXT · ${m+1} / ${modals.length}</div><h2>${x[0]}</h2><div class="bar"><span style="width:${(m+1)/modals.length*100}%"></span></div><h3>${esc(x[1])}</h3><div class="row">${x[2].map((a,i)=>`<button data-option="${i}">${esc(a)}</button>`).join('')}</div><div id="feedback" aria-live="polite"></div><button id="next">Следующий контекст</button></section>`;document.querySelectorAll('[data-option]').forEach(b=>b.onclick=()=>{const ok=Number(b.dataset.option)===x[3];mark('m'+m,ok);feedback(ok,x[5]+' — '+x[4]);document.querySelectorAll('[data-option]').forEach(z=>z.disabled=true)});$('next').onclick=()=>{m=move(m,modals.length);render()}}
+else if(tab==='questions'){const x=questions[q],words=shuffle(x[1].split(' '),q);stage.innerHTML=`<section class="card"><div class="eyebrow">QUESTION BUILDER · ${q+1} / ${questions.length}</div><h2>${esc(x[0])}</h2><p class="muted">Соберите вопрос в указанной модели. Нажмите выбранное слово для удаления.</p><div class="row answer" id="answer">${selected.map((i,j)=>`<button data-remove="${j}" ${checked?'disabled':''}>${esc(words[i].w)}</button>`).join('')||'Выбранные слова появятся здесь'}</div><div class="bank">${words.map((a,i)=>`<button data-word="${i}" ${selected.includes(i)||checked?'disabled':''}>${esc(a.w)}</button>`).join('')}</div><p class="row"><button id="check" class="primary" ${selected.length!==words.length||checked?'disabled':''}>Проверить</button><button id="reset">Собрать заново</button><button id="next">Следующий вопрос</button></p><div id="feedback" aria-live="polite"></div></section>`;document.querySelectorAll('[data-word]').forEach(b=>b.onclick=()=>{selected.push(Number(b.dataset.word));render()});document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{selected.splice(Number(b.dataset.remove),1);render()});$('check').onclick=()=>{checked=true;const ok=selected.map(i=>words[i].w).join(' ')===x[1];mark('q'+q,ok);render();feedback(ok,x[1]+' — '+x[2])};$('reset').onclick=()=>{selected=[];checked=false;render()};$('next').onclick=()=>{q=move(q,questions.length);selected=[];checked=false;render()}}
+else{stage.innerHTML=`<section class="card"><div class="eyebrow">LEARNING PROFILE</div><h2>Результаты по трём тренажёрам</h2>${[['v','Формы глаголов',verbs.length],['m','Модальные значения',modals.length],['q','Конструктор вопросов',questions.length]].map(([k,t,n])=>{const r=Object.entries(stats).filter(([id])=>id.startsWith(k)).map(([,a])=>a);return `<h3>${t}</h3><p>Выполнено ${r.length}/${n} · верно с первой попытки: ${r.filter(a=>a.first).length} · верно последним ответом: ${r.filter(a=>a.last).length}</p><div class="bar"><span style="width:${r.length/n*100}%"></span></div>`}).join('')}<p class="muted">Первая попытка сохраняется при повторении.</p></section>`}}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;selected=[];checked=false;render()});render();
+</script></body></html>

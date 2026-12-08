@@ -1,0 +1,2945 @@
+[
+  {
+    "en": "Time and aspect map",
+    "ru": "Время и аспект",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "Every Monday we ___ as a regular routine. (meet/are meeting)",
+        "a": "meet",
+        "why": "Привычка.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "At the moment we ___ with a client. (meet/are meeting)",
+        "a": "are meeting",
+        "why": "Процесс сейчас.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "Yesterday we ___ at nine. (met/have met)",
+        "a": "met",
+        "why": "Завершённое прошлое.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "We ___ the client, so we know the requirements now. (have meet/have met)",
+        "a": "have met",
+        "why": "Результат.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "By tomorrow we ___ the figures. (will have checked/will have check)",
+        "a": "will have checked",
+        "why": "Результат к сроку.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We meet every Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "meet",
+          "We",
+          "Monday.",
+          "every"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Today we are discussing a new project.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "we",
+          "a",
+          "project.",
+          "Today",
+          "discussing",
+          "new"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We have already agreed on a budget.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "already",
+          "budget.",
+          "agreed",
+          "a",
+          "on",
+          "have"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By Friday we will have written a plan.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "have",
+          "a",
+          "Friday",
+          "plan.",
+          "will",
+          "By",
+          "written",
+          "we"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We meet every Monday.",
+        "a": "We do not meet every Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We have already agreed on a budget.",
+        "a": "Have we already agreed on a budget?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I work in a small office.",
+        "a": "I do not work in a small office.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I have finished two tasks.",
+        "a": "Have I finished two tasks?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "Every Monday we [are meeting] as a regular routine. — замените только форму в скобках.",
+        "a": "meet",
+        "why": "Привычка.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "At the moment we [meet] with a client. — замените только форму в скобках.",
+        "a": "are meeting",
+        "why": "Процесс сейчас.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "Yesterday we [have met] at nine. — замените только форму в скобках.",
+        "a": "met",
+        "why": "Завершённое прошлое.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "When do they regularly meet?",
+        "a": "every Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "What are they discussing?",
+        "a": "a new project",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "What have they agreed on?",
+        "a": "a budget",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "Where does the speaker work?",
+        "a": "in a small office",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "Where is the speaker working today?",
+        "a": "from home",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "How many tasks has the speaker finished?",
+        "a": "two",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "At eight yesterday I ___. (was travelling/was travel)",
+        "a": "was travelling",
+        "why": "Процесс в прошлом.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "By noon yesterday I ___ the report. (had finish/had finished)",
+        "a": "had finished",
+        "why": "Предшествование.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "We have been ___ since nine. (working/work)",
+        "a": "working",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I work in a small office.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Every Monday we meet",
+        "as a regular routine.",
+        "Привычка."
+      ],
+      [
+        "At the moment we",
+        "are meeting with a client.",
+        "Процесс сейчас."
+      ],
+      [
+        "Yesterday we",
+        "met at nine.",
+        "Завершённое прошлое."
+      ]
+    ],
+    "contrast": [
+      [
+        "Every Monday we meet as a regular routine.",
+        "Every Monday we are meeting as a regular routine.",
+        "Привычка."
+      ],
+      [
+        "At the moment we are meeting with a client.",
+        "At the moment we meet with a client.",
+        "Процесс сейчас."
+      ],
+      [
+        "Yesterday we met at nine.",
+        "Yesterday we have met at nine.",
+        "Завершённое прошлое."
+      ]
+    ],
+    "rule": "Сначала определите временной ориентир: настоящее, прошлое или будущее. Затем выберите взгляд на действие: Simple — факт/событие, Continuous — процесс, Perfect — предшествование относительно ориентира, Perfect Continuous — длительность до ориентира. Это учебная карта, а не исчерпывающее описание всех употреблений. Английское будущее выражается несколькими конструкциями.",
+    "reading": [
+      "Three views of a project",
+      "We meet every Monday. Today we are discussing a new project. We have already agreed on a budget. By Friday we will have written a plan."
+    ],
+    "listening": "I work in a small office. Today I am working from home. I have finished two tasks.",
+    "S": [
+      "Опишите один проект как факт, процесс, результат и план.",
+      "We manage requests. We are improving the form. We have checked the data. We will send a report."
+    ],
+    "W": [
+      "Составьте четыре предложения с разными аспектами и объясните выбор.",
+      "Our team meets weekly. We are reviewing a new form. We have completed three tests. By Friday we will have prepared the report."
+    ]
+  },
+  {
+    "en": "Present versus past",
+    "ru": "Настоящее и завершённое прошлое",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "Last year she ___ in another office. (worked/works)",
+        "a": "worked",
+        "why": "Прошлое.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "Now she ___ here permanently. (worked/works)",
+        "a": "works",
+        "why": "Актуальный факт.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "Yesterday we ___ the report. (sent/send)",
+        "a": "sent",
+        "why": "Завершённое прошлое.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "Every day he ___ the mailbox. (текущая привычка) (checked/checks)",
+        "a": "checks",
+        "why": "Simple present.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "Today we ___ a new form right now. (are testing/was testing)",
+        "a": "are testing",
+        "why": "Текущий процесс.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Last year we used paper forms.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "paper",
+          "year",
+          "we",
+          "Last",
+          "forms.",
+          "used"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Now we use an online system.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "we",
+          "online",
+          "an",
+          "use",
+          "system.",
+          "Now"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "This week we are testing a new feature.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "feature.",
+          "new",
+          "testing",
+          "we",
+          "This",
+          "week",
+          "a",
+          "are"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Our team reviews feedback every day.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "day.",
+          "feedback",
+          "Our",
+          "team",
+          "every",
+          "reviews"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Our team reviews feedback every day.",
+        "a": "Our team does not review feedback every day.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I lived in Bukhara last year.",
+        "a": "Did I live in Bukhara last year?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I am learning English this month.",
+        "a": "I am not learning English this month.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Перепишите целиком, исправив выделенную форму: Every day he [checked] the mailbox. (текущая привычка)",
+        "a": "Every day he checks the mailbox.",
+        "why": "Simple present.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "Last year she [works] in another office. — замените только форму в скобках.",
+        "a": "worked",
+        "why": "Прошлое.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "Now she [worked] here permanently. — замените только форму в скобках.",
+        "a": "works",
+        "why": "Актуальный факт.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "Yesterday we [send] the report. — замените только форму в скобках.",
+        "a": "sent",
+        "why": "Завершённое прошлое.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What did they use last year?",
+        "a": "paper forms",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "What do they use now?",
+        "a": "an online system",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "What are they testing?",
+        "a": "a new feature",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "Where did the speaker live last year?",
+        "a": "in Bukhara",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "Where does the speaker live now?",
+        "a": "in Tashkent",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "What is the speaker learning?",
+        "a": "English",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "Last Monday I ___ the team. (met/meet)",
+        "a": "met",
+        "why": "Прошлое.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "She ___ here now. (сейчас живёт) (lived/lives)",
+        "a": "lives",
+        "why": "Настоящее состояние.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "The office ___ closed yesterday. (was/is)",
+        "a": "was",
+        "why": "Прошлое состояние.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I lived in Bukhara last year.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Last year she",
+        "worked in another office.",
+        "Прошлое."
+      ],
+      [
+        "Now she",
+        "works here permanently.",
+        "Актуальный факт."
+      ],
+      [
+        "Yesterday we",
+        "sent the report.",
+        "Завершённое прошлое."
+      ]
+    ],
+    "contrast": [
+      [
+        "Last year she worked in another office.",
+        "Last year she works in another office.",
+        "Прошлое."
+      ],
+      [
+        "Now she works here permanently.",
+        "Now she worked here permanently.",
+        "Актуальный факт."
+      ],
+      [
+        "Yesterday we sent the report.",
+        "Yesterday we send the report.",
+        "Завершённое прошлое."
+      ]
+    ],
+    "rule": "Present Simple характеризует актуальную привычку/факт; Past Simple помещает событие или состояние в завершённое прошлое. При сопоставлении прошлого и настоящего используйте явные ориентиры then, now, last year, today. Present Continuous применим для текущих изменений.",
+    "reading": [
+      "Then and now",
+      "Last year we used paper forms. Now we use an online system. This week we are testing a new feature. Our team reviews feedback every day."
+    ],
+    "listening": "I lived in Bukhara last year. Now I live in Tashkent. I am learning English this month.",
+    "S": [
+      "Сравните свою прошлую и текущую работу.",
+      "Last year I worked in a small office. Now I work in a larger team."
+    ],
+    "W": [
+      "Напишите сравнение двух периодов деятельности отдела.",
+      "Last year we used paper forms. Now we use a digital service. We are improving it this week."
+    ]
+  },
+  {
+    "en": "Past Simple versus Present Perfect",
+    "ru": "Прошедшее событие и актуальный результат",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "I ___ the file yesterday. (sent/have sent)",
+        "a": "sent",
+        "why": "Yesterday.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "I ___ the file, so you can open it now. (have send/have sent)",
+        "a": "have sent",
+        "why": "Present Perfect.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "She ___ Paris in 2019. (visited/has visited)",
+        "a": "visited",
+        "why": "Завершённая дата.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "Have you ever ___ Paris? (visit/visited)",
+        "a": "visited",
+        "why": "Опыт.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "We ___ the audit last month. (finished/have finished)",
+        "a": "finished",
+        "why": "Завершённый период.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We received the request on Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "Monday.",
+          "the",
+          "request",
+          "on",
+          "received"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We have checked all the documents.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "checked",
+          "We",
+          "documents.",
+          "have",
+          "the",
+          "all"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager approved the draft yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "manager",
+          "the",
+          "approved",
+          "draft",
+          "yesterday."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We have sent the final version.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "sent",
+          "final",
+          "the",
+          "version.",
+          "have"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We received the request on Monday.",
+        "a": "We did not receive the request on Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We have checked all the documents.",
+        "a": "Have we checked all the documents?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The manager approved the draft yesterday.",
+        "a": "The manager did not approve the draft yesterday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We have sent the final version.",
+        "a": "Have we sent the final version?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "I [have sent] the file yesterday. — замените только форму в скобках.",
+        "a": "sent",
+        "why": "Yesterday.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "I [have send] the file, so you can open it now. — замените только форму в скобках.",
+        "a": "have sent",
+        "why": "Present Perfect.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "She [has visited] Paris in 2019. — замените только форму в скобках.",
+        "a": "visited",
+        "why": "Завершённая дата.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "When did they receive the request?",
+        "a": "on Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What have they checked?",
+        "a": "all the documents",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "When did the manager approve the draft?",
+        "a": "yesterday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "When did the speaker buy the ticket?",
+        "a": "yesterday",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "What has the speaker packed?",
+        "a": "my bag",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "When does the train leave?",
+        "a": "at eight",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "He ___ at noon yesterday. (called/has called)",
+        "a": "called",
+        "why": "Точное прошлое.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "We have ___ your message. (receive/received)",
+        "a": "received",
+        "why": "Результат.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "They ___ here in 2020. (moved/have moved)",
+        "a": "moved",
+        "why": "Завершённая дата.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I bought a ticket yesterday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I sent",
+        "the file yesterday.",
+        "Yesterday."
+      ],
+      [
+        "I have sent the file,",
+        "so you can open it now.",
+        "Present Perfect."
+      ],
+      [
+        "She visited",
+        "Paris in 2019.",
+        "Завершённая дата."
+      ]
+    ],
+    "contrast": [
+      [
+        "I sent the file yesterday.",
+        "I have sent the file yesterday.",
+        "Yesterday."
+      ],
+      [
+        "I have sent the file, so you can open it now.",
+        "I have send the file, so you can open it now.",
+        "Present Perfect."
+      ],
+      [
+        "She visited Paris in 2019.",
+        "She has visited Paris in 2019.",
+        "Завершённая дата."
+      ]
+    ],
+    "rule": "Past Simple обычно используется с завершённым временем: yesterday, in 2023. Present Perfect связывает событие с настоящим без указания завершённого момента; период today/this week может ещё продолжаться. В американской речи Past Simple с just/already/yet распространён; здесь отрабатывается британская учебная норма.",
+    "reading": [
+      "A task update",
+      "We received the request on Monday. We have checked all the documents. The manager approved the draft yesterday. We have sent the final version."
+    ],
+    "listening": "I bought a ticket yesterday. I have packed my bag. The train leaves at eight.",
+    "S": [
+      "Назовите событие с датой и его актуальный результат.",
+      "I bought a ticket yesterday. I have packed my bag, so I am ready."
+    ],
+    "W": [
+      "Напишите статус с датами прошлых действий и результатами к настоящему.",
+      "We received the request on Monday. We checked the documents yesterday. We have sent the reply."
+    ]
+  },
+  {
+    "en": "Simple versus Continuous",
+    "ru": "Факт и процесс",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "At noon yesterday I ___ the report. (was reading/was read)",
+        "a": "was reading",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "I ___ the whole report yesterday. (readed/read)",
+        "a": "read",
+        "why": "Завершённое событие; read /red/.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "Right now she ___ the data. (is checking/is check)",
+        "a": "is checking",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "She ___ the data every week. (check/checks)",
+        "a": "checks",
+        "why": "Привычка.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "At ten tomorrow I ___. (will be working/will working)",
+        "a": "will be working",
+        "why": "Будущий процесс.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "I check the figures every Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "every",
+          "the",
+          "Monday.",
+          "figures",
+          "check",
+          "I"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Yesterday I checked the final figures.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Yesterday",
+          "I",
+          "checked",
+          "final",
+          "figures.",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "At noon today I am checking a different table.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "At",
+          "table.",
+          "a",
+          "checking",
+          "today",
+          "I",
+          "different",
+          "am",
+          "noon"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Tomorrow at noon I will be reviewing the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "I",
+          "noon",
+          "be",
+          "Tomorrow",
+          "reviewing",
+          "at",
+          "report.",
+          "will",
+          "the"
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I check the figures every Monday.",
+        "a": "I do not check the figures every Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I was writing when the phone rang.",
+        "a": "Was I writing when the phone rang?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I finished the letter at six.",
+        "a": "I did not finish the letter at six.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I am printing it now.",
+        "a": "Am I printing it now?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "At noon yesterday I [was read] the report. — замените только форму в скобках.",
+        "a": "was reading",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "I [readed] the whole report yesterday. — замените только форму в скобках.",
+        "a": "read",
+        "why": "Завершённое событие; read /red/.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "Right now she [is check] the data. — замените только форму в скобках.",
+        "a": "is checking",
+        "why": "Процесс.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "When does the speaker usually check the figures?",
+        "a": "every Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "What did the speaker check yesterday?",
+        "a": "the final figures",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What is the speaker checking today?",
+        "a": "a different table",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "What was the speaker doing?",
+        "a": "writing",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "When did the speaker finish the letter?",
+        "a": "at six",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "What is the speaker doing now?",
+        "a": "printing it",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "When the phone rang, I ___. (was writing/was write)",
+        "a": "was writing",
+        "why": "Фон.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "He ___ the answer. (is knowing/knows)",
+        "a": "knows",
+        "why": "Состояние.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "They ___ at noon. (will be travelling/will travelling)",
+        "a": "will be travelling",
+        "why": "Будущий процесс.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I was writing when the phone rang.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "At noon yesterday I",
+        "was reading the report.",
+        "Процесс."
+      ],
+      [
+        "I read the",
+        "whole report yesterday.",
+        "Завершённое событие; read /red/."
+      ],
+      [
+        "Right now she",
+        "is checking the data.",
+        "Процесс."
+      ]
+    ],
+    "contrast": [
+      [
+        "At noon yesterday I was reading the report.",
+        "At noon yesterday I was read the report.",
+        "Процесс."
+      ],
+      [
+        "I read the whole report yesterday.",
+        "I readed the whole report yesterday.",
+        "Завершённое событие; read /red/."
+      ],
+      [
+        "Right now she is checking the data.",
+        "Right now she is check the data.",
+        "Процесс."
+      ]
+    ],
+    "rule": "Simple рассматривает событие как целое, привычку или состояние. Continuous показывает процесс вокруг ориентира. Present: I read/I am reading. Past: I read/I was reading. Future: I will read/I will be reading. Continuous не доказывает завершённость, а Simple не обязательно обозначает короткое действие.",
+    "reading": [
+      "One task, several views",
+      "I check the figures every Monday. Yesterday I checked the final figures. At noon today I am checking a different table. Tomorrow at noon I will be reviewing the report."
+    ],
+    "listening": "I was writing when the phone rang. I finished the letter at six. I am printing it now.",
+    "S": [
+      "Расскажите о привычке, завершённом деле и процессе в прошлом.",
+      "I check messages every morning. I checked them yesterday. I was checking them when Ali arrived."
+    ],
+    "W": [
+      "Опишите один процесс в разных временных контекстах.",
+      "I review reports every week. Yesterday I reviewed the budget report. At noon tomorrow I will be reviewing another report."
+    ]
+  },
+  {
+    "en": "Perfect across reference points",
+    "ru": "Предшествование относительно ориентира",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "The room is ready now. We ___ it. (have prepared/have prepare)",
+        "a": "have prepared",
+        "why": "Результат сейчас.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "When she arrived, we ___ the room. (had prepare/had prepared)",
+        "a": "had prepared",
+        "why": "До прошлого ориентира.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "By her arrival tomorrow, we ___ the room. (will have prepared/will have prepare)",
+        "a": "will have prepared",
+        "why": "До будущего ориентира.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "I have ___ the summary. (wrote/written)",
+        "a": "written",
+        "why": "V3.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "Before noon yesterday she had ___ the file. (sent/send)",
+        "a": "sent",
+        "why": "Had + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We have completed the first phase.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "the",
+          "phase.",
+          "first",
+          "completed",
+          "have"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Before the review, we had collected the samples.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Before",
+          "the",
+          "collected",
+          "had",
+          "we",
+          "review,",
+          "samples."
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By next Friday we will have completed the second phase.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "completed",
+          "By",
+          "will",
+          "second",
+          "we",
+          "next",
+          "have",
+          "phase.",
+          "Friday",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager will review the results next week.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "week.",
+          "the",
+          "manager",
+          "will",
+          "results",
+          "The",
+          "review",
+          "next"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We have completed the first phase.",
+        "a": "We have not completed the first phase.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The manager will review the results next week.",
+        "a": "Will the manager review the results next week?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I have read the report.",
+        "a": "I have not read the report.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I had read the draft before the meeting.",
+        "a": "Had I read the draft before the meeting?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "The room is ready now. We [have prepare] it. — замените только форму в скобках.",
+        "a": "have prepared",
+        "why": "Результат сейчас.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "When she arrived, we [had prepare] the room. — замените только форму в скобках.",
+        "a": "had prepared",
+        "why": "До прошлого ориентира.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "By her arrival tomorrow, we [will have prepare] the room. — замените только форму в скобках.",
+        "a": "will have prepared",
+        "why": "До будущего ориентира.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "What have they completed?",
+        "a": "the first phase",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What had they collected?",
+        "a": "the samples",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "When will they have completed the second phase?",
+        "a": "by next Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What has the speaker read?",
+        "a": "the report",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "What had the speaker read?",
+        "a": "the draft",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What will the speaker have checked?",
+        "a": "the figures",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "By Friday they will have ___ the task. (completed/complete)",
+        "a": "completed",
+        "why": "Future Perfect.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "He has ___ the printer. (broke/broken)",
+        "a": "broken",
+        "why": "Present Perfect.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "We had ___ our seats before the meeting began. (taken/took)",
+        "a": "taken",
+        "why": "Past Perfect.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I have read the report.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The room is ready",
+        "now. We have prepared it.",
+        "Результат сейчас."
+      ],
+      [
+        "When she arrived, we",
+        "had prepared the room.",
+        "До прошлого ориентира."
+      ],
+      [
+        "By her arrival tomorrow, we",
+        "will have prepared the room.",
+        "До будущего ориентира."
+      ]
+    ],
+    "contrast": [
+      [
+        "The room is ready now. We have prepared it.",
+        "The room is ready now. We have prepare it.",
+        "Результат сейчас."
+      ],
+      [
+        "When she arrived, we had prepared the room.",
+        "When she arrived, we had prepare the room.",
+        "До прошлого ориентира."
+      ],
+      [
+        "By her arrival tomorrow, we will have prepared the room.",
+        "By her arrival tomorrow, we will have prepare the room.",
+        "До будущего ориентира."
+      ]
+    ],
+    "rule": "Present Perfect связывает прошлое с настоящим, Past Perfect — с прошлым ориентиром, Future Perfect — с будущим. Структуры have/has, had, will have + V3. Сравнивайте не только время события, но и момент, к которому оно оценивается.",
+    "reading": [
+      "Milestones",
+      "We have completed the first phase. Before the review, we had collected the samples. By next Friday we will have completed the second phase. The manager will review the results next week."
+    ],
+    "listening": "I have read the report. I had read the draft before the meeting. By tomorrow I will have checked the figures.",
+    "S": [
+      "Объясните три результата с разными ориентирами.",
+      "I have finished the report. I had checked the figures before the meeting. By Friday I will have sent it."
+    ],
+    "W": [
+      "Составьте три контрольные точки одного проекта.",
+      "We have completed phase one. Before the meeting we had collected the data. By Friday we will have completed phase two."
+    ]
+  },
+  {
+    "en": "Duration and time expressions",
+    "ru": "Длительность и временные выражения",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "I have worked here ___ 2020. (since/for)",
+        "a": "since",
+        "why": "Точка начала.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "We have been waiting ___ two hours. (since/for)",
+        "a": "for",
+        "why": "Период.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "She arrived two hours ___. (ago/since)",
+        "a": "ago",
+        "why": "Расстояние назад.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "Submit the report ___ Friday. (не позднее) (until/by)",
+        "a": "by",
+        "why": "Крайний срок.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "We will stay ___ Friday. (продолжение) (until/by)",
+        "a": "until",
+        "why": "Until.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We have been waiting since Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "Monday.",
+          "been",
+          "waiting",
+          "since",
+          "have"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The supplier promised delivery by Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "by",
+          "supplier",
+          "delivery",
+          "promised",
+          "The",
+          "Friday."
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will keep the office open until six.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "office",
+          "the",
+          "open",
+          "keep",
+          "six.",
+          "We",
+          "until",
+          "will"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We need to revise the plan if the delivery is late.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "if",
+          "We",
+          "plan",
+          "need",
+          "late.",
+          "the",
+          "delivery",
+          "the",
+          "revise",
+          "to"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We have been waiting since Monday.",
+        "a": "We have not been waiting since Monday.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We will keep the office open until six.",
+        "a": "Will we keep the office open until six?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We need to revise the plan if the delivery is late.",
+        "a": "We do not need to revise the plan if the delivery is late.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I have lived here for five years.",
+        "a": "Have I lived here for five years?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "I have worked here [for] 2020. — замените только форму в скобках.",
+        "a": "since",
+        "why": "Точка начала.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "We have been waiting [since] two hours. — замените только форму в скобках.",
+        "a": "for",
+        "why": "Период.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "She arrived two hours [since]. — замените только форму в скобках.",
+        "a": "ago",
+        "why": "Расстояние назад.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "Since when have they been waiting?",
+        "a": "since Monday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "What is the delivery deadline?",
+        "a": "by Friday",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "Until when will the office remain open?",
+        "a": "until six",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "How long has the speaker lived here?",
+        "a": "five years",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "When did the colleague arrive?",
+        "a": "two days ago",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "Until when will they work?",
+        "a": "until noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "I have known her ___ three years. (for/since)",
+        "a": "for",
+        "why": "Период.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "By noon we will have been ___ for four hours. (work/working)",
+        "a": "working",
+        "why": "Длительность к сроку.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "He left an hour ___. (ago/for)",
+        "a": "ago",
+        "why": "Ago.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I have lived here for five years.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I have worked",
+        "here since 2020.",
+        "Точка начала."
+      ],
+      [
+        "We have been",
+        "waiting for two hours.",
+        "Период."
+      ],
+      [
+        "She arrived",
+        "two hours ago.",
+        "Расстояние назад."
+      ]
+    ],
+    "contrast": [
+      [
+        "I have worked here since 2020.",
+        "I have worked here for 2020.",
+        "Точка начала."
+      ],
+      [
+        "We have been waiting for two hours.",
+        "We have been waiting since two hours.",
+        "Период."
+      ],
+      [
+        "She arrived two hours ago.",
+        "She arrived two hours since.",
+        "Расстояние назад."
+      ]
+    ],
+    "rule": "For обозначает период, since — начало периода, ago — расстояние назад от момента речи, by — крайний ориентир, until — продолжение до ориентира. Perfect Continuous часто подчёркивает длительность до настоящего, прошлого или будущего. Для состояний обычно используется Simple Perfect.",
+    "reading": [
+      "A deadline and a delay",
+      "We have been waiting since Monday. The supplier promised delivery by Friday. We will keep the office open until six. We need to revise the plan if the delivery is late."
+    ],
+    "listening": "I have lived here for five years. My colleague arrived two days ago. We will work until noon.",
+    "S": [
+      "Опишите длительность, момент начала, прошлое событие и срок.",
+      "I have worked here since June. I arrived two hours ago. I will finish by Friday."
+    ],
+    "W": [
+      "Напишите записку о сроках проекта с since, for, by и until.",
+      "We have been testing since Monday. We will work until Thursday. By Friday we will have completed the review."
+    ]
+  },
+  {
+    "en": "Narrative integration",
+    "ru": "Связный рассказ о прошлом",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "I was checking the screen when the power ___. (failed/fail)",
+        "a": "failed",
+        "why": "Основное событие.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "Before the meeting began, we had ___ the agenda. (print/printed)",
+        "a": "printed",
+        "why": "Более раннее действие.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "At noon they ___ for a reply. (were waiting/were wait)",
+        "a": "were waiting",
+        "why": "Фон.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "She was tired because she had been ___ for hours. (work/working)",
+        "a": "working",
+        "why": "Длительность до момента.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "The technician arrived and ___ the problem. (fixed/fix)",
+        "a": "fixed",
+        "why": "Последовательность.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We had prepared the slides before the meeting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "meeting.",
+          "had",
+          "the",
+          "before",
+          "prepared",
+          "We",
+          "slides"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "While we were testing the projector, the screen froze.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "were",
+          "we",
+          "the",
+          "testing",
+          "projector,",
+          "froze.",
+          "While",
+          "screen",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician arrived at ten.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "ten.",
+          "technician",
+          "at",
+          "arrived",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "He restarted the system and the meeting began.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "system",
+          "began.",
+          "He",
+          "and",
+          "the",
+          "the",
+          "meeting",
+          "restarted"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We had prepared the slides before the meeting.",
+        "a": "We had not prepared the slides before the meeting.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The technician arrived at ten.",
+        "a": "Did the technician arrive at ten?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: I had been travelling for three hours when the bus stopped.",
+        "a": "I had not been travelling for three hours when the bus stopped.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The driver called for help.",
+        "a": "Did the driver call for help?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "I was checking the screen when the power [fail]. — замените только форму в скобках.",
+        "a": "failed",
+        "why": "Основное событие.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "Before the meeting began, we had [print] the agenda. — замените только форму в скобках.",
+        "a": "printed",
+        "why": "Более раннее действие.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "At noon they [were wait] for a reply. — замените только форму в скобках.",
+        "a": "were waiting",
+        "why": "Фон.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What had they prepared?",
+        "a": "the slides",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "What froze?",
+        "a": "the screen",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "When did the technician arrive?",
+        "a": "at ten",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "How long had the speaker been travelling?",
+        "a": "three hours",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "Who called for help?",
+        "a": "the driver",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "When did they arrive?",
+        "a": "at noon",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "The team had ___ before I arrived. (left/leave)",
+        "a": "left",
+        "why": "Предшествование.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "While we were working, the phone ___. (ringed/rang)",
+        "a": "rang",
+        "why": "Прерывание.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "After the call I ___ a summary. (wrote/written)",
+        "a": "wrote",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I had been travelling for three hours when the bus stopped.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I was checking the",
+        "screen when the power failed.",
+        "Основное событие."
+      ],
+      [
+        "Before the meeting began,",
+        "we had printed the agenda.",
+        "Более раннее действие."
+      ],
+      [
+        "At noon they were",
+        "waiting for a reply.",
+        "Фон."
+      ]
+    ],
+    "contrast": [
+      [
+        "I was checking the screen when the power failed.",
+        "I was checking the screen when the power fail.",
+        "Основное событие."
+      ],
+      [
+        "Before the meeting began, we had printed the agenda.",
+        "Before the meeting began, we had print the agenda.",
+        "Более раннее действие."
+      ],
+      [
+        "At noon they were waiting for a reply.",
+        "At noon they were wait for a reply.",
+        "Фон."
+      ]
+    ],
+    "rule": "В рассказе Past Simple двигает последовательность событий, Past Continuous показывает фон, Past Perfect объясняет более раннее событие, Past Perfect Continuous — длительность до прошлого ориентира. Не перегружайте текст Perfect, если хронология уже ясна. Сохраняйте ориентир.",
+    "reading": [
+      "An unexpected delay",
+      "We had prepared the slides before the meeting. While we were testing the projector, the screen froze. The technician arrived at ten. He restarted the system and the meeting began."
+    ],
+    "listening": "I had been travelling for three hours when the bus stopped. The driver called for help. We arrived at noon.",
+    "S": [
+      "Расскажите историю с фоном, ранним событием и реакцией.",
+      "We had prepared the room. While we were waiting, the lights went out. The technician fixed the problem."
+    ],
+    "W": [
+      "Напишите учебный рассказ об инциденте, ясно отделяя фон от событий.",
+      "We had checked the screen before the meeting. While we were presenting, it froze. The technician arrived and restarted it. The meeting continued."
+    ]
+  },
+  {
+    "en": "Future choices in context",
+    "ru": "Выбор будущей конструкции",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "The timetable says the train ___ at nine. (leaves/leave)",
+        "a": "leaves",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "I promise I ___ you. (will calls/will call)",
+        "a": "will call",
+        "why": "Обещание.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "We are going to ___ the proposal. (review/reviews)",
+        "a": "review",
+        "why": "Намерение.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "At noon tomorrow we ___ the supplier. (will meeting/will be meeting)",
+        "a": "will be meeting",
+        "why": "Процесс в будущем.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "By Friday we ___ the contract. (will have signed/will have sign)",
+        "a": "will have signed",
+        "why": "Результат.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The workshop starts at nine.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "starts",
+          "nine.",
+          "The",
+          "workshop",
+          "at"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We are meeting the trainer at eight.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "are",
+          "eight.",
+          "meeting",
+          "trainer",
+          "We",
+          "the"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We may change the lunch break.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "break.",
+          "the",
+          "lunch",
+          "may",
+          "We",
+          "change"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "By five we will have completed the course.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "have",
+          "By",
+          "the",
+          "five",
+          "we",
+          "course.",
+          "will",
+          "completed"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The workshop starts at nine.",
+        "a": "The workshop does not start at nine.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We are meeting the trainer at eight.",
+        "a": "Are we meeting the trainer at eight?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We may change the lunch break.",
+        "a": "We may not change the lunch break.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: I am going to study tonight.",
+        "a": "Am I going to study tonight?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "The timetable says the train [leave] at nine. — замените только форму в скобках.",
+        "a": "leaves",
+        "why": "Расписание.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "I promise I [will calls] you. — замените только форму в скобках.",
+        "a": "will call",
+        "why": "Обещание.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "We are going to [reviews] the proposal. — замените только форму в скобках.",
+        "a": "review",
+        "why": "Намерение.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "When does the workshop start?",
+        "a": "at nine",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "When are they meeting the trainer?",
+        "a": "at eight",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What may they change?",
+        "a": "the lunch break",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "When is the speaker going to study?",
+        "a": "tonight",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What will the speaker be attending?",
+        "a": "a class",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What will the speaker have finished?",
+        "a": "the unit",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "I'll reply when I ___ the data. (receive/will receive)",
+        "a": "receive",
+        "why": "Придаточное времени.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "We ___ the client tomorrow at ten. (are visit/are visiting)",
+        "a": "are visiting",
+        "why": "Договорённость.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "The delivery ___ late. (may arrive/may arrives)",
+        "a": "may arrive",
+        "why": "Вероятность.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am going to study tonight.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The timetable says the",
+        "train leaves at nine.",
+        "Расписание."
+      ],
+      [
+        "I promise I",
+        "will call you.",
+        "Обещание."
+      ],
+      [
+        "We are going",
+        "to review the proposal.",
+        "Намерение."
+      ]
+    ],
+    "contrast": [
+      [
+        "The timetable says the train leaves at nine.",
+        "The timetable says the train leave at nine.",
+        "Расписание."
+      ],
+      [
+        "I promise I will call you.",
+        "I promise I will calls you.",
+        "Обещание."
+      ],
+      [
+        "We are going to review the proposal.",
+        "We are going to reviews the proposal.",
+        "Намерение."
+      ]
+    ],
+    "rule": "Будущее не сводится к will. Сравнивайте намерение, договорённость, расписание, прогноз и срок. Future Continuous описывает процесс в будущем, Perfect — результат к ориентиру. В придаточном времени обычно present; в косвенном вопросе возможно will. Отмечайте неопределённость прогнозов.",
+    "reading": [
+      "A plan with alternatives",
+      "The workshop starts at nine. We are meeting the trainer at eight. We may change the lunch break. By five we will have completed the course."
+    ],
+    "listening": "I am going to study tonight. Tomorrow at noon I will be attending a class. By Friday I will have finished the unit.",
+    "S": [
+      "Предложите план и объясните различие между намерением и договорённостью.",
+      "I am going to visit the office. I am meeting the manager at ten. By Friday I will have sent a report."
+    ],
+    "W": [
+      "Напишите расписание, договорённость, прогноз и контрольную точку.",
+      "The meeting starts at nine. We are meeting the client at ten. The delivery may be late. By Friday we will have checked the samples."
+    ]
+  },
+  {
+    "en": "Reporting trends and evidence",
+    "ru": "Данные, тенденции и доказательства",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "The chart ___ monthly totals. (shows/show)",
+        "a": "shows",
+        "why": "Содержание графика.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "Sales ___ in 2022. (завершённый год) (have risen/rose)",
+        "a": "rose",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "Costs ___ since January. (have fallen/have fell)",
+        "a": "have fallen",
+        "why": "Present Perfect.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "Demand ___ at the moment. (is grow/is growing)",
+        "a": "is growing",
+        "why": "Тренд.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "We expect sales ___ next year. (will rise/will rises)",
+        "a": "will rise",
+        "why": "Прогноз.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The chart shows monthly requests.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "chart",
+          "monthly",
+          "requests.",
+          "shows"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Requests rose in March.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "March.",
+          "in",
+          "rose",
+          "Requests"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Response times have fallen since April.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "have",
+          "times",
+          "since",
+          "Response",
+          "fallen",
+          "April."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team expects demand will rise next month.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "rise",
+          "expects",
+          "will",
+          "month.",
+          "team",
+          "demand",
+          "next",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: The chart shows monthly requests.",
+        "a": "The chart does not show monthly requests.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: Requests rose in March.",
+        "a": "Did requests rise in March?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Response times have fallen since April.",
+        "a": "Response times have not fallen since April.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The team expects demand will rise next month.",
+        "a": "Does the team expect demand will rise next month?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "The chart [show] monthly totals. — замените только форму в скобках.",
+        "a": "shows",
+        "why": "Содержание графика.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "Sales [have risen] in 2022. (завершённый год) — замените только форму в скобках.",
+        "a": "rose",
+        "why": "Past Simple.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "Costs [have fell] since January. — замените только форму в скобках.",
+        "a": "have fallen",
+        "why": "Present Perfect.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "What does the chart show?",
+        "a": "monthly requests",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "When did requests rise?",
+        "a": "in March",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "What has fallen?",
+        "a": "response times",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What does the table show?",
+        "a": "weekly sales",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "When did sales fall?",
+        "a": "in June",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "What is rising?",
+        "a": "demand",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "The number of requests ___ since June. (has increased/have increased)",
+        "a": "has increased",
+        "why": "Number + has.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "The team ___ 50 cases last month. (record/recorded)",
+        "a": "recorded",
+        "why": "Завершённый период.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "The system ___ gradually. (is improving/is improve)",
+        "a": "is improving",
+        "why": "Continuous.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The table shows weekly sales.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The chart",
+        "shows monthly totals.",
+        "Содержание графика."
+      ],
+      [
+        "Sales rose",
+        "in 2022.",
+        "Past Simple."
+      ],
+      [
+        "Costs have",
+        "fallen since January.",
+        "Present Perfect."
+      ]
+    ],
+    "contrast": [
+      [
+        "The chart shows monthly totals.",
+        "The chart show monthly totals.",
+        "Содержание графика."
+      ],
+      [
+        "Sales rose in 2022. (завершённый год)",
+        "Sales have risen in 2022. (завершённый год)",
+        "Past Simple."
+      ],
+      [
+        "Costs have fallen since January.",
+        "Costs have fell since January.",
+        "Present Perfect."
+      ]
+    ],
+    "rule": "При описании данных Past Simple подходит для завершённого периода, Present Simple — содержания графика и общих закономерностей, Present Perfect — изменений до настоящего, Continuous — текущего тренда. Будущие значения маркируйте как прогнозы, не факты. Указывайте единицы и даты.",
+    "reading": [
+      "A fictional performance review",
+      "The chart shows monthly requests. Requests rose in March. Response times have fallen since April. The team expects demand will rise next month."
+    ],
+    "listening": "The table shows weekly sales. Sales fell in June. Demand is rising now.",
+    "S": [
+      "Опишите вымышленные данные за завершённый период и текущий тренд.",
+      "In this example, sales rose last month. Demand is rising now. We expect costs will fall."
+    ],
+    "W": [
+      "Напишите аналитический абзац на учебных данных; отделите факт, тренд и прогноз.",
+      "The chart shows monthly requests. Requests rose in March. Response times have fallen since April. We expect demand will rise next month."
+    ]
+  },
+  {
+    "en": "Professional tense mastery",
+    "ru": "Профессиональное владение временами",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "Our department ___ requests every day. (handles/handle)",
+        "a": "handles",
+        "why": "Постоянная функция.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "We ___ the request yesterday. (have received/received)",
+        "a": "received",
+        "why": "Датированное событие.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "We ___ the documents; they are ready now. (have checked/have check)",
+        "a": "have checked",
+        "why": "Актуальный результат.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "We ___ the draft now. (are review/are reviewing)",
+        "a": "are reviewing",
+        "why": "Текущий процесс.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "By Friday we ___ the final reply. (will have sent/will have send)",
+        "a": "will have sent",
+        "why": "Контрольная точка.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Our team manages incoming applications.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Our",
+          "team",
+          "manages",
+          "applications.",
+          "incoming"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We received a request yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "yesterday.",
+          "received",
+          "request",
+          "We",
+          "a"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We have checked the documents.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "checked",
+          "documents.",
+          "the",
+          "have",
+          "We"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We are preparing a reply and will send it tomorrow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "a",
+          "preparing",
+          "reply",
+          "will",
+          "tomorrow.",
+          "We",
+          "and",
+          "send",
+          "it"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: Our team manages incoming applications.",
+        "a": "Our team does not manage incoming applications.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We received a request yesterday.",
+        "a": "Did we receive a request yesterday?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращений: We have checked the documents.",
+        "a": "We have not checked the documents.",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: We are preparing a reply and will send it tomorrow.",
+        "a": "Are we preparing a reply, and will we send it tomorrow?",
+        "why": "Сохраните время; вспомогательный глагол выражает вопрос или отрицание.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "Our department [handle] requests every day. — замените только форму в скобках.",
+        "a": "handles",
+        "why": "Постоянная функция.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "We [have received] the request yesterday. — замените только форму в скобках.",
+        "a": "received",
+        "why": "Датированное событие.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "We [have check] the documents; they are ready now. — замените только форму в скобках.",
+        "a": "have checked",
+        "why": "Актуальный результат.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "What does the team manage?",
+        "a": "incoming applications",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "When did they receive the request?",
+        "a": "yesterday",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What have they checked?",
+        "a": "the documents",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "When did the team complete the review?",
+        "a": "on Monday",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "How many issues have they identified?",
+        "a": "two",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "What will they have prepared?",
+        "a": "a plan",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "Before the meeting we had ___ the agenda. (prepared/prepare)",
+        "a": "prepared",
+        "why": "Предшествование.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The team has been ___ since Monday. (work/working)",
+        "a": "working",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "We will call when the client ___. (replies/will reply)",
+        "a": "replies",
+        "why": "Придаточное времени.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The team completed the review on Monday.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Our department handles",
+        "requests every day.",
+        "Постоянная функция."
+      ],
+      [
+        "We received",
+        "the request yesterday.",
+        "Датированное событие."
+      ],
+      [
+        "We have checked the",
+        "documents; they are ready now.",
+        "Актуальный результат."
+      ]
+    ],
+    "contrast": [
+      [
+        "Our department handles requests every day.",
+        "Our department handle requests every day.",
+        "Постоянная функция."
+      ],
+      [
+        "We received the request yesterday.",
+        "We have received the request yesterday.",
+        "Датированное событие."
+      ],
+      [
+        "We have checked the documents; they are ready now.",
+        "We have check the documents; they are ready now.",
+        "Актуальный результат."
+      ]
+    ],
+    "rule": "В рабочем отчёте Present Simple описывает функции, Past Simple — датированные действия, Perfect — статус результата, Continuous — текущие процессы, будущие конструкции — следующие шаги. В каждом абзаце сохраняйте ясный временной ориентир. Перечитайте и проверьте согласование, вспомогательные и V3.",
+    "reading": [
+      "A management briefing",
+      "Our team manages incoming applications. We received a request yesterday. We have checked the documents. We are preparing a reply and will send it tomorrow."
+    ],
+    "listening": "The team completed the review on Monday. We have identified two issues. By Friday we will have prepared a plan.",
+    "S": [
+      "Доложите руководителю: функция, сделанное, текущий статус, следующий шаг.",
+      "We manage requests. We received one yesterday. We have checked it. We are preparing a reply. We will send it tomorrow."
+    ],
+    "W": [
+      "Напишите профессиональный статус из пяти предложений с четырьмя временными формами и объясните выбор.",
+      "Our team manages applications. We received the request on Monday. We have checked the documents. We are preparing a reply. By Friday we will have sent the final version."
+    ]
+  }
+]

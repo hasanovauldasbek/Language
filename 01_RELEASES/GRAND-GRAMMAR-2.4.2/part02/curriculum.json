@@ -1,0 +1,2910 @@
+[
+  {
+    "en": "Singular and plural",
+    "ru": "Единственное и множественное число",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "one desk → two ___",
+        "a": "desks",
+        "why": "Обычное -s.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "one bus → three ___",
+        "a": "buses",
+        "why": "После s добавляем -es.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "one party → two ___",
+        "a": "parties",
+        "why": "Согласная + y → ies.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "one toy → four ___",
+        "a": "toys",
+        "why": "Гласная + y сохраняется.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "one class → six ___",
+        "a": "classes",
+        "why": "После ss добавляем -es.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "T",
+        "q": "one watch → five",
+        "a": "five watches",
+        "why": "После ch добавляем -es.",
+        "words": []
+      },
+      {
+        "id": "u01-07",
+        "typ": "T",
+        "q": "one baby → two",
+        "a": "two babies",
+        "why": "Согласная + y → ies.",
+        "words": []
+      },
+      {
+        "id": "u01-08",
+        "typ": "T",
+        "q": "This bag is heavy. → plural",
+        "a": "These bags are heavy.",
+        "why": "These и are согласуются с plural.",
+        "words": []
+      },
+      {
+        "id": "u01-09",
+        "typ": "T",
+        "q": "That fox is quick. → plural",
+        "a": "Those foxes are quick.",
+        "why": "Those, foxes, are.",
+        "words": []
+      },
+      {
+        "id": "u01-10",
+        "typ": "RQ",
+        "q": "How many boxes? (write the number in words)",
+        "a": "three",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "RQ",
+        "q": "Where are the keys? (in a drawer/on a shelf)",
+        "a": "in a drawer",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "RQ",
+        "q": "What is near the window? (write the plural noun)",
+        "a": "chairs",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "LQ",
+        "q": "How many pens? (six/seven)",
+        "a": "six",
+        "why": "Названо six.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "LQ",
+        "q": "What equipment is mentioned? (printers/scanners)",
+        "a": "printers",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "LQ",
+        "q": "How many free desks? (three/four)",
+        "a": "three",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "X",
+        "q": "one dish → three ___",
+        "a": "dishes",
+        "why": "После sh добавляем -es.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "X",
+        "q": "one story → two ___",
+        "a": "stories",
+        "why": "Согласная + y → ies.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "X",
+        "q": "These ___ are clean. (cup/cups)",
+        "a": "cups",
+        "why": "These требует множественного числа.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Three boxes are on the table.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "the",
+          "Three",
+          "are",
+          "boxes",
+          "table."
+        ]
+      },
+      {
+        "id": "u01-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Two keys are in a drawer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "drawer.",
+          "Two",
+          "in",
+          "keys",
+          "are"
+        ]
+      },
+      {
+        "id": "u01-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Five folders are on the shelf.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Five",
+          "on",
+          "are",
+          "shelf.",
+          "folders",
+          "the"
+        ]
+      },
+      {
+        "id": "u01-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Four chairs are near the window.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "window.",
+          "are",
+          "near",
+          "chairs",
+          "Four"
+        ]
+      },
+      {
+        "id": "u01-23",
+        "typ": "E",
+        "q": "Исправьте форму по образцу правила: two boxs (напишите всю группу)",
+        "a": "two boxes",
+        "why": "После x добавляем -es.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "E",
+        "q": "Исправьте форму по образцу правила: three citys (напишите всю группу)",
+        "a": "three cities",
+        "why": "Согласная + y → ies.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "E",
+        "q": "Исправьте форму по образцу правила: four keies (напишите всю группу)",
+        "a": "four keys",
+        "why": "Перед y стоит гласная, добавляем только s.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We need six pens.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "two",
+        "boxes",
+        "После x добавляем -es."
+      ],
+      [
+        "three",
+        "cities",
+        "Согласная + y → ies."
+      ],
+      [
+        "four",
+        "keys",
+        "Перед y стоит гласная, добавляем только s."
+      ]
+    ],
+    "contrast": [
+      [
+        "two boxes",
+        "two boxs",
+        "После x добавляем -es."
+      ],
+      [
+        "three cities",
+        "three citys",
+        "Согласная + y → ies."
+      ],
+      [
+        "four keys",
+        "four keies",
+        "Перед y стоит гласная, добавляем только s."
+      ]
+    ],
+    "rule": "Обычное множественное число образуется через -s; после шипящих и s, x, z часто добавляется -es. Согласная + y меняется на -ies, но гласная + y сохраняется. Форма зависит от написания и конкретного слова: не всякое -o требует -es. Согласуйте число с определителем и глаголом.",
+    "reading": [
+      "At the supply desk",
+      "Three boxes are on the table. Two keys are in a drawer. Five folders are on the shelf. Four chairs are near the window."
+    ],
+    "listening": "We need six pens. The office has two printers. Three desks are free.",
+    "S": [
+      "Назовите четыре группы предметов в комнате. Используйте числительные и множественное число.",
+      "There are two desks. Three books are on a shelf. Four chairs are free. Two boxes are open."
+    ],
+    "W": [
+      "Составьте список имущества в четырёх полных предложениях, затем замените количество одного предмета на one.",
+      "We have three desks. We have two boxes. Four keys are here. Five pens are missing. We have one desk."
+    ]
+  },
+  {
+    "en": "Irregular plurals",
+    "ru": "Неправильное множественное число",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "one man → two ___",
+        "a": "men",
+        "why": "Меняется гласная.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "one woman → two ___",
+        "a": "women",
+        "why": "Неправильная форма.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "one foot → two ___",
+        "a": "feet",
+        "why": "Меняется гласная.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "one mouse → two ___",
+        "a": "mice",
+        "why": "Неправильная форма.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "one person → three ___ (обычное мн. число)",
+        "a": "people",
+        "why": "Обычная форма people.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "T",
+        "q": "One child is here. → two children",
+        "a": "Two children are here.",
+        "why": "Форма и согласование.",
+        "words": []
+      },
+      {
+        "id": "u02-07",
+        "typ": "T",
+        "q": "One tooth hurts. → two teeth",
+        "a": "Two teeth hurt.",
+        "why": "Глагол без -s.",
+        "words": []
+      },
+      {
+        "id": "u02-08",
+        "typ": "T",
+        "q": "One deer runs. → two deer",
+        "a": "Two deer run.",
+        "why": "Deer одинаково в обоих числах.",
+        "words": []
+      },
+      {
+        "id": "u02-09",
+        "typ": "T",
+        "q": "One mouse hides. → three mice",
+        "a": "Three mice hide.",
+        "why": "Mice и базовая форма глагола.",
+        "words": []
+      },
+      {
+        "id": "u02-10",
+        "typ": "RQ",
+        "q": "Who visits the farm? (two children/two men)",
+        "a": "two children",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "RQ",
+        "q": "How many sheep? (six/seven)",
+        "a": "six",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "RQ",
+        "q": "What animals walk past a tree?",
+        "a": "deer",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "LQ",
+        "q": "How many people wait? (three/four)",
+        "a": "three",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "LQ",
+        "q": "Who sits on a bench?",
+        "a": "two children",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "LQ",
+        "q": "Which animal runs?",
+        "a": "a mouse",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "X",
+        "q": "one goose → two ___",
+        "a": "geese",
+        "why": "Goose → geese.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "X",
+        "q": "one child → four ___",
+        "a": "children",
+        "why": "Неправильная форма.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "X",
+        "q": "Those ___ are wet. (foot/feet)",
+        "a": "feet",
+        "why": "Those и are указывают на plural.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Two children visit a farm.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "farm.",
+          "a",
+          "Two",
+          "children",
+          "visit"
+        ]
+      },
+      {
+        "id": "u02-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Six sheep stand near a fence.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "near",
+          "sheep",
+          "Six",
+          "stand",
+          "fence."
+        ]
+      },
+      {
+        "id": "u02-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Three deer walk past a tree.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Three",
+          "walk",
+          "past",
+          "a",
+          "deer",
+          "tree."
+        ]
+      },
+      {
+        "id": "u02-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Two women watch the animals.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "watch",
+          "animals.",
+          "Two",
+          "the",
+          "women"
+        ]
+      },
+      {
+        "id": "u02-23",
+        "typ": "E",
+        "q": "Исправьте форму по образцу правила: two childs (напишите всю группу)",
+        "a": "two children",
+        "why": "Child → children.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "E",
+        "q": "Исправьте форму по образцу правила: three tooths (напишите всю группу)",
+        "a": "three teeth",
+        "why": "Tooth → teeth.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "E",
+        "q": "Исправьте форму по образцу правила: four sheeps (напишите всю группу)",
+        "a": "four sheep",
+        "why": "Sheep не меняется.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Three people wait outside.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "two",
+        "children",
+        "Child → children."
+      ],
+      [
+        "three",
+        "teeth",
+        "Tooth → teeth."
+      ],
+      [
+        "four",
+        "sheep",
+        "Sheep не меняется."
+      ]
+    ],
+    "contrast": [
+      [
+        "two children",
+        "two childs",
+        "Child → children."
+      ],
+      [
+        "three teeth",
+        "three tooths",
+        "Tooth → teeth."
+      ],
+      [
+        "four sheep",
+        "four sheeps",
+        "Sheep не меняется."
+      ]
+    ],
+    "rule": "Некоторые существительные меняют корень (man → men, tooth → teeth), другие добавляют необычное окончание (child → children). Sheep и deer имеют одинаковую форму в обоих числах. Слово fish часто не меняется, fishes может обозначать разные виды. Сложные формы проверяйте по словарю, а согласование определяйте по смыслу числа.",
+    "reading": [
+      "A visit to a farm",
+      "Two children visit a farm. Six sheep stand near a fence. Three deer walk past a tree. Two women watch the animals."
+    ],
+    "listening": "Three people wait outside. Two children sit on a bench. A mouse runs under a chair.",
+    "S": [
+      "Опишите сцену на ферме, используя children, sheep, people и deer.",
+      "Two children are here. Five sheep eat grass. Three people watch them. Two deer stand nearby."
+    ],
+    "W": [
+      "Напишите четыре предложения о группе посетителей, включите два неправильных множественных числа.",
+      "Three women arrive. Two men wait. Four children play. Six people leave."
+    ]
+  },
+  {
+    "en": "Countable and mass nouns",
+    "ru": "Исчисляемость и неисчисляемость",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "We need ___ furniture. (some/a)",
+        "a": "some",
+        "why": "Furniture неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "Two ___ of advice. (pieces/piece)",
+        "a": "pieces",
+        "why": "Считаем pieces.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "The news ___ good. (is/are)",
+        "a": "is",
+        "why": "News согласуется с is.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "I have three ___. (questions/question)",
+        "a": "questions",
+        "why": "Question исчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "We bought ___ rice. (some/an)",
+        "a": "some",
+        "why": "Rice обозначает массу.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "T",
+        "q": "one piece of information → three",
+        "a": "three pieces of information",
+        "why": "Plural у piece.",
+        "words": []
+      },
+      {
+        "id": "u03-07",
+        "typ": "T",
+        "q": "a chair → four",
+        "a": "four chairs",
+        "why": "Chair исчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-08",
+        "typ": "T",
+        "q": "some luggage → two bags",
+        "a": "two bags",
+        "why": "Bag обозначает отдельную единицу багажа.",
+        "words": []
+      },
+      {
+        "id": "u03-09",
+        "typ": "T",
+        "q": "The equipment is ready. → two machines",
+        "a": "The two machines are ready.",
+        "why": "Machines — plural.",
+        "words": []
+      },
+      {
+        "id": "u03-10",
+        "typ": "RQ",
+        "q": "What does the trainer need? (some equipment/a chair)",
+        "a": "some equipment",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "RQ",
+        "q": "How many laptops? (two/three)",
+        "a": "two",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "RQ",
+        "q": "What does the team bring?",
+        "a": "some paper",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "LQ",
+        "q": "What is ready? (two documents/two desks)",
+        "a": "two documents",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "LQ",
+        "q": "Is the furniture new or old?",
+        "a": "new",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "LQ",
+        "q": "Complete: some ___ (information/informations)",
+        "a": "information",
+        "why": "Неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "X",
+        "q": "They gave me some ___. (advice/advices)",
+        "a": "advice",
+        "why": "Неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "X",
+        "q": "There ___ a lot of luggage. (is/are)",
+        "a": "is",
+        "why": "Luggage неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "X",
+        "q": "We need four ___ of equipment. (items/item)",
+        "a": "items",
+        "why": "Исчисляемая единица item.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The trainer needs some equipment.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "equipment.",
+          "needs",
+          "trainer",
+          "some",
+          "The"
+        ]
+      },
+      {
+        "id": "u03-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Two laptops are on the desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "desk.",
+          "the",
+          "are",
+          "on",
+          "Two",
+          "laptops"
+        ]
+      },
+      {
+        "id": "u03-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The team brings some paper.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "paper.",
+          "brings",
+          "team",
+          "The",
+          "some"
+        ]
+      },
+      {
+        "id": "u03-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "A new chair is near the door.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "A",
+          "near",
+          "the",
+          "door.",
+          "new",
+          "is",
+          "chair"
+        ]
+      },
+      {
+        "id": "u03-23",
+        "typ": "E",
+        "q": "We need a furniture.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "some",
+        "why": "Furniture неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "E",
+        "q": "Two piece of advice.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "pieces",
+        "why": "Считаем pieces.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "E",
+        "q": "The news are good.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "is",
+        "why": "News согласуется с is.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We have some information.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "some",
+        "information",
+        "Information неисчисляемое."
+      ],
+      [
+        "a piece",
+        "of advice",
+        "Advice не сочетается с a/an напрямую."
+      ],
+      [
+        "some",
+        "equipment",
+        "Equipment в обычном значении неисчисляемое."
+      ]
+    ],
+    "contrast": [
+      [
+        "some information",
+        "some informations",
+        "Information неисчисляемое."
+      ],
+      [
+        "a piece of advice",
+        "an advice",
+        "Advice не сочетается с a/an напрямую."
+      ],
+      [
+        "some equipment",
+        "some equipments",
+        "Equipment в обычном значении неисчисляемое."
+      ]
+    ],
+    "rule": "Исчисляемые существительные обозначают отдельные единицы; в единственном числе обычно нужен определитель. Неисчисляемые обозначают массу или абстрактное понятие и обычно не имеют множественного числа в данном значении. Information, advice, furniture и equipment в стандартных значениях неисчисляемые. Для подсчёта используйте piece, item или другую единицу.",
+    "reading": [
+      "Preparing a training room",
+      "The trainer needs some equipment. Two laptops are on the desk. The team brings some paper. A new chair is near the door."
+    ],
+    "listening": "We have some information. Two documents are ready. The furniture is new.",
+    "S": [
+      "Объясните, что нужно для учебного кабинета. Используйте some equipment, two items, some information.",
+      "We need some equipment. Two items are missing. We have some information. We need three chairs."
+    ],
+    "W": [
+      "Составьте заявку на оборудование: два исчисляемых и два неисчисляемых наименования.",
+      "We need two monitors and three chairs. We also need some paper and some equipment."
+    ]
+  },
+  {
+    "en": "Changing meanings",
+    "ru": "Изменение исчисляемости по смыслу",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "We ordered two ___. (coffee/coffees)",
+        "a": "coffees",
+        "why": "Две порции.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "She has ___ experience in design. (some/an)",
+        "a": "some",
+        "why": "Опыт как навык.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "There is ___ glass on the floor. (some/a) (осколки)",
+        "a": "some",
+        "why": "Материал.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "I read three ___. (paper/papers) (статьи)",
+        "a": "papers",
+        "why": "Отдельные статьи.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "Can I have ___ glass of water? (a/some)",
+        "a": "a",
+        "why": "Glass как сосуд.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "T",
+        "q": "a coffee → two portions",
+        "a": "two coffees",
+        "why": "Порции.",
+        "words": []
+      },
+      {
+        "id": "u04-07",
+        "typ": "T",
+        "q": "a paper → three articles",
+        "a": "three papers",
+        "why": "Отдельные статьи.",
+        "words": []
+      },
+      {
+        "id": "u04-08",
+        "typ": "T",
+        "q": "a chicken → four birds",
+        "a": "four chickens",
+        "why": "Птицы.",
+        "words": []
+      },
+      {
+        "id": "u04-09",
+        "typ": "T",
+        "q": "an experience → two events",
+        "a": "two experiences",
+        "why": "Отдельные события.",
+        "words": []
+      },
+      {
+        "id": "u04-10",
+        "typ": "RQ",
+        "q": "What does Mia have? (experience/experiences)",
+        "a": "experience",
+        "why": "Опыт.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "RQ",
+        "q": "How many papers does she read? (two/three)",
+        "a": "two",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "RQ",
+        "q": "What do they need for notes?",
+        "a": "some paper",
+        "why": "Материал.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "LQ",
+        "q": "What material is needed?",
+        "a": "glass",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "LQ",
+        "q": "How many glasses? (two/three)",
+        "a": "two",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "LQ",
+        "q": "Who has experience? (the engineer/the manager)",
+        "a": "the engineer",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "X",
+        "q": "We bought some ___ for dinner. (chicken/chickens) (мясо)",
+        "a": "chicken",
+        "why": "Мясо неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "X",
+        "q": "The author published two ___. (work/works) (произведения)",
+        "a": "works",
+        "why": "Отдельные произведения.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "X",
+        "q": "There is ___ space here. (some/a) (свободное место)",
+        "a": "some",
+        "why": "Space как пространство.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Mia has experience in design.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "in",
+          "has",
+          "Mia",
+          "design.",
+          "experience"
+        ]
+      },
+      {
+        "id": "u04-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "She reads two papers about transport.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "two",
+          "papers",
+          "transport.",
+          "reads",
+          "about"
+        ]
+      },
+      {
+        "id": "u04-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Her colleague orders two coffees.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "coffees.",
+          "two",
+          "colleague",
+          "orders",
+          "Her"
+        ]
+      },
+      {
+        "id": "u04-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "They need some paper for notes.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "They",
+          "paper",
+          "need",
+          "some",
+          "for",
+          "notes."
+        ]
+      },
+      {
+        "id": "u04-23",
+        "typ": "E",
+        "q": "We ordered two coffee.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "coffees",
+        "why": "Две порции.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "E",
+        "q": "She has an experience in design.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "some",
+        "why": "Опыт как навык.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "E",
+        "q": "There is a glass on the floor.  (осколки) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "some",
+        "why": "Материал.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I need some glass for a model.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We",
+        "need paper.",
+        "Первое — материал, второе — отдельный документ или статья."
+      ],
+      [
+        "She",
+        "has experience.",
+        "Опыт вообще и отдельное пережитое событие."
+      ],
+      [
+        "I",
+        "eat chicken.",
+        "Мясо и отдельная птица."
+      ]
+    ],
+    "contrast": [
+      [
+        "We need paper.",
+        "We need a paper.",
+        "Первое — материал, второе — отдельный документ или статья."
+      ],
+      [
+        "She has experience.",
+        "She had an experience.",
+        "Опыт вообще и отдельное пережитое событие."
+      ],
+      [
+        "I eat chicken.",
+        "I see a chicken.",
+        "Мясо и отдельная птица."
+      ]
+    ],
+    "rule": "Одно слово может быть исчисляемым или неисчисляемым в разных значениях: paper как материал, a paper как статья или документ; chicken как мясо, a chicken как птица; experience как опыт, an experience как событие. В кафе two coffees часто означает две порции. Смысл важнее механического списка исключений.",
+    "reading": [
+      "In a research office",
+      "Mia has experience in design. She reads two papers about transport. Her colleague orders two coffees. They need some paper for notes."
+    ],
+    "listening": "I need some glass for a model. We have two glasses of water. The engineer has experience.",
+    "S": [
+      "Разыграйте заказ в кафе, затем опишите опыт работы, различая count и mass.",
+      "Two coffees, please. I have experience in customer service. It was an interesting experience."
+    ],
+    "W": [
+      "Напишите четыре предложения, различая paper, a paper, experience, an experience.",
+      "We need paper. I read a paper. She has experience. It was an unusual experience."
+    ]
+  },
+  {
+    "en": "Units and containers",
+    "ru": "Единицы и ёмкости",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "two ___ of milk (litres/litre)",
+        "a": "litres",
+        "why": "Две единицы.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "a ___ of bread (slice/slices)",
+        "a": "slice",
+        "why": "После a singular.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "three ___ of furniture (pieces/piece)",
+        "a": "pieces",
+        "why": "Pieces во множественном числе.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "a sheet ___ paper (of/for)",
+        "a": "of",
+        "why": "Единица + of.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "two cups of ___ (tea/teas) (напиток)",
+        "a": "tea",
+        "why": "Содержимое неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "T",
+        "q": "one bottle of juice → four",
+        "a": "four bottles of juice",
+        "why": "Plural у bottle.",
+        "words": []
+      },
+      {
+        "id": "u05-07",
+        "typ": "T",
+        "q": "one slice of cheese → three",
+        "a": "three slices of cheese",
+        "why": "Plural у slice.",
+        "words": []
+      },
+      {
+        "id": "u05-08",
+        "typ": "T",
+        "q": "a kilo of rice → two",
+        "a": "two kilos of rice",
+        "why": "Plural у kilo.",
+        "words": []
+      },
+      {
+        "id": "u05-09",
+        "typ": "T",
+        "q": "one item of equipment → five",
+        "a": "five items of equipment",
+        "why": "Plural у item.",
+        "words": []
+      },
+      {
+        "id": "u05-10",
+        "typ": "RQ",
+        "q": "How many bottles? (two/four)",
+        "a": "two",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "RQ",
+        "q": "What is in the box? (pens/paper)",
+        "a": "pens",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "RQ",
+        "q": "What is in the bag?",
+        "a": "a roll of tape",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "LQ",
+        "q": "How many cups? (three/two)",
+        "a": "three",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "LQ",
+        "q": "What kind of sheet? (paper/glass)",
+        "a": "paper",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "LQ",
+        "q": "How many bars? (two/four)",
+        "a": "two",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "X",
+        "q": "three ___ of bread (loaf/loaves)",
+        "a": "loaves",
+        "why": "Loaf → loaves.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "X",
+        "q": "a piece ___ information (of/to)",
+        "a": "of",
+        "why": "Piece of.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "X",
+        "q": "two litres of ___ (water/waters)",
+        "a": "water",
+        "why": "Water остаётся mass noun.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "We pack two bottles of water.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "bottles",
+          "pack",
+          "water.",
+          "of",
+          "two"
+        ]
+      },
+      {
+        "id": "u05-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "One box of pens is ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "of",
+          "ready.",
+          "box",
+          "One",
+          "pens",
+          "is"
+        ]
+      },
+      {
+        "id": "u05-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Three sheets of paper are on a desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "of",
+          "are",
+          "sheets",
+          "on",
+          "paper",
+          "desk.",
+          "Three"
+        ]
+      },
+      {
+        "id": "u05-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "A roll of tape is in the bag.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "bag.",
+          "the",
+          "is",
+          "tape",
+          "in",
+          "of",
+          "A",
+          "roll"
+        ]
+      },
+      {
+        "id": "u05-23",
+        "typ": "E",
+        "q": "two litre of milk  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "litres",
+        "why": "Две единицы.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "E",
+        "q": "a slices of bread  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "slice",
+        "why": "После a singular.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "E",
+        "q": "three piece of furniture  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "pieces",
+        "why": "Pieces во множественном числе.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Bring three cups of tea.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "two sheets",
+        "of paper",
+        "Sheets — две единицы."
+      ],
+      [
+        "three bottles",
+        "of water",
+        "Water остаётся неисчисляемым."
+      ],
+      [
+        "a loaf",
+        "of bread",
+        "Loaf of bread — стандартная модель количества; bread loaf тоже возможно как название предмета."
+      ]
+    ],
+    "contrast": [
+      [
+        "two sheets of paper",
+        "two sheet of paper",
+        "Sheets — две единицы."
+      ],
+      [
+        "three bottles of water",
+        "three bottles of waters",
+        "Water остаётся неисчисляемым."
+      ],
+      [
+        "a loaf of bread",
+        "a bread loaf",
+        "Loaf of bread — стандартная модель количества; bread loaf тоже возможно как название предмета."
+      ]
+    ],
+    "rule": "Чтобы выразить количество неисчисляемого вещества, используйте исчисляемую единицу + of: a litre of water, a sheet of paper, a piece of advice. Именно единица получает множественное число. Контейнер и содержимое не одно и то же: a bottle может быть пустой, a bottle of water содержит воду.",
+    "reading": [
+      "Packing a meeting kit",
+      "We pack two bottles of water. One box of pens is ready. Three sheets of paper are on a desk. A roll of tape is in the bag."
+    ],
+    "listening": "Bring three cups of tea. We need a sheet of paper. Take two bars of soap.",
+    "S": [
+      "Составьте устную заявку на пять видов материалов, используя единицы количества.",
+      "We need two litres of water, three sheets of paper and a roll of tape."
+    ],
+    "W": [
+      "Составьте список покупок с четырьмя конструкциями quantity + of.",
+      "Two loaves of bread, three bottles of water, a kilo of rice and a slice of cheese."
+    ]
+  },
+  {
+    "en": "Possessive nouns",
+    "ru": "Притяжательный падеж",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "the office of one director → the ___ office",
+        "a": "director's",
+        "why": "Один владелец.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "the desks of two teachers → the ___ desks",
+        "a": "teachers'",
+        "why": "Регулярное plural.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "the room for children → the ___ room",
+        "a": "children's",
+        "why": "Неправильное plural.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "two ___ are ready. (reports/report's)",
+        "a": "reports",
+        "why": "Обычное plural.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "the bag of Anna → ___ bag",
+        "a": "Anna's",
+        "why": "Имя + 's.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "T",
+        "q": "the laptop of my brother",
+        "a": "my brother's laptop",
+        "why": "Один владелец.",
+        "words": []
+      },
+      {
+        "id": "u06-07",
+        "typ": "T",
+        "q": "the office of the managers",
+        "a": "the managers' office",
+        "why": "Plural на s.",
+        "words": []
+      },
+      {
+        "id": "u06-08",
+        "typ": "T",
+        "q": "the shoes of the women",
+        "a": "the women's shoes",
+        "why": "Plural без s.",
+        "words": []
+      },
+      {
+        "id": "u06-09",
+        "typ": "T",
+        "q": "the cover of the book (use of)",
+        "a": "the cover of the book",
+        "why": "Отношение части к целому.",
+        "words": []
+      },
+      {
+        "id": "u06-10",
+        "typ": "RQ",
+        "q": "Whose desk is near the door? (Anna's/Tom's)",
+        "a": "Anna's",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "RQ",
+        "q": "Where is the managers' room?",
+        "a": "upstairs",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "RQ",
+        "q": "What is new? (the roof/the door)",
+        "a": "the roof",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "LQ",
+        "q": "Whose laptop? (the director's/the student's)",
+        "a": "the director's",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "LQ",
+        "q": "Which room is open? (the students' room/the office)",
+        "a": "the students' room",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "LQ",
+        "q": "What is outside? (coats/books)",
+        "a": "coats",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "X",
+        "q": "the toys of the children → the ___ toys",
+        "a": "children's",
+        "why": "Plural без s.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "X",
+        "q": "the car of one driver → the ___ car",
+        "a": "driver's",
+        "why": "Singular + 's.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "X",
+        "q": "the files of three workers → the ___ files",
+        "a": "workers'",
+        "why": "Plural + apostrophe.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Anna's desk is near the door.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "the",
+          "Anna's",
+          "door.",
+          "desk",
+          "near"
+        ]
+      },
+      {
+        "id": "u06-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The managers' room is upstairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "managers'",
+          "is",
+          "room",
+          "The",
+          "upstairs."
+        ]
+      },
+      {
+        "id": "u06-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The children's books are in a box.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "box.",
+          "The",
+          "books",
+          "a",
+          "in",
+          "are",
+          "children's"
+        ]
+      },
+      {
+        "id": "u06-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The roof of the building is new.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "the",
+          "roof",
+          "new.",
+          "is",
+          "building",
+          "of"
+        ]
+      },
+      {
+        "id": "u06-23",
+        "typ": "E",
+        "q": "Исправьте: the childrens' books (книги детей; вся группа)",
+        "a": "the children's books",
+        "why": "Children — plural без -s; добавляем apostrophe + s.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "E",
+        "q": "Исправьте: the two desk's (два стола; вся группа)",
+        "a": "the two desks",
+        "why": "Апостроф не образует plural.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "E",
+        "q": "Исправьте: the managers's office (офис нескольких руководителей; вся группа)",
+        "a": "the managers' office",
+        "why": "После regular plural на -s нужен только апостроф.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The director's laptop is ready.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "the",
+        "manager's desk",
+        "Один владелец и несколько владельцев."
+      ],
+      [
+        "the",
+        "children's books",
+        "Children уже plural без s."
+      ],
+      [
+        "the",
+        "two desks",
+        "Апостроф не обозначает обычное plural."
+      ]
+    ],
+    "contrast": [
+      [
+        "the manager's desk",
+        "the managers' desk",
+        "Один владелец и несколько владельцев."
+      ],
+      [
+        "the children's books",
+        "the childrens' books",
+        "Children уже plural без s."
+      ],
+      [
+        "the two desks",
+        "the two desk's",
+        "Апостроф не обозначает обычное plural."
+      ]
+    ],
+    "rule": "Для единственного числа обычно добавляем ’s: the manager’s desk. У регулярного множественного числа на -s апостроф ставится после s: the managers’ desks. Неправильное множественное число без -s получает ’s: children’s books. Апостроф не образует обычное множественное число. Of часто выражает отношение части к целому.",
+    "reading": [
+      "Shared offices",
+      "Anna's desk is near the door. The managers' room is upstairs. The children's books are in a box. The roof of the building is new."
+    ],
+    "listening": "The director's laptop is ready. The students' room is open. The men's coats are outside.",
+    "S": [
+      "Опишите принадлежность четырёх предметов разным людям и группам.",
+      "This is Ali's bag. Those are the students' books. The children's toys are here."
+    ],
+    "W": [
+      "Напишите сообщение о распределении вещей, используя singular possessive и plural possessive.",
+      "The director's folder is on the desk. The assistants' documents are in the cabinet. The children's books are in a box."
+    ]
+  },
+  {
+    "en": "Compound nouns",
+    "ru": "Сложные существительные",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "two office ___ (chairs/chair)",
+        "a": "chairs",
+        "why": "Главный компонент.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "three ___ tickets (train/trains)",
+        "a": "train",
+        "why": "Определяющий noun обычно singular.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "two coffee ___ (shops/shop)",
+        "a": "shops",
+        "why": "Главный компонент.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "a ___ station (police/polices)",
+        "a": "police",
+        "why": "Устойчивое сочетание.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "four school ___ (buses/bus)",
+        "a": "buses",
+        "why": "Plural главного компонента.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "T",
+        "q": "a bus driver → two",
+        "a": "two bus drivers",
+        "why": "Plural driver.",
+        "words": []
+      },
+      {
+        "id": "u07-07",
+        "typ": "T",
+        "q": "a meeting room → three",
+        "a": "three meeting rooms",
+        "why": "Plural room.",
+        "words": []
+      },
+      {
+        "id": "u07-08",
+        "typ": "T",
+        "q": "a toothbrush → four",
+        "a": "four toothbrushes",
+        "why": "Plural toothbrush.",
+        "words": []
+      },
+      {
+        "id": "u07-09",
+        "typ": "T",
+        "q": "a mother-in-law → two",
+        "a": "two mothers-in-law",
+        "why": "Plural первого главного компонента.",
+        "words": []
+      },
+      {
+        "id": "u07-10",
+        "typ": "RQ",
+        "q": "How many meeting rooms? (two/three)",
+        "a": "two",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "RQ",
+        "q": "What is missing? (office chairs/project reports)",
+        "a": "office chairs",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "RQ",
+        "q": "What is near the lift?",
+        "a": "a coffee machine",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "LQ",
+        "q": "How many train tickets? (two/three)",
+        "a": "two",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "LQ",
+        "q": "What is close? (the bus stop/the airport)",
+        "a": "the bus stop",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "LQ",
+        "q": "What machines are working? (ticket/coffee)",
+        "a": "ticket",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "X",
+        "q": "two computer ___ (screens/screen)",
+        "a": "screens",
+        "why": "Plural главного компонента.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "X",
+        "q": "three ___ stops (bus/buses)",
+        "a": "bus",
+        "why": "Определяющий компонент.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "X",
+        "q": "two ___ (sisters-in-law/sister-in-laws)",
+        "a": "sisters-in-law",
+        "why": "Исключительная форма.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Two meeting rooms are open.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Two",
+          "open.",
+          "are",
+          "meeting",
+          "rooms"
+        ]
+      },
+      {
+        "id": "u07-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Three office chairs are missing.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "office",
+          "are",
+          "missing.",
+          "Three",
+          "chairs"
+        ]
+      },
+      {
+        "id": "u07-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "A coffee machine is near the lift.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "near",
+          "machine",
+          "is",
+          "lift.",
+          "A",
+          "coffee",
+          "the"
+        ]
+      },
+      {
+        "id": "u07-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Four project reports are on a shelf.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Four",
+          "on",
+          "reports",
+          "shelf.",
+          "are",
+          "a",
+          "project"
+        ]
+      },
+      {
+        "id": "u07-23",
+        "typ": "E",
+        "q": "two office chair  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "chairs",
+        "why": "Главный компонент.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "E",
+        "q": "three trains tickets  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "train",
+        "why": "Определяющий noun обычно singular.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "E",
+        "q": "two coffee shop  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "shops",
+        "why": "Главный компонент.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We need two train tickets.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "two",
+        "bus stops",
+        "Главный компонент stops."
+      ],
+      [
+        "three",
+        "project reports",
+        "Первый компонент обычно singular."
+      ],
+      [
+        "two",
+        "mothers-in-law",
+        "Исключение: plural у mother."
+      ]
+    ],
+    "contrast": [
+      [
+        "two bus stops",
+        "two buses stops",
+        "Главный компонент stops."
+      ],
+      [
+        "three project reports",
+        "three projects reports",
+        "Первый компонент обычно singular."
+      ],
+      [
+        "two mothers-in-law",
+        "two mother-in-laws",
+        "Исключение: plural у mother."
+      ]
+    ],
+    "rule": "Существительное может уточнять другое существительное: office chair, bus stop, project report. Главный компонент обычно последний; он принимает множественное число. Но существуют исключения, например mothers-in-law. Написание слитно, через дефис или раздельно определяется словарём. Не переносите автоматически русский родительный падеж в английский.",
+    "reading": [
+      "A new office floor",
+      "Two meeting rooms are open. Three office chairs are missing. A coffee machine is near the lift. Four project reports are on a shelf."
+    ],
+    "listening": "We need two train tickets. The bus stop is close. Three ticket machines are working.",
+    "S": [
+      "Опишите офис или вокзал, употребив четыре compound nouns.",
+      "Two meeting rooms are free. A coffee machine is here. The bus stop is near the office. Three office chairs are new."
+    ],
+    "W": [
+      "Напишите инвентарную записку с четырьмя сложными существительными.",
+      "We have two office desks, three meeting rooms, four computer screens and one coffee machine."
+    ]
+  },
+  {
+    "en": "Agreement and collective nouns",
+    "ru": "Согласование и собирательные существительные",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "The box of files ___ heavy. (is/are)",
+        "a": "is",
+        "why": "Главное слово box.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "The police ___ investigating. (is/are)",
+        "a": "are",
+        "why": "Plural agreement.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "The news ___ surprising. (is/are)",
+        "a": "is",
+        "why": "Singular agreement.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "The results of the test ___ ready. (is/are)",
+        "a": "are",
+        "why": "Главное слово results.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "Each of the rooms ___ a window. (has/have)",
+        "a": "has",
+        "why": "Each — singular.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "T",
+        "q": "The list is ready. → the lists",
+        "a": "The lists are ready.",
+        "why": "Plural lists.",
+        "words": []
+      },
+      {
+        "id": "u08-07",
+        "typ": "T",
+        "q": "One of the files is missing. → two of the files",
+        "a": "Two of the files are missing.",
+        "why": "Two — plural.",
+        "words": []
+      },
+      {
+        "id": "u08-08",
+        "typ": "T",
+        "q": "The machine works. → the machines",
+        "a": "The machines work.",
+        "why": "Plural subject.",
+        "words": []
+      },
+      {
+        "id": "u08-09",
+        "typ": "T",
+        "q": "The information is correct. → the figures",
+        "a": "The figures are correct.",
+        "why": "Figures — plural.",
+        "words": []
+      },
+      {
+        "id": "u08-10",
+        "typ": "RQ",
+        "q": "What is ready? (the list/the results)",
+        "a": "the list",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "RQ",
+        "q": "What is useful? (the results/the list)",
+        "a": "the results",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "RQ",
+        "q": "Who is outside? (the police/the staff)",
+        "a": "the police",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "LQ",
+        "q": "What is open? (the box/the room)",
+        "a": "the box",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "LQ",
+        "q": "What is ready? (the documents/the news)",
+        "a": "the documents",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "LQ",
+        "q": "What does each room have?",
+        "a": "a key",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "X",
+        "q": "The price of these items ___ high. (is/are)",
+        "a": "is",
+        "why": "Главное price.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "X",
+        "q": "The police ___ at the door. (is/are)",
+        "a": "are",
+        "why": "Plural agreement.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "X",
+        "q": "One of the chairs ___ broken. (is/are)",
+        "a": "is",
+        "why": "One — singular.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The list of names is ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "list",
+          "ready.",
+          "of",
+          "is",
+          "names"
+        ]
+      },
+      {
+        "id": "u08-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The results of the survey are useful.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "The",
+          "survey",
+          "useful.",
+          "are",
+          "results",
+          "of"
+        ]
+      },
+      {
+        "id": "u08-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The police are outside.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "are",
+          "outside.",
+          "police"
+        ]
+      },
+      {
+        "id": "u08-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The news is encouraging.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "is",
+          "news",
+          "encouraging."
+        ]
+      },
+      {
+        "id": "u08-23",
+        "typ": "E",
+        "q": "The box of files are heavy.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "is",
+        "why": "Главное слово box.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "E",
+        "q": "The police is investigating.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "are",
+        "why": "Plural agreement.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "E",
+        "q": "The news are surprising.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "is",
+        "why": "Singular agreement.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The box of forms is open.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The list of",
+        "names is ready.",
+        "Главное слово list."
+      ],
+      [
+        "The police",
+        "are here.",
+        "Police как коллектив людей требует plural."
+      ],
+      [
+        "The news",
+        "is good.",
+        "News имеет singular agreement."
+      ]
+    ],
+    "contrast": [
+      [
+        "The list of names is ready.",
+        "The list of names are ready.",
+        "Главное слово list."
+      ],
+      [
+        "The police are here.",
+        "The police is here.",
+        "Police как коллектив людей требует plural."
+      ],
+      [
+        "The news is good.",
+        "The news are good.",
+        "News имеет singular agreement."
+      ]
+    ],
+    "rule": "Глагол обычно согласуется с главным существительным, а не ближайшим словом: The list of names is ready. Police употребляется с plural verb; news с singular. В британском английском team и committee могут согласовываться по смыслу как единое целое или отдельные участники. В американском чаще singular для группы как целого. В упражнениях контекст задаёт нужный вариант.",
+    "reading": [
+      "An update from the office",
+      "The list of names is ready. The results of the survey are useful. The police are outside. The news is encouraging."
+    ],
+    "listening": "The box of forms is open. The documents are ready. Each of the rooms has a key.",
+    "S": [
+      "Дайте краткий статус проекта: список, результаты, информация, документы.",
+      "The list is ready. The results are useful. The information is correct. The documents are complete."
+    ],
+    "W": [
+      "Напишите четыре предложения о состоянии проекта. Подчеркните главные существительные.",
+      "The list of tasks is ready. The results are clear. The equipment is ready. The files are complete."
+    ]
+  },
+  {
+    "en": "Noun phrases",
+    "ru": "Структура именной группы",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "the three ___ documents (new/news)",
+        "a": "new",
+        "why": "Прилагательное.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "a ___ meeting room (large/largely)",
+        "a": "large",
+        "why": "Прилагательное перед noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "those two ___ (report/reports)",
+        "a": "reports",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "the ___ of the project (result/results) (один итог)",
+        "a": "result",
+        "why": "Главное singular.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "the four ___ office chairs (comfortable/comfortably)",
+        "a": "comfortable",
+        "why": "Прилагательное.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "T",
+        "q": "chairs → add the, two, new",
+        "a": "the two new chairs",
+        "why": "Определитель + число + adjective.",
+        "words": []
+      },
+      {
+        "id": "u09-07",
+        "typ": "T",
+        "q": "room → add a, quiet, meeting",
+        "a": "a quiet meeting room",
+        "why": "Порядок модификаторов.",
+        "words": []
+      },
+      {
+        "id": "u09-08",
+        "typ": "T",
+        "q": "results → add the, of the survey",
+        "a": "the results of the survey",
+        "why": "Postmodifier.",
+        "words": []
+      },
+      {
+        "id": "u09-09",
+        "typ": "T",
+        "q": "desk → add my, small, office",
+        "a": "my small office desk",
+        "why": "Possessive + adjective + noun modifier.",
+        "words": []
+      },
+      {
+        "id": "u09-10",
+        "typ": "RQ",
+        "q": "How many meeting rooms? (two/three)",
+        "a": "two",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "RQ",
+        "q": "What is near the window? (a small office desk/a chair)",
+        "a": "a small office desk",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "RQ",
+        "q": "What is ready? (training manuals/survey results)",
+        "a": "training manuals",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "LQ",
+        "q": "How many laptops? (three/four)",
+        "a": "three",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "LQ",
+        "q": "What is upstairs? (a large meeting table/a desk)",
+        "a": "a large meeting table",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "LQ",
+        "q": "What is ready? (the list/the room)",
+        "a": "the list",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "X",
+        "q": "the ___ new printers (two/twice)",
+        "a": "two",
+        "why": "Число перед adjective.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "X",
+        "q": "a ___ office chair (comfortable/comfortably)",
+        "a": "comfortable",
+        "why": "Adjective перед noun.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "X",
+        "q": "the list of ___ (names/name) (несколько имён)",
+        "a": "names",
+        "why": "Plural names.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The two large meeting rooms are free.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "large",
+          "two",
+          "rooms",
+          "The",
+          "meeting",
+          "are",
+          "free."
+        ]
+      },
+      {
+        "id": "u09-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "A small office desk is near the window.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "desk",
+          "the",
+          "A",
+          "near",
+          "window.",
+          "small",
+          "office",
+          "is"
+        ]
+      },
+      {
+        "id": "u09-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The results of the survey are clear.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "The",
+          "clear.",
+          "results",
+          "the",
+          "of",
+          "survey"
+        ]
+      },
+      {
+        "id": "u09-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Three new training manuals are ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "new",
+          "are",
+          "Three",
+          "manuals",
+          "ready.",
+          "training"
+        ]
+      },
+      {
+        "id": "u09-23",
+        "typ": "E",
+        "q": "the three news documents  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "new",
+        "why": "Прилагательное.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "E",
+        "q": "a largely meeting room  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "large",
+        "why": "Прилагательное перед noun phrase.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "E",
+        "q": "those two report  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "reports",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The three new laptops are here.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "the two",
+        "new chairs",
+        "В обычном порядке число перед описательным прилагательным."
+      ],
+      [
+        "a small",
+        "office desk",
+        "Прилагательное перед noun modifier; a перед small."
+      ],
+      [
+        "the results",
+        "of the survey",
+        "Разные главные слова и смысл."
+      ]
+    ],
+    "contrast": [
+      [
+        "the two new chairs",
+        "the new two chairs",
+        "В обычном порядке число перед описательным прилагательным."
+      ],
+      [
+        "a small office desk",
+        "a office small desk",
+        "Прилагательное перед noun modifier; a перед small."
+      ],
+      [
+        "the results of the survey",
+        "the survey of the results",
+        "Разные главные слова и смысл."
+      ]
+    ],
+    "rule": "Именная группа может включать определитель, числительное, прилагательное, существительное-уточнение и главное существительное. Например the two new office chairs. После главного слова возможны группы с of, in и придаточные. Определитель относится к главному существительному; в нейтральном порядке прилагательное перед существительным.",
+    "reading": [
+      "Choosing a training space",
+      "The two large meeting rooms are free. A small office desk is near the window. The results of the survey are clear. Three new training manuals are ready."
+    ],
+    "listening": "The three new laptops are here. A large meeting table is upstairs. The list of participants is ready.",
+    "S": [
+      "Опишите учебное помещение, используя группы с числом, прилагательным и noun modifier.",
+      "The two large windows are open. A small office desk is ready. Three new training manuals are here."
+    ],
+    "W": [
+      "Напишите описание оборудования с четырьмя расширенными именными группами.",
+      "The two new office chairs are comfortable. A large meeting table is ready. The results of the survey are clear."
+    ]
+  },
+  {
+    "en": "Nouns in professional texts",
+    "ru": "Существительные в профессиональном тексте",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "The assessment of the risks ___ complete. (is/are)",
+        "a": "is",
+        "why": "Главное assessment.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "Three ___ require approval. (proposal/proposals)",
+        "a": "proposals",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The ___ of the project is clear. (scope/scopes) (единый объём работ)",
+        "a": "scope",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "We received some ___. (feedback/feedbacks)",
+        "a": "feedback",
+        "why": "Обычно неисчисляемое.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "The director's ___ are ready. (notes/note)",
+        "a": "notes",
+        "why": "Plural с are.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "T",
+        "q": "We reviewed the system. → use noun review as subject: complete",
+        "a": "The review of the system is complete.",
+        "why": "Номинализация.",
+        "words": []
+      },
+      {
+        "id": "u10-07",
+        "typ": "T",
+        "q": "one requirement → three",
+        "a": "three requirements",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u10-08",
+        "typ": "T",
+        "q": "the report of the team",
+        "a": "the team's report",
+        "why": "Possessive.",
+        "words": []
+      },
+      {
+        "id": "u10-09",
+        "typ": "T",
+        "q": "some feedback → two comments",
+        "a": "two comments",
+        "why": "Comments исчисляемые.",
+        "words": []
+      },
+      {
+        "id": "u10-10",
+        "typ": "RQ",
+        "q": "What is complete? (the review/the schedule)",
+        "a": "the review",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "RQ",
+        "q": "How many requirements? (three/four)",
+        "a": "three",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "RQ",
+        "q": "What do the comments concern?",
+        "a": "the schedule",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "LQ",
+        "q": "What is complete? (the assessment/the report)",
+        "a": "the assessment",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "LQ",
+        "q": "How many proposals? (four/five)",
+        "a": "four",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "LQ",
+        "q": "Whose notes? (the manager's/the team's)",
+        "a": "the manager's",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "X",
+        "q": "The evaluation of the options ___ complete. (is/are)",
+        "a": "is",
+        "why": "Главное evaluation.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "X",
+        "q": "We need more ___. (information/informations)",
+        "a": "information",
+        "why": "Mass noun.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "X",
+        "q": "Two ___ need revision. (document/documents)",
+        "a": "documents",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The review of the system is complete.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "review",
+          "system",
+          "of",
+          "The",
+          "complete.",
+          "is",
+          "the"
+        ]
+      },
+      {
+        "id": "u10-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Three requirements need clarification.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "need",
+          "clarification.",
+          "requirements",
+          "Three"
+        ]
+      },
+      {
+        "id": "u10-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The team's report is ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "report",
+          "team's",
+          "ready.",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Two comments concern the schedule.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "Two",
+          "concern",
+          "comments",
+          "schedule."
+        ]
+      },
+      {
+        "id": "u10-23",
+        "typ": "E",
+        "q": "The assessment of the risks are complete.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "is",
+        "why": "Главное assessment.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "E",
+        "q": "Three proposal require approval.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "proposals",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "E",
+        "q": "The scopes of the project is clear.  (единый объём работ) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "scope",
+        "why": "Singular.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The assessment is complete.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "The implementation of",
+        "the changes is complete.",
+        "Главное implementation."
+      ],
+      [
+        "We need",
+        "two reports.",
+        "Число требует plural."
+      ],
+      [
+        "The team's",
+        "plan is clear.",
+        "Один team как владелец: team's."
+      ]
+    ],
+    "contrast": [
+      [
+        "The implementation of the changes is complete.",
+        "The implementation of the changes are complete.",
+        "Главное implementation."
+      ],
+      [
+        "We need two reports.",
+        "We need two report.",
+        "Число требует plural."
+      ],
+      [
+        "The team's plan is clear.",
+        "The teams plan is clear.",
+        "Один team как владелец: team's."
+      ]
+    ],
+    "rule": "Точные существительные помогают обозначить объект, количество и ответственность. Avoid vague nouns when specificity matters: two reports вместо some things. Номинализация (review, implementation, assessment) полезна для обозначения процесса, но избыточные цепочки затрудняют чтение. Согласуйте главное слово и используйте измеримые единицы. Проверяйте термин по контексту.",
+    "reading": [
+      "A project update",
+      "The review of the system is complete. Three requirements need clarification. The team's report is ready. Two comments concern the schedule."
+    ],
+    "listening": "The assessment is complete. Four proposals need approval. The manager's notes are ready.",
+    "S": [
+      "Представьте статус проекта, назовите результат, количество требований и следующий шаг.",
+      "The review is complete. Three requirements need clarification. The team's report is ready."
+    ],
+    "W": [
+      "Напишите статус проекта из пяти предложений с точными существительными, числами и одной именной группой с of.",
+      "The review of the system is complete. Three requirements remain open. The team's report is ready. We need some feedback. Two comments concern the schedule."
+    ]
+  }
+]

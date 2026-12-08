@@ -1,0 +1,43 @@
+42 checks passed
+PASS 12 tense choices
+PASS primary model 1
+PASS comparison 1
+PASS primary model 2
+PASS comparison 2
+PASS primary model 3
+PASS comparison 3
+PASS primary model 4
+PASS comparison 4
+PASS primary model 5
+PASS comparison 5
+PASS primary model 6
+PASS comparison 6
+PASS primary model 7
+PASS comparison 7
+PASS primary model 8
+PASS comparison 8
+PASS primary model 9
+PASS comparison 9
+PASS primary model 10
+PASS comparison 10
+PASS primary model 11
+PASS comparison 11
+PASS primary model 12
+PASS comparison 12
+PASS quiz 1
+PASS quiz 2
+PASS quiz 3
+PASS quiz 4
+PASS quiz 5
+PASS quiz 6
+PASS quiz 7
+PASS quiz 8
+PASS quiz 9
+PASS quiz 10
+PASS quiz 11
+PASS quiz 12
+PASS final score
+PASS wrong feedback
+PASS reset
+PASS mobile no horizontal overflow
+PASS no JS errors

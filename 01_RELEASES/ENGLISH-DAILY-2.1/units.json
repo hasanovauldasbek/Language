@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "title": "Daily routines",
+    "ru": "Распорядок дня",
+    "goal": "Описать обычный день и частоту действий.",
+    "grammar": "Present Simple: frequency",
+    "rule": "Always, usually, sometimes обычно стоят перед смысловым глаголом: I usually walk. После be: I am always ready.",
+    "reading": "Mia wakes at six. She washes her face and brushes her teeth. She usually leaves at eight. She arrives at work at nine. After work she returns home and rests.",
+    "listen": "I usually wake at seven. I leave home at eight and return at six. Sometimes I rest before dinner.",
+    "rq": [
+      [
+        "When does Mia wake?",
+        "at six"
+      ],
+      [
+        "When does she arrive at work?",
+        "at nine"
+      ]
+    ],
+    "lq": [
+      [
+        "When does the speaker leave home?",
+        "at eight"
+      ],
+      [
+        "When does the speaker return?",
+        "at six"
+      ]
+    ],
+    "gq": [
+      [
+        "I usually ___ at seven. (wake/wakes)",
+        "wake"
+      ],
+      [
+        "She ___ her teeth. (brush/brushes)",
+        "brushes"
+      ],
+      [
+        "He ___ always ready. (is/are)",
+        "is"
+      ]
+    ],
+    "speak": "Describe your morning and evening. Use usually and sometimes.",
+    "write": "Write 5 sentences about your daily routine. Include two frequency adverbs.",
+    "model": "I usually wake at seven. I wash my face and brush my teeth. I leave home at eight. I sometimes rest before dinner. I sleep at ten.",
+    "feyn": "Объясните разницу между always, usually и sometimes.",
+    "words": [
+      {
+        "id": "l02u01w01",
+        "en": "wake",
+        "ru": "просыпаться",
+        "example": "I wake at six."
+      },
+      {
+        "id": "l02u01w02",
+        "en": "wash",
+        "ru": "мыть",
+        "example": "I wash my hands."
+      },
+      {
+        "id": "l02u01w03",
+        "en": "brush",
+        "ru": "чистить щёткой",
+        "example": "I brush my teeth."
+      },
+      {
+        "id": "l02u01w04",
+        "en": "dress",
+        "ru": "одеваться",
+        "example": "I dress before breakfast."
+      },
+      {
+        "id": "l02u01w05",
+        "en": "shower",
+        "ru": "душ",
+        "example": "I have a shower."
+      },
+      {
+        "id": "l02u01w06",
+        "en": "soap",
+        "ru": "мыло",
+        "example": "The soap is on the shelf."
+      },
+      {
+        "id": "l02u01w07",
+        "en": "towel",
+        "ru": "полотенце",
+        "example": "I need a clean towel."
+      },
+      {
+        "id": "l02u01w08",
+        "en": "teeth",
+        "ru": "зубы",
+        "example": "My teeth are clean."
+      },
+      {
+        "id": "l02u01w09",
+        "en": "face",
+        "ru": "лицо",
+        "example": "Wash your face."
+      },
+      {
+        "id": "l02u01w10",
+        "en": "hair",
+        "ru": "волосы",
+        "example": "Her hair is wet."
+      },
+      {
+        "id": "l02u01w11",
+        "en": "clean",
+        "ru": "чистый",
+        "example": "My shirt is clean."
+      },
+      {
+        "id": "l02u01w12",
+        "en": "routine",
+        "ru": "распорядок",
+        "example": "My morning routine is simple."
+      },
+      {
+        "id": "l02u01w13",
+        "en": "leave",
+        "ru": "уходить",
+        "example": "I leave at eight."
+      },
+      {
+        "id": "l02u01w14",
+        "en": "arrive",
+        "ru": "прибывать",
+        "example": "I arrive at nine."
+      },
+      {
+        "id": "l02u01w15",
+        "en": "return",
+        "ru": "возвращаться",
+        "example": "I return home at six."
+      },
+      {
+        "id": "l02u01w16",
+        "en": "rest",
+        "ru": "отдыхать",
+        "example": "I rest after work."
+      },
+      {
+        "id": "l02u01w17",
+        "en": "sleep",
+        "ru": "спать",
+        "example": "I sleep for eight hours."
+      },
+      {
+        "id": "l02u01w18",
+        "en": "always",
+        "ru": "всегда",
+        "example": "I always eat breakfast."
+      },
+      {
+        "id": "l02u01w19",
+        "en": "usually",
+        "ru": "обычно",
+        "example": "I usually walk to work."
+      },
+      {
+        "id": "l02u01w20",
+        "en": "sometimes",
+        "ru": "иногда",
+        "example": "I sometimes take a bus."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Calendar and appointments",
+    "ru": "Календарь и встречи",
+    "goal": "Назначить встречу на день и время.",
+    "grammar": "on / at / in",
+    "rule": "On употребляется с днями и датами, at — с точным временем, in — с месяцами и годами. Next и last обычно не требуют предлога.",
+    "reading": "Nora is busy on Monday. She has an appointment at ten. On Wednesday she is free after lunch. Her team has a meeting on Friday. She checks her calendar every morning.",
+    "listen": "The appointment is on Thursday at eleven. I am busy on Tuesday, but I am free on Thursday.",
+    "rq": [
+      [
+        "What day is Nora free after lunch?",
+        "Wednesday"
+      ],
+      [
+        "When is the team meeting?",
+        "Friday"
+      ]
+    ],
+    "lq": [
+      [
+        "What day is the appointment?",
+        "Thursday"
+      ],
+      [
+        "What time is the appointment?",
+        "at eleven"
+      ]
+    ],
+    "gq": [
+      [
+        "We meet ___ Friday. (on/at)",
+        "on"
+      ],
+      [
+        "The meeting starts ___ ten. (at/on)",
+        "at"
+      ],
+      [
+        "See you ___ week. (next/on next)",
+        "next"
+      ]
+    ],
+    "speak": "Arrange a meeting with a partner: offer a day and a time.",
+    "write": "Write a short message proposing a meeting and a second possible time.",
+    "model": "Hello, I am free on Wednesday at ten. Can we meet then? If you are busy, we can meet on Friday at two. Please reply.",
+    "feyn": "Почему on Friday, но at ten?",
+    "words": [
+      {
+        "id": "l02u02w01",
+        "en": "Monday",
+        "ru": "понедельник",
+        "example": "We meet on Monday."
+      },
+      {
+        "id": "l02u02w02",
+        "en": "Tuesday",
+        "ru": "вторник",
+        "example": "I work on Tuesday."
+      },
+      {
+        "id": "l02u02w03",
+        "en": "Wednesday",
+        "ru": "среда",
+        "example": "The class is on Wednesday."
+      },
+      {
+        "id": "l02u02w04",
+        "en": "Thursday",
+        "ru": "четверг",
+        "example": "Come on Thursday."
+      },
+      {
+        "id": "l02u02w05",
+        "en": "Friday",
+        "ru": "пятница",
+        "example": "The shop closes early on Friday."
+      },
+      {
+        "id": "l02u02w06",
+        "en": "Saturday",
+        "ru": "суббота",
+        "example": "I rest on Saturday."
+      },
+      {
+        "id": "l02u02w07",
+        "en": "Sunday",
+        "ru": "воскресенье",
+        "example": "We visit our parents on Sunday."
+      },
+      {
+        "id": "l02u02w08",
+        "en": "weekend",
+        "ru": "выходные",
+        "example": "I read at the weekend."
+      },
+      {
+        "id": "l02u02w09",
+        "en": "month",
+        "ru": "месяц",
+        "example": "It is the first month of the year."
+      },
+      {
+        "id": "l02u02w10",
+        "en": "year",
+        "ru": "год",
+        "example": "I study all year."
+      },
+      {
+        "id": "l02u02w11",
+        "en": "calendar",
+        "ru": "календарь",
+        "example": "Check the calendar."
+      },
+      {
+        "id": "l02u02w12",
+        "en": "date",
+        "ru": "дата",
+        "example": "Write the date here."
+      },
+      {
+        "id": "l02u02w13",
+        "en": "appointment",
+        "ru": "назначенная встреча",
+        "example": "I have an appointment at ten."
+      },
+      {
+        "id": "l02u02w14",
+        "en": "meeting",
+        "ru": "совещание",
+        "example": "The meeting starts at nine."
+      },
+      {
+        "id": "l02u02w15",
+        "en": "free",
+        "ru": "свободный",
+        "example": "I am free on Tuesday."
+      },
+      {
+        "id": "l02u02w16",
+        "en": "busy",
+        "ru": "занятой",
+        "example": "She is busy today."
+      },
+      {
+        "id": "l02u02w17",
+        "en": "next",
+        "ru": "следующий",
+        "example": "See you next week."
+      },
+      {
+        "id": "l02u02w18",
+        "en": "last",
+        "ru": "прошлый",
+        "example": "I was here last week."
+      },
+      {
+        "id": "l02u02w19",
+        "en": "tomorrow",
+        "ru": "завтра",
+        "example": "We meet tomorrow."
+      },
+      {
+        "id": "l02u02w20",
+        "en": "yesterday",
+        "ru": "вчера",
+        "example": "I was at home yesterday."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Shopping",
+    "ru": "Покупки",
+    "goal": "Спросить цену, размер и оплатить покупку.",
+    "grammar": "How much / this / these",
+    "rule": "How much does this cost? Для нескольких предметов: How much do these cost? This — один предмет, these — несколько.",
+    "reading": "Omar wants a shirt. He tries a blue shirt, but it is too small. He chooses a white shirt. It costs twenty pounds. He pays by card and keeps the receipt.",
+    "listen": "The black coat costs forty pounds. The blue coat costs thirty. You can pay by card or in cash.",
+    "rq": [
+      [
+        "What colour does Omar choose?",
+        "white"
+      ],
+      [
+        "How does he pay?",
+        "by card"
+      ]
+    ],
+    "lq": [
+      [
+        "How much is the black coat?",
+        "forty pounds"
+      ],
+      [
+        "How much is the blue coat?",
+        "thirty pounds"
+      ]
+    ],
+    "gq": [
+      [
+        "How much ___ this cost? (does/do)",
+        "does"
+      ],
+      [
+        "These shoes ___ cheap. (is/are)",
+        "are"
+      ],
+      [
+        "Can I ___ this on? (try/tries)",
+        "try"
+      ]
+    ],
+    "speak": "Role-play a shop visit. Ask for a price, a size and a receipt.",
+    "write": "Write a six-line shop dialogue with a price and payment method.",
+    "model": "A: How much does this shirt cost? B: Twenty pounds. A: Can I try it on? B: Yes. A: I will pay by card. B: Here is your receipt.",
+    "feyn": "Объясните, когда в вопросе о цене нужно does, а когда do.",
+    "words": [
+      {
+        "id": "l02u03w01",
+        "en": "buy",
+        "ru": "покупать",
+        "example": "I buy fruit at the market."
+      },
+      {
+        "id": "l02u03w02",
+        "en": "sell",
+        "ru": "продавать",
+        "example": "They sell shoes."
+      },
+      {
+        "id": "l02u03w03",
+        "en": "pay",
+        "ru": "платить",
+        "example": "I pay by card."
+      },
+      {
+        "id": "l02u03w04",
+        "en": "price",
+        "ru": "цена",
+        "example": "What is the price?"
+      },
+      {
+        "id": "l02u03w05",
+        "en": "cost",
+        "ru": "стоить",
+        "example": "How much does it cost?"
+      },
+      {
+        "id": "l02u03w06",
+        "en": "money",
+        "ru": "деньги",
+        "example": "I have some money."
+      },
+      {
+        "id": "l02u03w07",
+        "en": "cash",
+        "ru": "наличные",
+        "example": "Can I pay in cash?"
+      },
+      {
+        "id": "l02u03w08",
+        "en": "change",
+        "ru": "сдача",
+        "example": "Here is your change."
+      },
+      {
+        "id": "l02u03w09",
+        "en": "cheap",
+        "ru": "дешёвый",
+        "example": "This bag is cheap."
+      },
+      {
+        "id": "l02u03w10",
+        "en": "expensive",
+        "ru": "дорогой",
+        "example": "That coat is expensive."
+      },
+      {
+        "id": "l02u03w11",
+        "en": "size",
+        "ru": "размер",
+        "example": "What size do you need?"
+      },
+      {
+        "id": "l02u03w12",
+        "en": "colour",
+        "ru": "цвет",
+        "example": "What colour do you like?"
+      },
+      {
+        "id": "l02u03w13",
+        "en": "shirt",
+        "ru": "рубашка",
+        "example": "The shirt is white."
+      },
+      {
+        "id": "l02u03w14",
+        "en": "trousers",
+        "ru": "брюки",
+        "example": "These trousers are black."
+      },
+      {
+        "id": "l02u03w15",
+        "en": "shoe",
+        "ru": "туфля",
+        "example": "This shoe is too small."
+      },
+      {
+        "id": "l02u03w16",
+        "en": "coat",
+        "ru": "пальто",
+        "example": "I need a warm coat."
+      },
+      {
+        "id": "l02u03w17",
+        "en": "try",
+        "ru": "примерять; пробовать",
+        "example": "Can I try this on?"
+      },
+      {
+        "id": "l02u03w18",
+        "en": "choose",
+        "ru": "выбирать",
+        "example": "Choose a colour."
+      },
+      {
+        "id": "l02u03w19",
+        "en": "receipt",
+        "ru": "чек",
+        "example": "Keep the receipt."
+      },
+      {
+        "id": "l02u03w20",
+        "en": "customer",
+        "ru": "покупатель",
+        "example": "The customer pays in cash."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Food and cooking",
+    "ru": "Еда и готовка",
+    "goal": "Описать продукты, количество и простой рецепт.",
+    "grammar": "some / any; countable nouns",
+    "rule": "Some часто употребляется в утверждениях. Any — в отрицаниях и общих вопросах. В просьбах возможен some: Can I have some cheese?",
+    "reading": "Lina makes soup for lunch. She uses a potato, an onion and two carrots. There is some salt in the kitchen, but there is not any cheese. She eats the soup with bread.",
+    "listen": "We have some chicken and rice. There are two tomatoes, but there is not any bread. Please buy a bottle of water.",
+    "rq": [
+      [
+        "What does Lina make?",
+        "soup"
+      ],
+      [
+        "What is not in the kitchen?",
+        "cheese"
+      ]
+    ],
+    "lq": [
+      [
+        "What should the listener buy?",
+        "a bottle of water"
+      ],
+      [
+        "What food is missing?",
+        "bread"
+      ]
+    ],
+    "gq": [
+      [
+        "There is ___ rice. (some/any)",
+        "some"
+      ],
+      [
+        "There is not ___ cheese. (any/a)",
+        "any"
+      ],
+      [
+        "I need ___ onion. (a/an)",
+        "an"
+      ]
+    ],
+    "speak": "Describe a meal and say what you need to buy.",
+    "write": "Write a four-step recipe for a simple salad using imperatives.",
+    "model": "Wash the tomatoes. Cut the tomatoes and an onion. Put them on a plate. Add some salt.",
+    "feyn": "Объясните, почему an onion, но some rice.",
+    "words": [
+      {
+        "id": "l02u04w01",
+        "en": "cook",
+        "ru": "готовить еду",
+        "example": "I cook dinner."
+      },
+      {
+        "id": "l02u04w02",
+        "en": "kitchen",
+        "ru": "кухня",
+        "example": "The kitchen is small."
+      },
+      {
+        "id": "l02u04w03",
+        "en": "meal",
+        "ru": "приём пищи",
+        "example": "We have a hot meal."
+      },
+      {
+        "id": "l02u04w04",
+        "en": "vegetable",
+        "ru": "овощ",
+        "example": "A carrot is a vegetable."
+      },
+      {
+        "id": "l02u04w05",
+        "en": "potato",
+        "ru": "картофель",
+        "example": "I cook a potato."
+      },
+      {
+        "id": "l02u04w06",
+        "en": "tomato",
+        "ru": "помидор",
+        "example": "Put a tomato on the plate."
+      },
+      {
+        "id": "l02u04w07",
+        "en": "onion",
+        "ru": "лук",
+        "example": "I cut an onion."
+      },
+      {
+        "id": "l02u04w08",
+        "en": "carrot",
+        "ru": "морковь",
+        "example": "She eats a carrot."
+      },
+      {
+        "id": "l02u04w09",
+        "en": "chicken",
+        "ru": "курица; курятина",
+        "example": "We have chicken for lunch."
+      },
+      {
+        "id": "l02u04w10",
+        "en": "fish",
+        "ru": "рыба",
+        "example": "I like fish."
+      },
+      {
+        "id": "l02u04w11",
+        "en": "meat",
+        "ru": "мясо",
+        "example": "He does not eat meat."
+      },
+      {
+        "id": "l02u04w12",
+        "en": "soup",
+        "ru": "суп",
+        "example": "The soup is hot."
+      },
+      {
+        "id": "l02u04w13",
+        "en": "salad",
+        "ru": "салат",
+        "example": "I make a salad."
+      },
+      {
+        "id": "l02u04w14",
+        "en": "cheese",
+        "ru": "сыр",
+        "example": "I buy some cheese."
+      },
+      {
+        "id": "l02u04w15",
+        "en": "sugar",
+        "ru": "сахар",
+        "example": "Do you want sugar?"
+      },
+      {
+        "id": "l02u04w16",
+        "en": "salt",
+        "ru": "соль",
+        "example": "Add a little salt."
+      },
+      {
+        "id": "l02u04w17",
+        "en": "bottle",
+        "ru": "бутылка",
+        "example": "A bottle of water, please."
+      },
+      {
+        "id": "l02u04w18",
+        "en": "plate",
+        "ru": "тарелка",
+        "example": "The apple is on the plate."
+      },
+      {
+        "id": "l02u04w19",
+        "en": "knife",
+        "ru": "нож",
+        "example": "Use a knife to cut the bread."
+      },
+      {
+        "id": "l02u04w20",
+        "en": "menu",
+        "ru": "меню",
+        "example": "Can I see the menu?"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Transport and travel",
+    "ru": "Транспорт и поездки",
+    "goal": "Купить билет и понять указания пути.",
+    "grammar": "by / on foot; imperatives",
+    "rule": "By train, by bus, by car обозначают способ передвижения; on foot — пешком. В инструкции используйте базовую форму глагола.",
+    "reading": "Ben travels by train. He buys a ticket at the station. The train leaves from platform three at eleven. He asks a worker where the platform is. The worker says it is behind the ticket office.",
+    "listen": "Your train leaves at half past nine from platform two. Go straight and turn right at the corner.",
+    "rq": [
+      [
+        "What platform does Ben need?",
+        "three"
+      ],
+      [
+        "When does the train leave?",
+        "at eleven"
+      ]
+    ],
+    "lq": [
+      [
+        "What time does the train leave?",
+        "half past nine"
+      ],
+      [
+        "What platform does the speaker need?",
+        "two"
+      ]
+    ],
+    "gq": [
+      [
+        "We travel ___ train. (by/on)",
+        "by"
+      ],
+      [
+        "I go to work ___ foot. (on/by)",
+        "on"
+      ],
+      [
+        "___ right at the corner. (Turn/Turns)",
+        "Turn"
+      ]
+    ],
+    "speak": "Ask for a ticket and directions to a platform.",
+    "write": "Write directions from a station to an imaginary office, using three landmarks.",
+    "model": "Go straight along the road. Turn right at the corner. The office is opposite the bank, next to the park.",
+    "feyn": "Почему by train, но on foot?",
+    "words": [
+      {
+        "id": "l02u05w01",
+        "en": "train",
+        "ru": "поезд",
+        "example": "The train leaves at ten."
+      },
+      {
+        "id": "l02u05w02",
+        "en": "ticket",
+        "ru": "билет",
+        "example": "I buy a train ticket."
+      },
+      {
+        "id": "l02u05w03",
+        "en": "travel",
+        "ru": "путешествовать",
+        "example": "We travel by train."
+      },
+      {
+        "id": "l02u05w04",
+        "en": "journey",
+        "ru": "поездка",
+        "example": "The journey takes an hour."
+      },
+      {
+        "id": "l02u05w05",
+        "en": "stop",
+        "ru": "остановка",
+        "example": "The bus stop is near the school."
+      },
+      {
+        "id": "l02u05w06",
+        "en": "road",
+        "ru": "дорога",
+        "example": "The road is busy."
+      },
+      {
+        "id": "l02u05w07",
+        "en": "turn",
+        "ru": "поворачивать",
+        "example": "Turn right at the shop."
+      },
+      {
+        "id": "l02u05w08",
+        "en": "straight",
+        "ru": "прямо",
+        "example": "Go straight for two minutes."
+      },
+      {
+        "id": "l02u05w09",
+        "en": "far",
+        "ru": "далеко",
+        "example": "The station is not far."
+      },
+      {
+        "id": "l02u05w10",
+        "en": "behind",
+        "ru": "позади",
+        "example": "The park is behind the bank."
+      },
+      {
+        "id": "l02u05w11",
+        "en": "between",
+        "ru": "между",
+        "example": "The shop is between two banks."
+      },
+      {
+        "id": "l02u05w12",
+        "en": "opposite",
+        "ru": "напротив",
+        "example": "The cafe is opposite the station."
+      },
+      {
+        "id": "l02u05w13",
+        "en": "across",
+        "ru": "через; на другой стороне",
+        "example": "Walk across the street."
+      },
+      {
+        "id": "l02u05w14",
+        "en": "corner",
+        "ru": "угол",
+        "example": "The bus stops at the corner."
+      },
+      {
+        "id": "l02u05w15",
+        "en": "centre",
+        "ru": "центр",
+        "example": "The office is in the city centre."
+      },
+      {
+        "id": "l02u05w16",
+        "en": "driver",
+        "ru": "водитель",
+        "example": "Ask the driver."
+      },
+      {
+        "id": "l02u05w17",
+        "en": "passenger",
+        "ru": "пассажир",
+        "example": "The passenger has a ticket."
+      },
+      {
+        "id": "l02u05w18",
+        "en": "platform",
+        "ru": "платформа",
+        "example": "The train is at platform two."
+      },
+      {
+        "id": "l02u05w19",
+        "en": "airport",
+        "ru": "аэропорт",
+        "example": "We go to the airport."
+      },
+      {
+        "id": "l02u05w20",
+        "en": "flight",
+        "ru": "авиарейс",
+        "example": "The flight leaves at noon."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Weather and clothes",
+    "ru": "Погода и одежда",
+    "goal": "Описать погоду и подобрать одежду.",
+    "grammar": "It is / there is; because",
+    "rule": "It is cold описывает погоду. There is snow сообщает о наличии снега. Because вводит причину.",
+    "reading": "It is cold in the morning. There is snow on the road. Alex wears a warm jacket. In the afternoon it is sunny. He leaves his umbrella at home because there is no rain.",
+    "listen": "It is warm today, but there is rain in the afternoon. Take an umbrella and wear a light jacket.",
+    "rq": [
+      [
+        "What does Alex wear?",
+        "a warm jacket"
+      ],
+      [
+        "Why does he leave his umbrella at home?",
+        "there is no rain"
+      ]
+    ],
+    "lq": [
+      [
+        "What should the listener take?",
+        "an umbrella"
+      ],
+      [
+        "When is there rain?",
+        "in the afternoon"
+      ]
+    ],
+    "gq": [
+      [
+        "___ is cold today. (It/There)",
+        "It"
+      ],
+      [
+        "There ___ snow on the road. (is/are)",
+        "is"
+      ],
+      [
+        "I wear a jacket ___ it is cold. (because/but)",
+        "because"
+      ]
+    ],
+    "speak": "Describe today's or imaginary weather and explain your choice of clothes.",
+    "write": "Write four sentences about two seasons and suitable clothes.",
+    "model": "It is hot in summer. I wear a shirt. It is cold in winter, so I wear a warm coat. I take an umbrella when there is rain.",
+    "feyn": "Чем It is cold отличается от There is snow?",
+    "words": [
+      {
+        "id": "l02u06w01",
+        "en": "weather",
+        "ru": "погода",
+        "example": "The weather is good today."
+      },
+      {
+        "id": "l02u06w02",
+        "en": "rain",
+        "ru": "дождь",
+        "example": "There is rain in the morning."
+      },
+      {
+        "id": "l02u06w03",
+        "en": "snow",
+        "ru": "снег",
+        "example": "There is snow on the road."
+      },
+      {
+        "id": "l02u06w04",
+        "en": "wind",
+        "ru": "ветер",
+        "example": "The wind is cold."
+      },
+      {
+        "id": "l02u06w05",
+        "en": "sun",
+        "ru": "солнце",
+        "example": "The sun is in the sky."
+      },
+      {
+        "id": "l02u06w06",
+        "en": "cloud",
+        "ru": "облако",
+        "example": "There is a dark cloud."
+      },
+      {
+        "id": "l02u06w07",
+        "en": "hot",
+        "ru": "жаркий; горячий",
+        "example": "It is hot today."
+      },
+      {
+        "id": "l02u06w08",
+        "en": "cold",
+        "ru": "холодный",
+        "example": "The water is cold."
+      },
+      {
+        "id": "l02u06w09",
+        "en": "warm",
+        "ru": "тёплый",
+        "example": "The room is warm."
+      },
+      {
+        "id": "l02u06w10",
+        "en": "cool",
+        "ru": "прохладный",
+        "example": "The evening is cool."
+      },
+      {
+        "id": "l02u06w11",
+        "en": "wet",
+        "ru": "мокрый",
+        "example": "My coat is wet."
+      },
+      {
+        "id": "l02u06w12",
+        "en": "dry",
+        "ru": "сухой",
+        "example": "My shoes are dry."
+      },
+      {
+        "id": "l02u06w13",
+        "en": "spring",
+        "ru": "весна",
+        "example": "It is warm in spring."
+      },
+      {
+        "id": "l02u06w14",
+        "en": "summer",
+        "ru": "лето",
+        "example": "Summer is hot here."
+      },
+      {
+        "id": "l02u06w15",
+        "en": "autumn",
+        "ru": "осень",
+        "example": "It rains in autumn."
+      },
+      {
+        "id": "l02u06w16",
+        "en": "winter",
+        "ru": "зима",
+        "example": "Winter is cold."
+      },
+      {
+        "id": "l02u06w17",
+        "en": "umbrella",
+        "ru": "зонт",
+        "example": "Take an umbrella."
+      },
+      {
+        "id": "l02u06w18",
+        "en": "jacket",
+        "ru": "куртка",
+        "example": "Wear a jacket."
+      },
+      {
+        "id": "l02u06w19",
+        "en": "wear",
+        "ru": "носить одежду",
+        "example": "I wear a coat in winter."
+      },
+      {
+        "id": "l02u06w20",
+        "en": "outside",
+        "ru": "снаружи",
+        "example": "It is cold outside."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Work and tasks",
+    "ru": "Работа и поручения",
+    "goal": "Понять простое поручение и сообщить о выполнении.",
+    "grammar": "Can / need to / have to",
+    "rule": "После can идёт базовая форма. Need to и have to передают необходимость: I need to send a file. She has to prepare a report.",
+    "reading": "Sara works for a small company. Her manager asks her to prepare a report. She needs to read a document and send a file before lunch. Her colleague helps her. The task is important.",
+    "listen": "Please prepare the report and send it before three. Call me if you need help. The task is urgent.",
+    "rq": [
+      [
+        "What does Sara need to prepare?",
+        "a report"
+      ],
+      [
+        "When does she need to send the file?",
+        "before lunch"
+      ]
+    ],
+    "lq": [
+      [
+        "What should the listener prepare?",
+        "the report"
+      ],
+      [
+        "What is the deadline?",
+        "before three"
+      ]
+    ],
+    "gq": [
+      [
+        "I need ___ send a file. (to/for)",
+        "to"
+      ],
+      [
+        "She ___ to prepare a report. (has/have)",
+        "has"
+      ],
+      [
+        "Can you ___ the document? (print/prints)",
+        "print"
+      ]
+    ],
+    "speak": "Receive a task from a manager. Repeat the task and deadline aloud.",
+    "write": "Write a short status message: task, progress, deadline and next action.",
+    "model": "Hello, I am preparing the report. I have the document. I need to check the numbers. I can send the file before three.",
+    "feyn": "Почему can send, но need to send?",
+    "words": [
+      {
+        "id": "l02u07w01",
+        "en": "job",
+        "ru": "работа; должность",
+        "example": "I have a new job."
+      },
+      {
+        "id": "l02u07w02",
+        "en": "company",
+        "ru": "компания",
+        "example": "She works for a company."
+      },
+      {
+        "id": "l02u07w03",
+        "en": "team",
+        "ru": "команда",
+        "example": "Our team is small."
+      },
+      {
+        "id": "l02u07w04",
+        "en": "manager",
+        "ru": "руководитель",
+        "example": "The manager is in the office."
+      },
+      {
+        "id": "l02u07w05",
+        "en": "colleague",
+        "ru": "коллега",
+        "example": "I help my colleague."
+      },
+      {
+        "id": "l02u07w06",
+        "en": "task",
+        "ru": "задача",
+        "example": "This task is easy."
+      },
+      {
+        "id": "l02u07w07",
+        "en": "list",
+        "ru": "список",
+        "example": "Make a list of tasks."
+      },
+      {
+        "id": "l02u07w08",
+        "en": "file",
+        "ru": "файл",
+        "example": "Send me the file."
+      },
+      {
+        "id": "l02u07w09",
+        "en": "document",
+        "ru": "документ",
+        "example": "Read the document."
+      },
+      {
+        "id": "l02u07w10",
+        "en": "report",
+        "ru": "отчёт",
+        "example": "I write a short report."
+      },
+      {
+        "id": "l02u07w11",
+        "en": "send",
+        "ru": "отправлять",
+        "example": "Send the email today."
+      },
+      {
+        "id": "l02u07w12",
+        "en": "receive",
+        "ru": "получать",
+        "example": "I receive a message."
+      },
+      {
+        "id": "l02u07w13",
+        "en": "call",
+        "ru": "звонить",
+        "example": "Call me at ten."
+      },
+      {
+        "id": "l02u07w14",
+        "en": "reply",
+        "ru": "отвечать",
+        "example": "Please reply to the email."
+      },
+      {
+        "id": "l02u07w15",
+        "en": "copy",
+        "ru": "копировать",
+        "example": "Copy the text."
+      },
+      {
+        "id": "l02u07w16",
+        "en": "print",
+        "ru": "печатать на принтере",
+        "example": "Print the document."
+      },
+      {
+        "id": "l02u07w17",
+        "en": "prepare",
+        "ru": "подготавливать",
+        "example": "Prepare the report."
+      },
+      {
+        "id": "l02u07w18",
+        "en": "complete",
+        "ru": "завершать",
+        "example": "Complete the task today."
+      },
+      {
+        "id": "l02u07w19",
+        "en": "important",
+        "ru": "важный",
+        "example": "This meeting is important."
+      },
+      {
+        "id": "l02u07w20",
+        "en": "urgent",
+        "ru": "срочный",
+        "example": "The task is urgent."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Health and wellbeing",
+    "ru": "Здоровье и самочувствие",
+    "goal": "Просто описать самочувствие и попросить помощь.",
+    "grammar": "Have / feel / hurt",
+    "rule": "I have a headache; I feel tired; my head hurts. После he/she или существительного в единственном числе в Present Simple обычно -s.",
+    "reading": "Tom feels tired. His head hurts. He calls a doctor and asks for an appointment. The nurse says the doctor is free at four. Tom writes the time in his calendar.",
+    "listen": "I feel ill today. My ear hurts. I have an appointment with the doctor at two.",
+    "rq": [
+      [
+        "What part of his body hurts?",
+        "head"
+      ],
+      [
+        "When is the doctor free?",
+        "at four"
+      ]
+    ],
+    "lq": [
+      [
+        "What hurts?",
+        "ear"
+      ],
+      [
+        "When is the appointment?",
+        "at two"
+      ]
+    ],
+    "gq": [
+      [
+        "My head ___. (hurt/hurts)",
+        "hurts"
+      ],
+      [
+        "I ___ tired. (feel/feels)",
+        "feel"
+      ],
+      [
+        "She ___ a doctor. (needs/need)",
+        "needs"
+      ]
+    ],
+    "speak": "Role-play booking a doctor appointment. Describe a fictional symptom and ask for a time.",
+    "write": "Write a short message to a clinic asking for an appointment. Use imaginary details.",
+    "model": "Hello, I feel ill and my ear hurts. Can I have an appointment with a doctor today? I am free after lunch. Thank you.",
+    "feyn": "Объясните разницу между I feel tired и My head hurts.",
+    "words": [
+      {
+        "id": "l02u08w01",
+        "en": "body",
+        "ru": "тело",
+        "example": "Move your body every day."
+      },
+      {
+        "id": "l02u08w02",
+        "en": "head",
+        "ru": "голова",
+        "example": "My head hurts."
+      },
+      {
+        "id": "l02u08w03",
+        "en": "hand",
+        "ru": "кисть руки",
+        "example": "Wash your hands."
+      },
+      {
+        "id": "l02u08w04",
+        "en": "arm",
+        "ru": "рука",
+        "example": "Raise your arm."
+      },
+      {
+        "id": "l02u08w05",
+        "en": "leg",
+        "ru": "нога",
+        "example": "My leg hurts."
+      },
+      {
+        "id": "l02u08w06",
+        "en": "foot",
+        "ru": "ступня",
+        "example": "My foot hurts."
+      },
+      {
+        "id": "l02u08w07",
+        "en": "eye",
+        "ru": "глаз",
+        "example": "Close one eye."
+      },
+      {
+        "id": "l02u08w08",
+        "en": "ear",
+        "ru": "ухо",
+        "example": "My ear hurts."
+      },
+      {
+        "id": "l02u08w09",
+        "en": "mouth",
+        "ru": "рот",
+        "example": "Open your mouth."
+      },
+      {
+        "id": "l02u08w10",
+        "en": "doctor",
+        "ru": "врач",
+        "example": "I need a doctor."
+      },
+      {
+        "id": "l02u08w11",
+        "en": "nurse",
+        "ru": "медсестра; медбрат",
+        "example": "The nurse is kind."
+      },
+      {
+        "id": "l02u08w12",
+        "en": "hospital",
+        "ru": "больница",
+        "example": "The hospital is near the park."
+      },
+      {
+        "id": "l02u08w13",
+        "en": "pharmacy",
+        "ru": "аптека",
+        "example": "Where is the pharmacy?"
+      },
+      {
+        "id": "l02u08w14",
+        "en": "medicine",
+        "ru": "лекарство",
+        "example": "Ask the doctor about the medicine."
+      },
+      {
+        "id": "l02u08w15",
+        "en": "health",
+        "ru": "здоровье",
+        "example": "Sleep is important for health."
+      },
+      {
+        "id": "l02u08w16",
+        "en": "ill",
+        "ru": "больной",
+        "example": "He is ill today."
+      },
+      {
+        "id": "l02u08w17",
+        "en": "well",
+        "ru": "здоровый; хорошо",
+        "example": "I feel well today."
+      },
+      {
+        "id": "l02u08w18",
+        "en": "hurt",
+        "ru": "болеть",
+        "example": "Does your arm hurt?"
+      },
+      {
+        "id": "l02u08w19",
+        "en": "feel",
+        "ru": "чувствовать",
+        "example": "I feel tired."
+      },
+      {
+        "id": "l02u08w20",
+        "en": "tired",
+        "ru": "уставший",
+        "example": "I am tired after work."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Leisure and invitations",
+    "ru": "Досуг и приглашения",
+    "goal": "Пригласить друга и сообщить о предпочтениях.",
+    "grammar": "Like / enjoy + -ing; would like",
+    "rule": "Enjoy требует существительного или формы -ing: enjoy reading. Would like to + глагол используется для вежливого желания.",
+    "reading": "On Saturday Amir visits his friend. They enjoy watching films and playing football. This weekend they want to go to the cinema. Amir invites his sister, but she prefers swimming.",
+    "listen": "Would you like to watch a film on Friday? The film starts at seven. We can meet at the cinema at six.",
+    "rq": [
+      [
+        "What do they want to do this weekend?",
+        "go to the cinema"
+      ],
+      [
+        "What does Amir's sister prefer?",
+        "swimming"
+      ]
+    ],
+    "lq": [
+      [
+        "What day is the film?",
+        "Friday"
+      ],
+      [
+        "When do they plan to meet?",
+        "at six"
+      ]
+    ],
+    "gq": [
+      [
+        "I enjoy ___ books. (reading/read)",
+        "reading"
+      ],
+      [
+        "Would you like ___ come? (to/for)",
+        "to"
+      ],
+      [
+        "She ___ swimming. (prefers/prefer)",
+        "prefers"
+      ]
+    ],
+    "speak": "Invite a friend to an activity. Agree on a time and place.",
+    "write": "Write a short invitation and a polite reply accepting or declining.",
+    "model": "Hi, would you like to watch a film on Friday? We can meet at the cinema at six. Thanks for the invitation. I would love to come.",
+    "feyn": "Почему enjoy reading, но would like to read?",
+    "words": [
+      {
+        "id": "l02u09w01",
+        "en": "visit",
+        "ru": "посещать",
+        "example": "I visit my friend on Sunday."
+      },
+      {
+        "id": "l02u09w02",
+        "en": "invite",
+        "ru": "приглашать",
+        "example": "We invite our neighbours."
+      },
+      {
+        "id": "l02u09w03",
+        "en": "party",
+        "ru": "вечеринка",
+        "example": "The party starts at six."
+      },
+      {
+        "id": "l02u09w04",
+        "en": "birthday",
+        "ru": "день рождения",
+        "example": "Today is her birthday."
+      },
+      {
+        "id": "l02u09w05",
+        "en": "gift",
+        "ru": "подарок",
+        "example": "This is a gift for you."
+      },
+      {
+        "id": "l02u09w06",
+        "en": "music",
+        "ru": "музыка",
+        "example": "I listen to music."
+      },
+      {
+        "id": "l02u09w07",
+        "en": "song",
+        "ru": "песня",
+        "example": "I like this song."
+      },
+      {
+        "id": "l02u09w08",
+        "en": "film",
+        "ru": "фильм",
+        "example": "We watch a film."
+      },
+      {
+        "id": "l02u09w09",
+        "en": "cinema",
+        "ru": "кинотеатр",
+        "example": "Let's go to the cinema."
+      },
+      {
+        "id": "l02u09w10",
+        "en": "football",
+        "ru": "футбол",
+        "example": "They play football."
+      },
+      {
+        "id": "l02u09w11",
+        "en": "sport",
+        "ru": "спорт",
+        "example": "Sport is fun."
+      },
+      {
+        "id": "l02u09w12",
+        "en": "swim",
+        "ru": "плавать",
+        "example": "I can swim."
+      },
+      {
+        "id": "l02u09w13",
+        "en": "dance",
+        "ru": "танцевать",
+        "example": "She can dance."
+      },
+      {
+        "id": "l02u09w14",
+        "en": "draw",
+        "ru": "рисовать",
+        "example": "I draw a picture."
+      },
+      {
+        "id": "l02u09w15",
+        "en": "picture",
+        "ru": "изображение",
+        "example": "Look at this picture."
+      },
+      {
+        "id": "l02u09w16",
+        "en": "photo",
+        "ru": "фотография",
+        "example": "Take a photo."
+      },
+      {
+        "id": "l02u09w17",
+        "en": "fun",
+        "ru": "веселье",
+        "example": "We have fun together."
+      },
+      {
+        "id": "l02u09w18",
+        "en": "enjoy",
+        "ru": "получать удовольствие",
+        "example": "I enjoy reading."
+      },
+      {
+        "id": "l02u09w19",
+        "en": "prefer",
+        "ru": "предпочитать",
+        "example": "I prefer tea to coffee."
+      },
+      {
+        "id": "l02u09w20",
+        "en": "together",
+        "ru": "вместе",
+        "example": "We study together."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Learning and problem solving",
+    "ru": "Обучение и решение проблем",
+    "goal": "Объяснить проблему, причину и следующее действие.",
+    "grammar": "and / but / because / so",
+    "rule": "And добавляет информацию, but противопоставляет, because вводит причину, so — результат. Выберите связку по смыслу.",
+    "reading": "Nina knows many English words, but she forgets some of them when she speaks. She has an idea: she will write an example for each word. She explains the rule to a friend because she wants to understand it better.",
+    "listen": "I understand the rule, but I forget the words. I need more practice, so I write three sentences every day.",
+    "rq": [
+      [
+        "What is Nina's problem?",
+        "she forgets words"
+      ],
+      [
+        "What will she write for each word?",
+        "an example"
+      ]
+    ],
+    "lq": [
+      [
+        "What does the speaker forget?",
+        "words"
+      ],
+      [
+        "How many sentences does the speaker write?",
+        "three"
+      ]
+    ],
+    "gq": [
+      [
+        "I am tired, ___ I continue. (but/because)",
+        "but"
+      ],
+      [
+        "I practise ___ I want to learn. (because/and)",
+        "because"
+      ],
+      [
+        "It is late, ___ I go home. (so/but)",
+        "so"
+      ]
+    ],
+    "speak": "Explain one learning problem, its reason and a possible solution.",
+    "write": "Write five sentences about your learning goal, a problem and an action plan.",
+    "model": "My goal is to speak English. I understand some rules, but I forget words. I need more practice, so I write examples. I read them aloud. I study because I want to improve.",
+    "feyn": "Объясните разницу между because и so на своём примере.",
+    "words": [
+      {
+        "id": "l02u10w01",
+        "en": "think",
+        "ru": "думать",
+        "example": "I think this is good."
+      },
+      {
+        "id": "l02u10w02",
+        "en": "know",
+        "ru": "знать",
+        "example": "I know the answer."
+      },
+      {
+        "id": "l02u10w03",
+        "en": "understand",
+        "ru": "понимать",
+        "example": "I understand the question."
+      },
+      {
+        "id": "l02u10w04",
+        "en": "remember",
+        "ru": "помнить",
+        "example": "Remember the new word."
+      },
+      {
+        "id": "l02u10w05",
+        "en": "forget",
+        "ru": "забывать",
+        "example": "Do not forget your bag."
+      },
+      {
+        "id": "l02u10w06",
+        "en": "mean",
+        "ru": "значить",
+        "example": "What does this word mean?"
+      },
+      {
+        "id": "l02u10w07",
+        "en": "explain",
+        "ru": "объяснять",
+        "example": "Can you explain the rule?"
+      },
+      {
+        "id": "l02u10w08",
+        "en": "show",
+        "ru": "показывать",
+        "example": "Show me the answer."
+      },
+      {
+        "id": "l02u10w09",
+        "en": "example",
+        "ru": "пример",
+        "example": "Give me an example."
+      },
+      {
+        "id": "l02u10w10",
+        "en": "rule",
+        "ru": "правило",
+        "example": "Read the rule."
+      },
+      {
+        "id": "l02u10w11",
+        "en": "problem",
+        "ru": "проблема",
+        "example": "We have a small problem."
+      },
+      {
+        "id": "l02u10w12",
+        "en": "idea",
+        "ru": "идея",
+        "example": "I have an idea."
+      },
+      {
+        "id": "l02u10w13",
+        "en": "reason",
+        "ru": "причина",
+        "example": "What is the reason?"
+      },
+      {
+        "id": "l02u10w14",
+        "en": "because",
+        "ru": "потому что",
+        "example": "I study because I like English."
+      },
+      {
+        "id": "l02u10w15",
+        "en": "but",
+        "ru": "но",
+        "example": "It is hard, but I try."
+      },
+      {
+        "id": "l02u10w16",
+        "en": "and",
+        "ru": "и",
+        "example": "I read and write."
+      },
+      {
+        "id": "l02u10w17",
+        "en": "or",
+        "ru": "или",
+        "example": "Tea or coffee?"
+      },
+      {
+        "id": "l02u10w18",
+        "en": "so",
+        "ru": "поэтому",
+        "example": "It is cold, so I wear a coat."
+      },
+      {
+        "id": "l02u10w19",
+        "en": "better",
+        "ru": "лучше",
+        "example": "I feel better today."
+      },
+      {
+        "id": "l02u10w20",
+        "en": "goal",
+        "ru": "цель",
+        "example": "My goal is to speak English."
+      }
+    ]
+  }
+]

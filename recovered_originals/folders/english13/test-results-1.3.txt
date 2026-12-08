@@ -1,0 +1,94 @@
+PASS home opens
+PASS 25 sections
+PASS view home
+PASS view diagnostic
+PASS view lesson
+PASS view typing
+PASS view hand
+PASS view dictation
+PASS view review
+PASS view writing
+PASS view roadmap
+PASS view settings
+PASS view phon
+PASS view diag2
+PASS view recall2
+PASS view backup2
+PASS view vocab3
+PASS view freq3
+PASS view vdiag3
+PASS view vrecall3
+PASS view vbackup3
+PASS view clinic4
+PASS view phrase4
+PASS view plib4
+PASS view pdiag4
+PASS view preview4
+PASS view pbackup4
+PASS 20 lesson options
+PASS 8 rows
+PASS empty work blocked
+PASS empty answer blocked
+PASS wrong attempt and due item
+PASS locked after attempt
+PASS recall 1 accepted
+PASS recall 2 accepted
+PASS recall 3 accepted
+PASS recall 4 accepted
+PASS recall 5 accepted
+PASS recall 6 accepted
+PASS recall 7 accepted
+PASS recall 8 accepted
+PASS context 1 accepted
+PASS context 2 accepted
+PASS context 3 accepted
+PASS context 4 accepted
+PASS context 5 accepted
+PASS context 6 accepted
+PASS context 7 accepted
+PASS context 8 accepted
+PASS 8 items both modes
+PASS scheduled after both modes
+PASS completed lesson accepted
+PASS review advances interval
+PASS review failure resets pass
+PASS US spelling supported
+PASS spaces case and punctuation normalised
+PASS all 160 entries
+PASS search returns matches
+PASS no matches
+PASS diagnostic blank blocked
+PASS 39/40 result
+PASS recommends missed lesson
+PASS diagnostic 40 answers
+PASS clinic blank blocked
+PASS clinic mistake recorded
+PASS clinic corrected
+PASS valid fourth profile
+PASS invalid unknown item rejected
+PASS invalid clinic rejected
+PASS all four storage keys isolated
+PASS exports four profiles
+PASS restored four profiles
+PASS legacy import lingua.en.bundle.v2 preserves fourth profile
+PASS legacy import lingua.en.bundle.v1 preserves fourth profile
+PASS foundation import preserves fourth profile
+PASS invalid import leaves data unchanged
+PASS restore from simulated storage
+PASS mobile lesson no overflow
+PASS mobile phrase bank no overflow
+PASS mobile clinic no overflow
+PASS no browser page errors
+PASS 20 lessons x 8 target entries
+PASS 160 distinct target entries and IDs
+PASS all context blanks single and examples contain target
+PASS 40 independent diagnostic questions, two per theme
+PASS 20 error clinic cases
+PASS CSV matches bank
+PASS English-Level-04-100p.pdf correct page count
+PASS English-Level-04-100p.pdf all text within page boundaries
+PASS English-Level-04-100p.pdf no replacement glyphs
+PASS English-Level-04-Error-Clinic-20p.pdf correct page count
+PASS English-Level-04-Error-Clinic-20p.pdf all text within page boundaries
+PASS English-Level-04-Error-Clinic-20p.pdf no replacement glyphs
+93 checks passed. Chromium set_content; simulated localStorage and download. No real TTS/printer/file:// verification.

@@ -1,0 +1,8 @@
+Fresh independent regression of original 2.4.9 labs (Chromium set_content):
+Tense Laboratory: 42 passed
+Construction Intelligence Lab: 78 passed
+Transformation Intelligence Lab: 75 passed
+Cohesion Intelligence Lab: 75 passed
+Mastery Intelligence Lab: 75 passed
+Capstone Writing Studio: 33 passed
+Total: 378 checks passed. Storage/download simulated where applicable. New embedded bridge and tense persistence tested separately in UNIFIED-TESTS.txt.

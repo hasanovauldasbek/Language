@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "lot": {
+      "title": "Titul va mavzu",
+      "ru": "Тема и титул",
+      "model": "Mavzu: murojaatlarni oʻz vaqtida koʻrib chiqish jarayonini takomillashtirish. Muallif: oʻquvchi. Ushbu ish oʻquv maqsadida tayyorlangan; barcha sonlar shartli.",
+      "task": "Mavzuni aniq chegaralab yozing. Tashkilot nomi va haqiqiy rasmiy rekvizitlarni oʻylab topmang."
+    },
+    "cyr": {
+      "title": "Титул ва мавзу",
+      "ru": "Тема и титул",
+      "model": "Мавзу: мурожаатларни ўз вақтида кўриб чиқиш жараёнини такомиллаштириш. Муаллиф: ўқувчи. Ушбу иш ўқув мақсадида тайёрланган; барча сонлар шартли.",
+      "task": "Мавзуни аниқ чегаралаб ёзинг. Ташкилот номи ва ҳақиқий расмий реквизитларни ўйлаб топманг."
+    }
+  },
+  {
+    "id": 2,
+    "lot": {
+      "title": "Annotatsiya",
+      "ru": "Аннотация",
+      "model": "Ushbu ish ikki davr maʼlumotlari asosida murojaatlarni oʻz vaqtida koʻrib chiqish ulushini tahlil qiladi. Ulush 80 foizdan 85 foizga oshgan. Kechikish sabablarini aniqlash uchun qoʻshimcha maʼlumot talab etiladi.",
+      "task": "80–120 soʻzli annotatsiya yozing: maqsad, usul, asosiy natija va cheklov."
+    },
+    "cyr": {
+      "title": "Аннотация",
+      "ru": "Аннотация",
+      "model": "Ушбу иш икки давр маълумотлари асосида мурожаатларни ўз вақтида кўриб чиқиш улушини таҳлил қилади. Улуш 80 фоиздан 85 фоизга ошган. Кечикиш сабабларини аниқлаш учун қўшимча маълумот талаб этилади.",
+      "task": "80–120 сўзли аннотация ёзинг: мақсад, усул, асосий натижа ва чеклов."
+    }
+  },
+  {
+    "id": 3,
+    "lot": {
+      "title": "Rahbar uchun qisqa axborot",
+      "ru": "Резюме руководителю",
+      "model": "Ikkinchi davrda 1200 murojaatdan 1020 tasi oʻz vaqtida koʻrib chiqilgan. Ulush 85 foizni tashkil etgan, birinchi davrga nisbatan 5 foiz band yuqori. Kechikish sabablarini oʻrganish uchun bosqichlar kesimida reyestr tuzish taklif etiladi.",
+      "task": "Uch qisqa abzas yozing: holat, muammo, soʻralayotgan qaror."
+    },
+    "cyr": {
+      "title": "Раҳбар учун қисқа ахборот",
+      "ru": "Резюме руководителю",
+      "model": "Иккинчи даврда 1200 мурожаатдан 1020 таси ўз вақтида кўриб чиқилган. Улуш 85 фоизни ташкил этган, биринчи даврга нисбатан 5 фоиз банд юқори. Кечикиш сабабларини ўрганиш учун босқичлар кесимида реестр тузиш таклиф этилади.",
+      "task": "Уч қисқа абзац ёзинг: ҳолат, муаммо, сўралаётган қарор."
+    }
+  },
+  {
+    "id": 4,
+    "lot": {
+      "title": "Muammo va dolzarblik",
+      "ru": "Проблема и актуальность",
+      "model": "Ikkinchi davrda 180 murojaat oʻz vaqtida koʻrib chiqilmagan. Bu holat jarayonning ayrim qismlarini batafsil tekshirish zarurligini koʻrsatadi; xizmat oluvchilarga taʼsir darajasi hozircha oʻlchanmagan.",
+      "task": "Muammoni faktlar bilan tavsiflang; taxminiy taʼsirni alohida belgilang."
+    },
+    "cyr": {
+      "title": "Муаммо ва долзарблик",
+      "ru": "Проблема и актуальность",
+      "model": "Иккинчи даврда 180 мурожаат ўз вақтида кўриб чиқилмаган. Бу ҳолат жараённинг айрим қисмларини батафсил текшириш зарурлигини кўрсатади; хизмат олувчиларга таъсир даражаси ҳозирча ўлчанмаган.",
+      "task": "Муаммони фактлар билан тавсифланг; тахминий таъсирни алоҳида белгиланг."
+    }
+  },
+  {
+    "id": 5,
+    "lot": {
+      "title": "Tadqiqot savoli",
+      "ru": "Исследовательский вопрос",
+      "model": "Ikki davrda murojaatlarni oʻz vaqtida koʻrib chiqish ulushi qanday oʻzgargan va kechikishlar qaysi bosqichlarda yuz berishi mumkin?",
+      "task": "Bitta asosiy savol va ikkita yordamchi savol yozing."
+    },
+    "cyr": {
+      "title": "Тадқиқот саволи",
+      "ru": "Исследовательский вопрос",
+      "model": "Икки даврда мурожаатларни ўз вақтида кўриб чиқиш улуши қандай ўзгарган ва кечикишлар қайси босқичларда юз бериши мумкин?",
+      "task": "Битта асосий савол ва иккита ёрдамчи савол ёзинг."
+    }
+  },
+  {
+    "id": 6,
+    "lot": {
+      "title": "Maqsad va vazifalar",
+      "ru": "Цель и задачи",
+      "model": "Maqsad — ikki davrdagi natijalarni taqqoslash va kechikishlarni oʻrganish uchun keyingi tahlil yoʻnalishini belgilash. Vazifalar: hisoblash, taqqoslash, maʼlumot yetishmasligini aniqlash, sinov rejasini tuzish.",
+      "task": "Maqsad, toʻrtta vazifa va kutilayotgan mahsulotni yozing."
+    },
+    "cyr": {
+      "title": "Мақсад ва вазифалар",
+      "ru": "Цель и задачи",
+      "model": "Мақсад — икки даврдаги натижаларни таққослаш ва кечикишларни ўрганиш учун кейинги таҳлил йўналишини белгилаш. Вазифалар: ҳисоблаш, таққослаш, маълумот етишмаслигини аниқлаш, синов режасини тузиш.",
+      "task": "Мақсад, тўртта вазифа ва кутилаётган маҳсулотни ёзинг."
+    }
+  },
+  {
+    "id": 7,
+    "lot": {
+      "title": "Manbalar sharhi",
+      "ru": "Обзор источников",
+      "model": "Mazkur oʻquv ishida ikkita shartli davr jadvali ishlatiladi. Haqiqiy ish uchun ichki hisobot, murojaatlar reyestri va amaldagi huquqiy hujjatlar alohida tekshiriladi.",
+      "task": "Uchta zarur manba turini, tekshirish usulini va qanday maʼlumot olishingizni yozing. Mavjud boʻlmagan manbani keltirmang."
+    },
+    "cyr": {
+      "title": "Манбалар шарҳи",
+      "ru": "Обзор источников",
+      "model": "Мазкур ўқув ишида иккита шартли давр жадвали ишлатилади. Ҳақиқий иш учун ички ҳисобот, мурожаатлар реестри ва амалдаги ҳуқуқий ҳужжатлар алоҳида текширилади.",
+      "task": "Учта зарур манба турини, текшириш усулини ва қандай маълумот олишингизни ёзинг. Мавжуд бўлмаган манбани келтирманг."
+    }
+  },
+  {
+    "id": 8,
+    "lot": {
+      "title": "Metodologiya",
+      "ru": "Методология",
+      "model": "Oʻz vaqtida koʻrib chiqish ulushi oʻz vaqtida koʻrilgan murojaatlar sonini jami murojaatlar soniga boʻlish va 100 ga koʻpaytirish orqali hisoblanadi. Davrlar boʻyicha taʼriflar bir xil deb olinadi.",
+      "task": "Hisoblash usulini yozing. Taʼriflar yoki maʼlumotlar turlicha boʻlsa, qanday yoʻl tutishingizni tushuntiring."
+    },
+    "cyr": {
+      "title": "Методология",
+      "ru": "Методология",
+      "model": "Ўз вақтида кўриб чиқиш улуши ўз вақтида кўрилган мурожаатлар сонини жами мурожаатлар сонига бўлиш ва 100 га кўпайтириш орқали ҳисобланади. Даврлар бўйича таърифлар бир хил деб олинади.",
+      "task": "Ҳисоблаш усулини ёзинг. Таърифлар ёки маълумотлар турлича бўлса, қандай йўл тутишингизни тушунтиринг."
+    }
+  },
+  {
+    "id": 9,
+    "lot": {
+      "title": "Dastlabki maʼlumotlar",
+      "ru": "Исходная таблица",
+      "model": "Birinchi davr: jami 1000, oʻz vaqtida 800, qolgan 200. Ikkinchi davr: jami 1200, oʻz vaqtida 1020, qolgan 180. Manba: ushbu oʻquv topshirigʻining shartli jadvali.",
+      "task": "Jadvalni qayta tuzing, har bir ustunni nomlang, jami va qismlar yigʻindisini tekshiring."
+    },
+    "cyr": {
+      "title": "Дастлабки маълумотлар",
+      "ru": "Исходная таблица",
+      "model": "Биринчи давр: жами 1000, ўз вақтида 800, қолган 200. Иккинчи давр: жами 1200, ўз вақтида 1020, қолган 180. Манба: ушбу ўқув топшириғининг шартли жадвали.",
+      "task": "Жадвални қайта тузинг, ҳар бир устунни номланг, жами ва қисмлар йиғиндисини текширинг."
+    }
+  },
+  {
+    "id": 10,
+    "lot": {
+      "title": "Koʻrsatkichlar",
+      "ru": "Показатели",
+      "model": "Birinchi davr: 800 / 1000 × 100 = 80 foiz. Ikkinchi davr: 1020 / 1200 × 100 = 85 foiz. Oʻz vaqtida koʻrilmaganlar ulushi mos ravishda 20 va 15 foiz.",
+      "task": "Hisoblarni mustaqil bajaring. Foiz va foiz bandini izohlang."
+    },
+    "cyr": {
+      "title": "Кўрсаткичлар",
+      "ru": "Показатели",
+      "model": "Биринчи давр: 800 / 1000 × 100 = 80 фоиз. Иккинчи давр: 1020 / 1200 × 100 = 85 фоиз. Ўз вақтида кўрилмаганлар улуши мос равишда 20 ва 15 фоиз.",
+      "task": "Ҳисобларни мустақил бажаринг. Фоиз ва фоиз бандини изоҳланг."
+    }
+  },
+  {
+    "id": 11,
+    "lot": {
+      "title": "Dinamika tahlili",
+      "ru": "Анализ динамики",
+      "model": "Jami murojaatlar soni 200 taga (20 foizga) oshgan. Oʻz vaqtida koʻrib chiqilmagan murojaatlar soni 200 tadan 180 taga kamaygan (10 foiz). Oʻz vaqtida koʻrib chiqish ulushi 5 foiz bandga oshgan.",
+      "task": "Uch koʻrsatkichni mustaqil izohlang. Nima uchun foiz bandi va foiz bir xil emasligini tushuntiring."
+    },
+    "cyr": {
+      "title": "Динамика таҳлили",
+      "ru": "Анализ динамики",
+      "model": "Жами мурожаатлар сони 200 тага (20 фоизга) ошган. Ўз вақтида кўриб чиқилмаган мурожаатлар сони 200 тадан 180 тага камайган (10 фоиз). Ўз вақтида кўриб чиқиш улуши 5 фоиз бандга ошган.",
+      "task": "Уч кўрсаткични мустақил изоҳланг. Нима учун фоиз банди ва фоиз бир хил эмаслигини тушунтиринг."
+    }
+  },
+  {
+    "id": 12,
+    "lot": {
+      "title": "Sabablarni oʻrganish",
+      "ru": "Исследование причин",
+      "model": "Kechikishlar soni kamaygan, biroq sabablar boʻyicha maʼlumot yoʻq. Ish hajmi, xodimlar bandligi, hujjat yetishmasligi va tizimdagi uzilishlar tekshirilishi mumkin boʻlgan farazlardir.",
+      "task": "Har bir farazni tekshirish uchun zarur maʼlumot va usulni yozing. Farazni dalil deb bermang."
+    },
+    "cyr": {
+      "title": "Сабабларни ўрганиш",
+      "ru": "Исследование причин",
+      "model": "Кечикишлар сони камайган, бироқ сабаблар бўйича маълумот йўқ. Иш ҳажми, ходимлар бандлиги, ҳужжат етишмаслиги ва тизимдаги узилишлар текширилиши мумкин бўлган фаразлардир.",
+      "task": "Ҳар бир фаразни текшириш учун зарур маълумот ва усулни ёзинг. Фаразни далил деб берманг."
+    }
+  },
+  {
+    "id": 13,
+    "lot": {
+      "title": "Cheklovlar",
+      "ru": "Ограничения",
+      "model": "Tahlil faqat ikki davrning umumiy maʼlumotlariga asoslangan. Xizmat turlari, boʻlimlar, murojaatlar murakkabligi va yakuniy sifat boʻyicha tafsilotlar yoʻq. Sababiy xulosa chiqarish mumkin emas.",
+      "task": "Kamida uchta cheklovni va ular natijaga qanday taʼsir qilishini yozing."
+    },
+    "cyr": {
+      "title": "Чекловлар",
+      "ru": "Ограничения",
+      "model": "Таҳлил фақат икки даврнинг умумий маълумотларига асосланган. Хизмат турлари, бўлимлар, мурожаатлар мураккаблиги ва якуний сифат бўйича тафсилотлар йўқ. Сабабий хулоса чиқариш мумкин эмас.",
+      "task": "Камида учта чекловни ва улар натижага қандай таъсир қилишини ёзинг."
+    }
+  },
+  {
+    "id": 14,
+    "lot": {
+      "title": "Muqobil yechimlar",
+      "ru": "Альтернативные решения",
+      "model": "A variant: reyestr maydonlarini standartlashtirish. B variant: avtomatik eslatmalarni sinash. C variant: ish yuklamasini qayta taqsimlash. Xarajat va taʼsir hozircha oʻlchanmagan.",
+      "task": "Uch variantni xarajat, muddat, xatar va kutilayotgan foyda boʻyicha taqqoslang. Nomaʼlum kataklarni belgilang."
+    },
+    "cyr": {
+      "title": "Муқобил ечимлар",
+      "ru": "Альтернативные решения",
+      "model": "А вариант: реестр майдонларини стандартлаштириш. Б вариант: автоматик эслатмаларни синаш. С вариант: иш юкламасини қайта тақсимлаш. Харажат ва таъсир ҳозирча ўлчанмаган.",
+      "task": "Уч вариантни харажат, муддат, хатар ва кутилаётган фойда бўйича таққосланг. Номаълум катакларни белгиланг."
+    }
+  },
+  {
+    "id": 15,
+    "lot": {
+      "title": "Tavsiya",
+      "ru": "Рекомендация",
+      "model": "Birinchi qadam sifatida kechikishlar reyestrini standartlashtirish va toʻrt haftalik sinov tahlilini tashkil etish taklif etiladi. Sinov natijalaridan soʻng eslatmalar yoki ish yuklamasini oʻzgartirish zarurati baholanadi.",
+      "task": "Dalilga mos tavsiya va rahbardan soʻraladigan aniq qarorni yozing."
+    },
+    "cyr": {
+      "title": "Тавсия",
+      "ru": "Рекомендация",
+      "model": "Биринчи қадам сифатида кечикишлар реестрини стандартлаштириш ва тўрт ҳафталик синов таҳлилини ташкил этиш таклиф этилади. Синов натижаларидан сўнг эслатмалар ёки иш юкламасини ўзгартириш зарурати баҳоланади.",
+      "task": "Далилга мос тавсия ва раҳбардан сўраладиган аниқ қарорни ёзинг."
+    }
+  },
+  {
+    "id": 16,
+    "lot": {
+      "title": "Texnik topshiriq",
+      "ru": "Техническое задание",
+      "model": "Reyestr murojaat raqami, qabul sanasi, belgilangan muddat, holat va masʼul boʻlinma maydonlarini saqlashi kerak. Muddat oʻtgan va yakunlanmagan yozuvlar alohida roʻyxatda koʻrsatilishi kerak.",
+      "task": "Beshta tekshiriladigan talab va ularning qabul mezonini yozing."
+    },
+    "cyr": {
+      "title": "Техник топшириқ",
+      "ru": "Техническое задание",
+      "model": "Реестр мурожаат рақами, қабул санаси, белгиланган муддат, ҳолат ва масъул бўлинма майдонларини сақлаши керак. Муддат ўтган ва якунланмаган ёзувлар алоҳида рўйхатда кўрсатилиши керак.",
+      "task": "Бешта текшириладиган талаб ва уларнинг қабул мезонини ёзинг."
+    }
+  },
+  {
+    "id": 17,
+    "lot": {
+      "title": "Ijro rejasi",
+      "ru": "План реализации",
+      "model": "1-hafta: maydonlarni kelishish. 2-hafta: sinov reyestrini tayyorlash. 3–4-haftalar: maʼlumot yigʻish va tahlil. Masʼul rollar va aniq sanalar ish boshlanishidan oldin belgilanadi.",
+      "task": "Har bir qadam uchun masʼul rol, muddat, natija va nazorat usulini belgilang."
+    },
+    "cyr": {
+      "title": "Ижро режаси",
+      "ru": "План реализации",
+      "model": "1-ҳафта: майдонларни келишиш. 2-ҳафта: синов реестрини тайёрлаш. 3–4-ҳафталар: маълумот йиғиш ва таҳлил. Масъул роллар ва аниқ саналар иш бошланишидан олдин белгиланади.",
+      "task": "Ҳар бир қадам учун масъул рол, муддат, натижа ва назорат усулини белгиланг."
+    }
+  },
+  {
+    "id": 18,
+    "lot": {
+      "title": "Xatarlar va nazorat",
+      "ru": "Риски и контроль",
+      "model": "Asosiy xatarlar: toʻliq boʻlmagan yozuvlar, turli taʼriflar, ortiqcha maʼlumot yigʻish. Nazorat choralari: majburiy maydonlarni tekshirish, yagona taʼrif va zarur maʼlumot bilan cheklanish.",
+      "task": "Uch xatar uchun oldini olish chorasi, kuzatuv belgisi va masʼul rolni yozing."
+    },
+    "cyr": {
+      "title": "Хатарлар ва назорат",
+      "ru": "Риски и контроль",
+      "model": "Асосий хатарлар: тўлиқ бўлмаган ёзувлар, турли таърифлар, ортиқча маълумот йиғиш. Назорат чоралари: мажбурий майдонларни текшириш, ягона таъриф ва зарур маълумот билан чекланиш.",
+      "task": "Уч хатар учун олдини олиш чораси, кузатув белгиси ва масъул ролни ёзинг."
+    }
+  },
+  {
+    "id": 19,
+    "lot": {
+      "title": "Monitoring va baholash",
+      "ru": "Мониторинг",
+      "model": "Sinovda yozuvlar toʻliqligi, oʻz vaqtida koʻrib chiqish ulushi va kechikishlar soni kuzatiladi. Boshlangʻich holat va sinov natijasi bir xil taʼriflar asosida taqqoslanadi.",
+      "task": "Har bir koʻrsatkich uchun formula, manba, davriylik va maqsadni yozing. Maqsadni taklif sifatida belgilang."
+    },
+    "cyr": {
+      "title": "Мониторинг ва баҳолаш",
+      "ru": "Мониторинг",
+      "model": "Синовда ёзувлар тўлиқлиги, ўз вақтида кўриб чиқиш улуши ва кечикишлар сони кузатилади. Бошланғич ҳолат ва синов натижаси бир хил таърифлар асосида таққосланади.",
+      "task": "Ҳар бир кўрсаткич учун формула, манба, даврийлик ва мақсадни ёзинг. Мақсадни таклиф сифатида белгиланг."
+    }
+  },
+  {
+    "id": 20,
+    "lot": {
+      "title": "Yakuniy xulosa va himoya",
+      "ru": "Вывод и защита",
+      "model": "Ikki davrda oʻz vaqtida koʻrib chiqish ulushi 80 foizdan 85 foizga oshgan. Natija ijobiy, ammo sabablar aniqlanmagan. Qoʻshimcha maʼlumot yigʻish va nazoratli sinov oʻtkazish tavsiya etiladi.",
+      "task": "20 sahifalik oʻquv ishini yigʻing. 3 daqiqalik himoya nutqi yozing va uchta qiyin savolga javob tayyorlang. Har bir faktni manbasi bilan tekshiring."
+    },
+    "cyr": {
+      "title": "Якуний хулоса ва ҳимоя",
+      "ru": "Вывод и защита",
+      "model": "Икки даврда ўз вақтида кўриб чиқиш улуши 80 фоиздан 85 фоизга ошган. Натижа ижобий, аммо сабаблар аниқланмаган. Қўшимча маълумот йиғиш ва назоратли синов ўтказиш тавсия этилади.",
+      "task": "20 саҳифалик ўқув ишини йиғинг. 3 дақиқалик ҳимоя нутқи ёзинг ва учта қийин саволга жавоб тайёрланг. Ҳар бир фактни манбаси билан текширинг."
+    }
+  }
+]

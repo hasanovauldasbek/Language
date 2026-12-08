@@ -1,0 +1,58 @@
+{
+  "06-GRAMMAR-HISTORY-2.4.1-2.4.5.zip": [
+    {
+      "file": "06-HISTORY-01.zip",
+      "bytes": 27688325,
+      "sha256": "30e4a3e760bf3f001731c29128a81d9f2c85b916d9c31d91252eee438fc3b09c",
+      "entries": 361
+    },
+    {
+      "file": "06-HISTORY-02.zip",
+      "bytes": 19643466,
+      "sha256": "ed832081a46dd9dd523aeaa92bfd763a04cea9ee23cf9f3f5d3da51ec5dc1c32",
+      "entries": 291
+    }
+  ],
+  "08-GRAMMAR-HISTORY-2.4.7.zip": [
+    {
+      "file": "08-HISTORY-01.zip",
+      "bytes": 28064009,
+      "sha256": "784b26af095e0262dbbe1f2c7361674edde32f0adff79b583c5ea518a7ed8082",
+      "entries": 405
+    },
+    {
+      "file": "08-HISTORY-02.zip",
+      "bytes": 4061207,
+      "sha256": "98ee38066336fb111e35cb85c70204e0a060b049f3ec9ada08305d3b9a87cd2c",
+      "entries": 85
+    }
+  ],
+  "09-GRAMMAR-HISTORY-2.4.8.zip": [
+    {
+      "file": "09-HISTORY-01.zip",
+      "bytes": 28052423,
+      "sha256": "82a6e140a78d2ac439765c0154d5dc8f69c6bf9ee0a5c7f0db96b263b14f2a80",
+      "entries": 377
+    },
+    {
+      "file": "09-HISTORY-02.zip",
+      "bytes": 10035163,
+      "sha256": "ce4cc9299414f4191f5723ebd4aea8a4b382dc6a832452910b13ec73d5c00362",
+      "entries": 199
+    }
+  ],
+  "10-GRAMMAR-HISTORY-2.4.9.zip": [
+    {
+      "file": "10-HISTORY-01.zip",
+      "bytes": 28087287,
+      "sha256": "9da44c92f5a0382cf1939df4ed262441f2733594a643f9187c022b5a8a5dcc3c",
+      "entries": 391
+    },
+    {
+      "file": "10-HISTORY-02.zip",
+      "bytes": 16577762,
+      "sha256": "41f9bdc5e0aa73504d1ee92707512f89dcc8276cf0a1df3fb71f3bc5d018937a",
+      "entries": 283
+    }
+  ]
+}

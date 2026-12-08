@@ -1,0 +1,2923 @@
+[
+  {
+    "en": "Yes-no questions with be",
+    "ru": "Общие вопросы с be",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "___ the room ready? (Is/Does)",
+        "a": "Is",
+        "why": "Be + adjective, вопрос с is.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "___ your colleagues here? (Do/Are)",
+        "a": "Are",
+        "why": "Are перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "___ the office open yesterday? (Was/Did)",
+        "a": "Was",
+        "why": "Open — прилагательное, was.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "Yes, they ___. (Are they ready?) (do/are)",
+        "a": "are",
+        "why": "Краткий ответ повторяет are.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "___ the files on the desk? (Were/Did)",
+        "a": "Were",
+        "why": "Be + место.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist checks the visitor list.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "list.",
+          "receptionist",
+          "the",
+          "The",
+          "checks",
+          "visitor"
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting room is ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "ready.",
+          "meeting",
+          "room",
+          "The",
+          "is"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager is not available.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "is",
+          "available.",
+          "not",
+          "manager"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant is at reception.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "reception.",
+          "is",
+          "The",
+          "assistant"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: The room is ready.",
+        "a": "Is the room ready?",
+        "why": "Is перед subject.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They were at home.",
+        "a": "Were they at home?",
+        "why": "Were перед subject.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "Дайте краткий отрицательный ответ без сокращения: Is she ready?",
+        "a": "No, she is not.",
+        "why": "Повторяем is.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "Сделайте вопрос: I am on the list.",
+        "a": "Am I on the list?",
+        "why": "Am перед I.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "[Does] the room ready? — замените только форму в скобках.",
+        "a": "Is",
+        "why": "Be + adjective, вопрос с is.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "[Do] your colleagues here? — замените только форму в скобках.",
+        "a": "Are",
+        "why": "Are перед подлежащим.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "[Did] the office open yesterday? — замените только форму в скобках.",
+        "a": "Was",
+        "why": "Open — прилагательное, was.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "What does the receptionist check?",
+        "a": "the visitor list",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "Is the room ready?",
+        "a": "yes",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "Is the manager available?",
+        "a": "no",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "What does the speaker ask about?",
+        "a": "the documents",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "Where are the documents?",
+        "a": "on the desk",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "Is the director here?",
+        "a": "no",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "___ I on the list? (Am/Do)",
+        "a": "Am",
+        "why": "Am перед I.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "___ the manager available? (Are/Is)",
+        "a": "Is",
+        "why": "Manager — ед. число.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "No, he ___. (Was he there?) (wasn't/didn't)",
+        "a": "wasn't",
+        "why": "Ответ с was.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Are the documents ready?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Is the",
+        "room ready?",
+        "Be + adjective, вопрос с is."
+      ],
+      [
+        "Are your",
+        "colleagues here?",
+        "Are перед подлежащим."
+      ],
+      [
+        "Was the",
+        "office open yesterday?",
+        "Open — прилагательное, was."
+      ]
+    ],
+    "contrast": [
+      [
+        "Is the room ready?",
+        "Does the room ready?",
+        "Be + adjective, вопрос с is."
+      ],
+      [
+        "Are your colleagues here?",
+        "Do your colleagues here?",
+        "Are перед подлежащим."
+      ],
+      [
+        "Was the office open yesterday?",
+        "Did the office open yesterday?",
+        "Open — прилагательное, was."
+      ]
+    ],
+    "rule": "С глаголом be вопрос образуется перестановкой: She is ready → Is she ready? Be в настоящем согласуется с подлежащим, в прошлом — was/were. В кратких ответах повторяется вспомогательная форма: Yes, she is / No, she isn't. Do здесь не требуется.",
+    "reading": [
+      "A reception enquiry",
+      "The receptionist checks the visitor list. The meeting room is ready. The manager is not available. The assistant is at reception."
+    ],
+    "listening": "Are the documents ready? The documents are on the desk. The director is not here yet.",
+    "S": [
+      "Уточните готовность помещения, наличие коллег и состояние оборудования.",
+      "Is the room ready? Are the guests here? Is the projector working?"
+    ],
+    "W": [
+      "Напишите три вопроса о готовности совещания и краткие ответы.",
+      "Is the room ready? Yes, it is. Are the chairs here? Yes, they are. Is the screen on? No, it isn't."
+    ]
+  },
+  {
+    "en": "Do, does and did questions",
+    "ru": "Вопросы с do, does и did",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "___ she work here? (Does/Do)",
+        "a": "Does",
+        "why": "She + does.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "Did he ___ the message? (sent/send)",
+        "a": "send",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "___ your colleagues speak English? (Do/Does)",
+        "a": "Do",
+        "why": "Множественное число + do.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "Does the printer ___? (works/work)",
+        "a": "work",
+        "why": "Does + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "___ they arrive yesterday? (Did/Was)",
+        "a": "Did",
+        "why": "Did + arrive.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The interviewer asks about travel habits.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "travel",
+          "interviewer",
+          "asks",
+          "The",
+          "habits.",
+          "about"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The candidate travels by bus.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "travels",
+          "by",
+          "candidate",
+          "bus.",
+          "The"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The candidate started work in June.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "work",
+          "The",
+          "started",
+          "candidate",
+          "June.",
+          "in"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The interviewer records the answers.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "answers.",
+          "the",
+          "The",
+          "interviewer",
+          "records"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She reads the reports.",
+        "a": "Does she read the reports?",
+        "why": "Does + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They sent the message.",
+        "a": "Did they send the message?",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: You need a badge.",
+        "a": "Do you need a badge?",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "Исправьте форму: Did he went home?",
+        "a": "Did he go home?",
+        "why": "Did + go.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "[Do] she work here? — замените только форму в скобках.",
+        "a": "Does",
+        "why": "She + does.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "Did he [sent] the message? — замените только форму в скобках.",
+        "a": "send",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "[Does] your colleagues speak English? — замените только форму в скобках.",
+        "a": "Do",
+        "why": "Множественное число + do.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "What does the interviewer ask about?",
+        "a": "travel habits",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "How does the candidate travel?",
+        "a": "by bus",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "When did the candidate start work?",
+        "a": "in June",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "Which day does the question mention?",
+        "a": "Saturdays",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "When does the speaker work?",
+        "a": "from Monday to Friday",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "When did the speaker start?",
+        "a": "last year",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "Did you ___ the keys? (find/found)",
+        "a": "find",
+        "why": "Did + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "___ your brother live nearby? (Do/Does)",
+        "a": "Does",
+        "why": "Brother — ед. число.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "Do you ___ help? (need/needs)",
+        "a": "need",
+        "why": "Do + V1.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Do you work on Saturdays?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Does she",
+        "work here?",
+        "She + does."
+      ],
+      [
+        "Did he",
+        "send the message?",
+        "Did + V1."
+      ],
+      [
+        "Do your",
+        "colleagues speak English?",
+        "Множественное число + do."
+      ]
+    ],
+    "contrast": [
+      [
+        "Does she work here?",
+        "Do she work here?",
+        "She + does."
+      ],
+      [
+        "Did he send the message?",
+        "Did he sent the message?",
+        "Did + V1."
+      ],
+      [
+        "Do your colleagues speak English?",
+        "Does your colleagues speak English?",
+        "Множественное число + do."
+      ]
+    ],
+    "rule": "В Present Simple используем do/does + subject + V1. В Past Simple — did + subject + V1. Does и did уже несут показатели лица или времени; не добавляйте -s или V2 к смысловому глаголу. С be и модальными глаголами do не требуется.",
+    "reading": [
+      "A short interview",
+      "The interviewer asks about travel habits. The candidate travels by bus. The candidate started work in June. The interviewer records the answers."
+    ],
+    "listening": "Do you work on Saturdays? I work from Monday to Friday. I started here last year.",
+    "S": [
+      "Проведите короткое интервью о привычках и вчерашних действиях.",
+      "Do you use the app? Does your colleague work here? Did you send the file yesterday?"
+    ],
+    "W": [
+      "Составьте пять вопросов для первичного опроса клиента.",
+      "Do you have an account? Do you need help? Does your device work? Did you receive the code? Did you reset the password?"
+    ]
+  },
+  {
+    "en": "Wh questions: information",
+    "ru": "Специальные вопросы",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "Where ___ she live? (does/do)",
+        "a": "does",
+        "why": "Where + does + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "How ___ chairs do we need? (much/many)",
+        "a": "many",
+        "why": "Countable plural → how many.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "How ___ did you wait? (длительность) (long/many)",
+        "a": "long",
+        "why": "How long.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "___ bag is this? (Who/Whose)",
+        "a": "Whose",
+        "why": "Whose спрашивает о принадлежности.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "___ of these two routes is shorter? (Which/When)",
+        "a": "Which",
+        "why": "Which — выбор из двух.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The passenger wants to travel on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "Friday.",
+          "wants",
+          "to",
+          "on",
+          "travel",
+          "passenger"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The direct train takes two hours.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "train",
+          "The",
+          "hours.",
+          "direct",
+          "two",
+          "takes"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The fare is twenty pounds.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "fare",
+          "twenty",
+          "is",
+          "pounds."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The clerk shows two departure times.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "shows",
+          "departure",
+          "two",
+          "times.",
+          "clerk"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "Спросите о месте: She works in London.",
+        "a": "Where does she work?",
+        "why": "Where + does + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "Спросите о времени: They arrived at noon.",
+        "a": "When did they arrive?",
+        "why": "When + did + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "Спросите о количестве: We need six chairs.",
+        "a": "How many chairs do we need?",
+        "why": "How many + plural noun.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "Спросите о причине: He left because he was ill.",
+        "a": "Why did he leave?",
+        "why": "Why + did + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "Where [do] she live? — замените только форму в скобках.",
+        "a": "does",
+        "why": "Where + does + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "How [much] chairs do we need? — замените только форму в скобках.",
+        "a": "many",
+        "why": "Countable plural → how many.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "How [many] did you wait? (длительность) — замените только форму в скобках.",
+        "a": "long",
+        "why": "How long.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "When does the passenger want to travel?",
+        "a": "on Friday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "How long does the train take?",
+        "a": "two hours",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "How much is the fare?",
+        "a": "twenty pounds",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "When does the bus leave?",
+        "a": "at eight",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "Where does it stop?",
+        "a": "at the museum",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "How much do tickets cost?",
+        "a": "five pounds",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "Why ___ you leave early? (did/was)",
+        "a": "did",
+        "why": "Why + did + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "How ___ do you exercise? (частота) (many/often)",
+        "a": "often",
+        "why": "How often.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "Where ___ the keys? (are/do)",
+        "a": "are",
+        "why": "Where + be.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The bus leaves at eight.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Where does",
+        "she live?",
+        "Where + does + subject + V1."
+      ],
+      [
+        "How many chairs",
+        "do we need?",
+        "Countable plural → how many."
+      ],
+      [
+        "How long",
+        "did you wait?",
+        "How long."
+      ]
+    ],
+    "contrast": [
+      [
+        "Where does she live?",
+        "Where do she live?",
+        "Where + does + subject + V1."
+      ],
+      [
+        "How many chairs do we need?",
+        "How much chairs do we need?",
+        "Countable plural → how many."
+      ],
+      [
+        "How long did you wait? (длительность)",
+        "How many did you wait? (длительность)",
+        "How long."
+      ]
+    ],
+    "rule": "What, where, when, why, how, which, whose запрашивают определённую информацию. Для вопросов не к подлежащему обычно используется wh-word + auxiliary + subject + verb. Which выбирает из ограниченного набора; what — более открытый вопрос. How long — длительность, how often — частота, how many — число.",
+    "reading": [
+      "A travel enquiry",
+      "The passenger wants to travel on Friday. The direct train takes two hours. The fare is twenty pounds. The clerk shows two departure times."
+    ],
+    "listening": "The bus leaves at eight. It stops at the museum. Tickets cost five pounds.",
+    "S": [
+      "Задайте вопросы о маршруте: место, время, цена, длительность.",
+      "Where does the train stop? When does it leave? How much is the fare? How long does it take?"
+    ],
+    "W": [
+      "Напишите запрос с четырьмя специальными вопросами о конференции.",
+      "Where is the venue? When does the event start? How many seats are available? How much does registration cost?"
+    ]
+  },
+  {
+    "en": "Subject and object questions",
+    "ru": "Вопросы к подлежащему и дополнению",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "___ you yesterday? (Who called/Who did called)",
+        "a": "Who called",
+        "why": "Who — подлежащее, Past Simple V2.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "Who did you ___ yesterday? (called/call)",
+        "a": "call",
+        "why": "Who — объект, did + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "What ___ at noon? (happened/did happened)",
+        "a": "happened",
+        "why": "What — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "Who has ___ already? (arrive/arrived)",
+        "a": "arrived",
+        "why": "Who + has + V3.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "What does she ___? (need/needs)",
+        "a": "need",
+        "why": "What — объект, does + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Maya prepared the report.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "prepared",
+          "report.",
+          "Maya"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She sent it to Omar.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "it",
+          "sent",
+          "Omar.",
+          "to"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The printer caused the delay.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "delay.",
+          "printer",
+          "the",
+          "caused",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager thanked Maya for the work.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "manager",
+          "The",
+          "for",
+          "thanked",
+          "Maya",
+          "the",
+          "work."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "Спросите о подлежащем: Lina wrote the note.",
+        "a": "Who wrote the note?",
+        "why": "Who вместо Lina.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "Спросите о дополнении: Lina called Omar.",
+        "a": "Who did Lina call?",
+        "why": "Did + call.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "Спросите о подлежащем: The storm caused the delay.",
+        "a": "What caused the delay?",
+        "why": "What вместо the storm.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "Спросите об объекте: The assistant sent a report.",
+        "a": "What did the assistant send?",
+        "why": "What + did + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "[Who did called] you yesterday? — замените только форму в скобках.",
+        "a": "Who called",
+        "why": "Who — подлежащее, Past Simple V2.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "Who did you [called] yesterday? — замените только форму в скобках.",
+        "a": "call",
+        "why": "Who — объект, did + V1.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "What [did happened] at noon? — замените только форму в скобках.",
+        "a": "happened",
+        "why": "What — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Who prepared the report?",
+        "a": "Maya",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "Who did she send it to?",
+        "a": "Omar",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "What caused the delay?",
+        "a": "the printer",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "Who opened the window?",
+        "a": "Nora",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Who did she call?",
+        "a": "Karim",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "What stopped the printer?",
+        "a": "the power failure",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "Who ___ this letter? (wrote/did wrote)",
+        "a": "wrote",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "Who did the manager ___? (invited/invite)",
+        "a": "invite",
+        "why": "Who — объект.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "What ___ the delay? (caused/did caused)",
+        "a": "caused",
+        "why": "What — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Nora opened the window.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Who called",
+        "you yesterday?",
+        "Who — подлежащее, Past Simple V2."
+      ],
+      [
+        "Who did",
+        "you call yesterday?",
+        "Who — объект, did + V1."
+      ],
+      [
+        "What happened",
+        "at noon?",
+        "What — подлежащее."
+      ]
+    ],
+    "contrast": [
+      [
+        "Who called you yesterday?",
+        "Who did called you yesterday?",
+        "Who — подлежащее, Past Simple V2."
+      ],
+      [
+        "Who did you call yesterday?",
+        "Who did you called yesterday?",
+        "Who — объект, did + V1."
+      ],
+      [
+        "What happened at noon?",
+        "What did happened at noon?",
+        "What — подлежащее."
+      ]
+    ],
+    "rule": "Если who/what заменяет подлежащее, нейтральный утвердительный вопрос обычно без do: Who called you? Если спрашиваем об объекте, используем вспомогательный: Who did you call? Вопросы к подлежащему могут содержать другие auxiliaries: Who has arrived? Уточняйте, какой участник неизвестен.",
+    "reading": [
+      "A task assignment",
+      "Maya prepared the report. She sent it to Omar. The printer caused the delay. The manager thanked Maya for the work."
+    ],
+    "listening": "Nora opened the window. She called Karim at noon. The power failure stopped the printer.",
+    "S": [
+      "Проведите расследование бытовой задержки: кто сделал, кого уведомили, что произошло.",
+      "Who called? Who did you call? What caused the delay? What did you check?"
+    ],
+    "W": [
+      "Напишите четыре вопроса о распределении поручений: два к подлежащему и два к объекту.",
+      "Who prepared the agenda? Who approved it? What did the assistant send? Who did the manager invite?"
+    ]
+  },
+  {
+    "en": "Questions with auxiliaries and modals",
+    "ru": "Вопросы с have, be и модальными глаголами",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "___ she finished the report? (Has/Does)",
+        "a": "Has",
+        "why": "Has перед subject.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "___ they working now? (Do/Are)",
+        "a": "Are",
+        "why": "Are + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "___ he help us? (Can/Does can)",
+        "a": "Can",
+        "why": "Can самостоятельно образует вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "Will you ___ the meeting? (are attending/be attending)",
+        "a": "be attending",
+        "why": "Will + be + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "Has he ___ the note? (written/wrote)",
+        "a": "written",
+        "why": "Has + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team has completed the first stage.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "completed",
+          "stage.",
+          "the",
+          "first",
+          "has",
+          "team"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Two analysts are reviewing the results.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Two",
+          "analysts",
+          "the",
+          "results.",
+          "are",
+          "reviewing"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager will attend on Friday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "will",
+          "The",
+          "Friday.",
+          "manager",
+          "on",
+          "attend"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant can arrange the room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "assistant",
+          "can",
+          "The",
+          "room.",
+          "arrange",
+          "the"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She has finished the report.",
+        "a": "Has she finished the report?",
+        "why": "Has перед subject.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: They are working.",
+        "a": "Are they working?",
+        "why": "Are перед subject.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: He can help.",
+        "a": "Can he help?",
+        "why": "Can перед subject.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "Сделайте общий вопрос: She will have finished by noon.",
+        "a": "Will she have finished by noon?",
+        "why": "Переносится will.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "[Does] she finished the report? — замените только форму в скобках.",
+        "a": "Has",
+        "why": "Has перед subject.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "[Do] they working now? — замените только форму в скобках.",
+        "a": "Are",
+        "why": "Are + V-ing.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "[Does can] he help us? — замените только форму в скобках.",
+        "a": "Can",
+        "why": "Can самостоятельно образует вопрос.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "Has the team completed the first stage?",
+        "a": "yes",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "What are the analysts reviewing?",
+        "a": "the results",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "When will the manager attend?",
+        "a": "on Friday",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "What does the question mention?",
+        "a": "the invitation",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "Has the speaker received it?",
+        "a": "no",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "What can the speaker check?",
+        "a": "the inbox",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "___ you seen the message? (Have/Do have)",
+        "a": "Have",
+        "why": "Have + subject + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "___ we wait? (Do should/Should)",
+        "a": "Should",
+        "why": "Should + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "Will she have ___ by noon? (finished/finish)",
+        "a": "finished",
+        "why": "Will have + V3.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Have you received the invitation?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Has she",
+        "finished the report?",
+        "Has перед subject."
+      ],
+      [
+        "Are they",
+        "working now?",
+        "Are + V-ing."
+      ],
+      [
+        "Can he",
+        "help us?",
+        "Can самостоятельно образует вопрос."
+      ]
+    ],
+    "contrast": [
+      [
+        "Has she finished the report?",
+        "Does she finished the report?",
+        "Has перед subject."
+      ],
+      [
+        "Are they working now?",
+        "Do they working now?",
+        "Are + V-ing."
+      ],
+      [
+        "Can he help us?",
+        "Does can he help us?",
+        "Can самостоятельно образует вопрос."
+      ]
+    ],
+    "rule": "Если сказуемое содержит вспомогательный глагол, первый auxiliary перемещается перед подлежащим: Has she finished? Are they working? Will you attend? Can he help? В вопросах с несколькими auxiliary переносится только первый: Will she have finished? Do не добавляется.",
+    "reading": [
+      "A project check-in",
+      "The team has completed the first stage. Two analysts are reviewing the results. The manager will attend on Friday. The assistant can arrange the room."
+    ],
+    "listening": "Have you received the invitation? I have not received it yet. I can check the inbox now.",
+    "S": [
+      "Уточните статус поручения: готовый результат, текущий процесс, срок и возможность помощи.",
+      "Have you checked the file? Are you preparing the reply? Will you finish today? Can I help?"
+    ],
+    "W": [
+      "Напишите пять вопросов для статуса проекта с have, be, will и can.",
+      "Have we received approval? Are we testing the update? Will the supplier arrive? Can we finish today? Has the team checked the figures?"
+    ]
+  },
+  {
+    "en": "Alternative and tag questions",
+    "ru": "Альтернативные и разделительные вопросы",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "She is ready, ___? (обычный подтверждающий tag) (isn't she/is she)",
+        "a": "isn't she",
+        "why": "Положительная основа + отрицательный tag.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "They didn't call, ___? (нейтральный tag) (didn't they/did they)",
+        "a": "did they",
+        "why": "Отрицательная основа + положительный tag.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "You can help, ___? (can't you/don't you)",
+        "a": "can't you",
+        "why": "Повторяем can.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "I am late, ___? (amn't I/aren't I)",
+        "a": "aren't I",
+        "why": "Обычная форма aren't I.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "Would you prefer tea ___ coffee? (выбор одного) (or/and)",
+        "a": "or",
+        "why": "Or предлагает альтернативу.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist offers a morning or afternoon appointment.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "receptionist",
+          "appointment.",
+          "The",
+          "or",
+          "afternoon",
+          "a",
+          "morning",
+          "offers"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The customer chooses the afternoon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "afternoon.",
+          "customer",
+          "the",
+          "chooses",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist confirms the address.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "confirms",
+          "receptionist",
+          "the",
+          "address.",
+          "The"
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They check the contact number.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "They",
+          "contact",
+          "the",
+          "number.",
+          "check"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "Добавьте нейтральный tag: She is ready.",
+        "a": "She is ready, isn't she?",
+        "why": "Is → isn't she.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "Добавьте нейтральный tag: They did not call.",
+        "a": "They did not call, did they?",
+        "why": "Отрицание + did they.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "Добавьте нейтральный tag: He works here.",
+        "a": "He works here, doesn't he?",
+        "why": "Present Simple + doesn't he.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "Спросите о выборе с prefer: tea / coffee.",
+        "a": "Do you prefer tea or coffee?",
+        "why": "Or разделяет альтернативы.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "She is ready, [is she]? (обычный подтверждающий tag) — замените только форму в скобках.",
+        "a": "isn't she",
+        "why": "Положительная основа + отрицательный tag.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "They didn't call, [didn't they]? (нейтральный tag) — замените только форму в скобках.",
+        "a": "did they",
+        "why": "Отрицательная основа + положительный tag.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "You can help, [don't you]? — замените только форму в скобках.",
+        "a": "can't you",
+        "why": "Повторяем can.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What two times does the receptionist offer?",
+        "a": "morning or afternoon",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Which time does the customer choose?",
+        "a": "the afternoon",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "What does the receptionist confirm?",
+        "a": "the address",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What two options are offered?",
+        "a": "a call or an email",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "Which option does the speaker prefer?",
+        "a": "an email",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "What does the speaker confirm?",
+        "a": "the address",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "He works here, ___? (doesn't he/isn't he)",
+        "a": "doesn't he",
+        "why": "Present Simple → does.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "We have finished, ___? (don't we/haven't we)",
+        "a": "haven't we",
+        "why": "Perfect → have.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "She won't attend, ___? (will she/won't she)",
+        "a": "will she",
+        "why": "Отрицательная основа + will.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Would you prefer a call or an email?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She is",
+        "ready, isn't she?",
+        "Положительная основа + отрицательный tag."
+      ],
+      [
+        "They didn't",
+        "call, did they?",
+        "Отрицательная основа + положительный tag."
+      ],
+      [
+        "You can",
+        "help, can't you?",
+        "Повторяем can."
+      ]
+    ],
+    "contrast": [
+      [
+        "She is ready, isn't she? (обычный подтверждающий tag)",
+        "She is ready, is she? (обычный подтверждающий tag)",
+        "Положительная основа + отрицательный tag."
+      ],
+      [
+        "They didn't call, did they? (нейтральный tag)",
+        "They didn't call, didn't they? (нейтральный tag)",
+        "Отрицательная основа + положительный tag."
+      ],
+      [
+        "You can help, can't you?",
+        "You can help, don't you?",
+        "Повторяем can."
+      ]
+    ],
+    "rule": "Alternative questions предлагают выбор через or: Tea or coffee? Do you prefer tea or coffee? Tag questions обычно используют вспомогательный глагол и местоимение с противоположной полярностью: She is ready, isn't she? They didn't call, did they? I am ready, aren't I? Интонация зависит от цели подтверждения.",
+    "reading": [
+      "Confirming a booking",
+      "The receptionist offers a morning or afternoon appointment. The customer chooses the afternoon. The receptionist confirms the address. They check the contact number."
+    ],
+    "listening": "Would you prefer a call or an email? I would prefer an email. The address is correct, isn't it?",
+    "S": [
+      "Предложите два варианта встречи и уточните договорённости с tag questions.",
+      "Would you prefer Monday or Tuesday? Tuesday is better, isn't it? We can meet online, can't we?"
+    ],
+    "W": [
+      "Напишите диалог подтверждения брони с двумя альтернативными и двумя tag questions.",
+      "Do you prefer morning or afternoon? Would you like a call or an email? The date is correct, isn't it? You have the address, haven't you?"
+    ]
+  },
+  {
+    "en": "Indirect and embedded questions",
+    "ru": "Косвенные вопросы",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "Could you tell me where ___? (the office is/is the office)",
+        "a": "the office is",
+        "why": "Встроенный вопрос — прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "Do you know ___ free? (is she/if she is)",
+        "a": "if she is",
+        "why": "If + subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "I wonder what ___. (he needs/does he need)",
+        "a": "he needs",
+        "why": "Встроенная часть без инверсии.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "Could you tell me when ___? (does the train leave/the train leaves)",
+        "a": "the train leaves",
+        "why": "When + subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "Please confirm whether ___ available. (the room is/is the room)",
+        "a": "the room is",
+        "why": "Whether + прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor wants to find the conference room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "conference",
+          "room.",
+          "visitor",
+          "to",
+          "the",
+          "wants",
+          "The",
+          "find"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She asks whether the room is open.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "asks",
+          "She",
+          "the",
+          "open.",
+          "whether",
+          "room"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant explains that it is on the second floor.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "that",
+          "assistant",
+          "on",
+          "explains",
+          "it",
+          "floor.",
+          "second",
+          "the",
+          "is",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She also asks about the registration desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "about",
+          "also",
+          "desk.",
+          "the",
+          "asks",
+          "registration",
+          "She"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "Начните с Could you tell me: Where is the office?",
+        "a": "Could you tell me where the office is?",
+        "why": "Встроенный порядок subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "Начните с Do you know: Is she free?",
+        "a": "Do you know if she is free?",
+        "why": "If вводит общий вопрос.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "Начните с I wonder: Why did he leave?",
+        "a": "I wonder why he left.",
+        "why": "Без did, V2.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Исправьте порядок: Do you know where does she work?",
+        "a": "Do you know where she works?",
+        "why": "Встроенная часть с прямым порядком.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "Could you tell me where [is the office]? — замените только форму в скобках.",
+        "a": "the office is",
+        "why": "Встроенный вопрос — прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "Do you know [is she] free? — замените только форму в скобках.",
+        "a": "if she is",
+        "why": "If + subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "I wonder what [does he need]. — замените только форму в скобках.",
+        "a": "he needs",
+        "why": "Встроенная часть без инверсии.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What does the visitor want to find?",
+        "a": "the conference room",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "What does she ask about?",
+        "a": "whether the room is open",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "Where is the room?",
+        "a": "on the second floor",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What does the speaker want to know?",
+        "a": "when the train leaves",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "When does the train leave?",
+        "a": "at nine",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What should be confirmed?",
+        "a": "whether seats are available",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "Do you know where ___? (she works/does she work)",
+        "a": "she works",
+        "why": "Встроенный вопрос.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "Could you tell me how much ___? (does it cost/it costs)",
+        "a": "it costs",
+        "why": "How much + subject + verb.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "I wonder why ___. (he left/did he leave)",
+        "a": "he left",
+        "why": "Past Simple без did внутри.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Could you tell me when the train leaves?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Could you tell me",
+        "where the office is?",
+        "Встроенный вопрос — прямой порядок."
+      ],
+      [
+        "Do you know",
+        "if she is free?",
+        "If + subject + verb."
+      ],
+      [
+        "I wonder",
+        "what he needs.",
+        "Встроенная часть без инверсии."
+      ]
+    ],
+    "contrast": [
+      [
+        "Could you tell me where the office is?",
+        "Could you tell me where is the office?",
+        "Встроенный вопрос — прямой порядок."
+      ],
+      [
+        "Do you know if she is free?",
+        "Do you know is she free?",
+        "If + subject + verb."
+      ],
+      [
+        "I wonder what he needs.",
+        "I wonder what does he need.",
+        "Встроенная часть без инверсии."
+      ]
+    ],
+    "rule": "Внутри косвенного вопроса сохраняется прямой порядок слов: Could you tell me where the office is? Для общего встроенного вопроса используется if/whether: Do you know if she is free? Do/does/did не нужны внутри встроенного вопроса, если они только служили для инверсии. Внешняя вопросительная конструкция сохраняет свой знак вопроса.",
+    "reading": [
+      "A polite information request",
+      "The visitor wants to find the conference room. She asks whether the room is open. The assistant explains that it is on the second floor. She also asks about the registration desk."
+    ],
+    "listening": "Could you tell me when the train leaves? The train leaves at nine. Please confirm whether seats are available.",
+    "S": [
+      "Вежливо уточните адрес, расписание и доступность помещения.",
+      "Could you tell me where the room is? Do you know when the meeting starts? Could you confirm whether the room is free?"
+    ],
+    "W": [
+      "Напишите официальный запрос с тремя встроенными вопросами.",
+      "Could you tell me when the documents will be ready? Please confirm whether the application is complete and where I should submit it."
+    ]
+  },
+  {
+    "en": "Negation: not, no and never",
+    "ru": "Отрицания и их значение",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "She ___ on Sundays. (does not work/does not works)",
+        "a": "does not work",
+        "why": "Does not + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "We have ___ time today. (not/no)",
+        "a": "no",
+        "why": "No + noun.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "I have ___ seen that film. (never/not never)",
+        "a": "never",
+        "why": "Never уже отрицательное.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "They didn't see ___. (одно отрицание) (nobody/anybody)",
+        "a": "anybody",
+        "why": "Not + anybody.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "The room is ___ ready. (not/no)",
+        "a": "not",
+        "why": "Be + not + adjective.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The client has not received the email.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "email.",
+          "the",
+          "received",
+          "has",
+          "The",
+          "client",
+          "not"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "There is no attachment in the draft.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "is",
+          "draft.",
+          "no",
+          "in",
+          "There",
+          "attachment"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant never sends empty reports.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reports.",
+          "sends",
+          "empty",
+          "assistant",
+          "The",
+          "never"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "She checks the file before sending it again.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "before",
+          "She",
+          "it",
+          "checks",
+          "the",
+          "again.",
+          "file",
+          "sending"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: She works on Sundays.",
+        "a": "She does not work on Sundays.",
+        "why": "Does not + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "Замените not any на no: We do not have any time.",
+        "a": "We have no time.",
+        "why": "No + noun.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "Исправьте одно отрицание через anybody: I did not see nobody.",
+        "a": "I did not see anybody.",
+        "why": "Not + anybody.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "Сделайте отрицание без сокращения: They have received the reply.",
+        "a": "They have not received the reply.",
+        "why": "Have + not + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "She [does not works] on Sundays. — замените только форму в скобках.",
+        "a": "does not work",
+        "why": "Does not + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "We have [not] time today. — замените только форму в скобках.",
+        "a": "no",
+        "why": "No + noun.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "I have [not never] seen that film. — замените только форму в скобках.",
+        "a": "never",
+        "why": "Never уже отрицательное.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "Has the client received the email?",
+        "a": "no",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "What is missing in the draft?",
+        "a": "the attachment",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "Does the assistant send empty reports?",
+        "a": "no",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "Does the speaker have a printer?",
+        "a": "no",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What is missing?",
+        "a": "paper",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "Has anybody replied?",
+        "a": "no",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "He did not ___ the message. (send/sent)",
+        "a": "send",
+        "why": "Did not + V1.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "There are ___ chairs in the room. (not/no)",
+        "a": "no",
+        "why": "No + noun.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "She has not ___ a reply. (received/receive)",
+        "a": "received",
+        "why": "Has not + V3.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I do not have a printer.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She does not",
+        "work on Sundays.",
+        "Does not + V1."
+      ],
+      [
+        "We have",
+        "no time today.",
+        "No + noun."
+      ],
+      [
+        "I have never",
+        "seen that film.",
+        "Never уже отрицательное."
+      ]
+    ],
+    "contrast": [
+      [
+        "She does not work on Sundays.",
+        "She does not works on Sundays.",
+        "Does not + V1."
+      ],
+      [
+        "We have no time today.",
+        "We have not time today.",
+        "No + noun."
+      ],
+      [
+        "I have never seen that film.",
+        "I have not never seen that film.",
+        "Never уже отрицательное."
+      ]
+    ],
+    "rule": "Not ставится после вспомогательного или be: She is not ready, She does not work. No перед существительным означает отсутствие: no time. Never выражает отсутствие события за рассматриваемый период. В стандартном английском для одного отрицания обычно избегают сочетания not + nobody/nothing: I didn't see anybody / I saw nobody.",
+    "reading": [
+      "A missing reply",
+      "The client has not received the email. There is no attachment in the draft. The assistant never sends empty reports. She checks the file before sending it again."
+    ],
+    "listening": "I do not have a printer. There is no paper in this room. Nobody has replied yet.",
+    "S": [
+      "Объясните, какие задачи не готовы, чего нет и чего вы никогда не делаете.",
+      "I have not finished the report. There is no reply. I never share confidential passwords."
+    ],
+    "W": [
+      "Напишите статус незавершённой задачи с тремя разными отрицательными конструкциями.",
+      "We have not received approval. There is no final budget. The team does not submit incomplete reports."
+    ]
+  },
+  {
+    "en": "Negative questions and short replies",
+    "ru": "Отрицательные вопросы и краткие ответы",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "Didn't you call? Yes, I ___. (я позвонил) (did/didn't)",
+        "a": "did",
+        "why": "Yes + did утверждает факт.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "Isn't she ready? No, she ___. (она не готова) (is/isn't)",
+        "a": "isn't",
+        "why": "No + negative auxiliary.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "Haven't you finished? Yes, I ___. (закончил) (have/haven't)",
+        "a": "have",
+        "why": "Yes + have.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "Can't he come? No, he ___. (не может) (can/can't)",
+        "a": "can't",
+        "why": "No + can't.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "___ she work here? (Doesn't/Don't)",
+        "a": "Doesn't",
+        "why": "She + doesn't.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager expected a reply yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "manager",
+          "a",
+          "reply",
+          "expected",
+          "yesterday."
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant sent the email yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "assistant",
+          "yesterday.",
+          "email",
+          "sent",
+          "The"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The client did not receive it.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "did",
+          "client",
+          "receive",
+          "The",
+          "not",
+          "it."
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant offers to send it again.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "offers",
+          "send",
+          "again.",
+          "assistant",
+          "to",
+          "The",
+          "it"
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "Сделайте отрицательный вопрос с сокращением: Did you call?",
+        "a": "Didn't you call?",
+        "why": "Didn't + subject + V1.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "Ответьте кратко утвердительно: Didn't you call?",
+        "a": "Yes, I did.",
+        "why": "Yes = действие было.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Ответьте кратко отрицательно: Isn't she ready?",
+        "a": "No, she isn't.",
+        "why": "No = она не готова.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "Сделайте отрицательный вопрос с сокращением: Has she finished?",
+        "a": "Hasn't she finished?",
+        "why": "Hasn't + subject + V3.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "Didn't you call? Yes, I [didn't]. (я позвонил) — замените только форму в скобках.",
+        "a": "did",
+        "why": "Yes + did утверждает факт.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "Isn't she ready? No, she [is]. (она не готова) — замените только форму в скобках.",
+        "a": "isn't",
+        "why": "No + negative auxiliary.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "Haven't you finished? Yes, I [haven't]. (закончил) — замените только форму в скобках.",
+        "a": "have",
+        "why": "Yes + have.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "When did the manager expect a reply?",
+        "a": "yesterday",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "Did the assistant send the email?",
+        "a": "yes",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "Did the client receive it?",
+        "a": "no",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "What does the speaker ask about?",
+        "a": "my message",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "Did the second speaker receive it?",
+        "a": "no",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "What should the first speaker do?",
+        "a": "send it again",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "Didn't they arrive? No, they ___. (не прибыли) (didn't/did)",
+        "a": "didn't",
+        "why": "No + didn't.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "Isn't the room open? Yes, it ___. (открыта) (isn't/is)",
+        "a": "is",
+        "why": "Yes + is.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "Won't you attend? Yes, I ___. (приду) (will/won't)",
+        "a": "will",
+        "why": "Yes + will.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Didn't you receive my message?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Didn't you call?",
+        "Yes, I did.",
+        "Yes + did утверждает факт."
+      ],
+      [
+        "Isn't she ready?",
+        "No, she isn't.",
+        "No + negative auxiliary."
+      ],
+      [
+        "Haven't you finished?",
+        "Yes, I have.",
+        "Yes + have."
+      ]
+    ],
+    "contrast": [
+      [
+        "Didn't you call? Yes, I did. (я позвонил)",
+        "Didn't you call? Yes, I didn't. (я позвонил)",
+        "Yes + did утверждает факт."
+      ],
+      [
+        "Isn't she ready? No, she isn't. (она не готова)",
+        "Isn't she ready? No, she is. (она не готова)",
+        "No + negative auxiliary."
+      ],
+      [
+        "Haven't you finished? Yes, I have. (закончил)",
+        "Haven't you finished? Yes, I haven't. (закончил)",
+        "Yes + have."
+      ]
+    ],
+    "rule": "Отрицательные вопросы часто выражают ожидание, удивление или уточнение: Isn't she ready? Didn't you call? В ответе Yes означает утвердительный факт, No — отрицательный: Didn't you call? Yes, I did (позвонил); No, I didn't (не позвонил). Уточняйте факт полным ответом, если возможна двусмысленность.",
+    "reading": [
+      "Clarifying a misunderstanding",
+      "The manager expected a reply yesterday. The assistant sent the email yesterday. The client did not receive it. The assistant offers to send it again."
+    ],
+    "listening": "Didn't you receive my message? No, I didn't receive it. Please send it again.",
+    "S": [
+      "Разыграйте ситуацию недопонимания: уточните получение сообщения и дайте ясный ответ.",
+      "Didn't you receive my email? No, I didn't. Could you send it again? Yes, I will."
+    ],
+    "W": [
+      "Напишите четыре уточняющих вопроса и однозначные ответы.",
+      "Didn't you call? Yes, I did. Isn't the room ready? No, it isn't. Haven't they arrived? Yes, they have. Can't she attend? No, she can't."
+    ]
+  },
+  {
+    "en": "Professional questioning and interviews",
+    "ru": "Искусство вопросов в профессиональной деятельности",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "Could you tell me when ___? (the report will be ready/will the report be ready)",
+        "a": "the report will be ready",
+        "why": "Встроенный вопрос — прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "Who ___ for this task? (does responsible/is responsible)",
+        "a": "is responsible",
+        "why": "Be + adjective; who — subject.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "What ___ the team complete yesterday? (did/do)",
+        "a": "did",
+        "why": "Yesterday — did.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "Do you prefer an online ___ an in-person meeting? (выбор) (and/or)",
+        "a": "or",
+        "why": "Or предлагает выбор.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "How ___ requests remain open? (many/much)",
+        "a": "many",
+        "why": "Requests — исчисляемое мн. число.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant asks which tasks are complete.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "assistant",
+          "asks",
+          "are",
+          "tasks",
+          "complete.",
+          "which"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The analyst confirms that two reports are ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "confirms",
+          "ready.",
+          "two",
+          "are",
+          "that",
+          "analyst",
+          "The",
+          "reports"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The technician explains the reason for a delay.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "for",
+          "delay.",
+          "the",
+          "explains",
+          "technician",
+          "reason",
+          "a",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager asks for a revised deadline.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "manager",
+          "revised",
+          "deadline.",
+          "The",
+          "asks",
+          "for",
+          "a"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "Сделайте вежливое уточнение с Could you tell me: When is the deadline?",
+        "a": "Could you tell me when the deadline is?",
+        "why": "Прямой порядок во встроенной части.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "Спросите о результате: The team completed two reports.",
+        "a": "How many reports did the team complete?",
+        "why": "How many + did + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "Спросите об ответственном: Maya is responsible for the update.",
+        "a": "Who is responsible for the update?",
+        "why": "Who — подлежащее.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "Исправьте порядок: Could you explain why did the delivery fail?",
+        "a": "Could you explain why the delivery failed?",
+        "why": "Встроенный вопрос: subject + V2.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "Could you tell me when [will the report be ready]? — замените только форму в скобках.",
+        "a": "the report will be ready",
+        "why": "Встроенный вопрос — прямой порядок.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "Who [does responsible] for this task? — замените только форму в скобках.",
+        "a": "is responsible",
+        "why": "Be + adjective; who — subject.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "What [do] the team complete yesterday? — замените только форму в скобках.",
+        "a": "did",
+        "why": "Yesterday — did.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "What does the assistant ask about?",
+        "a": "which tasks are complete",
+        "why": "Ответ по первому предложению текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "How many reports are ready?",
+        "a": "two",
+        "why": "Ответ по предложению 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What does the technician explain?",
+        "a": "the reason for a delay",
+        "why": "Ответ по предложению 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What does the question ask about?",
+        "a": "the responsible person",
+        "why": "Ответ по предложению 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "Who is responsible?",
+        "a": "Maya",
+        "why": "Ответ по предложению 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "When should the update be ready?",
+        "a": "on Friday",
+        "why": "Ответ по предложению 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "Could you explain why ___? (the deadline changed/did the deadline change)",
+        "a": "the deadline changed",
+        "why": "Встроенный вопрос без инверсии.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "___ the supplier confirmed the date? (Does/Has)",
+        "a": "Has",
+        "why": "Has + V3.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "What does the client ___ next? (need/needs)",
+        "a": "need",
+        "why": "Does + V1.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Who is responsible for the update?",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Could you tell me when",
+        "the report will be ready?",
+        "Встроенный вопрос — прямой порядок."
+      ],
+      [
+        "Who is responsible",
+        "for this task?",
+        "Be + adjective; who — subject."
+      ],
+      [
+        "What did the",
+        "team complete yesterday?",
+        "Yesterday — did."
+      ]
+    ],
+    "contrast": [
+      [
+        "Could you tell me when the report will be ready?",
+        "Could you tell me when will the report be ready?",
+        "Встроенный вопрос — прямой порядок."
+      ],
+      [
+        "Who is responsible for this task?",
+        "Who does responsible for this task?",
+        "Be + adjective; who — subject."
+      ],
+      [
+        "What did the team complete yesterday?",
+        "What do the team complete yesterday?",
+        "Yesterday — did."
+      ]
+    ],
+    "rule": "Выбирайте форму вопроса по цели: yes/no для подтверждения, wh для открытой информации, alternative для выбора, embedded question для вежливого уточнения. Избегайте навязывающих формулировок; сначала спрашивайте о фактах, затем о причинах и вариантах решения. Для проверки поручения уточняйте результат, срок, ответственного и критерий готовности.",
+    "reading": [
+      "A management briefing",
+      "The assistant asks which tasks are complete. The analyst confirms that two reports are ready. The technician explains the reason for a delay. The manager asks for a revised deadline."
+    ],
+    "listening": "Who is responsible for the update? Maya is responsible for the update. The update should be ready on Friday.",
+    "S": [
+      "Проведите брифинг: задайте вопросы о результате, сроке, риске, ответственном и следующем действии.",
+      "What have we completed? Who is responsible? When will it be ready? What might delay us? What should we do next?"
+    ],
+    "W": [
+      "Подготовьте запрос о статусе пяти поручений, используя открытые и закрытые вопросы.",
+      "Have you completed the review? Which items remain open? Who is responsible for each item? Could you confirm the deadline? What support do you need?"
+    ]
+  }
+]

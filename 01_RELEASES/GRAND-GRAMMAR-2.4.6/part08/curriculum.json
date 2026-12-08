@@ -1,0 +1,2925 @@
+[
+  {
+    "en": "Time: at, on, in",
+    "ru": "Время: at, on, in",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "The meeting begins ___ nine. (at/in)",
+        "a": "at",
+        "why": "Точка времени.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "We meet ___ Tuesday. (at/on)",
+        "a": "on",
+        "why": "День недели.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "The course starts ___ September. (in/on)",
+        "a": "in",
+        "why": "Месяц.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "We will call ___ Friday morning. (in/on)",
+        "a": "on",
+        "why": "Конкретный день.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "She works ___ night. (at/on)",
+        "a": "at",
+        "why": "Устойчивое at night.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The meeting starts at ten.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "meeting",
+          "The",
+          "at",
+          "starts",
+          "ten."
+        ]
+      },
+      {
+        "id": "u01-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The workshop is on Wednesday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Wednesday.",
+          "workshop",
+          "is",
+          "The",
+          "on"
+        ]
+      },
+      {
+        "id": "u01-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The next course begins in June.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "course",
+          "June.",
+          "begins",
+          "in",
+          "next"
+        ]
+      },
+      {
+        "id": "u01-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will send the agenda on Tuesday morning.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "agenda",
+          "Tuesday",
+          "will",
+          "morning.",
+          "the",
+          "We",
+          "on",
+          "send"
+        ]
+      },
+      {
+        "id": "u01-10",
+        "typ": "T",
+        "q": "nine o'clock (add time preposition)",
+        "a": "at nine o'clock",
+        "why": "Точка.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "T",
+        "q": "Monday evening (add time preposition)",
+        "a": "on Monday evening",
+        "why": "День.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "T",
+        "q": "the afternoon (add time preposition)",
+        "a": "in the afternoon",
+        "why": "Часть дня.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "T",
+        "q": "July (add time preposition)",
+        "a": "in July",
+        "why": "Месяц.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "E",
+        "q": "The meeting begins [in] nine. — замените форму в скобках согласно условию.",
+        "a": "at",
+        "why": "Точка времени.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "E",
+        "q": "We meet [at] Tuesday. — замените форму в скобках согласно условию.",
+        "a": "on",
+        "why": "День недели.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "E",
+        "q": "The course starts [on] September. — замените форму в скобках согласно условию.",
+        "a": "in",
+        "why": "Месяц.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "RQ",
+        "q": "When does the meeting start?",
+        "a": "at ten",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "RQ",
+        "q": "When is the workshop?",
+        "a": "on Wednesday",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "RQ",
+        "q": "When does the course begin?",
+        "a": "in June",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u01-20",
+        "typ": "LQ",
+        "q": "When does the train leave?",
+        "a": "at six",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-21",
+        "typ": "LQ",
+        "q": "When is the visit?",
+        "a": "on Thursday",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-22",
+        "typ": "LQ",
+        "q": "When does the exhibition open?",
+        "a": "in April",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u01-23",
+        "typ": "X",
+        "q": "The report is due ___ 15 March. (on/at)",
+        "a": "on",
+        "why": "Дата.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "X",
+        "q": "The office opened ___ 2020. (on/in)",
+        "a": "in",
+        "why": "Год.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "X",
+        "q": "We meet ___ noon. (at/in)",
+        "a": "at",
+        "why": "Точка времени.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The train leaves at six.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "at",
+        "eight",
+        "Точка времени и интервал до события."
+      ],
+      [
+        "on",
+        "Monday",
+        "День и месяц."
+      ],
+      [
+        "in",
+        "the morning",
+        "Часть дня и конкретный день."
+      ]
+    ],
+    "contrast": [
+      [
+        "at eight",
+        "in eight hours",
+        "Точка времени и интервал до события."
+      ],
+      [
+        "on Monday",
+        "in May",
+        "День и месяц."
+      ],
+      [
+        "in the morning",
+        "on Monday morning",
+        "Часть дня и конкретный день."
+      ]
+    ],
+    "rule": "At обычно обозначает точку времени (at nine, at noon), on — день или дату, in — месяц, год, сезон и часть дня. On Monday morning сочетает день и часть дня. At night — устойчивое сочетание; in the night может обозначать отдельное событие ночью. В британском английском at the weekend, в американском on the weekend. Перед next, last, every обычно нет предлога.",
+    "reading": [
+      "A weekly schedule",
+      "The meeting starts at ten. The workshop is on Wednesday. The next course begins in June. We will send the agenda on Tuesday morning."
+    ],
+    "listening": "The train leaves at six. The visit is on Thursday. The exhibition opens in April.",
+    "S": [
+      "Расскажите о трёх событиях календаря, используя at, on, in.",
+      "The meeting is at nine. The training is on Friday. The course starts in May."
+    ],
+    "W": [
+      "Напишите уведомление о встрече с временем, датой и месяцем следующего мероприятия.",
+      "The meeting begins at ten on Monday. Our next training session is in June. Please arrive on time."
+    ]
+  },
+  {
+    "en": "Place: at, on, in",
+    "ru": "Место: at, on, in",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "The keys are ___ the table. (на поверхности) (on/in)",
+        "a": "on",
+        "why": "On.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "The documents are ___ the closed drawer. (on/in)",
+        "a": "in",
+        "why": "Внутри.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "Meet me ___ the entrance. (at/on)",
+        "a": "at",
+        "why": "Точка встречи.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "She is ___ the car. (внутри машины) (on/in)",
+        "a": "in",
+        "why": "In the car.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "We are ___ the bus. (едем в автобусе) (on/at)",
+        "a": "on",
+        "why": "On the bus.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The blue folder is on the desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "folder",
+          "on",
+          "blue",
+          "the",
+          "The",
+          "desk.",
+          "is"
+        ]
+      },
+      {
+        "id": "u02-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The contracts are in the cabinet.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "contracts",
+          "the",
+          "in",
+          "are",
+          "cabinet.",
+          "The"
+        ]
+      },
+      {
+        "id": "u02-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visitor is at the entrance.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "at",
+          "The",
+          "is",
+          "visitor",
+          "entrance.",
+          "the"
+        ]
+      },
+      {
+        "id": "u02-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The receptionist will show him the room.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "show",
+          "the",
+          "room.",
+          "The",
+          "receptionist",
+          "him",
+          "will"
+        ]
+      },
+      {
+        "id": "u02-10",
+        "typ": "T",
+        "q": "the surface of the desk (use on)",
+        "a": "on the desk",
+        "why": "Поверхность.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "T",
+        "q": "inside the cabinet (use in)",
+        "a": "in the cabinet",
+        "why": "Внутреннее пространство.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "T",
+        "q": "the entrance as a meeting point (use at)",
+        "a": "at the entrance",
+        "why": "Точка.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "T",
+        "q": "inside the car (use in)",
+        "a": "in the car",
+        "why": "Внутри.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "E",
+        "q": "The keys are [in] the table. (на поверхности) — замените форму в скобках согласно условию.",
+        "a": "on",
+        "why": "On.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "E",
+        "q": "The documents are [on] the closed drawer. — замените форму в скобках согласно условию.",
+        "a": "in",
+        "why": "Внутри.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "E",
+        "q": "Meet me [on] the entrance. — замените форму в скобках согласно условию.",
+        "a": "at",
+        "why": "Точка встречи.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "RQ",
+        "q": "Where is the blue folder?",
+        "a": "on the desk",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "RQ",
+        "q": "Where are the contracts?",
+        "a": "in the cabinet",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "RQ",
+        "q": "Where is the visitor?",
+        "a": "at the entrance",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u02-20",
+        "typ": "LQ",
+        "q": "Where are the keys?",
+        "a": "in the drawer",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-21",
+        "typ": "LQ",
+        "q": "Where is the bag?",
+        "a": "on the chair",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-22",
+        "typ": "LQ",
+        "q": "Where is the driver?",
+        "a": "at the gate",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u02-23",
+        "typ": "X",
+        "q": "The picture is ___ the wall. (висит) (on/in)",
+        "a": "on",
+        "why": "On.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "X",
+        "q": "The books are ___ the box. (внутри) (at/in)",
+        "a": "in",
+        "why": "In.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "X",
+        "q": "Wait ___ the reception desk. (точка) (at/on)",
+        "a": "at",
+        "why": "At.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The keys are in the drawer.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "at",
+        "the station",
+        "Место в целом или внутри."
+      ],
+      [
+        "on",
+        "the table",
+        "Поверхность или внутреннее пространство."
+      ],
+      [
+        "at",
+        "a meeting",
+        "Событие или помещение."
+      ]
+    ],
+    "contrast": [
+      [
+        "at the station",
+        "in the station",
+        "Место в целом или внутри."
+      ],
+      [
+        "on the table",
+        "in the drawer",
+        "Поверхность или внутреннее пространство."
+      ],
+      [
+        "at a meeting",
+        "in a room",
+        "Событие или помещение."
+      ]
+    ],
+    "rule": "At рассматривает место как точку или место события; in — внутри области или объёма; on — на поверхности или вдоль линии. Выбор зависит от смысла: at the station означает местонахождение в районе станции, in the station — внутри здания. On the bus обычно обозначает поездку, in the car — нахождение в машине. Не переводите русское «в» одним предлогом.",
+    "reading": [
+      "Finding the files",
+      "The blue folder is on the desk. The contracts are in the cabinet. The visitor is at the entrance. The receptionist will show him the room."
+    ],
+    "listening": "The keys are in the drawer. The bag is on the chair. The driver is at the gate.",
+    "S": [
+      "Опишите положение пяти вещей в комнате, меняя точку, поверхность и объём.",
+      "My bag is on the chair. The keys are in the drawer. The visitor is at the entrance."
+    ],
+    "W": [
+      "Составьте инструкцию посетителю, где найти документы и где встретиться.",
+      "The application form is on the desk. The supporting papers are in the folder. Please meet us at the entrance."
+    ]
+  },
+  {
+    "en": "Movement and direction",
+    "ru": "Движение и направление",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "She went ___ the room. (вошла) (into/in front of)",
+        "a": "into",
+        "why": "Into.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "The train comes ___ London. (из) (to/from)",
+        "a": "from",
+        "why": "From.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "We walked ___ the bridge. (на другой берег) (across/along)",
+        "a": "across",
+        "why": "Across.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "They drove ___ the tunnel. (через тоннель) (on/through)",
+        "a": "through",
+        "why": "Through.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Take the book ___ the shelf. (с полки) (off/onto)",
+        "a": "off",
+        "why": "Off.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We walked across the square.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "square.",
+          "across",
+          "the",
+          "walked"
+        ]
+      },
+      {
+        "id": "u03-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We went through a short tunnel.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "through",
+          "We",
+          "tunnel.",
+          "went",
+          "short",
+          "a"
+        ]
+      },
+      {
+        "id": "u03-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We walked along the river.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "walked",
+          "the",
+          "along",
+          "river."
+        ]
+      },
+      {
+        "id": "u03-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Finally, we went into the museum.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Finally,",
+          "went",
+          "the",
+          "into",
+          "museum.",
+          "we"
+        ]
+      },
+      {
+        "id": "u03-10",
+        "typ": "T",
+        "q": "She entered the room. (walked into)",
+        "a": "She walked into the room.",
+        "why": "Переход внутрь.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "T",
+        "q": "He left the building. (went out of)",
+        "a": "He went out of the building.",
+        "why": "Выход.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "T",
+        "q": "We crossed the road on foot. (walked across)",
+        "a": "We walked across the road.",
+        "why": "Пересечение.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "T",
+        "q": "They followed the river path on foot. (walked along)",
+        "a": "They walked along the river path.",
+        "why": "Движение вдоль.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "E",
+        "q": "She went [in front of] the room. (вошла) — замените форму в скобках согласно условию.",
+        "a": "into",
+        "why": "Into.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "E",
+        "q": "The train comes [to] London. (из) — замените форму в скобках согласно условию.",
+        "a": "from",
+        "why": "From.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "E",
+        "q": "We walked [along] the bridge. (на другой берег) — замените форму в скобках согласно условию.",
+        "a": "across",
+        "why": "Across.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "RQ",
+        "q": "What did we cross?",
+        "a": "the square",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "RQ",
+        "q": "What did we go through?",
+        "a": "a short tunnel",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "RQ",
+        "q": "What did we walk along?",
+        "a": "the river",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u03-20",
+        "typ": "LQ",
+        "q": "Where does the bus come from?",
+        "a": "the airport",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-21",
+        "typ": "LQ",
+        "q": "Where does it go?",
+        "a": "the station",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-22",
+        "typ": "LQ",
+        "q": "What do passengers walk through?",
+        "a": "the main hall",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u03-23",
+        "typ": "X",
+        "q": "Put the bag ___ the table. (на поверхность) (onto/out of)",
+        "a": "onto",
+        "why": "Onto.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "X",
+        "q": "We walked ___ the river path. (вдоль) (into/along)",
+        "a": "along",
+        "why": "Along.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "X",
+        "q": "The cat jumped ___ the box. (наружу) (out of/into)",
+        "a": "out of",
+        "why": "Out of.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The bus comes from the airport.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She walked",
+        "into the room.",
+        "Движение внутрь или положение."
+      ],
+      [
+        "We walked",
+        "across the square.",
+        "Пересечение или движение вдоль."
+      ],
+      [
+        "He came",
+        "from the office.",
+        "Источник или цель."
+      ]
+    ],
+    "contrast": [
+      [
+        "She walked into the room.",
+        "She was in the room.",
+        "Движение внутрь или положение."
+      ],
+      [
+        "We walked across the square.",
+        "We walked along the river.",
+        "Пересечение или движение вдоль."
+      ],
+      [
+        "He came from the office.",
+        "He went to the office.",
+        "Источник или цель."
+      ]
+    ],
+    "rule": "To обозначает цель движения, from — источник, into — движение внутрь, out of — выход наружу, onto — движение на поверхность, off — удаление с неё. Across — с одной стороны на другую, through — через внутреннее пространство, along — вдоль. In/on могут также употребляться после ряда глаголов движения, но into/onto подчёркивают переход границы.",
+    "reading": [
+      "A walk to the museum",
+      "We walked across the square. We went through a short tunnel. We walked along the river. Finally, we went into the museum."
+    ],
+    "listening": "The bus comes from the airport. It goes to the station. Passengers walk through the main hall.",
+    "S": [
+      "Объясните воображаемый маршрут с across, along, through и into.",
+      "Walk across the square, along the river, through the gate and into the museum."
+    ],
+    "W": [
+      "Напишите инструкцию по перемещению предметов между комнатами.",
+      "Take the boxes out of the storeroom. Carry them through the hall. Put them onto the table."
+    ]
+  },
+  {
+    "en": "Spatial relationships",
+    "ru": "Пространственные отношения",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "The lamp is ___ the desk. (выше) (above/below)",
+        "a": "above",
+        "why": "Above.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "The box is ___ the chair. (под) (above/under)",
+        "a": "under",
+        "why": "Under.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "The table is ___ two chairs. (между двумя) (between/among)",
+        "a": "between",
+        "why": "Between.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "She stood ___ the crowd. (среди толпы) (between/among)",
+        "a": "among",
+        "why": "Among.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "The bank is ___ the station. (напротив) (opposite/behind)",
+        "a": "opposite",
+        "why": "Opposite.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The clock is above the door.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "is",
+          "door.",
+          "above",
+          "clock",
+          "The"
+        ]
+      },
+      {
+        "id": "u04-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The table is between two chairs.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "table",
+          "is",
+          "two",
+          "chairs.",
+          "between"
+        ]
+      },
+      {
+        "id": "u04-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The cabinet is beside the window.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "cabinet",
+          "beside",
+          "is",
+          "The",
+          "window."
+        ]
+      },
+      {
+        "id": "u04-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "A small box is under the table.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "small",
+          "A",
+          "under",
+          "box",
+          "is",
+          "the",
+          "table."
+        ]
+      },
+      {
+        "id": "u04-10",
+        "typ": "T",
+        "q": "next to the window (use beside)",
+        "a": "beside the window",
+        "why": "Соседство.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "T",
+        "q": "on the other side facing the bank (use opposite)",
+        "a": "opposite the bank",
+        "why": "Напротив.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "T",
+        "q": "in the space separating two desks (use between)",
+        "a": "between two desks",
+        "why": "Между.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "T",
+        "q": "in a crowd of guests (use among)",
+        "a": "among the guests",
+        "why": "Среди группы.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "E",
+        "q": "The lamp is [below] the desk. (выше) — замените форму в скобках согласно условию.",
+        "a": "above",
+        "why": "Above.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "E",
+        "q": "The box is [above] the chair. (под) — замените форму в скобках согласно условию.",
+        "a": "under",
+        "why": "Under.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "E",
+        "q": "The table is [among] two chairs. (между двумя) — замените форму в скобках согласно условию.",
+        "a": "between",
+        "why": "Between.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "RQ",
+        "q": "Where is the clock?",
+        "a": "above the door",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "RQ",
+        "q": "Where is the table?",
+        "a": "between two chairs",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "RQ",
+        "q": "Where is the cabinet?",
+        "a": "beside the window",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u04-20",
+        "typ": "LQ",
+        "q": "Where is the café?",
+        "a": "opposite the bank",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-21",
+        "typ": "LQ",
+        "q": "Where is the car park?",
+        "a": "behind the office",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-22",
+        "typ": "LQ",
+        "q": "Where is the sign?",
+        "a": "above the entrance",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u04-23",
+        "typ": "X",
+        "q": "Sit ___ me. (рядом) (beside/besides)",
+        "a": "beside",
+        "why": "Beside.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "X",
+        "q": "The car is ___ the building. (позади) (in front of/behind)",
+        "a": "behind",
+        "why": "Behind.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "X",
+        "q": "The clock is ___ the door. (над) (above/below)",
+        "a": "above",
+        "why": "Above.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The café is opposite the bank.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "above",
+        "the door",
+        "Вертикальная позиция."
+      ],
+      [
+        "between",
+        "two chairs",
+        "Отдельные ориентиры и группа."
+      ],
+      [
+        "beside",
+        "the window",
+        "Рядом и кроме того."
+      ]
+    ],
+    "contrast": [
+      [
+        "above the door",
+        "under the desk",
+        "Вертикальная позиция."
+      ],
+      [
+        "between two chairs",
+        "among the visitors",
+        "Отдельные ориентиры и группа."
+      ],
+      [
+        "beside the window",
+        "besides this point",
+        "Рядом и кроме того."
+      ]
+    ],
+    "rule": "Above и below обозначают более высокий или низкий уровень, over и under часто выражают непосредственное положение или покрытие. Between употребляется при отдельных различимых элементах, among — внутри группы без выделения отдельных элементов. Beside означает рядом, besides — кроме того. Opposite — напротив, in front of — перед, behind — позади. Уточняйте ориентир.",
+    "reading": [
+      "Arranging a room",
+      "The clock is above the door. The table is between two chairs. The cabinet is beside the window. A small box is under the table."
+    ],
+    "listening": "The café is opposite the bank. The car park is behind the office. The sign is above the entrance.",
+    "S": [
+      "Опишите расположение предметов так, чтобы слушатель мог нарисовать схему.",
+      "The table is between two chairs. The clock is above the door. A bag is under the table."
+    ],
+    "W": [
+      "Напишите схему размещения оборудования словами, используя точные ориентиры.",
+      "The printer is beside the window. The cabinet is opposite the door. The spare cables are under the desk."
+    ]
+  },
+  {
+    "en": "Duration: for, since, during",
+    "ru": "Продолжительность",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "We have lived here ___ five years. (for/since)",
+        "a": "for",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "She has worked here ___ 2021. (for/since)",
+        "a": "since",
+        "why": "Начальная точка.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "He called ___ the meeting. (во время) (during/for)",
+        "a": "during",
+        "why": "During.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "We waited ___ twenty minutes. (since/for)",
+        "a": "for",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "I took notes ___ she spoke. (while/during)",
+        "a": "while",
+        "why": "While + предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Nora has studied here for six months.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Nora",
+          "here",
+          "months.",
+          "for",
+          "six",
+          "studied",
+          "has"
+        ]
+      },
+      {
+        "id": "u05-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Sam has worked here since May.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Sam",
+          "has",
+          "since",
+          "May.",
+          "worked",
+          "here"
+        ]
+      },
+      {
+        "id": "u05-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They discussed the task during lunch.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "the",
+          "They",
+          "lunch.",
+          "discussed",
+          "during",
+          "task"
+        ]
+      },
+      {
+        "id": "u05-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "They practised for one hour afterwards.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "practised",
+          "for",
+          "They",
+          "afterwards.",
+          "one",
+          "hour"
+        ]
+      },
+      {
+        "id": "u05-10",
+        "typ": "T",
+        "q": "three months of work (use for)",
+        "a": "for three months",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "T",
+        "q": "from 2020 up to now (use since)",
+        "a": "since 2020",
+        "why": "Начальная точка.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "T",
+        "q": "in the course of the lesson (use during)",
+        "a": "during the lesson",
+        "why": "Внутри события.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "T",
+        "q": "during her talk (use while she ...)",
+        "a": "while she was speaking",
+        "why": "Союз + clause.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "E",
+        "q": "We have lived here [since] five years. — замените форму в скобках согласно условию.",
+        "a": "for",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "E",
+        "q": "She has worked here [for] 2021. — замените форму в скобках согласно условию.",
+        "a": "since",
+        "why": "Начальная точка.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "E",
+        "q": "He called [for] the meeting. (во время) — замените форму в скобках согласно условию.",
+        "a": "during",
+        "why": "During.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "RQ",
+        "q": "How long has Nora studied here?",
+        "a": "for six months",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "RQ",
+        "q": "Since when has Sam worked here?",
+        "a": "since May",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "RQ",
+        "q": "When did they discuss the task?",
+        "a": "during lunch",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u05-20",
+        "typ": "LQ",
+        "q": "Since when has the speaker lived here?",
+        "a": "since June",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-21",
+        "typ": "LQ",
+        "q": "How long did the speaker wait?",
+        "a": "for ten minutes",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-22",
+        "typ": "LQ",
+        "q": "When did we speak?",
+        "a": "during the break",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u05-23",
+        "typ": "X",
+        "q": "They have known each other ___ Monday. (since/for)",
+        "a": "since",
+        "why": "Начало периода.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "X",
+        "q": "We stayed there ___ two days. (since/for)",
+        "a": "for",
+        "why": "Длительность.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "X",
+        "q": "No calls arrived ___ the break. (during/while)",
+        "a": "during",
+        "why": "During + noun.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I have lived here since June.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "for",
+        "three years",
+        "Длительность или начало."
+      ],
+      [
+        "during",
+        "the meeting",
+        "Предлог + именная группа или союз + предложение."
+      ],
+      [
+        "We stayed",
+        "for two hours.",
+        "Длина пребывания или событие, в течение которого оно происходило."
+      ]
+    ],
+    "contrast": [
+      [
+        "for three years",
+        "since 2023",
+        "Длительность или начало."
+      ],
+      [
+        "during the meeting",
+        "while we were meeting",
+        "Предлог + именная группа или союз + предложение."
+      ],
+      [
+        "We stayed for two hours.",
+        "We stayed during the storm.",
+        "Длина пребывания или событие, в течение которого оно происходило."
+      ]
+    ],
+    "rule": "For обозначает длительность, since — начальную точку периода, продолжающегося до момента отсчёта, during — событие или период, внутри которого что-то происходит. During не вводит целое предложение с подлежащим и сказуемым: для этого употребляют while. For может сочетаться и с завершённым прошлым, и с настоящим. Since часто используется с perfect.",
+    "reading": [
+      "Training records",
+      "Nora has studied here for six months. Sam has worked here since May. They discussed the task during lunch. They practised for one hour afterwards."
+    ],
+    "listening": "I have lived here since June. I waited for ten minutes. We spoke during the break.",
+    "S": [
+      "Расскажите о своём опыте обучения с for, since и during.",
+      "I have studied English for six months. I have used this app since June. I practise during lunch."
+    ],
+    "W": [
+      "Опишите длительность проекта, начальную дату и событие внутри периода.",
+      "We have worked on the project since May. The test lasted for two hours. We found two issues during the test."
+    ]
+  },
+  {
+    "en": "Deadlines and intervals",
+    "ru": "Сроки и интервалы",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "Submit the form ___ Friday. (не позднее) (by/until)",
+        "a": "by",
+        "why": "By.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "The shop stays open ___ six. (до шести) (by/until)",
+        "a": "until",
+        "why": "Until.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "Finish ___ noon. (раньше) (before/after)",
+        "a": "before",
+        "why": "Before.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "Reply ___ two days. (в пределах) (for/within)",
+        "a": "within",
+        "why": "Within.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "The office is open ___ nine to five. (from/within)",
+        "a": "from",
+        "why": "Начало интервала.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Please send the invoice by Monday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Please",
+          "Monday.",
+          "the",
+          "invoice",
+          "by",
+          "send"
+        ]
+      },
+      {
+        "id": "u06-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The office is open until six.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "until",
+          "office",
+          "open",
+          "is",
+          "The",
+          "six."
+        ]
+      },
+      {
+        "id": "u06-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We will reply within two days.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "reply",
+          "will",
+          "within",
+          "two",
+          "We",
+          "days."
+        ]
+      },
+      {
+        "id": "u06-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The shipment will leave after the meeting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "after",
+          "will",
+          "leave",
+          "meeting.",
+          "the",
+          "shipment"
+        ]
+      },
+      {
+        "id": "u06-10",
+        "typ": "T",
+        "q": "no later than Tuesday (use by)",
+        "a": "by Tuesday",
+        "why": "Дедлайн.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "T",
+        "q": "continue working up to five (use until)",
+        "a": "work until five",
+        "why": "Продолжение.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "T",
+        "q": "in no more than three days (use within)",
+        "a": "within three days",
+        "why": "Предел.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "T",
+        "q": "earlier than noon (use before)",
+        "a": "before noon",
+        "why": "Раньше.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "E",
+        "q": "Submit the form [until] Friday. (не позднее) — замените форму в скобках согласно условию.",
+        "a": "by",
+        "why": "By.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "E",
+        "q": "The shop stays open [by] six. (до шести) — замените форму в скобках согласно условию.",
+        "a": "until",
+        "why": "Until.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "E",
+        "q": "Finish [after] noon. (раньше) — замените форму в скобках согласно условию.",
+        "a": "before",
+        "why": "Before.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "RQ",
+        "q": "What is due by Monday?",
+        "a": "the invoice",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "RQ",
+        "q": "Until when is the office open?",
+        "a": "until six",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "RQ",
+        "q": "How soon will we reply?",
+        "a": "within two days",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u06-20",
+        "typ": "LQ",
+        "q": "What is due by noon?",
+        "a": "the report",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-21",
+        "typ": "LQ",
+        "q": "Until when will we wait?",
+        "a": "until three",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-22",
+        "typ": "LQ",
+        "q": "How soon will the reply arrive?",
+        "a": "within a week",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u06-23",
+        "typ": "X",
+        "q": "Please pay ___ Monday. (крайний срок) (by/until)",
+        "a": "by",
+        "why": "By.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "X",
+        "q": "Wait here ___ noon. (продолжайте ждать) (by/until)",
+        "a": "until",
+        "why": "Until.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "X",
+        "q": "We will call ___ the meeting. (после) (after/before)",
+        "a": "after",
+        "why": "After.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Submit the report by noon.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Send it",
+        "by Friday.",
+        "Срок достижения результата и продолжительность."
+      ],
+      [
+        "before",
+        "noon",
+        "Раньше и позже."
+      ],
+      [
+        "within",
+        "two days",
+        "Предел ожидания и длительность."
+      ]
+    ],
+    "contrast": [
+      [
+        "Send it by Friday.",
+        "Work until Friday.",
+        "Срок достижения результата и продолжительность."
+      ],
+      [
+        "before noon",
+        "after noon",
+        "Раньше и позже."
+      ],
+      [
+        "within two days",
+        "for two days",
+        "Предел ожидания и длительность."
+      ]
+    ],
+    "rule": "By обозначает крайний срок (не позднее), until — продолжение до момента, before — раньше момента, after — позже. Within обозначает предел интервала (within two days). In two days может обозначать момент через два дня; for two days — продолжительность. From ... to задаёт границы. By Friday включает пятницу, если не указан более точный срок; before Friday обычно исключает её.",
+    "reading": [
+      "A delivery plan",
+      "Please send the invoice by Monday. The office is open until six. We will reply within two days. The shipment will leave after the meeting."
+    ],
+    "listening": "Submit the report by noon. We will wait until three. The reply will arrive within a week.",
+    "S": [
+      "Сообщите три дедлайна и время окончания работы.",
+      "Send the form by Tuesday. Reply within two days. The office stays open until six."
+    ],
+    "W": [
+      "Напишите деловое уведомление, исключив двусмысленность сроков.",
+      "Please submit the documents by 4 p.m. on Friday. We will respond within two working days. The help desk remains open until five."
+    ]
+  },
+  {
+    "en": "Verb + preposition",
+    "ru": "Глаголы и предлоги",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "We depend ___ the supplier. (on/of)",
+        "a": "on",
+        "why": "Depend on.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "Please listen ___ the recording. (at/to)",
+        "a": "to",
+        "why": "Listen to.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "I am waiting ___ a reply. (for/to)",
+        "a": "for",
+        "why": "Wait for.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "She applied ___ the job. (on/for)",
+        "a": "for",
+        "why": "Apply for.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "We agreed ___ a date. (on/at)",
+        "a": "on",
+        "why": "Agree on.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We agreed on a date.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "date.",
+          "agreed",
+          "We",
+          "on"
+        ]
+      },
+      {
+        "id": "u07-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We applied for funding.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "We",
+          "applied",
+          "funding.",
+          "for"
+        ]
+      },
+      {
+        "id": "u07-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team is waiting for a reply.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "team",
+          "reply.",
+          "a",
+          "waiting",
+          "is",
+          "for",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The decision depends on the budget.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "on",
+          "decision",
+          "budget.",
+          "the",
+          "depends",
+          "The"
+        ]
+      },
+      {
+        "id": "u07-10",
+        "typ": "T",
+        "q": "We need a reply and are waiting. (wait for)",
+        "a": "We are waiting for a reply.",
+        "why": "Wait for.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "T",
+        "q": "She wants the job and submitted an application. (applied for)",
+        "a": "She applied for the job.",
+        "why": "Apply for.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "T",
+        "q": "We are discussing about the issue. (remove the extra word)",
+        "a": "We are discussing the issue.",
+        "why": "Discuss + object.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "T",
+        "q": "Our decision relies on the data. (depends on)",
+        "a": "Our decision depends on the data.",
+        "why": "Depend on.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "E",
+        "q": "We depend [of] the supplier. — замените форму в скобках согласно условию.",
+        "a": "on",
+        "why": "Depend on.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "E",
+        "q": "Please listen [at] the recording. — замените форму в скобках согласно условию.",
+        "a": "to",
+        "why": "Listen to.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "E",
+        "q": "I am waiting [to] a reply. — замените форму в скобках согласно условию.",
+        "a": "for",
+        "why": "Wait for.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "RQ",
+        "q": "What did we agree on?",
+        "a": "a date",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "RQ",
+        "q": "What did we apply for?",
+        "a": "funding",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "RQ",
+        "q": "What is the team waiting for?",
+        "a": "a reply",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u07-20",
+        "typ": "LQ",
+        "q": "What did the speaker ask for?",
+        "a": "help",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-21",
+        "typ": "LQ",
+        "q": "What did the speaker listen to?",
+        "a": "the recording",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-22",
+        "typ": "LQ",
+        "q": "What did we agree on?",
+        "a": "a new schedule",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u07-23",
+        "typ": "X",
+        "q": "He asked ___ help. (for/to)",
+        "a": "for",
+        "why": "Ask for.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "X",
+        "q": "I agree ___ your colleague. (of/with)",
+        "a": "with",
+        "why": "Agree with.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "X",
+        "q": "Please ___ the manager. (contact/contact to)",
+        "a": "contact",
+        "why": "Contact + object.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I asked for help.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "listen",
+        "to music",
+        "Listen требует to, hear обычно прямое дополнение."
+      ],
+      [
+        "agree with",
+        "a colleague",
+        "Человек или предмет согласования."
+      ],
+      [
+        "discuss",
+        "the issue",
+        "Discuss обычно без about."
+      ]
+    ],
+    "contrast": [
+      [
+        "listen to music",
+        "hear music",
+        "Listen требует to, hear обычно прямое дополнение."
+      ],
+      [
+        "agree with a colleague",
+        "agree on a plan",
+        "Человек или предмет согласования."
+      ],
+      [
+        "discuss the issue",
+        "discuss about the issue",
+        "Discuss обычно без about."
+      ]
+    ],
+    "rule": "Многие глаголы образуют устойчивые сочетания: depend on, listen to, wait for, apply for, agree with a person, agree on a plan, ask for help. Некоторые русские конструкции провоцируют лишний предлог: discuss the problem, enter the room, contact the manager. Учите глагол вместе с дополнением и смыслом. После предлога может стоять форма -ing.",
+    "reading": [
+      "Planning a project",
+      "We agreed on a date. We applied for funding. The team is waiting for a reply. The decision depends on the budget."
+    ],
+    "listening": "I asked for help. I listened to the recording. We agreed on a new schedule.",
+    "S": [
+      "Разыграйте звонок о проекте с wait for, agree on, depend on.",
+      "We are waiting for the reply. Can we agree on a date? It depends on the budget."
+    ],
+    "W": [
+      "Составьте статус переговоров с четырьмя глагольно-предложными сочетаниями.",
+      "We agreed on a date and applied for funding. We are waiting for a reply. The final plan depends on the budget."
+    ]
+  },
+  {
+    "en": "Adjective and noun complements",
+    "ru": "Прилагательные и существительные с предлогами",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "She is interested ___ the course. (in/on)",
+        "a": "in",
+        "why": "Interested in.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "He is responsible ___ the budget. (of/for)",
+        "a": "for",
+        "why": "Responsible for.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "We need access ___ the system. (to/at)",
+        "a": "to",
+        "why": "Access to.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "This is a solution ___ the problem. (of/to)",
+        "a": "to",
+        "why": "Solution to.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "They are aware ___ the risk. (of/on)",
+        "a": "of",
+        "why": "Aware of.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The team needs access to the system.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "system.",
+          "the",
+          "to",
+          "needs",
+          "The",
+          "team",
+          "access"
+        ]
+      },
+      {
+        "id": "u08-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Mira is responsible for security.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "security.",
+          "is",
+          "responsible",
+          "Mira",
+          "for"
+        ]
+      },
+      {
+        "id": "u08-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The manager is aware of the risk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "risk.",
+          "aware",
+          "of",
+          "manager",
+          "The",
+          "the",
+          "is"
+        ]
+      },
+      {
+        "id": "u08-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We need a solution to the problem.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "to",
+          "We",
+          "the",
+          "need",
+          "problem.",
+          "solution",
+          "a"
+        ]
+      },
+      {
+        "id": "u08-10",
+        "typ": "T",
+        "q": "She knows the process well. (familiar with)",
+        "a": "She is familiar with the process.",
+        "why": "Familiar with.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "T",
+        "q": "He manages the calendar. (responsible for)",
+        "a": "He is responsible for the calendar.",
+        "why": "Responsible for.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "T",
+        "q": "We can enter the system. (have access to)",
+        "a": "We have access to the system.",
+        "why": "Access to.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "T",
+        "q": "This method resembles the old one. (similar to)",
+        "a": "This method is similar to the old one.",
+        "why": "Similar to.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "E",
+        "q": "She is interested [on] the course. — замените форму в скобках согласно условию.",
+        "a": "in",
+        "why": "Interested in.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "E",
+        "q": "He is responsible [of] the budget. — замените форму в скобках согласно условию.",
+        "a": "for",
+        "why": "Responsible for.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "E",
+        "q": "We need access [at] the system. — замените форму в скобках согласно условию.",
+        "a": "to",
+        "why": "Access to.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "RQ",
+        "q": "What does the team need access to?",
+        "a": "the system",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "RQ",
+        "q": "Who is responsible for security?",
+        "a": "Mira",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "RQ",
+        "q": "What is the manager aware of?",
+        "a": "the risk",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u08-20",
+        "typ": "LQ",
+        "q": "What is the speaker interested in?",
+        "a": "the course",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-21",
+        "typ": "LQ",
+        "q": "What was affected?",
+        "a": "the schedule",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-22",
+        "typ": "LQ",
+        "q": "What do we need a reason for?",
+        "a": "the change",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u08-23",
+        "typ": "X",
+        "q": "What is the reason ___ the delay? (for/of)",
+        "a": "for",
+        "why": "Reason for.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "X",
+        "q": "The change had an effect ___ the schedule. (to/on)",
+        "a": "on",
+        "why": "Effect on.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "X",
+        "q": "This method is similar ___ the old one. (to/with)",
+        "a": "to",
+        "why": "Similar to.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I am interested in the course.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "responsible for",
+        "the work",
+        "For."
+      ],
+      [
+        "access to",
+        "the file",
+        "Access to."
+      ],
+      [
+        "the reason",
+        "for the delay",
+        "Причина или воздействие."
+      ]
+    ],
+    "contrast": [
+      [
+        "responsible for the work",
+        "responsible of the work",
+        "For."
+      ],
+      [
+        "access to the file",
+        "access of the file",
+        "Access to."
+      ],
+      [
+        "the reason for the delay",
+        "the effect on the schedule",
+        "Причина или воздействие."
+      ]
+    ],
+    "rule": "Устойчивые группы включают interested in, responsible for, aware of, familiar with, similar to, different from, access to, reason for, effect on, solution to. Предлог зависит от конкретного значения: a report on a topic, a request for information. Different from — распространённый нейтральный вариант; different to и different than встречаются в разных разновидностях английского.",
+    "reading": [
+      "An internal request",
+      "The team needs access to the system. Mira is responsible for security. The manager is aware of the risk. We need a solution to the problem."
+    ],
+    "listening": "I am interested in the course. The delay had an effect on the schedule. We need a reason for the change.",
+    "S": [
+      "Объясните обязанности, доступ и причину задержки.",
+      "I am responsible for the report. I need access to the data. We need a reason for the delay."
+    ],
+    "W": [
+      "Напишите краткий запрос на предоставление доступа к учебному сервису.",
+      "Our team needs access to the system. I am responsible for testing. We are aware of the security rules. Please confirm the procedure."
+    ]
+  },
+  {
+    "en": "Means, cause and purpose",
+    "ru": "Средство, причина и цель",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "We travelled ___ train. (by/with)",
+        "a": "by",
+        "why": "Способ.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "Open the door ___ a key. (инструмент) (by/with)",
+        "a": "with",
+        "why": "With.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "The note was written ___ Anna. (автор) (by/with)",
+        "a": "by",
+        "why": "By.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "The event was cancelled ___ the storm. (because/because of)",
+        "a": "because of",
+        "why": "Because of + noun.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "This room is ___ meetings. (назначение) (for/by)",
+        "a": "for",
+        "why": "For.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The assistant sent the report by email.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "assistant",
+          "The",
+          "report",
+          "the",
+          "email.",
+          "sent",
+          "by"
+        ]
+      },
+      {
+        "id": "u09-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "It was prepared by the team.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "by",
+          "was",
+          "team.",
+          "the",
+          "prepared",
+          "It"
+        ]
+      },
+      {
+        "id": "u09-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The visit was cancelled because of the snow.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cancelled",
+          "snow.",
+          "of",
+          "because",
+          "was",
+          "visit",
+          "The",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The report is for the director.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "report",
+          "is",
+          "the",
+          "for",
+          "The",
+          "director."
+        ]
+      },
+      {
+        "id": "u09-10",
+        "typ": "T",
+        "q": "We used the train to travel. (by train)",
+        "a": "We travelled by train.",
+        "why": "Способ.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "T",
+        "q": "The rain caused the cancellation. (because of)",
+        "a": "The event was cancelled because of the rain.",
+        "why": "Причина.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "T",
+        "q": "Anna wrote the report. (written by)",
+        "a": "The report was written by Anna.",
+        "why": "Исполнитель.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "T",
+        "q": "We used a key to open the door. (with a key)",
+        "a": "We opened the door with a key.",
+        "why": "Инструмент.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "E",
+        "q": "We travelled [with] train. — замените форму в скобках согласно условию.",
+        "a": "by",
+        "why": "Способ.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "E",
+        "q": "Open the door [by] a key. (инструмент) — замените форму в скобках согласно условию.",
+        "a": "with",
+        "why": "With.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "E",
+        "q": "The note was written [with] Anna. (автор) — замените форму в скобках согласно условию.",
+        "a": "by",
+        "why": "By.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "RQ",
+        "q": "How was the report sent?",
+        "a": "by email",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "RQ",
+        "q": "Who prepared it?",
+        "a": "the team",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "RQ",
+        "q": "Why was the visit cancelled?",
+        "a": "because of the snow",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u09-20",
+        "typ": "LQ",
+        "q": "How did we travel?",
+        "a": "by bus",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-21",
+        "typ": "LQ",
+        "q": "Who came with us?",
+        "a": "our manager",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-22",
+        "typ": "LQ",
+        "q": "Why was the meeting delayed?",
+        "a": "because of traffic",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u09-23",
+        "typ": "X",
+        "q": "Send the file ___ email. (способ) (by/with)",
+        "a": "by",
+        "why": "By.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "X",
+        "q": "He came ___ his colleague. (вместе) (by/with)",
+        "a": "with",
+        "why": "With.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "X",
+        "q": "I am writing ___ the team. (on behalf of/in behalf to)",
+        "a": "on behalf of",
+        "why": "Представительство.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We travelled by bus.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "by",
+        "train",
+        "Способ и сопровождение."
+      ],
+      [
+        "opened with",
+        "a key",
+        "Инструмент и исполнитель."
+      ],
+      [
+        "because of",
+        "the rain",
+        "Предлог и союз."
+      ]
+    ],
+    "contrast": [
+      [
+        "by train",
+        "with a colleague",
+        "Способ и сопровождение."
+      ],
+      [
+        "opened with a key",
+        "opened by a technician",
+        "Инструмент и исполнитель."
+      ],
+      [
+        "because of the rain",
+        "because it rained",
+        "Предлог и союз."
+      ]
+    ],
+    "rule": "By показывает способ или исполнителя: by train, by email, written by Anna. With обозначает инструмент или сопровождение: with a key, with a colleague. For часто выражает назначение или получателя; because of + существительное выражает причину. Because + предложение. On behalf of обозначает представительство. By и with не взаимозаменяемы во всех контекстах.",
+    "reading": [
+      "Sending a document",
+      "The assistant sent the report by email. It was prepared by the team. The visit was cancelled because of the snow. The report is for the director."
+    ],
+    "listening": "We travelled by bus. We came with our manager. The meeting was delayed because of traffic.",
+    "S": [
+      "Расскажите о поездке: способ, сопровождающий и причина задержки.",
+      "We travelled by train with our manager. We arrived late because of snow."
+    ],
+    "W": [
+      "Напишите уведомление от имени команды о способе отправки и причине переноса.",
+      "I am writing on behalf of the team. We sent the report by email. The meeting was postponed because of a technical issue."
+    ]
+  },
+  {
+    "en": "Prepositions in professional documents",
+    "ru": "Предлоги в документах",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "We acted in accordance ___ the policy. (with/to)",
+        "a": "with",
+        "why": "In accordance with.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "This letter is in response ___ your request. (with/to)",
+        "a": "to",
+        "why": "In response to.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "The plan is subject ___ approval. (to/with)",
+        "a": "to",
+        "why": "Subject to.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "In addition ___ the report, attach the table. (with/to)",
+        "a": "to",
+        "why": "In addition to.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "With regard ___ the schedule, please confirm the date. (to/of)",
+        "a": "to",
+        "why": "With regard to.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We revised the plan in response to your request.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "response",
+          "We",
+          "revised",
+          "the",
+          "request.",
+          "plan",
+          "in",
+          "to",
+          "your"
+        ]
+      },
+      {
+        "id": "u10-07",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "We checked the document in accordance with the contract.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "in",
+          "contract.",
+          "the",
+          "with",
+          "the",
+          "document",
+          "checked",
+          "We",
+          "accordance"
+        ]
+      },
+      {
+        "id": "u10-08",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "The schedule is subject to approval.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "is",
+          "approval.",
+          "subject",
+          "schedule",
+          "to",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-09",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока. Сначала прочитайте текст на странице 06.",
+        "a": "Please send comments prior to the meeting.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "send",
+          "the",
+          "meeting.",
+          "Please",
+          "comments",
+          "prior",
+          "to"
+        ]
+      },
+      {
+        "id": "u10-10",
+        "typ": "T",
+        "q": "following the requirements of the policy (use in accordance with)",
+        "a": "in accordance with the policy",
+        "why": "Соответствие.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "T",
+        "q": "as an answer to your request (use in response to)",
+        "a": "in response to your request",
+        "why": "Ответ.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "T",
+        "q": "if approval is granted (use subject to)",
+        "a": "subject to approval",
+        "why": "Условие.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "T",
+        "q": "before the meeting (use prior to)",
+        "a": "prior to the meeting",
+        "why": "Срок до события.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "E",
+        "q": "We acted in accordance [to] the policy. — замените форму в скобках согласно условию.",
+        "a": "with",
+        "why": "In accordance with.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "E",
+        "q": "This letter is in response [with] your request. — замените форму в скобках согласно условию.",
+        "a": "to",
+        "why": "In response to.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "E",
+        "q": "The plan is subject [with] approval. — замените форму в скобках согласно условию.",
+        "a": "to",
+        "why": "Subject to.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "RQ",
+        "q": "Why was the plan revised?",
+        "a": "in response to your request",
+        "why": "Ответ в первом предложении текста.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "RQ",
+        "q": "Which agreement guided the check?",
+        "a": "the contract",
+        "why": "Ответ в предложении 2 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "RQ",
+        "q": "What is subject to approval?",
+        "a": "the schedule",
+        "why": "Ответ в предложении 3 текста.",
+        "words": []
+      },
+      {
+        "id": "u10-20",
+        "typ": "LQ",
+        "q": "What is subject to approval?",
+        "a": "the delivery",
+        "why": "Ответ в предложении 1 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-21",
+        "typ": "LQ",
+        "q": "What did we respond to?",
+        "a": "your letter",
+        "why": "Ответ в предложении 2 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-22",
+        "typ": "LQ",
+        "q": "When should you reply?",
+        "a": "prior to the visit",
+        "why": "Ответ в предложении 3 аудио.",
+        "words": []
+      },
+      {
+        "id": "u10-23",
+        "typ": "X",
+        "q": "Please read the guide prior ___ the meeting. (to/with)",
+        "a": "to",
+        "why": "Prior to.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "X",
+        "q": "The changes were made in accordance ___ the rules. (on/with)",
+        "a": "with",
+        "why": "In accordance with.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "X",
+        "q": "The project is subject ___ review. (to/for)",
+        "a": "to",
+        "why": "Subject to.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The delivery is subject to approval.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "in accordance",
+        "with the policy",
+        "Соответствие правилу или ответ на обращение."
+      ],
+      [
+        "subject",
+        "to approval",
+        "Условие ещё не означает полученного разрешения."
+      ],
+      [
+        "prior to",
+        "the meeting",
+        "Сходный смысл; before проще."
+      ]
+    ],
+    "contrast": [
+      [
+        "in accordance with the policy",
+        "in response to the request",
+        "Соответствие правилу или ответ на обращение."
+      ],
+      [
+        "subject to approval",
+        "approved",
+        "Условие ещё не означает полученного разрешения."
+      ],
+      [
+        "prior to the meeting",
+        "before the meeting",
+        "Сходный смысл; before проще."
+      ]
+    ],
+    "rule": "В официальных текстах важна точность устойчивых выражений: in accordance with (в соответствии с), in response to (в ответ на), with regard to (относительно), in addition to (в дополнение), subject to (при условии), prior to (до). Не используйте длинные конструкции ради формальности: before часто яснее prior to. Проверяйте, какой документ, срок или условие относится к выражению.",
+    "reading": [
+      "A formal update",
+      "We revised the plan in response to your request. We checked the document in accordance with the contract. The schedule is subject to approval. Please send comments prior to the meeting."
+    ],
+    "listening": "The delivery is subject to approval. We wrote in response to your letter. Please reply prior to the visit.",
+    "S": [
+      "Объясните статус плана и основания его изменения двумя формальными конструкциями.",
+      "We revised the plan in response to your request. The schedule is subject to approval."
+    ],
+    "W": [
+      "Напишите короткий официальный ответ, указав основание, условие и срок.",
+      "In response to your request, we revised the schedule. The plan is subject to approval. Please send comments before the meeting."
+    ]
+  }
+]

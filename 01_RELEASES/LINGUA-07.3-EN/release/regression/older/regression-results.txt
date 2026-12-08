@@ -1,0 +1,35 @@
+PASS home renders
+PASS diagnostic blocks missing answers
+PASS diagnostic full marks
+PASS locked later lesson
+PASS case-sensitive checking
+PASS practice correct
+PASS reading check
+PASS first lesson passes
+PASS typing exact
+PASS edit distance
+PASS left hand record
+PASS right hand record
+PASS dictation error recorded
+PASS review scheduled
+PASS state restoration from simulated storage
+PASS separate key
+PASS backup accepts current schema
+PASS backup rejects foreign schema
+PASS backup rejects invalid lesson
+PASS export payload
+PASS import accepted
+PASS print worksheet populated
+PASS view home
+PASS view diagnostic
+PASS view lesson
+PASS view typing
+PASS view hand
+PASS view dictation
+PASS view review
+PASS view writing
+PASS view roadmap
+PASS view settings
+PASS mobile no document overflow
+PASS no runtime errors
+34 checks passed. Chromium set_content; localStorage and download simulated; file:// and HTTPS navigation blocked by environment.

@@ -1,0 +1,110 @@
+@Davlat tilining asoslari|Базовая лексика
+Davlat va xalq|davlat, xalq, jamiyat, fuqaro|Davlat organi fuqarolarga xizmat qiladi.|Har bir soʻzni ikki marta yozing. Fuqaro va jamiyat soʻzlari bilan ikkita gap tuzing.
+Tashkilot|tashkilot, idora, muassasa, korxona|Muassasa oʻz faoliyatini belgilangan tartibda olib boradi.|Toʻrtta soʻzning maʼnosini izohlang. Bir muassasani ikki gapda tasvirlang.
+Xodimlar|rahbar, xodim, mutaxassis, yordamchi|Mutaxassis hujjatni tayyorlaydi, rahbar uni koʻrib chiqadi.|Har bir lavozimga mos harakatni yozing.
+Hujjatlar|hujjat, xat, ariza, qaror|Ariza roʻyxatga olindi.|Toʻrtta hujjat turiga bitta sodda gap yozing.
+Ish jarayoni|ish, vazifa, topshiriq, ijro|Topshiriq ijrosi nazorat qilinadi.|Vazifa va topshiriq soʻzlarini gapda qoʻllang.
+Vaqt|sana, muddat, kun, hafta|Hisobot belgilangan muddatda taqdim etiladi.|Bugungi sana va kelgusi ish uchun muddatni yozing.
+Natija|maqsad, natija, sifat, samara|Ishning maqsadi xizmat sifatini yaxshilashdan iborat.|Maqsad va natijani alohida gaplarda yozing.
+Maʼlumot|maʼlumot, axborot, dalil, manba|Maʼlumotning manbasi koʻrsatilishi lozim.|Dalil va fikrni farqlovchi ikkita misol yozing.
+Muammo|muammo, sabab, yechim, taklif|Muammoning sababi hali aniqlanmagan.|Muammo va ehtimoliy yechim haqida uchta gap yozing.
+Kichik abzas|boʻlim, masʼul, reja, nazorat|Boʻlim ish rejasini tuzdi. Masʼul xodim vazifalarni qayd etdi.|Toʻrtta soʻzdan foydalanib 40 soʻzli abzas yozing.
+@Rasmiy gap va imlo|Грамотность
+H va x|hujjat, hisobot, xabar, xulosa|Hisobot yuzasidan xulosa tayyorlandi.|H va x harflariga eʼtibor berib namuna gapni yoddan yozing.
+Tutuq belgisi|masʼuliyat, taʼlim, eʼtibor, maʼlumot|Masʼul xodim maʼlumotni tekshirdi.|Tutuq belgisini tushirmasdan toʻrtta soʻz bilan gap tuzing.
+Qoʻsh undosh|muammo, muvaffaqiyat, tashabbus, jiddiy|Muammo jiddiy oʻrganildi.|Qoʻsh undoshli soʻzlarni ajrating va yoddan yozing.
+Alohida yozish|har bir, bir necha, shu bilan birga, hech kim|Har bir hujjat alohida roʻyxatga olindi.|Toʻrtta birikmani toʻgʻri yozib gap tuzing.
+Bosh harf|Oʻzbekiston, Toshkent, vazirlik, hokimlik|Toshkent shahridagi muassasalar oʻrganildi.|Atoqli ot va turdosh ot bilan ikkitadan gap yozing.
+Kelishik|tashkilotga, tashkilotdan, tashkilotning, tashkilotda|Tashkilotga soʻrov yuborildi.|Toʻrtta kelishik shaklining vazifasini gapda koʻrsating.
+Feʼl shakli|yuborildi, yuborilmoqda, yuboriladi, yuborish|Soʻrov yuborildi, javob kutilmoqda.|Oʻtgan, hozirgi va kelasi ishni ajratib yozing.
+Aniq ega|boʻlim, ishchi guruh, ijrochi, rahbar|Ishchi guruh takliflarni umumlashtirdi.|«Ishlar olib borildi» jumlasini aniq ijrochi va ish bilan almashtiring.
+Qisqa jumla|aniqlash, baholash, taqdim etish, tekshirish|Boʻlim maʼlumotlarni tekshirdi va natijani taqdim etdi.|Ikki harakatni ikkita qisqa gapda ifodalang.
+Tahrir|mazkur, ushbu, tegishli, belgilangan|Ushbu masala boʻyicha taklif tayyorlandi.|Ortiqcha soʻzlarni olib tashlang: «Mazkur ushbu masala boʻyicha tegishli takliflar tayyorlash ishlari amalga oshirildi».
+@Tashkilot faoliyatini tavsiflash|Описание учреждений
+Vazirlik|vazirlik, soha, vazifa, vakolat|Vazirlik oʻz vakolati doirasida sohani rivojlantirish boʻyicha ish olib boradi.|Shartli vazirlikning vazifasini 60 soʻzda yozing. Vakolatni fakt sifatida toʻqimang.
+Qoʻmita|qoʻmita, yoʻnalish, tartib, faoliyat|Qoʻmitaning vazifalari uning nizomida belgilanadi.|Nizomdan tekshirilishi lozim boʻlgan uchta savol tuzing.
+Agentlik|agentlik, xizmat, dastur, natija|Agentlik faoliyatining natijalari belgilangan mezonlar asosida baholanadi.|Shartli xizmat agentligi uchun uchta natija mezonini taklif qiling.
+Hokimlik|hokimlik, hudud, tuman, mahalla|Hududdagi muammolar boʻyicha maʼlumotlar umumlashtirildi.|Tuman hokimligi haqida xolis 80 soʻzli maʼlumot yozing.
+Davlat muassasasi|muassasa, xizmat, foydalanuvchi, sifat|Muassasa xizmat koʻrsatish jarayonini oʻrganmoqda.|Muassasa bilan foydalanuvchi oʻrtasidagi jarayonni tasvirlang.
+Davlat korxonasi|korxona, ishlab chiqarish, xarajat, daromad|Korxona ishlab chiqarish koʻrsatkichlarini tahlil qildi.|Korxona haqida maqsad, mahsulot va natijani ajratib yozing.
+Davlat ishtirokidagi jamiyat|jamiyat, ulush, boshqaruv, kuzatuv kengashi|Jamiyatning boshqaruv tuzilmasi taʼsis hujjatlari asosida tavsiflanadi.|Davlat ulushi va boshqaruv haqidagi tekshirilishi lozim boʻlgan faktlarni sanang.
+Tarkibiy boʻlinma|boshqarma, boʻlim, shoʻba, guruh|Boʻlimning vazifalari ichki hujjatda belgilanadi.|Shartli boʻlimning vazifalari va boshqa boʻlimlar bilan aloqasini yozing.
+Tashkilot pasporti|nom, huquqiy asos, vazifa, koʻrsatkich|Tashkilot pasportida nomi, vazifalari va asosiy koʻrsatkichlari aks ettiriladi.|Nomi, manbasi, vazifasi, xizmatlari va natijalaridan iborat pasport tuzing.
+Taqqoslash|oʻxshashlik, farq, mezon, manba|Ikki tashkilot bir xil mezonlar asosida taqqoslandi.|Vazirlik va korxonani maqsad, huquqiy asos, xizmat va natija boʻyicha qiyoslang.
+@Xatlar va yozishmalar|Деловые письма
+Soʻrov xati|soʻrov, maʼlumot, muddat, ilova|Soʻrov boʻyicha 30-noyabrga qadar maʼlumot taqdim etishingizni soʻraymiz.|12 ta loyiha holati haqida soʻrov xatini yozing. Maydonlar: adresat, mavzu, soʻrov, muddat, imzo.
+Javob xati|murojaat, javob, asos, natija|Murojaatda koʻtarilgan masala oʻrganildi.|Shartli murojaatga javob yozing. Aniqlanmagan faktni tasdiqlamang.
+Xizmat xati|xizmat xati, hamkorlik, masala, taklif|Mazkur masalani birgalikda koʻrib chiqishni taklif etamiz.|Ikki idora oʻrtasida ishchi uchrashuv tashkil etish xatini yozing.
+Ilova xati|ilova, roʻyxat, nusxa, sahifa|Loyiha hujjatlari koʻrib chiqish uchun ilova qilinmoqda.|Uchta ilova uchun nomi, hajmi va versiyasini koʻrsatgan xat yozing.
+Eslatma xati|eslatma, muddat, ijro, holat|Topshiriq ijrosi boʻyicha maʼlumot taqdim etish muddatini eslatib oʻtamiz.|Kechikish sababi maʼlum boʻlmagan vaziyat uchun xolis eslatma yozing.
+Taklif xati|taklif, maqsad, uchrashuv, kun tartibi|Uchrashuvda hamkorlik yoʻnalishlarini muhokama qilish taklif etiladi.|Uchrashuv maqsadi, vaqti va kutilgan natijasini xatga kiriting.
+Kelishuv xati|kelishuv, loyiha, fikr, eʼtiroz|Hujjat loyihasi yuzasidan taklif va eʼtirozlarni yuborishingizni soʻraymiz.|Loyiha versiyasi va javob muddatini aniq koʻrsatib xat yozing.
+Tushuntirish|sabab, holat, dalil, chora|Kechikish sababi qoʻshimcha tekshiruvni talab qiladi.|Kechikish toʻgʻrisida fakt, taxmin va keyingi chorani ajratib yozing.
+Qisqa elektron xat|mavzu, salomlashuv, mazmun, imzo|Hisobotning yangilangan nusxasi ilova qilindi.|60 soʻzdan oshmagan elektron xat yozing. Bitta aniq harakatni soʻrang.
+Xatni tekshirish|adresat, sana, raqam, imzo|Xat yuborilishidan oldin uning rekvizitlari tekshiriladi.|Oldingi xatingizni mazmun, manba, imlo va rekvizitlar boʻyicha tahrir qiling.
+@Rasmiy hujjatlar|Официальные документы
+Maʼlumotnoma|holat, raqam, davr, manba|Joriy davrda 40 ta vazifadan 30 tasi bajarildi.|150 soʻzli maʼlumotnoma yozing: holat, muammo, taklif. Qolgan 10 vazifaning holati nomaʼlumligini belgilang.
+Bildirishnoma|xabar, sabab, oqibat, chora|Rahbariyatga aniqlangan holat yuzasidan axborot beriladi.|Tizimdagi uzilish haqida rahbarga bildirishnoma tayyorlang. Sabab tasdiqlanmagan.
+Bayonnoma|kun tartibi, ishtirokchi, muhokama, qaror|Yigʻilishda ish rejasi muhokama qilindi.|Yigʻilishning shartli bayonnomasini tuzing: sana, qatnashchilar, eshitildi, qaror loyihasi.
+Dalolatnoma|holat, tekshiruv, ishtirokchi, imzo|Tekshiruvda aniqlangan holatlar qayd etildi.|Uchta uskuna tekshirildi, bittasi ishlamadi. Kuzatilgan faktlarni dalolatnomada yozing.
+Buyruq loyihasi|asos, band, masʼul, nazorat|Buyruq loyihasida masʼul va ijro muddati koʻrsatiladi.|Ichki oʻquv mashgʻulotini tashkil etish boʻyicha loyiha tuzing. Tasdiqlangan buyruq sifatida taqdim etmang.
+Topshiriqnoma|vazifa, ijrochi, muddat, natija|Masʼul xodimdan yakuniy maʼlumotnoma taqdim etish soʻraladi.|Maʼlumotlarni tekshirish uchun uchta aniq topshiriq yozing.
+Xulosa|asos, baho, cheklov, tavsiya|Mavjud dalillar yakuniy baho berish uchun yetarli emas.|Bitta loyiha taklifiga 120 soʻzli xulosa yozing. Dalil yetishmasligini koʻrsating.
+Maʼruza|mavzu, kirish, natija, taklif|Bugungi muhokamaning asosiy mavzusi xizmat sifati hisoblanadi.|Ikki daqiqalik maʼruza matnini yozing: muammo, dalil, taklif.
+Yoʻriqnoma|maqsad, tartib, qadam, tekshiruv|Xodim hujjatni saqlashdan oldin majburiy maydonlarni tekshiradi.|Hujjatni roʻyxatga olish boʻyicha besh qadamli yoʻriqnoma yozing.
+Hujjatlar toʻplami|roʻyxat, versiya, ilova, tasdiq|Har bir hujjatning amaldagi nusxasi aniqlashtirildi.|Maʼlumotnoma, xat va bayonnoma loyihasidan iborat toʻplam uchun mundarija tuzing.
+@Ijro nazorati|Исполнение поручений
+Topshiriqni ajratish|topshiriq, ijrochi, muddat, natija|Topshiriqning mazmuni va kutilgan natijasi qayd etiladi.|«Hisobotni yaxshilash» vazifasini tekshiriladigan uchta topshiriqqa ajrating.
+Holat jadvali|bajarilgan, jarayonda, kechikkan, nomaʼlum|40 ta topshiriqdan 30 tasi bajarilgan, 6 tasi jarayonda, 4 tasi kechikkan.|Holat jadvalini tuzing. Jami sonni va har bir ulushni tekshiring.
+Kechikish|muddat, sabab, toʻsiq, chora|Toʻrtta topshiriqning kechikish sababi hali tekshirilmagan.|Rahbarga kechikish haqida xabar yozing. Tasdiqlanmagan sababni taxmin sifatida belgilang.
+Yoʻl xaritasi|bosqich, tadbir, masʼul, mezon|Yoʻl xaritasida har bir tadbirning natijasi va muddati belgilanadi.|Raqamli roʻyxatni joriy etish uchun toʻrt bosqichli yoʻl xaritasi tuzing.
+Haftalik axborot|hafta, natija, muammo, keyingi qadam|Hafta davomida 12 ta vazifadan 9 tasi yakunlandi.|Bajarilish ulushini hisoblang va haftalik qisqa axborot yozing.
+Yigʻilish qarori|band, masʼul, muddat, nazorat|Qaror loyihasidagi har bir band boʻyicha ijrochi va natija belgilanadi.|Yigʻilish uchun uchta qaror bandi loyihasini yozing.
+Bajarilganlik dalili|dalil, fayl, tekshiruv, qabul|Topshiriqning bajarilganligi tegishli dalil bilan tasdiqlanadi.|Hisobot, dastur va tadbir uchun alohida qabul dalillarini taklif qiling.
+Muvofiqlashtirish|hamkor, aloqa, bogʻliqlik, kelishuv|Boʻlimlar oʻrtasidagi bogʻliq vazifalar kelishib olindi.|Uch boʻlim ishtirokidagi vazifalar ketma-ketligini yozing.
+Rahbar uchun ogohlantirish|xavf, oqibat, shoshilinch, qaror|Muddat xavf ostida, chunki zarur maʼlumot hali olinmagan.|60 soʻzli ogohlantirish yozing. Rahbardan talab qilinadigan qarorni ajrating.
+Ijro yakuni|yakun, tekshiruv, natija, qoldiq|Bajarilgan ishlar va ochiq qolgan masalalar alohida koʻrsatildi.|Oylik yakun yozing: 50 vazifa, 38 bajarilgan, 8 jarayonda, 4 kechikkan.
+@Tahliliy yozuv|Аналитические материалы
+Koʻrsatkich|jami, ulush, davr, mezon|60 ta arizadan 48 tasi vaqtida koʻrib chiqildi.|Ulushni hisoblang va maxrajni koʻrsating. Javob: 80 foiz.
+Foiz bandi|oʻsish, pasayish, foiz, foiz bandi|Natija 80 foizdan 90 foizga oshdi.|Farqni va nisbiy oʻsishni ajrating. Javob: 10 foiz bandi; 12,5 foiz nisbiy oʻsish.
+Jadval|ustun, satr, birlik, manba|Jadvalda davr va oʻlchov birligi koʻrsatiladi.|Ikki davr: 60/48 va 60/54. Jami, vaqtida, ulush ustunlari bilan jadval tuzing.
+Dinamikani bayon qilish|dinamika, oʻzgarish, taqqoslash, davr|Oʻz vaqtida bajarilgan ishlar soni 48 tadan 54 taga koʻpaydi.|Raqamlarni saqlagan holda 70 soʻzli tahlil yozing. Sababni toʻqimang.
+Manbani baholash|manba, sana, usul, qamrov|Hisobotdagi raqamning kelib chiqishi tekshirilishi kerak.|Ichki roʻyxat va soʻrovnoma maʼlumotlari uchun tekshiruv savollarini tuzing.
+Sabab va bogʻliqlik|sabab, omil, bogʻliqlik, taxmin|Ikki davrdagi oʻzgarish sababni yakka oʻzi isbotlamaydi.|Natija yaxshilanishining ikki ehtimoliy izohini va tekshirish usulini yozing.
+Xarajat|xarajat, birlik, mablagʻ, tejam|Oʻquv misolida 120 ta xizmat uchun 24 mln soʻm sarflandi.|Bir xizmat xarajatini hisoblang: 200 ming soʻm. Hisoblash doirasini izohlang.
+Xavf tahlili|xavf, ehtimol, taʼsir, chora|Maʼlumotlar toʻliq boʻlmasa, xulosa xato boʻlishi mumkin.|Uchta xavf uchun taʼsir, ehtimol, chora va masʼulni yozing.
+Tavsiya|taklif, dalil, masʼul, muddat|Taklif aniqlangan muammoga va mavjud dalilga bogʻlanadi.|Kechikish holati uchun uchta tavsiya yozing. Har birining dalili va tekshiruv mezonini belgilang.
+Qisqa tahliliy axborot|natija, cheklov, xulosa, qaror|Natija 80 foizdan 90 foizga oʻsdi, ammo sabab aniqlanmagan.|180 soʻzli axborot yozing: vaziyat, hisob, cheklov, qaror soʻrovi.
+@Texnik yozuv va loyiha|ТЗ и проектирование
+Muammo bayoni|muammo, foydalanuvchi, jarayon, dalil|Topshiriqlar turli roʻyxatlarda yuritilishi qidiruvni murakkablashtiradi.|Muammoni yechim taklif qilmasdan 100 soʻzda tasvirlang. Kerakli dalillarni belgilang.
+Loyiha maqsadi|maqsad, natija, mezon, doira|Loyiha maqsadi topshiriq holatini yagona roʻyxatda koʻrishdir.|Maqsad va oʻlchanadigan natijani yozing. Doiradan tashqari ishni ajrating.
+Foydalanuvchi rollari|rahbar, ijrochi, administrator, ruxsat|Ijrochi faqat oʻziga biriktirilgan topshiriqni tahrirlaydi.|Uch rol uchun ruxsatlar jadvalini tuzing.
+Funksional talab|shart, harakat, natija, talab|Topshiriq saqlanganda tizim unga yagona raqam beradi.|Roʻyxatga olish, qidiruv va eslatma uchun uchta tekshiriladigan talab yozing.
+Nofunksional talab|tezlik, ishonchlilik, xavfsizlik, tiklash|Sinov sharoitlari va ishlash mezoni oldindan belgilanadi.|Oʻquv tizimi uchun tezlik, tiklash va kirish nazoratiga oid oʻlchanadigan mezonlar yozing.
+Qabul mezoni|sinov, shart, natija, qabul|Majburiy maydon boʻsh boʻlsa, tizim yozuvni saqlamaydi.|Oldingi uch talabga muvaffaqiyatli va salbiy sinov yozing.
+Maʼlumotlar|maydon, format, manba, tekshiruv|Topshiriq yozuvida raqam, masʼul, muddat va holat saqlanadi.|Maʼlumotlar lugʻatini tuzing: maydon, tur, majburiylik, tekshiruv.
+Integratsiya|tizim, almashinuv, ruxsat, xato|Tashqi tizim bilan almashinuv shartlari alohida kelishiladi.|Bir integratsiya uchun kirish, chiqish, xato holati va xavfsizlikni yozing.
+Sinov rejasi|sinov, holat, kutilgan natija, dalil|Sinov natijasi kutilgan mezon bilan taqqoslanadi.|Beshta sinov holatini tuzing va tekshirish dalilini koʻrsating.
+Texnik topshiriq|maqsad, doira, talab, qabul|Texnik topshiriqda loyiha doirasi va tekshiruv mezonlari oʻzaro mos boʻlishi kerak.|2 sahifali TT loyihasini yozing: maqsad, rollar, talablar, xavfsizlik, qabul, cheklovlar.
+@Strategiya va qaror|Стратегия и решения
+Tadqiqot savoli|savol, doira, usul, dalil|Tadqiqot savoli qanday maʼlumot yigʻilishini belgilaydi.|Davlat xizmatida kechikish boʻyicha uchta tekshiriladigan tadqiqot savolini yozing.
+Huquqiy manba|hujjat, band, tahrir, kuchga kirish|Huquqiy asos hujjatning amaldagi tahriri bilan tekshiriladi.|Lex.uz orqali tegishli hujjatni toping; nomi, raqami, bandi, tahrir sanasini qayd eting. Xulosani tekshirmasdan yozmang.
+Variantlar|variant, mezon, afzallik, kamchilik|Qaror variantlari bir xil mezonlar bilan baholanadi.|A: mavjud jarayon, B: kichik sinov, C: keng joriy etish. Xarajat, muddat, xavf boʻyicha qiyoslang.
+Manfaatdor tomonlar|foydalanuvchi, hamkor, ehtiyoj, masʼul|Manfaatdor tomonlarning ehtiyojlari turlicha boʻlishi mumkin.|Rahbar, xodim va fuqaro ehtiyojlarini yozing. Tekshirish savollarini qoʻshing.
+Ustuvorlik|taʼsir, shoshilinchlik, resurs, ustuvorlik|Resurs cheklanganda vazifalar asoslangan mezon bilan tanlanadi.|Uch vazifaga 1–5 ball bering, mezon va baholash sababini yozing.
+Moliyaviy reja|byudjet, xarajat, taxmin, zaxira|Loyiha xarajatlari taxminlar va manbalar bilan koʻrsatiladi.|Shartli 100 mln soʻmni 4 yoʻnalishga taqsimlang; jami va taxminlarni tekshiring.
+Monitoring|boshlangʻich holat, maqsad, davriylik, manba|Har bir koʻrsatkichning boshlangʻich qiymati va oʻlchash usuli belgilanadi.|Uch koʻrsatkich uchun monitoring pasportini yozing.
+Ssenariy|asosiy, ijobiy, salbiy, shart|Ssenariy natijasi qabul qilingan taxminlarga bogʻliq.|Uch ssenariy uchun taxmin, oqibat va harakat rejasini yozing.
+Qaror uchun yozuv|masala, variant, tavsiya, qaror|Rahbarga muqobil variantlar va asoslangan tavsiya taqdim etiladi.|Bir betlik qaror yozuvi tuzing. Tavsiya va rad etilgan variant sababini ajrating.
+Strategiya|maqsad, yoʻl xaritasi, xavf, nazorat|Strategiya maqsadni tadbir va natija mezoni bilan bogʻlaydi.|3 betlik strategiya loyihasini yozing: holat, maqsad, variant, reja, xavf, monitoring.
+@Yuqori darajadagi hujjatlar|Материалы руководству
+Ijro xulosasi|asosiy natija, qaror, dalil, cheklov|Rahbar uchun xulosada eng muhim natija va qaror soʻrovi ajratiladi.|Oldingi strategiyani 150 soʻzga qisqartiring. Raqam va cheklovni saqlang.
+Mavzu boʻyicha brifing|brifing, savol, javob, dalil|Brifingda tekshirilgan fakt va nomaʼlum masala ajratiladi.|Rahbar uchun beshta ehtimoliy savol va dalillarga tayangan javob tayyorlang.
+Nutq tezislari|tezis, dalil, misol, taklif|Har bir tezis bitta asosiy fikrni ifodalaydi.|3 daqiqalik nutq uchun beshta tezis yozing. Asossiz vaʼda bermang.
+Idoralararo axborot|idoralararo, kelishuv, tafovut, manba|Turli idoralar maʼlumotlari bir xil davr va mezon boʻyicha qiyoslanadi.|Ikki manbada 80 va 85 natija bor. Tafovutni tekshirish rejasini yozing.
+Loyiha portfeli|portfel, holat, xavf, natija|Loyiha holati dalil va aniq mezon asosida baholanadi.|Uchta shartli loyiha uchun holat, muammo, masʼul va keyingi qadam jadvalini tuzing.
+Tahrir va dalillar|daʼvo, manba, xulosa, havola|Har bir muhim daʼvo tekshiriladigan manbaga bogʻlanadi.|Oldingi matningizdan beshta daʼvoni ajrating; manba yoki «tekshirilmagan» belgisini qoʻying.
+Maxfiylik va ehtiyotkorlik|shaxsiy maʼlumot, ruxsat, nusxa, tarqatish|Hujjatdagi ortiqcha shaxsiy maʼlumotlar olib tashlanadi.|Uydirma xodimlar haqidagi matnni shaxssizlantirish rejasini yozing. Haqiqiy maxfiy maʼlumotdan foydalanmang.
+Hisobot arxitekturasi|mundarija, metodika, tahlil, ilova|Hisobotning boʻlimlari tadqiqot savoli va qaror ehtiyojiga mos tuziladi.|Yakuniy 20 betlik ish uchun mundarija va har boʻlimning vazifasini yozing.
+Yakuniy ekspertiza|imlo, hisob, manba, vakolat|Hisobot yuborilishidan oldin til, hisob va manbalar tekshiriladi.|Yakuniy ishni sakkiz mezon boʻyicha tekshiring. Kamida uch tuzatishni izohlang.
+Yakuniy loyiha|hisobot, tahlil, qaror, monitoring|Oʻquv hisobotida natijalar, cheklovlar va asoslangan tavsiyalar bir butun holda bayon qilinadi.|Ilovadagi 20 betlik keysni mustaqil yakunlang. Rahbar uchun bir betlik xulosa va texnik topshiriqni ham tayyorlang.

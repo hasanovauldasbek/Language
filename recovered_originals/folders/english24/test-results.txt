@@ -1,0 +1,304 @@
+303 checks passed. Chromium set_content with emulated localStorage. DOM-event regression checks; real microphone and external audio not verified.
+PASS No startup JS errors
+PASS Level 05 default
+PASS Unique DOM IDs
+PASS Unit 1: vocabulary
+PASS Unit 1: Reading
+PASS Unit 1: Listening
+PASS Unit 1: Grammar
+PASS Unit 1: incomplete mastery blocked
+PASS Unit 2: vocabulary
+PASS Unit 2: Reading
+PASS Unit 2: Listening
+PASS Unit 2: Grammar
+PASS Unit 2: incomplete mastery blocked
+PASS Unit 3: vocabulary
+PASS Unit 3: Reading
+PASS Unit 3: Listening
+PASS Unit 3: Grammar
+PASS Unit 3: incomplete mastery blocked
+PASS Unit 4: vocabulary
+PASS Unit 4: Reading
+PASS Unit 4: Listening
+PASS Unit 4: Grammar
+PASS Unit 4: incomplete mastery blocked
+PASS Unit 5: vocabulary
+PASS Unit 5: Reading
+PASS Unit 5: Listening
+PASS Unit 5: Grammar
+PASS Unit 5: incomplete mastery blocked
+PASS Unit 6: vocabulary
+PASS Unit 6: Reading
+PASS Unit 6: Listening
+PASS Unit 6: Grammar
+PASS Unit 6: incomplete mastery blocked
+PASS Unit 7: vocabulary
+PASS Unit 7: Reading
+PASS Unit 7: Listening
+PASS Unit 7: Grammar
+PASS Unit 7: incomplete mastery blocked
+PASS Unit 8: vocabulary
+PASS Unit 8: Reading
+PASS Unit 8: Listening
+PASS Unit 8: Grammar
+PASS Unit 8: incomplete mastery blocked
+PASS Unit 9: vocabulary
+PASS Unit 9: Reading
+PASS Unit 9: Listening
+PASS Unit 9: Grammar
+PASS Unit 9: incomplete mastery blocked
+PASS Unit 10: vocabulary
+PASS Unit 10: Reading
+PASS Unit 10: Listening
+PASS Unit 10: Grammar
+PASS Unit 10: incomplete mastery blocked
+PASS Recall article
+PASS Recall object
+PASS Recall item
+PASS Recall umbrella stand
+PASS Recall engineer
+PASS Recall artist
+PASS Recall architect
+PASS Recall mechanic
+PASS Recall university
+PASS Recall European
+PASS Recall honour
+PASS Recall honest person
+PASS Recall instrument
+PASS Recall appliance
+PASS Recall container
+PASS Recall device
+PASS Mastery unlocks
+PASS Mastery saved
+PASS AV 1 transcript hidden
+PASS AV 1 scoring
+PASS AV 2 transcript hidden
+PASS AV 2 scoring
+PASS AV 3 transcript hidden
+PASS AV 3 scoring
+PASS AV 4 transcript hidden
+PASS AV 4 scoring
+PASS AV 5 transcript hidden
+PASS AV 5 scoring
+PASS AV 6 transcript hidden
+PASS AV 6 scoring
+PASS AV 7 transcript hidden
+PASS AV 7 scoring
+PASS AV 8 transcript hidden
+PASS AV 8 scoring
+PASS AV 9 transcript hidden
+PASS AV 9 scoring
+PASS AV 10 transcript hidden
+PASS AV 10 scoring
+PASS AV stats
+PASS Audio playback rate
+PASS Wrong spelling
+PASS Correct spelling review
+PASS Spelling rescheduled
+PASS Speaking self-assessment saved
+PASS Speaking draft restored
+PASS Lab 1: four contrasts
+PASS g0101 feedback
+PASS g0101 locked
+PASS g0102 feedback
+PASS g0102 locked
+PASS g0103 feedback
+PASS g0103 locked
+PASS g0104 feedback
+PASS g0104 locked
+PASS g0105 feedback
+PASS g0105 locked
+PASS g0106 feedback
+PASS g0106 locked
+PASS Lab 1: correction
+PASS Lab 1: transfer rubric
+PASS Lab 2: four contrasts
+PASS g0201 feedback
+PASS g0201 locked
+PASS g0202 feedback
+PASS g0202 locked
+PASS g0203 feedback
+PASS g0203 locked
+PASS g0204 feedback
+PASS g0204 locked
+PASS g0205 feedback
+PASS g0205 locked
+PASS g0206 feedback
+PASS g0206 locked
+PASS Lab 2: correction
+PASS Lab 2: transfer rubric
+PASS Lab 3: four contrasts
+PASS g0301 feedback
+PASS g0301 locked
+PASS g0302 feedback
+PASS g0302 locked
+PASS g0303 feedback
+PASS g0303 locked
+PASS g0304 feedback
+PASS g0304 locked
+PASS g0305 feedback
+PASS g0305 locked
+PASS g0306 feedback
+PASS g0306 locked
+PASS Lab 3: correction
+PASS Lab 3: transfer rubric
+PASS Lab 4: four contrasts
+PASS g0401 feedback
+PASS g0401 locked
+PASS g0402 feedback
+PASS g0402 locked
+PASS g0403 feedback
+PASS g0403 locked
+PASS g0404 feedback
+PASS g0404 locked
+PASS g0405 feedback
+PASS g0405 locked
+PASS g0406 feedback
+PASS g0406 locked
+PASS Lab 4: correction
+PASS Lab 4: transfer rubric
+PASS Lab 5: four contrasts
+PASS g0501 feedback
+PASS g0501 locked
+PASS g0502 feedback
+PASS g0502 locked
+PASS g0503 feedback
+PASS g0503 locked
+PASS g0504 feedback
+PASS g0504 locked
+PASS g0505 feedback
+PASS g0505 locked
+PASS g0506 feedback
+PASS g0506 locked
+PASS Lab 5: correction
+PASS Lab 5: transfer rubric
+PASS Lab 6: four contrasts
+PASS g0601 feedback
+PASS g0601 locked
+PASS g0602 feedback
+PASS g0602 locked
+PASS g0603 feedback
+PASS g0603 locked
+PASS g0604 feedback
+PASS g0604 locked
+PASS g0605 feedback
+PASS g0605 locked
+PASS g0606 feedback
+PASS g0606 locked
+PASS Lab 6: correction
+PASS Lab 6: transfer rubric
+PASS Lab 7: four contrasts
+PASS g0701 feedback
+PASS g0701 locked
+PASS g0702 feedback
+PASS g0702 locked
+PASS g0703 feedback
+PASS g0703 locked
+PASS g0704 feedback
+PASS g0704 locked
+PASS g0705 feedback
+PASS g0705 locked
+PASS g0706 feedback
+PASS g0706 locked
+PASS Lab 7: correction
+PASS Lab 7: transfer rubric
+PASS Lab 8: four contrasts
+PASS g0801 feedback
+PASS g0801 locked
+PASS g0802 feedback
+PASS g0802 locked
+PASS g0803 feedback
+PASS g0803 locked
+PASS g0804 feedback
+PASS g0804 locked
+PASS g0805 feedback
+PASS g0805 locked
+PASS g0806 feedback
+PASS g0806 locked
+PASS Lab 8: correction
+PASS Lab 8: transfer rubric
+PASS Lab 9: four contrasts
+PASS g0901 feedback
+PASS g0901 locked
+PASS g0902 feedback
+PASS g0902 locked
+PASS g0903 feedback
+PASS g0903 locked
+PASS g0904 feedback
+PASS g0904 locked
+PASS g0905 feedback
+PASS g0905 locked
+PASS g0906 feedback
+PASS g0906 locked
+PASS Lab 9: correction
+PASS Lab 9: transfer rubric
+PASS Lab 10: four contrasts
+PASS g1001 feedback
+PASS g1001 locked
+PASS g1002 feedback
+PASS g1002 locked
+PASS g1003 feedback
+PASS g1003 locked
+PASS g1004 feedback
+PASS g1004 locked
+PASS g1005 feedback
+PASS g1005 locked
+PASS g1006 feedback
+PASS g1006 locked
+PASS Lab 10: correction
+PASS Lab 10: transfer rubric
+PASS Current score
+PASS Error due
+PASS Review correct
+PASS First attempt preserved
+PASS Review rescheduled
+PASS Ten grammar profiles
+PASS Previous route opens
+PASS Previous daily opens
+PASS Previous words opens
+PASS Previous unit opens
+PASS Previous sources opens
+PASS Previous foundation opens
+PASS Previous daily2 opens
+PASS Previous daily-checkpoint opens
+PASS Previous d2avstudio opens
+PASS Previous city3 opens
+PASS Previous d3avstudio opens
+PASS Previous city-checkpoint opens
+PASS Previous people4 opens
+PASS Previous d4avstudio opens
+PASS Previous people-checkpoint opens
+PASS Previous foundation recall
+PASS Previous daily2 recall
+PASS Previous city3 recall
+PASS Previous people4 recall
+PASS Independent Level 05 stats
+PASS 80 exam items
+PASS Incomplete exam blocked
+PASS Exam full score
+PASS Per-level threshold
+PASS No uncaught JS errors []
+PASS Bad backup rejected
+PASS Bad backup preserves score
+PASS Dialogue MP3 decoded
+PASS Mobile no overflow
+PASS No final JS errors
+PASS 1000 distinct lexical entries
+PASS 220 MP3 files
+PASS 200 word clips match embedded files
+PASS English-International-Level-05-100p.pdf count
+PASS English-International-Level-05-100p.pdf text bounds
+PASS English-Level-05-Answer-Key-10p.pdf count
+PASS English-Level-05-Answer-Key-10p.pdf text bounds
+PASS English-Level-05-AV-Practice-30p.pdf count
+PASS English-Level-05-AV-Practice-30p.pdf text bounds
+PASS English-Level-05-AV-Key-10p.pdf count
+PASS English-Level-05-AV-Key-10p.pdf text bounds
+PASS English-Level-05-Grammar-Lab-40p.pdf count
+PASS English-Level-05-Grammar-Lab-40p.pdf text bounds
+PASS English-Level-05-Grammar-Lab-Key-10p.pdf count
+PASS English-Level-05-Grammar-Lab-Key-10p.pdf text bounds
+PASS English-Levels-01-05-Cumulative-Exam-16p.pdf count
+PASS English-Levels-01-05-Cumulative-Exam-16p.pdf text bounds
+PASS English-Levels-01-05-Cumulative-Key-8p.pdf count
+PASS English-Levels-01-05-Cumulative-Key-8p.pdf text bounds

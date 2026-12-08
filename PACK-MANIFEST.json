@@ -1,0 +1,97 @@
+{
+  "source_master": "LINGUA-STUDIO-MASTER-1.21.zip",
+  "original_count": 5486,
+  "archives": [
+    {
+      "archive": "00-CODEX-CORE.zip",
+      "bytes": 7438526,
+      "sha256": "6675740f6829ea1b010117edbb6ce3e896a45ab60e8210cc6d4daef3f950b728",
+      "original_files": 153,
+      "entries": 199
+    },
+    {
+      "archive": "01-RUSSIAN-5.zip",
+      "bytes": 8407571,
+      "sha256": "5db0affd1fa795a928cdc8dfaee72a9da731d4bfe53442c1df209d3ac8035b6c",
+      "original_files": 44,
+      "entries": 44
+    },
+    {
+      "archive": "02-UZBEK-6.zip",
+      "bytes": 20630761,
+      "sha256": "d61d7342e8a90a6fba9a3b1e71acd273a6f43355dc78df8e7e9ea2c69013164c",
+      "original_files": 79,
+      "entries": 79
+    },
+    {
+      "archive": "03-DAVLAT-PRO.zip",
+      "bytes": 15991626,
+      "sha256": "e429d29b2a7662f8140af74bcf5bacdeb7430a2e33bdc335555c9ec8e751c5d9",
+      "original_files": 228,
+      "entries": 228
+    },
+    {
+      "archive": "04-ENGLISH-FOUNDATION-TO-2.2.zip",
+      "bytes": 34186544,
+      "sha256": "3f026fcc3696b07837d5a865a25e67fd2f56a4e3dd5b35e1d612b2465aabae6a",
+      "original_files": 892,
+      "entries": 892
+    },
+    {
+      "archive": "05-ENGLISH-2.3-2.4.zip",
+      "bytes": 47714416,
+      "sha256": "4289212e0a091f3ae30d2ea9dcaf27fa71e4466d450e1dc40865b07f72a720b6",
+      "original_files": 598,
+      "entries": 598
+    },
+    {
+      "archive": "06-GRAMMAR-HISTORY-2.4.1-2.4.5.zip",
+      "bytes": 47386319,
+      "sha256": "c120e1c572a7d8b3fedc831276d86561f1bc15b384bded7911cf6dbd3ba1c15e",
+      "original_files": 652,
+      "entries": 652
+    },
+    {
+      "archive": "07-GRAMMAR-HISTORY-2.4.6.zip",
+      "bytes": 25831404,
+      "sha256": "f21beb4b69c6f8f4f1d6b1b5803ee297a3947bcb132ea2dd43cf01649efe7263",
+      "original_files": 403,
+      "entries": 403
+    },
+    {
+      "archive": "08-GRAMMAR-HISTORY-2.4.7.zip",
+      "bytes": 32166389,
+      "sha256": "225d46f26e6ca7c6aac7a84cd45b40b3141f6f649224e6385edbc0d8697f8b79",
+      "original_files": 490,
+      "entries": 490
+    },
+    {
+      "archive": "09-GRAMMAR-HISTORY-2.4.8.zip",
+      "bytes": 38136775,
+      "sha256": "e26b8e20b37428fff9ff11a1f6a6e0614790712b3b402d817718e8eaa79ac96b",
+      "original_files": 576,
+      "entries": 576
+    },
+    {
+      "archive": "10-GRAMMAR-HISTORY-2.4.9.zip",
+      "bytes": 44722518,
+      "sha256": "06894023257e9db0b2904f2c434338a0b49ac7c6ace7f62df8147dd5ee9db997",
+      "original_files": 674,
+      "entries": 674
+    },
+    {
+      "archive": "11-GRAMMAR-2.4.10-PARTS-01-13.zip",
+      "bytes": 20683438,
+      "sha256": "44e6a78876168d71301a4f4138a065be9a17577a63ef453b1c66f1ad51ce750b",
+      "original_files": 304,
+      "entries": 304
+    },
+    {
+      "archive": "12-GRAMMAR-2.4.10-PARTS-14-25.zip",
+      "bytes": 38487870,
+      "sha256": "b71a97a311f85a53f987a8216054a18d013974ffcf74893bcbddd666c47a848c",
+      "original_files": 393,
+      "entries": 393
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+﻿unit,id,word,meaning_ru,example
+1,l05u01w01,article,артикль,An article can change the meaning.
+1,l05u01w02,object,предмет,I found an object on the desk.
+1,l05u01w03,item,"единица, предмет",The item is on sale.
+1,l05u01w04,umbrella stand,подставка для зонтов,There is an umbrella stand by the door.
+1,l05u01w05,engineer,инженер,She is an engineer.
+1,l05u01w06,artist,художник,An artist lives here.
+1,l05u01w07,architect,архитектор,We met an architect.
+1,l05u01w08,mechanic,механик,The mechanic fixed the car.
+1,l05u01w09,university,университет,He works at a university.
+1,l05u01w10,European,европейский,It is a European company.
+1,l05u01w11,honour,честь,It is an honour to be here.
+1,l05u01w12,honest person,честный человек,An honest person tells the truth.
+1,l05u01w13,instrument,инструмент,This is a musical instrument.
+1,l05u01w14,appliance,бытовой прибор,The appliance is switched off.
+1,l05u01w15,container,контейнер,I need a container for the parts.
+1,l05u01w16,device,устройство,The device is under the table.
+1,l05u01w17,visitor centre,центр для посетителей,There is a visitor centre near the lake.
+1,l05u01w18,entrance hall,вестибюль,We met in the entrance hall.
+1,l05u01w19,region,регион,The region is growing.
+1,l05u01w20,capital,столица,The capital has a large airport.
+2,l05u02w01,information,информация,We need some information.
+2,l05u02w02,equipment,оборудование,The equipment is new.
+2,l05u02w03,furniture,мебель,There is some furniture in the room.
+2,l05u02w04,transportation,транспортные перевозки,Transportation costs money.
+2,l05u02w05,research,исследовательская деятельность,Research takes time.
+2,l05u02w06,knowledge,знания,Knowledge grows with practice.
+2,l05u02w07,literature,литература,She studies English literature.
+2,l05u02w08,luggage tag,багажная бирка,I need a luggage tag.
+2,l05u02w09,material,материал,This material is strong.
+2,l05u02w10,resource,ресурс,Water is a valuable resource.
+2,l05u02w11,wood,древесина,The table is made of wood.
+2,l05u02w12,metal,металл,The frame is made of metal.
+2,l05u02w13,plastic,пластик,We recycle plastic.
+2,l05u02w14,fabric,ткань,This fabric is soft.
+2,l05u02w15,cloth,"ткань, тряпка",Use a clean cloth.
+2,l05u02w16,flour,мука,We need some flour.
+2,l05u02w17,butter,сливочное масло,There is some butter in the fridge.
+2,l05u02w18,chewing gum,жевательная резинка,There is some chewing gum in the packet.
+2,l05u02w19,loaf,буханка,I bought a loaf of bread.
+2,l05u02w20,packet,пакет,She opened a packet of flour.
+3,l05u03w01,quantity,количество,We need a larger quantity.
+3,l05u03w02,portion,порция,I would like a small portion.
+3,l05u03w03,litre,литр,We need a litre of milk.
+3,l05u03w04,gram,грамм,Add one gram of salt.
+3,l05u03w05,kilogram,килограмм,The bag weighs a kilogram.
+3,l05u03w06,percent,процент,Ten percent of the budget is reserved.
+3,l05u03w07,half,половина,Half of the seats are empty.
+3,l05u03w08,quarter,четверть,A quarter of the room is free.
+3,l05u03w09,several,несколько,Several people are waiting.
+3,l05u03w10,fewer,меньше (исчисляемые),We need fewer chairs.
+3,l05u03w11,less,меньше (неисчисляемые),We need less sugar.
+3,l05u03w12,plenty,"много, в достатке",There is plenty of space.
+3,l05u03w13,enough,достаточно,We have enough food.
+3,l05u03w14,extra,дополнительный,We need an extra table.
+3,l05u03w15,supply,"запас, снабжение",The supply of water is limited.
+3,l05u03w16,stock,запас товара,The shop has enough stock.
+3,l05u03w17,shortage,нехватка,There is a shortage of staff.
+3,l05u03w18,surplus,излишек,We have a surplus of paper.
+3,l05u03w19,measure,измерять,Measure the length first.
+3,l05u03w20,capacity,вместимость,The hall has a capacity of fifty.
+4,l05u04w01,mine,"мой, моя вещь",The red folder is mine.
+4,l05u04w02,yours,"твой, ваш",Is this pencil yours?
+4,l05u04w03,hers,её (принадлежность),The blue bag is hers.
+4,l05u04w04,ours,наш,The larger room is ours.
+4,l05u04w05,theirs,их,The tickets are theirs.
+4,l05u04w06,myself,"сам, себя",I made it myself.
+4,l05u04w07,yourself,"сам, себя",Please introduce yourself.
+4,l05u04w08,himself,"сам, себя",He hurt himself.
+4,l05u04w09,herself,"сама, себя",She wrote it herself.
+4,l05u04w10,ourselves,"сами, себя",We prepared it ourselves.
+4,l05u04w11,themselves,"сами, себя",They introduced themselves.
+4,l05u04w12,owner,владелец,The owner is waiting outside.
+4,l05u04w13,belong,принадлежать,These keys belong to me.
+4,l05u04w14,property,имущество,This is private property.
+4,l05u04w15,possess,владеть,They possess useful skills.
+4,l05u04w16,shared,общий,This is a shared space.
+4,l05u04w17,private,частный,The garden is private.
+4,l05u04w18,individual,отдельный человек,Each individual has a task.
+4,l05u04w19,each,каждый,Each student has a pen.
+4,l05u04w20,mutual,взаимный,We have mutual respect.
+5,l05u05w01,accurate,точный,The figures are accurate.
+5,l05u05w02,accurately,точно,She measured the table accurately.
+5,l05u05w03,precise,"точный, чёткий",Give a precise answer.
+5,l05u05w04,precisely,точно,He explained the rule precisely.
+5,l05u05w05,rapid,быстрый,The city has seen rapid growth.
+5,l05u05w06,rapidly,быстро,The city is growing rapidly.
+5,l05u05w07,slow,медленный,The service is slow today.
+5,l05u05w08,slowly,медленно,Please speak slowly.
+5,l05u05w09,soft,мягкий,The blanket is soft.
+5,l05u05w10,softly,"тихо, мягко",She spoke softly.
+5,l05u05w11,clear,ясный,The instructions are clear.
+5,l05u05w12,clearly,ясно,Please speak clearly.
+5,l05u05w13,correctly,правильно,He answered correctly.
+5,l05u05w14,carefully,внимательно,Read the label carefully.
+5,l05u05w15,fluently,бегло,She speaks English fluently.
+5,l05u05w16,fluent,беглый,He is fluent in English.
+5,l05u05w17,quality,качество,The quality is good.
+5,l05u05w18,performance,результативность,We reviewed the team's performance.
+5,l05u05w19,efficient,эффективный,This method is efficient.
+5,l05u05w20,efficiently,эффективно,The team works efficiently.
+6,l05u06w01,wide,широкий,The street is wide.
+6,l05u06w02,narrow,узкий,This path is narrow.
+6,l05u06w03,deep,глубокий,The river is deep.
+6,l05u06w04,shallow,мелкий,The pool is shallow.
+6,l05u06w05,heavy,тяжёлый,The box is heavy.
+6,l05u06w06,lightweight,лёгкий по весу,This bag is lightweight.
+6,l05u06w07,strong,"сильный, прочный",The shelf is strong.
+6,l05u06w08,weak,слабый,The signal is weak.
+6,l05u06w09,reliable,надёжный,This machine is reliable.
+6,l05u06w10,practical,практичный,The smaller car is practical.
+6,l05u06w11,useful,полезный,This chart is useful.
+6,l05u06w12,useless,бесполезный,The broken tool is useless.
+6,l05u06w13,modern,современный,The building is modern.
+6,l05u06w14,traditional,традиционный,They make traditional bread.
+6,l05u06w15,simple,простой,The design is simple.
+6,l05u06w16,complex,сложный,The process is complex.
+6,l05u06w17,cheaply,дёшево,We can travel cheaply by bus.
+6,l05u06w18,value,ценность,The second option offers good value.
+6,l05u06w19,feature,характеристика,Safety is an important feature.
+6,l05u06w20,criteria,критерии,We have three criteria for the decision.
+7,l05u07w01,obligation,обязанность,We have an obligation to help.
+7,l05u07w02,permission,разрешение,You need permission to enter.
+7,l05u07w03,prohibition,запрет,The sign shows a prohibition.
+7,l05u07w04,mandatory,обязательный,The safety course is mandatory.
+7,l05u07w05,optional,необязательный,The second activity is optional.
+7,l05u07w06,necessary,необходимый,A helmet is necessary here.
+7,l05u07w07,unnecessary,ненужный,This step is unnecessary.
+7,l05u07w08,allowed,разрешённый,Visitors are allowed inside.
+7,l05u07w09,forbidden,запрещённый,Smoking is forbidden here.
+7,l05u07w10,protect,защищать,Wear gloves to protect your hands.
+7,l05u07w11,helmet,шлем,You must wear a helmet.
+7,l05u07w12,gloves,перчатки,You should wear gloves.
+7,l05u07w13,mask,маска,You need a mask for this task.
+7,l05u07w14,warning,предупреждение,Read the warning carefully.
+7,l05u07w15,instruction,инструкция,Follow the instruction.
+7,l05u07w16,procedure,процедура,The procedure is simple.
+7,l05u07w17,regulation,нормативное правило,We must follow the regulation.
+7,l05u07w18,policy,"политика, правило",Read the company policy.
+7,l05u07w19,compulsory,обязательный,Attendance is compulsory.
+7,l05u07w20,permission slip,письменное разрешение,Bring a permission slip.
+8,l05u08w01,enquiry,запрос,I have an enquiry about the course.
+8,l05u08w02,interview,собеседование,The interview begins at noon.
+8,l05u08w03,respond,отвечать,Please respond to the question.
+8,l05u08w04,verify,"проверять, подтверждать",We need to verify the details.
+8,l05u08w05,confirmation,подтверждение,We need written confirmation.
+8,l05u08w06,exact,точный,What is the exact date?
+8,l05u08w07,specific,конкретный,Ask a specific question.
+8,l05u08w08,general,общий,This is a general question.
+8,l05u08w09,relevant,относящийся к делу,Is this fact relevant?
+8,l05u08w10,irrelevant,не относящийся к делу,That detail is irrelevant.
+8,l05u08w11,missing detail,недостающая деталь,We need the missing detail.
+8,l05u08w12,source,источник,What is the source of this information?
+8,l05u08w13,fact,факт,Is that a fact?
+8,l05u08w14,proof,доказательство,Do you have proof?
+8,l05u08w15,doubt,сомнение,I have a doubt about the figures.
+8,l05u08w16,assume,предполагать,Do not assume the answer.
+8,l05u08w17,assumption,предположение,The plan rests on an assumption.
+8,l05u08w18,uncertain,неуверенный,I am uncertain about the date.
+8,l05u08w19,certainty,уверенность,We cannot answer with certainty.
+8,l05u08w20,inquiry form,форма запроса,Please fill in the inquiry form.
+9,l05u09w01,above,над,The clock is above the door.
+9,l05u09w02,below,ниже,The label is below the screen.
+9,l05u09w03,beneath,под,The box is beneath the shelf.
+9,l05u09w04,beside,рядом,The chair is beside the window.
+9,l05u09w05,within,в пределах,Finish within an hour.
+9,l05u09w06,beyond,за пределами,The park is beyond the bridge.
+9,l05u09w07,towards,по направлению к,Walk towards the station.
+9,l05u09w08,through,"через, сквозь",Walk through the entrance.
+9,l05u09w09,along,вдоль,Walk along the river.
+9,l05u09w10,against,"прислонившись к, против",The ladder is against the wall.
+9,l05u09w11,onto,на (движение),Put the box onto the shelf.
+9,l05u09w12,into,внутрь,Put the documents into the folder.
+9,l05u09w13,out of,из,Take the key out of the bag.
+9,l05u09w14,around,вокруг,Walk around the building.
+9,l05u09w15,during,во время,Do not talk during the test.
+9,l05u09w16,since,с (момента),The shop has been open since nine.
+9,l05u09w17,until,до,Wait until noon.
+9,l05u09w18,throughout,на протяжении,The office is open throughout the week.
+9,l05u09w19,via,"через, посредством",Send the document via email.
+9,l05u09w20,per,"на, за единицу",The price is ten dollars per person.
+10,l05u10w01,avoid,избегать,Avoid making the same mistake.
+10,l05u10w02,refuse,отказываться,He refused to sign the form.
+10,l05u10w03,manage,"суметь, управлять",She managed to finish on time.
+10,l05u10w04,fail,не суметь,He failed to answer the question.
+10,l05u10w05,offer assistance,предложить помощь,We can offer assistance.
+10,l05u10w06,practise,практиковаться,She practises speaking daily.
+10,l05u10w07,keep,"продолжать, хранить",Keep working on the task.
+10,l05u10w08,stop doing,прекратить действие,Please stop doing that.
+10,l05u10w09,continue,продолжать,We can continue working.
+10,l05u10w10,allow,разрешать,They allow visitors to enter.
+10,l05u10w11,prevent,предотвращать,The lock prevents people from entering.
+10,l05u10w12,encourage,поощрять,We encourage students to read.
+10,l05u10w13,persuade,убеждать,She persuaded him to join.
+10,l05u10w14,refuse permission,отказать в разрешении,They may refuse permission.
+10,l05u10w15,intend to,намереваться,I intend to apply next week.
+10,l05u10w16,consider doing,рассматривать возможность,We will consider doing the work ourselves.
+10,l05u10w17,finish doing,закончить действие,Finish doing your homework first.
+10,l05u10w18,worth,"стоящий, достойный",The book is worth reading.
+10,l05u10w19,capable,способный,She is capable of leading the team.
+10,l05u10w20,independent,самостоятельный,He is an independent learner.

@@ -1,0 +1,2901 @@
+[
+  {
+    "en": "A or an: sound",
+    "ru": "A и an: выбор по звуку",
+    "n": 1,
+    "questions": [
+      {
+        "id": "u01-01",
+        "typ": "F",
+        "q": "___ apple (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-02",
+        "typ": "F",
+        "q": "___ useful tool (a/an)",
+        "a": "a",
+        "why": "Useful начинается с /j/.",
+        "words": []
+      },
+      {
+        "id": "u01-03",
+        "typ": "F",
+        "q": "___ honest person (a/an)",
+        "a": "an",
+        "why": "H не произносится.",
+        "words": []
+      },
+      {
+        "id": "u01-04",
+        "typ": "F",
+        "q": "___ European city (a/an)",
+        "a": "a",
+        "why": "Первый звук /j/.",
+        "words": []
+      },
+      {
+        "id": "u01-05",
+        "typ": "F",
+        "q": "___ interesting idea (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-06",
+        "typ": "T",
+        "q": "a book → add old",
+        "a": "an old book",
+        "why": "Артикль зависит от old.",
+        "words": []
+      },
+      {
+        "id": "u01-07",
+        "typ": "T",
+        "q": "an idea → add useful",
+        "a": "a useful idea",
+        "why": "Первый звук /j/.",
+        "words": []
+      },
+      {
+        "id": "u01-08",
+        "typ": "T",
+        "q": "a report → add urgent",
+        "a": "an urgent report",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-09",
+        "typ": "T",
+        "q": "an office → add small",
+        "a": "a small office",
+        "why": "Согласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-10",
+        "typ": "RQ",
+        "q": "Who did I meet? (an engineer/a doctor)",
+        "a": "an engineer",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-11",
+        "typ": "RQ",
+        "q": "Where does she work?",
+        "a": "a university",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-12",
+        "typ": "RQ",
+        "q": "What do we need? (a useful tool/an old tool)",
+        "a": "a useful tool",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-13",
+        "typ": "LQ",
+        "q": "What do I have? (an appointment/a ticket)",
+        "a": "an appointment",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-14",
+        "typ": "LQ",
+        "q": "How long does it take?",
+        "a": "an hour",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-15",
+        "typ": "LQ",
+        "q": "What do I need?",
+        "a": "a pen",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u01-16",
+        "typ": "X",
+        "q": "___ umbrella (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-17",
+        "typ": "X",
+        "q": "___ one-way street (a/an)",
+        "a": "a",
+        "why": "One начинается с /w/.",
+        "words": []
+      },
+      {
+        "id": "u01-18",
+        "typ": "X",
+        "q": "___ unusual request (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "I met an engineer yesterday.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "engineer",
+          "yesterday.",
+          "I",
+          "an",
+          "met"
+        ]
+      },
+      {
+        "id": "u01-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "She works at a university.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "a",
+          "university.",
+          "works",
+          "at"
+        ]
+      },
+      {
+        "id": "u01-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "She gave me an interesting idea.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "She",
+          "an",
+          "me",
+          "idea.",
+          "gave",
+          "interesting"
+        ]
+      },
+      {
+        "id": "u01-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "We need a useful tool.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "tool.",
+          "useful",
+          "a",
+          "need",
+          "We"
+        ]
+      },
+      {
+        "id": "u01-23",
+        "typ": "E",
+        "q": "a apple  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u01-24",
+        "typ": "E",
+        "q": "an useful tool  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "a",
+        "why": "Useful начинается с /j/.",
+        "words": []
+      },
+      {
+        "id": "u01-25",
+        "typ": "E",
+        "q": "a honest person  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "an",
+        "why": "H не произносится.",
+        "words": []
+      },
+      {
+        "id": "u01-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I have an appointment.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "an",
+        "hour",
+        "H в hour не произносится."
+      ],
+      [
+        "a",
+        "university",
+        "Первый звук /j/ — согласный."
+      ],
+      [
+        "an",
+        "old printer",
+        "Первый звук old — гласный."
+      ]
+    ],
+    "contrast": [
+      [
+        "an hour",
+        "a hour",
+        "H в hour не произносится."
+      ],
+      [
+        "a university",
+        "an university",
+        "Первый звук /j/ — согласный."
+      ],
+      [
+        "an old printer",
+        "a old printer",
+        "Первый звук old — гласный."
+      ]
+    ],
+    "rule": "A/an употребляется перед исчисляемым существительным в единственном числе, когда речь идёт об одном представителе класса. Выбор зависит от первого произносимого звука следующего слова, а не буквы: an hour, a university. Если есть прилагательное, учитывайте его звук: an old book, a useful book.",
+    "reading": [
+      "A new colleague",
+      "I met an engineer yesterday. She works at a university. She gave me an interesting idea. We need a useful tool."
+    ],
+    "listening": "I have an appointment. It takes an hour. I need a pen.",
+    "S": [
+      "Представьте нового коллегу и назовите три предмета с a/an. Объясните выбор по звуку.",
+      "He is an engineer. He has a laptop, an umbrella and a useful notebook."
+    ],
+    "W": [
+      "Напишите четыре предложения с a/an, включая hour, university и одно прилагательное.",
+      "I study at a university. I have an hour. I read an interesting book. I need a useful tool."
+    ]
+  },
+  {
+    "en": "First mention and reference",
+    "ru": "Первое упоминание и повторная ссылка",
+    "n": 2,
+    "questions": [
+      {
+        "id": "u02-01",
+        "typ": "F",
+        "q": "I bought ___ book yesterday. (a/the) (впервые)",
+        "a": "a",
+        "why": "Новый предмет.",
+        "words": []
+      },
+      {
+        "id": "u02-02",
+        "typ": "F",
+        "q": "___ book I bought is on the desk. (A/The)",
+        "a": "The",
+        "why": "Идентифицирует уточнение.",
+        "words": []
+      },
+      {
+        "id": "u02-03",
+        "typ": "F",
+        "q": "She saw a car. ___ car was red. (A/The)",
+        "a": "The",
+        "why": "Тот же автомобиль.",
+        "words": []
+      },
+      {
+        "id": "u02-04",
+        "typ": "F",
+        "q": "We received ___ letter from a new client. (a/the) (впервые)",
+        "a": "a",
+        "why": "Новый предмет.",
+        "words": []
+      },
+      {
+        "id": "u02-05",
+        "typ": "F",
+        "q": "I found a file. ___ file contains notes. (A/The)",
+        "a": "The",
+        "why": "Тот же файл.",
+        "words": []
+      },
+      {
+        "id": "u02-06",
+        "typ": "T",
+        "q": "I bought a bag. ___ bag is blue. (тот же предмет)",
+        "a": "The bag is blue.",
+        "why": "Повторная ссылка.",
+        "words": []
+      },
+      {
+        "id": "u02-07",
+        "typ": "T",
+        "q": "He opened a box. ___ box was empty. (тот же предмет)",
+        "a": "The box was empty.",
+        "why": "Известная коробка.",
+        "words": []
+      },
+      {
+        "id": "u02-08",
+        "typ": "T",
+        "q": "She wrote a message. ___ message was short. (тот же)",
+        "a": "The message was short.",
+        "why": "The.",
+        "words": []
+      },
+      {
+        "id": "u02-09",
+        "typ": "T",
+        "q": "I saw a bird. ___ bird flew away. (тот же)",
+        "a": "The bird flew away.",
+        "why": "The.",
+        "words": []
+      },
+      {
+        "id": "u02-10",
+        "typ": "RQ",
+        "q": "Who arrived? (a courier/a manager)",
+        "a": "a courier",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-11",
+        "typ": "RQ",
+        "q": "What did the courier bring?",
+        "a": "a parcel",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-12",
+        "typ": "RQ",
+        "q": "Who opened the parcel?",
+        "a": "a colleague",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-13",
+        "typ": "LQ",
+        "q": "Who entered? (a visitor/a director)",
+        "a": "a visitor",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-14",
+        "typ": "LQ",
+        "q": "What did the visitor ask?",
+        "a": "a question",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-15",
+        "typ": "LQ",
+        "q": "What was the question about?",
+        "a": "a form",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u02-16",
+        "typ": "X",
+        "q": "We met a driver. ___ driver was friendly. (A/The)",
+        "a": "The",
+        "why": "Та же личность.",
+        "words": []
+      },
+      {
+        "id": "u02-17",
+        "typ": "X",
+        "q": "I need ___ new pen. (a/the) (любой подходящий)",
+        "a": "a",
+        "why": "Не идентифицирован.",
+        "words": []
+      },
+      {
+        "id": "u02-18",
+        "typ": "X",
+        "q": "She bought an umbrella. ___ umbrella is green. (An/The)",
+        "a": "The",
+        "why": "Та же вещь.",
+        "words": []
+      },
+      {
+        "id": "u02-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "A courier arrived at noon.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "noon.",
+          "at",
+          "A",
+          "courier",
+          "arrived"
+        ]
+      },
+      {
+        "id": "u02-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The courier brought a parcel.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "parcel.",
+          "a",
+          "courier",
+          "The",
+          "brought"
+        ]
+      },
+      {
+        "id": "u02-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The parcel was heavy.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "heavy.",
+          "The",
+          "was",
+          "parcel"
+        ]
+      },
+      {
+        "id": "u02-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "A colleague opened the parcel.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "opened",
+          "parcel.",
+          "A",
+          "the",
+          "colleague"
+        ]
+      },
+      {
+        "id": "u02-23",
+        "typ": "E",
+        "q": "I bought the book yesterday.  (впервые) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "a",
+        "why": "Новый предмет.",
+        "words": []
+      },
+      {
+        "id": "u02-24",
+        "typ": "E",
+        "q": "A book I bought is on the desk.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "The",
+        "why": "Идентифицирует уточнение.",
+        "words": []
+      },
+      {
+        "id": "u02-25",
+        "typ": "E",
+        "q": "She saw a car. A car was red.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "The",
+        "why": "Тот же автомобиль.",
+        "words": []
+      },
+      {
+        "id": "u02-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "A visitor entered the office.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "I saw a dog.",
+        "The dog was black.",
+        "The указывает на того же пса; a может ввести другого."
+      ],
+      [
+        "We found a",
+        "key. The key fits.",
+        "The — найденный ключ."
+      ],
+      [
+        "I read a report.",
+        "The report was useful.",
+        "Повторная ссылка на тот же отчёт."
+      ]
+    ],
+    "contrast": [
+      [
+        "I saw a dog. The dog was black.",
+        "I saw a dog. A dog was black.",
+        "The указывает на того же пса; a может ввести другого."
+      ],
+      [
+        "We found a key. The key fits.",
+        "We found a key. A key fits.",
+        "The — найденный ключ."
+      ],
+      [
+        "I read a report. The report was useful.",
+        "I read a report. A report was useful.",
+        "Повторная ссылка на тот же отчёт."
+      ]
+    ],
+    "rule": "A/an вводит одного пока не идентифицированного участника или предмет; the указывает на идентифицируемый объект. После первого упоминания обычно используется the, если речь о том же объекте. Однако первое упоминание может иметь the, если предмет уже понятен из ситуации. Повторное упоминание другого предмета может снова требовать a/an.",
+    "reading": [
+      "A parcel at reception",
+      "A courier arrived at noon. The courier brought a parcel. The parcel was heavy. A colleague opened the parcel."
+    ],
+    "listening": "A visitor entered the office. The visitor asked a question. The question was about a form.",
+    "S": [
+      "Расскажите короткую историю о найденной вещи. Введите её с a/an, затем дважды используйте the.",
+      "I found a key. The key was on the floor. I gave the key to a colleague."
+    ],
+    "W": [
+      "Напишите мини-историю о посылке, введите два предмета и повторно обозначьте их.",
+      "A courier brought a parcel and a letter. The parcel was heavy. The letter was short. I signed a form."
+    ]
+  },
+  {
+    "en": "Identifiable objects",
+    "ru": "Определённость из ситуации",
+    "n": 3,
+    "questions": [
+      {
+        "id": "u03-01",
+        "typ": "F",
+        "q": "Please turn off ___ light. (a/the) (единственный свет в комнате)",
+        "a": "the",
+        "why": "Из ситуации понятно.",
+        "words": []
+      },
+      {
+        "id": "u03-02",
+        "typ": "F",
+        "q": "___ woman who called me is here. (A/The) (конкретная)",
+        "a": "The",
+        "why": "Идентифицирующее уточнение.",
+        "words": []
+      },
+      {
+        "id": "u03-03",
+        "typ": "F",
+        "q": "Where is ___ entrance to this building? (an/the) (единственный вход)",
+        "a": "the",
+        "why": "Уникальность в контексте.",
+        "words": []
+      },
+      {
+        "id": "u03-04",
+        "typ": "F",
+        "q": "She is ___ member of the team. (a/the) (одна из многих)",
+        "a": "a",
+        "why": "Один представитель.",
+        "words": []
+      },
+      {
+        "id": "u03-05",
+        "typ": "F",
+        "q": "Please pass me ___ file on your desk. (a/the) (единственный файл)",
+        "a": "the",
+        "why": "Определённое уточнение.",
+        "words": []
+      },
+      {
+        "id": "u03-06",
+        "typ": "T",
+        "q": "a door → конкретная дверь в этой комнате",
+        "a": "the door",
+        "why": "Общая ситуация.",
+        "words": []
+      },
+      {
+        "id": "u03-07",
+        "typ": "T",
+        "q": "a report → отчёт, который мы обсуждали (use we discussed)",
+        "a": "the report we discussed",
+        "why": "Идентифицирующий оборот.",
+        "words": []
+      },
+      {
+        "id": "u03-08",
+        "typ": "T",
+        "q": "a person → человек у окна (use by the window)",
+        "a": "the person by the window",
+        "why": "Из ситуации понятно.",
+        "words": []
+      },
+      {
+        "id": "u03-09",
+        "typ": "T",
+        "q": "a director → директор этой школы (use of this school)",
+        "a": "the director of this school",
+        "why": "Уникальная должность в рамках школы.",
+        "words": []
+      },
+      {
+        "id": "u03-10",
+        "typ": "RQ",
+        "q": "What is locked? (the door/the drawer)",
+        "a": "the door",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-11",
+        "typ": "RQ",
+        "q": "Where is the key?",
+        "a": "in the top drawer",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-12",
+        "typ": "RQ",
+        "q": "Who is waiting outside?",
+        "a": "a visitor",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-13",
+        "typ": "LQ",
+        "q": "What is broken? (the lift/the door)",
+        "a": "the lift",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-14",
+        "typ": "LQ",
+        "q": "Where are the stairs? (on the left/on the right)",
+        "a": "on the left",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-15",
+        "typ": "LQ",
+        "q": "Who is coming?",
+        "a": "a technician",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u03-16",
+        "typ": "X",
+        "q": "Please open ___ window next to you. (a/the) (единственное рядом)",
+        "a": "the",
+        "why": "Из ситуации понятно.",
+        "words": []
+      },
+      {
+        "id": "u03-17",
+        "typ": "X",
+        "q": "She is ___ employee of this company. (an/the) (одна из многих)",
+        "a": "an",
+        "why": "Представитель класса.",
+        "words": []
+      },
+      {
+        "id": "u03-18",
+        "typ": "X",
+        "q": "___ address you sent is correct. (An/The)",
+        "a": "The",
+        "why": "Идентифицирующий оборот.",
+        "words": []
+      },
+      {
+        "id": "u03-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The door to our meeting room is locked.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "locked.",
+          "meeting",
+          "to",
+          "door",
+          "room",
+          "is",
+          "our",
+          "The"
+        ]
+      },
+      {
+        "id": "u03-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The key is in the top drawer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "drawer.",
+          "top",
+          "is",
+          "in",
+          "the",
+          "The",
+          "key"
+        ]
+      },
+      {
+        "id": "u03-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The director of this office will arrive at ten.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "arrive",
+          "will",
+          "ten.",
+          "The",
+          "of",
+          "office",
+          "this",
+          "director",
+          "at"
+        ]
+      },
+      {
+        "id": "u03-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "A visitor is waiting outside.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "outside.",
+          "visitor",
+          "A",
+          "waiting",
+          "is"
+        ]
+      },
+      {
+        "id": "u03-23",
+        "typ": "E",
+        "q": "Please turn off a light.  (единственный свет в комнате) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "the",
+        "why": "Из ситуации понятно.",
+        "words": []
+      },
+      {
+        "id": "u03-24",
+        "typ": "E",
+        "q": "A woman who called me is here.  (конкретная) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "The",
+        "why": "Идентифицирующее уточнение.",
+        "words": []
+      },
+      {
+        "id": "u03-25",
+        "typ": "E",
+        "q": "Where is an entrance to this building?  (единственный вход) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "the",
+        "why": "Уникальность в контексте.",
+        "words": []
+      },
+      {
+        "id": "u03-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The lift in this building is broken.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Close",
+        "the door.",
+        "The — понятная дверь; a — любая из нескольких."
+      ],
+      [
+        "the director",
+        "of this school",
+        "Конкретная должность и неопределённый представитель."
+      ],
+      [
+        "the key",
+        "on this table",
+        "Идентифицируемый ключ или один из возможных."
+      ]
+    ],
+    "contrast": [
+      [
+        "Close the door.",
+        "Close a door.",
+        "The — понятная дверь; a — любая из нескольких."
+      ],
+      [
+        "the director of this school",
+        "a director of a school",
+        "Конкретная должность и неопределённый представитель."
+      ],
+      [
+        "the key on this table",
+        "a key on a table",
+        "Идентифицируемый ключ или один из возможных."
+      ]
+    ],
+    "rule": "The используется, когда адресат может определить, какой предмет имеется в виду: по общей ситуации, уточняющему обороту или уникальности в данном контексте. Не каждый оборот с of автоматически требует the: a member of the team — один из участников. Для уникального предмета уточните рамку: the director of this school.",
+    "reading": [
+      "Preparing a meeting",
+      "The door to our meeting room is locked. The key is in the top drawer. The director of this office will arrive at ten. A visitor is waiting outside."
+    ],
+    "listening": "The lift in this building is broken. The stairs are on the left. A technician is coming.",
+    "S": [
+      "Объясните гостю, где находятся конкретные предметы в комнате. Используйте the и одно a.",
+      "The door is on the right. The key is on the desk. A visitor is outside."
+    ],
+    "W": [
+      "Напишите короткую инструкцию для посетителя, используя три определённых объекта.",
+      "Use the entrance on the left. Take the lift to the second floor. Ask for the director's office."
+    ]
+  },
+  {
+    "en": "Zero article and general reference",
+    "ru": "Нулевой артикль и обобщение",
+    "n": 4,
+    "questions": [
+      {
+        "id": "u04-01",
+        "typ": "F",
+        "q": "___ dogs need exercise. (the/—) (вообще; введите —)",
+        "a": "—",
+        "why": "Общий plural.",
+        "words": []
+      },
+      {
+        "id": "u04-02",
+        "typ": "F",
+        "q": "___ information is useful. (the/—) (вообще; введите —)",
+        "a": "—",
+        "why": "Mass noun в общем смысле.",
+        "words": []
+      },
+      {
+        "id": "u04-03",
+        "typ": "F",
+        "q": "___ documents on this desk are ready. (The/—)",
+        "a": "The",
+        "why": "Конкретный набор.",
+        "words": []
+      },
+      {
+        "id": "u04-04",
+        "typ": "F",
+        "q": "___ milk in this cup is cold. (The/—)",
+        "a": "The",
+        "why": "Конкретная порция.",
+        "words": []
+      },
+      {
+        "id": "u04-05",
+        "typ": "F",
+        "q": "___ children learn through play. (the/—) (вообще)",
+        "a": "—",
+        "why": "Общий plural.",
+        "words": []
+      },
+      {
+        "id": "u04-06",
+        "typ": "T",
+        "q": "The books on my desk are useful. → books generally",
+        "a": "Books are useful.",
+        "why": "Обобщение без артикля.",
+        "words": []
+      },
+      {
+        "id": "u04-07",
+        "typ": "T",
+        "q": "Water is important. → water in this bottle is cold",
+        "a": "The water in this bottle is cold.",
+        "why": "Конкретная вода.",
+        "words": []
+      },
+      {
+        "id": "u04-08",
+        "typ": "T",
+        "q": "The cars outside are expensive. → cars generally",
+        "a": "Cars are expensive.",
+        "why": "Общий plural.",
+        "words": []
+      },
+      {
+        "id": "u04-09",
+        "typ": "T",
+        "q": "The advice you gave was helpful. → advice generally",
+        "a": "Advice is helpful.",
+        "why": "Общий mass noun.",
+        "words": []
+      },
+      {
+        "id": "u04-10",
+        "typ": "RQ",
+        "q": "Who are the books on this shelf for?",
+        "a": "beginners",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-11",
+        "typ": "RQ",
+        "q": "What takes time? (practice/reading)",
+        "a": "practice",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-12",
+        "typ": "RQ",
+        "q": "When did we practise? (yesterday/today)",
+        "a": "yesterday",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-13",
+        "typ": "LQ",
+        "q": "What do children need?",
+        "a": "sleep",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-14",
+        "typ": "LQ",
+        "q": "How are the children in this class? (tired/happy)",
+        "a": "tired",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-15",
+        "typ": "LQ",
+        "q": "Where is water available? (in the hall/in the office)",
+        "a": "in the hall",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u04-16",
+        "typ": "X",
+        "q": "___ music helps me relax. (the/—) (музыка вообще)",
+        "a": "—",
+        "why": "Общее mass noun.",
+        "words": []
+      },
+      {
+        "id": "u04-17",
+        "typ": "X",
+        "q": "___ chairs near the door are broken. (The/—)",
+        "a": "The",
+        "why": "Конкретная группа.",
+        "words": []
+      },
+      {
+        "id": "u04-18",
+        "typ": "X",
+        "q": "___ equipment is expensive. (the/—) (оборудование вообще)",
+        "a": "—",
+        "why": "Общее mass noun.",
+        "words": []
+      },
+      {
+        "id": "u04-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Books help learners.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Books",
+          "learners.",
+          "help"
+        ]
+      },
+      {
+        "id": "u04-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The books on this shelf are for beginners.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "for",
+          "this",
+          "shelf",
+          "The",
+          "are",
+          "beginners.",
+          "books",
+          "on"
+        ]
+      },
+      {
+        "id": "u04-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Practice takes time.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "time.",
+          "takes",
+          "Practice"
+        ]
+      },
+      {
+        "id": "u04-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "The practice we did yesterday was useful.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "did",
+          "practice",
+          "we",
+          "useful.",
+          "yesterday",
+          "was"
+        ]
+      },
+      {
+        "id": "u04-23",
+        "typ": "E",
+        "q": "the dogs need exercise.  (вообще; введите —) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Общий plural.",
+        "words": []
+      },
+      {
+        "id": "u04-24",
+        "typ": "E",
+        "q": "the information is useful.  (вообще; введите —) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Mass noun в общем смысле.",
+        "words": []
+      },
+      {
+        "id": "u04-25",
+        "typ": "E",
+        "q": "— documents on this desk are ready.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "The",
+        "why": "Конкретный набор.",
+        "words": []
+      },
+      {
+        "id": "u04-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Children need sleep.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Books",
+        "are useful.",
+        "Книги вообще и конкретные книги."
+      ],
+      [
+        "Water",
+        "is essential.",
+        "Вода вообще и конкретная вода."
+      ],
+      [
+        "Teachers",
+        "need time.",
+        "Профессия вообще и известная группа."
+      ]
+    ],
+    "contrast": [
+      [
+        "Books are useful.",
+        "The books are useful.",
+        "Книги вообще и конкретные книги."
+      ],
+      [
+        "Water is essential.",
+        "The water is cold.",
+        "Вода вообще и конкретная вода."
+      ],
+      [
+        "Teachers need time.",
+        "The teachers need time.",
+        "Профессия вообще и известная группа."
+      ]
+    ],
+    "rule": "Когда говорим о классе во множественном числе или неисчисляемом понятии вообще, обычно артикль отсутствует: Books are useful; Water is essential. The ограничивает группу конкретным контекстом. A/an может обобщать через одного представителя: A bicycle has two wheels. Не путайте общий смысл с определённым набором.",
+    "reading": [
+      "Learning habits",
+      "Books help learners. The books on this shelf are for beginners. Practice takes time. The practice we did yesterday was useful."
+    ],
+    "listening": "Children need sleep. The children in this class are tired. Water is available in the hall.",
+    "S": [
+      "Сравните общие утверждения о работе с конкретной ситуацией в вашем офисе.",
+      "Computers are useful. The computers in our office are new. Information is important. The information in this report is clear."
+    ],
+    "W": [
+      "Напишите две пары предложений: общее понятие и конкретный объект или группа.",
+      "Reports help managers. The reports on my desk are ready. Water is essential. The water in this bottle is cold."
+    ]
+  },
+  {
+    "en": "Jobs and classification",
+    "ru": "Профессии и классификация",
+    "n": 5,
+    "questions": [
+      {
+        "id": "u05-01",
+        "typ": "F",
+        "q": "He is ___ architect. (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u05-02",
+        "typ": "F",
+        "q": "She is ___ teacher. (a/an)",
+        "a": "a",
+        "why": "Согласный звук.",
+        "words": []
+      },
+      {
+        "id": "u05-03",
+        "typ": "F",
+        "q": "They are ___ engineers. (a/—)",
+        "a": "—",
+        "why": "Plural без a/an.",
+        "words": []
+      },
+      {
+        "id": "u05-04",
+        "typ": "F",
+        "q": "She is ___ head of this department. (a/the) (единственная руководительница)",
+        "a": "the",
+        "why": "Конкретная должность.",
+        "words": []
+      },
+      {
+        "id": "u05-05",
+        "typ": "F",
+        "q": "He works as ___ assistant. (a/an)",
+        "a": "an",
+        "why": "Профессия.",
+        "words": []
+      },
+      {
+        "id": "u05-06",
+        "typ": "T",
+        "q": "She is a nurse. → they",
+        "a": "They are nurses.",
+        "why": "Plural без a/an.",
+        "words": []
+      },
+      {
+        "id": "u05-07",
+        "typ": "T",
+        "q": "They are designers. → he",
+        "a": "He is a designer.",
+        "why": "Singular с a.",
+        "words": []
+      },
+      {
+        "id": "u05-08",
+        "typ": "T",
+        "q": "He is an editor. → they",
+        "a": "They are editors.",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u05-09",
+        "typ": "T",
+        "q": "They are architects. → she",
+        "a": "She is an architect.",
+        "why": "Singular с an.",
+        "words": []
+      },
+      {
+        "id": "u05-10",
+        "typ": "RQ",
+        "q": "What is Maya's job?",
+        "a": "an architect",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-11",
+        "typ": "RQ",
+        "q": "What is Ben's job?",
+        "a": "a designer",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-12",
+        "typ": "RQ",
+        "q": "Who is the manager? (Lina/Maya)",
+        "a": "Lina",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-13",
+        "typ": "LQ",
+        "q": "What is my sister's job?",
+        "a": "a teacher",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-14",
+        "typ": "LQ",
+        "q": "What is my brother's job?",
+        "a": "an engineer",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-15",
+        "typ": "LQ",
+        "q": "What are they at a club? (volunteers/managers)",
+        "a": "volunteers",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u05-16",
+        "typ": "X",
+        "q": "She is ___ analyst. (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u05-17",
+        "typ": "X",
+        "q": "We are ___ students. (a/—)",
+        "a": "—",
+        "why": "Plural.",
+        "words": []
+      },
+      {
+        "id": "u05-18",
+        "typ": "X",
+        "q": "He works as ___ driver. (a/an)",
+        "a": "a",
+        "why": "Согласный звук.",
+        "words": []
+      },
+      {
+        "id": "u05-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Maya is an architect.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Maya",
+          "is",
+          "architect.",
+          "an"
+        ]
+      },
+      {
+        "id": "u05-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Ben is a designer.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "is",
+          "Ben",
+          "designer."
+        ]
+      },
+      {
+        "id": "u05-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "They are colleagues.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "are",
+          "colleagues.",
+          "They"
+        ]
+      },
+      {
+        "id": "u05-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Lina is the manager of their team.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "manager",
+          "their",
+          "is",
+          "of",
+          "the",
+          "team.",
+          "Lina"
+        ]
+      },
+      {
+        "id": "u05-23",
+        "typ": "E",
+        "q": "He is a architect.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u05-24",
+        "typ": "E",
+        "q": "She is an teacher.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "a",
+        "why": "Согласный звук.",
+        "words": []
+      },
+      {
+        "id": "u05-25",
+        "typ": "E",
+        "q": "They are a engineers.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Plural без a/an.",
+        "words": []
+      },
+      {
+        "id": "u05-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "My sister is a teacher.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "She is",
+        "an engineer.",
+        "Одна профессия — an."
+      ],
+      [
+        "They",
+        "are doctors.",
+        "A/an не употребляется с plural."
+      ],
+      [
+        "He is",
+        "a manager.",
+        "Одна профессия или конкретная должность."
+      ]
+    ],
+    "contrast": [
+      [
+        "She is an engineer.",
+        "She is engineer.",
+        "Одна профессия — an."
+      ],
+      [
+        "They are doctors.",
+        "They are a doctors.",
+        "A/an не употребляется с plural."
+      ],
+      [
+        "He is a manager.",
+        "He is the manager of this branch.",
+        "Одна профессия или конкретная должность."
+      ]
+    ],
+    "rule": "После be при обозначении одной профессии или роли обычно нужен a/an: She is an engineer. Во множественном числе артикль отсутствует: They are engineers. The указывает на определённую роль или должность в конкретной организации: the manager of this branch. После elect/appoint и некоторых конструкций с должностями возможен нулевой артикль: They elected her chair.",
+    "reading": [
+      "A small project team",
+      "Maya is an architect. Ben is a designer. They are colleagues. Lina is the manager of their team."
+    ],
+    "listening": "My sister is a teacher. My brother is an engineer. They are volunteers at a club.",
+    "S": [
+      "Представьте четырёх коллег с профессиями и обозначьте руководителя команды.",
+      "Ali is an engineer. Sara is a designer. They are colleagues. Nina is the manager of our team."
+    ],
+    "W": [
+      "Напишите абзац о составе проектной группы с a, an, the и plural без артикля.",
+      "I am an assistant. We have a designer and an engineer. They are specialists. Omar is the director of the project."
+    ]
+  },
+  {
+    "en": "Geographical names",
+    "ru": "Артикли с географическими названиями",
+    "n": 6,
+    "questions": [
+      {
+        "id": "u06-01",
+        "typ": "F",
+        "q": "___ France (the/—)",
+        "a": "—",
+        "why": "Название страны.",
+        "words": []
+      },
+      {
+        "id": "u06-02",
+        "typ": "F",
+        "q": "___ Pacific Ocean (the/—)",
+        "a": "the",
+        "why": "Океан.",
+        "words": []
+      },
+      {
+        "id": "u06-03",
+        "typ": "F",
+        "q": "___ Netherlands (the/—)",
+        "a": "the",
+        "why": "Устойчивое название страны.",
+        "words": []
+      },
+      {
+        "id": "u06-04",
+        "typ": "F",
+        "q": "___ London (the/—)",
+        "a": "—",
+        "why": "Город.",
+        "words": []
+      },
+      {
+        "id": "u06-05",
+        "typ": "F",
+        "q": "___ Himalayas (the/—)",
+        "a": "the",
+        "why": "Горная цепь.",
+        "words": []
+      },
+      {
+        "id": "u06-06",
+        "typ": "T",
+        "q": "river: Amazon (add article if needed)",
+        "a": "the Amazon",
+        "why": "Река.",
+        "words": []
+      },
+      {
+        "id": "u06-07",
+        "typ": "T",
+        "q": "city: Samarkand (add article if needed)",
+        "a": "Samarkand",
+        "why": "Город без артикля.",
+        "words": []
+      },
+      {
+        "id": "u06-08",
+        "typ": "T",
+        "q": "country: United States (add article if needed)",
+        "a": "the United States",
+        "why": "Устойчивое название.",
+        "words": []
+      },
+      {
+        "id": "u06-09",
+        "typ": "T",
+        "q": "continent: Africa (add article if needed)",
+        "a": "Africa",
+        "why": "Континент без артикля.",
+        "words": []
+      },
+      {
+        "id": "u06-10",
+        "typ": "RQ",
+        "q": "Which continent?",
+        "a": "Asia",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-11",
+        "typ": "RQ",
+        "q": "Which ocean?",
+        "a": "the Pacific Ocean",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-12",
+        "typ": "RQ",
+        "q": "Which mountains?",
+        "a": "the Alps",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-13",
+        "typ": "LQ",
+        "q": "Where does the train leave from?",
+        "a": "London",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-14",
+        "typ": "LQ",
+        "q": "Which country will we visit?",
+        "a": "France",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-15",
+        "typ": "LQ",
+        "q": "Which mountains will we see?",
+        "a": "the Alps",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u06-16",
+        "typ": "X",
+        "q": "___ United Kingdom (the/—)",
+        "a": "the",
+        "why": "Устойчивое название.",
+        "words": []
+      },
+      {
+        "id": "u06-17",
+        "typ": "X",
+        "q": "___ Europe (the/—)",
+        "a": "—",
+        "why": "Континент.",
+        "words": []
+      },
+      {
+        "id": "u06-18",
+        "typ": "X",
+        "q": "___ Atlantic Ocean (the/—)",
+        "a": "the",
+        "why": "Океан.",
+        "words": []
+      },
+      {
+        "id": "u06-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "Our class studies Asia.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "class",
+          "Our",
+          "studies",
+          "Asia."
+        ]
+      },
+      {
+        "id": "u06-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Today we discuss the Pacific Ocean.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "discuss",
+          "Ocean.",
+          "the",
+          "we",
+          "Today",
+          "Pacific"
+        ]
+      },
+      {
+        "id": "u06-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "We locate the Nile on a map.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "map.",
+          "We",
+          "the",
+          "a",
+          "on",
+          "Nile",
+          "locate"
+        ]
+      },
+      {
+        "id": "u06-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Next week we study the Alps.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "Next",
+          "study",
+          "week",
+          "Alps.",
+          "the",
+          "we"
+        ]
+      },
+      {
+        "id": "u06-23",
+        "typ": "E",
+        "q": "the France  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Название страны.",
+        "words": []
+      },
+      {
+        "id": "u06-24",
+        "typ": "E",
+        "q": "— Pacific Ocean  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "the",
+        "why": "Океан.",
+        "words": []
+      },
+      {
+        "id": "u06-25",
+        "typ": "E",
+        "q": "— Netherlands  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "the",
+        "why": "Устойчивое название страны.",
+        "words": []
+      },
+      {
+        "id": "u06-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "The train leaves London.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "Uzbekistan",
+        "",
+        "Название страны обычно без the."
+      ],
+      [
+        "the",
+        "Nile",
+        "Название реки с the."
+      ],
+      [
+        "Mount",
+        "Everest",
+        "Отдельная гора и горная цепь."
+      ]
+    ],
+    "contrast": [
+      [
+        "Uzbekistan",
+        "the Uzbekistan",
+        "Название страны обычно без the."
+      ],
+      [
+        "the Nile",
+        "Nile",
+        "Название реки с the."
+      ],
+      [
+        "Mount Everest",
+        "the Alps",
+        "Отдельная гора и горная цепь."
+      ]
+    ],
+    "rule": "Большинство городов, стран и континентов употребляются без the: Tashkent, Uzbekistan, Asia. The часто употребляется с реками, морями, океанами, группами островов и горными цепями: the Nile, the Pacific, the Alps. Некоторые названия стран включают the: the United Kingdom, the Netherlands. Названия отдельных гор обычно без the: Mount Everest. Проверяйте устойчивые имена по словарю.",
+    "reading": [
+      "A geography lesson",
+      "Our class studies Asia. Today we discuss the Pacific Ocean. We locate the Nile on a map. Next week we study the Alps."
+    ],
+    "listening": "The train leaves London. We plan to visit France. Later we will see the Alps.",
+    "S": [
+      "Опишите воображаемое путешествие, используя два города, страну и реку или горную цепь.",
+      "I want to visit London and Paris. I will travel through France and see the Alps."
+    ],
+    "W": [
+      "Напишите четыре предложения о географических местах и объясните выбор артикля.",
+      "Tashkent is in Uzbekistan. The Nile is a river. The Alps are in Europe. The Pacific Ocean is vast."
+    ]
+  },
+  {
+    "en": "Institutions and everyday expressions",
+    "ru": "Учреждения и устойчивые выражения",
+    "n": 7,
+    "questions": [
+      {
+        "id": "u07-01",
+        "typ": "F",
+        "q": "I go to ___ school every day. (the/—) (учусь)",
+        "a": "—",
+        "why": "Обычная функция.",
+        "words": []
+      },
+      {
+        "id": "u07-02",
+        "typ": "F",
+        "q": "She is at ___ work. (the/—)",
+        "a": "—",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-03",
+        "typ": "F",
+        "q": "He went to ___ bed early. (the/—) (спать)",
+        "a": "—",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-04",
+        "typ": "F",
+        "q": "The parent went to ___ school to repair the roof. (the/—) (конкретное здание)",
+        "a": "the",
+        "why": "Конкретное здание.",
+        "words": []
+      },
+      {
+        "id": "u07-05",
+        "typ": "F",
+        "q": "We went ___ home. (to/—)",
+        "a": "—",
+        "why": "Go home без to.",
+        "words": []
+      },
+      {
+        "id": "u07-06",
+        "typ": "T",
+        "q": "I go to the school to meet a teacher. → я учусь, use go to school",
+        "a": "I go to school.",
+        "why": "Функция учреждения.",
+        "words": []
+      },
+      {
+        "id": "u07-07",
+        "typ": "T",
+        "q": "She goes to her house after work. → use home",
+        "a": "She goes home after work.",
+        "why": "Без to.",
+        "words": []
+      },
+      {
+        "id": "u07-08",
+        "typ": "T",
+        "q": "He is in the office working. → use at work",
+        "a": "He is at work.",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-09",
+        "typ": "T",
+        "q": "She goes to sleep at ten. → use go to bed",
+        "a": "She goes to bed at ten.",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-10",
+        "typ": "RQ",
+        "q": "When do the children go to school? (eight/nine)",
+        "a": "eight",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-11",
+        "typ": "RQ",
+        "q": "Where is their mother? (at work/at home)",
+        "a": "at work",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-12",
+        "typ": "RQ",
+        "q": "Why does their father visit the school? (to meet a teacher/to study)",
+        "a": "to meet a teacher",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-13",
+        "typ": "LQ",
+        "q": "When do I go to work? (nine/eight)",
+        "a": "nine",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-14",
+        "typ": "LQ",
+        "q": "Where does my son go?",
+        "a": "to school",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-15",
+        "typ": "LQ",
+        "q": "When do we go home? (five/six)",
+        "a": "five",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u07-16",
+        "typ": "X",
+        "q": "She is at ___ home. (the/—)",
+        "a": "—",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-17",
+        "typ": "X",
+        "q": "I go to ___ bed at eleven. (the/—) (спать)",
+        "a": "—",
+        "why": "Go to bed.",
+        "words": []
+      },
+      {
+        "id": "u07-18",
+        "typ": "X",
+        "q": "We visited ___ school near our house to inspect the roof. (the/—)",
+        "a": "the",
+        "why": "Конкретное здание.",
+        "words": []
+      },
+      {
+        "id": "u07-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The children go to school at eight.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "eight.",
+          "The",
+          "school",
+          "to",
+          "children",
+          "at",
+          "go"
+        ]
+      },
+      {
+        "id": "u07-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "Their mother is at work.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "mother",
+          "at",
+          "work.",
+          "Their",
+          "is"
+        ]
+      },
+      {
+        "id": "u07-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "In the afternoon, their father visits the school to meet a teacher.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "father",
+          "the",
+          "a",
+          "visits",
+          "the",
+          "meet",
+          "to",
+          "school",
+          "their",
+          "In",
+          "afternoon,",
+          "teacher."
+        ]
+      },
+      {
+        "id": "u07-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Everyone goes home at six.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "home",
+          "six.",
+          "Everyone",
+          "at",
+          "goes"
+        ]
+      },
+      {
+        "id": "u07-23",
+        "typ": "E",
+        "q": "I go to the school every day.  (учусь) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Обычная функция.",
+        "words": []
+      },
+      {
+        "id": "u07-24",
+        "typ": "E",
+        "q": "She is at the work.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-25",
+        "typ": "E",
+        "q": "He went to the bed early.  (спать) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Устойчивое выражение.",
+        "words": []
+      },
+      {
+        "id": "u07-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "I go to work at nine.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "go",
+        "to school",
+        "Учиться или идти к конкретной школе."
+      ],
+      [
+        "go",
+        "to bed",
+        "Ложиться спать или подходить к конкретной кровати."
+      ],
+      [
+        "go",
+        "home",
+        "Обычное возвращение домой и конкретное учреждение/дом в другом контексте."
+      ]
+    ],
+    "contrast": [
+      [
+        "go to school",
+        "go to the school",
+        "Учиться или идти к конкретной школе."
+      ],
+      [
+        "go to bed",
+        "go to the bed",
+        "Ложиться спать или подходить к конкретной кровати."
+      ],
+      [
+        "go home",
+        "go to the home",
+        "Обычное возвращение домой и конкретное учреждение/дом в другом контексте."
+      ]
+    ],
+    "rule": "Некоторые выражения обозначают обычную функцию учреждения или состояние без артикля: go to school (учиться), go to bed (ложиться спать), be at work. The school может означать конкретное здание. В британском английском in hospital часто означает лечение, в американском обычно in the hospital. Go home употребляется без to и без артикля. Не расширяйте исключение на любое здание.",
+    "reading": [
+      "A family routine",
+      "The children go to school at eight. Their mother is at work. In the afternoon, their father visits the school to meet a teacher. Everyone goes home at six."
+    ],
+    "listening": "I go to work at nine. My son goes to school. We go home at five.",
+    "S": [
+      "Расскажите о распорядке семьи, используя go to work, go to school, go home и go to bed.",
+      "I go to work at eight. My child goes to school. We go home at six. We go to bed at ten."
+    ],
+    "W": [
+      "Напишите четыре предложения о посещении учреждения как учащийся и как посетитель.",
+      "I go to school every day. My mother goes to the school to meet my teacher. She is at work now. We go home at six."
+    ]
+  },
+  {
+    "en": "Superlatives and reference",
+    "ru": "Превосходная степень и порядковые числительные",
+    "n": 8,
+    "questions": [
+      {
+        "id": "u08-01",
+        "typ": "F",
+        "q": "This is ___ cheapest option. (the/a)",
+        "a": "the",
+        "why": "Превосходная степень.",
+        "words": []
+      },
+      {
+        "id": "u08-02",
+        "typ": "F",
+        "q": "It is ___ first day of the course. (the/a)",
+        "a": "the",
+        "why": "Конкретный первый день.",
+        "words": []
+      },
+      {
+        "id": "u08-03",
+        "typ": "F",
+        "q": "This is ___ best result so far. (our/the our)",
+        "a": "our",
+        "why": "Притяжательный определитель заменяет the.",
+        "words": []
+      },
+      {
+        "id": "u08-04",
+        "typ": "F",
+        "q": "Please give me ___ second chance. (a/the) (ещё один шанс)",
+        "a": "a",
+        "why": "Дополнительный шанс.",
+        "words": []
+      },
+      {
+        "id": "u08-05",
+        "typ": "F",
+        "q": "Open ___ third page. (the/a) (страница номер 3)",
+        "a": "the",
+        "why": "Порядковое число.",
+        "words": []
+      },
+      {
+        "id": "u08-06",
+        "typ": "T",
+        "q": "a good option → best in the list",
+        "a": "the best option",
+        "why": "Superlative.",
+        "words": []
+      },
+      {
+        "id": "u08-07",
+        "typ": "T",
+        "q": "the first day → my",
+        "a": "my first day",
+        "why": "My заменяет the.",
+        "words": []
+      },
+      {
+        "id": "u08-08",
+        "typ": "T",
+        "q": "a cheap ticket → cheapest in the list",
+        "a": "the cheapest ticket",
+        "why": "Superlative.",
+        "words": []
+      },
+      {
+        "id": "u08-09",
+        "typ": "T",
+        "q": "the second report → our",
+        "a": "our second report",
+        "why": "Our заменяет the.",
+        "words": []
+      },
+      {
+        "id": "u08-10",
+        "typ": "RQ",
+        "q": "Which proposal costs more? (the first/the second)",
+        "a": "the first",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-11",
+        "typ": "RQ",
+        "q": "Which proposal is our best option?",
+        "a": "the third proposal",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-12",
+        "typ": "RQ",
+        "q": "What is lowest? (the price/the speed)",
+        "a": "the price",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-13",
+        "typ": "LQ",
+        "q": "Which visit is this? (first/second)",
+        "a": "first",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-14",
+        "typ": "LQ",
+        "q": "Which room is larger? (the second/the third)",
+        "a": "the second",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-15",
+        "typ": "LQ",
+        "q": "Which room is cheapest? (the second/the third)",
+        "a": "the third",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u08-16",
+        "typ": "X",
+        "q": "This is ___ most useful tool. (the/a) (самый полезный)",
+        "a": "the",
+        "why": "Superlative.",
+        "words": []
+      },
+      {
+        "id": "u08-17",
+        "typ": "X",
+        "q": "It is ___ second attempt. (my/the my)",
+        "a": "my",
+        "why": "Один определитель.",
+        "words": []
+      },
+      {
+        "id": "u08-18",
+        "typ": "X",
+        "q": "Read ___ fourth chapter. (the/a)",
+        "a": "the",
+        "why": "Порядковое число.",
+        "words": []
+      },
+      {
+        "id": "u08-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "The first proposal costs more.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "The",
+          "first",
+          "more.",
+          "proposal",
+          "costs"
+        ]
+      },
+      {
+        "id": "u08-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The second proposal is cheaper.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "cheaper.",
+          "is",
+          "The",
+          "second",
+          "proposal"
+        ]
+      },
+      {
+        "id": "u08-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "Our best option is the third proposal.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "proposal.",
+          "third",
+          "Our",
+          "is",
+          "the",
+          "option",
+          "best"
+        ]
+      },
+      {
+        "id": "u08-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "It has the lowest price.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "It",
+          "the",
+          "has",
+          "lowest",
+          "price."
+        ]
+      },
+      {
+        "id": "u08-23",
+        "typ": "E",
+        "q": "This is a cheapest option.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "the",
+        "why": "Превосходная степень.",
+        "words": []
+      },
+      {
+        "id": "u08-24",
+        "typ": "E",
+        "q": "It is a first day of the course.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "the",
+        "why": "Конкретный первый день.",
+        "words": []
+      },
+      {
+        "id": "u08-25",
+        "typ": "E",
+        "q": "This is the our best result so far.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "our",
+        "why": "Притяжательный определитель заменяет the.",
+        "words": []
+      },
+      {
+        "id": "u08-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "This is my first visit.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "the",
+        "best option",
+        "Выделение лучшего варианта из группы обычно с the."
+      ],
+      [
+        "my",
+        "first day",
+        "Два определителя не совмещаются."
+      ],
+      [
+        "the",
+        "second chance",
+        "Конкретная вторая возможность или ещё одна возможность."
+      ]
+    ],
+    "contrast": [
+      [
+        "the best option",
+        "a best option",
+        "Выделение лучшего варианта из группы обычно с the."
+      ],
+      [
+        "my first day",
+        "the my first day",
+        "Два определителя не совмещаются."
+      ],
+      [
+        "the second chance",
+        "a second chance",
+        "Конкретная вторая возможность или ещё одна возможность."
+      ]
+    ],
+    "rule": "The обычно употребляется перед превосходной степенью, когда выделяем один объект из известной группы: the best option. С порядковыми числительными the часто обозначает конкретное место в последовательности: the first chapter. Но другие определители могут заменить the: my first day, our best result. В выражении a second chance second означает ещё одну возможность.",
+    "reading": [
+      "Comparing proposals",
+      "The first proposal costs more. The second proposal is cheaper. Our best option is the third proposal. It has the lowest price."
+    ],
+    "listening": "This is my first visit. The second room is larger. The third room is the cheapest.",
+    "S": [
+      "Сравните три варианта покупки, выделите лучший и объясните почему.",
+      "The first option is expensive. The second is slow. The third is the best option for us."
+    ],
+    "W": [
+      "Напишите рекомендацию из четырёх предложений с порядковыми числительными и superlatives.",
+      "The first option is costly. The second option is cheaper. The third option has the best features. It is our first choice."
+    ]
+  },
+  {
+    "en": "Articles and other determiners",
+    "ru": "Артикли и другие определители",
+    "n": 9,
+    "questions": [
+      {
+        "id": "u09-01",
+        "typ": "F",
+        "q": "___ laptop is new. (my/the my)",
+        "a": "my",
+        "why": "Один центральный определитель.",
+        "words": []
+      },
+      {
+        "id": "u09-02",
+        "typ": "F",
+        "q": "___ student has a card. (each/the each)",
+        "a": "each",
+        "why": "Each не требует the.",
+        "words": []
+      },
+      {
+        "id": "u09-03",
+        "typ": "F",
+        "q": "We checked ___ reports. (all the/the all)",
+        "a": "all the",
+        "why": "All перед the.",
+        "words": []
+      },
+      {
+        "id": "u09-04",
+        "typ": "F",
+        "q": "___ of the files are missing. (Some/The some)",
+        "a": "Some",
+        "why": "Some of the.",
+        "words": []
+      },
+      {
+        "id": "u09-05",
+        "typ": "F",
+        "q": "___ room is free. (this/the this)",
+        "a": "this",
+        "why": "This без the.",
+        "words": []
+      },
+      {
+        "id": "u09-06",
+        "typ": "T",
+        "q": "the report → my",
+        "a": "my report",
+        "why": "My заменяет the.",
+        "words": []
+      },
+      {
+        "id": "u09-07",
+        "typ": "T",
+        "q": "a document → this",
+        "a": "this document",
+        "why": "This заменяет a.",
+        "words": []
+      },
+      {
+        "id": "u09-08",
+        "typ": "T",
+        "q": "the two rooms → both",
+        "a": "both the rooms",
+        "why": "Both перед the.",
+        "words": []
+      },
+      {
+        "id": "u09-09",
+        "typ": "T",
+        "q": "the files → some of",
+        "a": "some of the files",
+        "why": "Partitive of.",
+        "words": []
+      },
+      {
+        "id": "u09-10",
+        "typ": "RQ",
+        "q": "What is ready? (my report/my laptop)",
+        "a": "my report",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-11",
+        "typ": "RQ",
+        "q": "What does this document need?",
+        "a": "a signature",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-12",
+        "typ": "RQ",
+        "q": "What is missing? (some of the files/all the forms)",
+        "a": "some of the files",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-13",
+        "typ": "LQ",
+        "q": "When is our meeting? (ten/nine)",
+        "a": "ten",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-14",
+        "typ": "LQ",
+        "q": "How many rooms are free? (both/one)",
+        "a": "both",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-15",
+        "typ": "LQ",
+        "q": "What does each participant have?",
+        "a": "a badge",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u09-16",
+        "typ": "X",
+        "q": "___ documents are ready. (these/the these)",
+        "a": "these",
+        "why": "These заменяет артикль.",
+        "words": []
+      },
+      {
+        "id": "u09-17",
+        "typ": "X",
+        "q": "___ of the tickets are sold. (Some/The some)",
+        "a": "Some",
+        "why": "Some of the.",
+        "words": []
+      },
+      {
+        "id": "u09-18",
+        "typ": "X",
+        "q": "___ employees have badges. (all the/the all)",
+        "a": "all the",
+        "why": "All перед the.",
+        "words": []
+      },
+      {
+        "id": "u09-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "My report is ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "report",
+          "My",
+          "is",
+          "ready."
+        ]
+      },
+      {
+        "id": "u09-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "This document needs a signature.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "This",
+          "document",
+          "needs",
+          "signature."
+        ]
+      },
+      {
+        "id": "u09-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "All the forms are on a desk.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "All",
+          "desk.",
+          "the",
+          "are",
+          "forms",
+          "on"
+        ]
+      },
+      {
+        "id": "u09-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Some of the files are missing.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "of",
+          "are",
+          "Some",
+          "files",
+          "missing.",
+          "the"
+        ]
+      },
+      {
+        "id": "u09-23",
+        "typ": "E",
+        "q": "the my laptop is new.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "my",
+        "why": "Один центральный определитель.",
+        "words": []
+      },
+      {
+        "id": "u09-24",
+        "typ": "E",
+        "q": "the each student has a card.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "each",
+        "why": "Each не требует the.",
+        "words": []
+      },
+      {
+        "id": "u09-25",
+        "typ": "E",
+        "q": "We checked the all reports.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "all the",
+        "why": "All перед the.",
+        "words": []
+      },
+      {
+        "id": "u09-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "Our meeting is at ten.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "my",
+        "report",
+        "Притяжательное уже определяет noun."
+      ],
+      [
+        "this",
+        "document",
+        "This заменяет артикль."
+      ],
+      [
+        "all",
+        "the reports",
+        "All предшествует the."
+      ]
+    ],
+    "contrast": [
+      [
+        "my report",
+        "the my report",
+        "Притяжательное уже определяет noun."
+      ],
+      [
+        "this document",
+        "the this document",
+        "This заменяет артикль."
+      ],
+      [
+        "all the reports",
+        "the all reports",
+        "All предшествует the."
+      ]
+    ],
+    "rule": "A/an и the обычно занимают позицию центрального определителя. My, this, every, each и some в этой позиции не комбинируются с артиклем: my report, this document, each student. Но all и both могут стоять перед the: all the reports, both the rooms. Of-конструкции позволяют сочетать определители: some of the reports.",
+    "reading": [
+      "Checking documents",
+      "My report is ready. This document needs a signature. All the forms are on a desk. Some of the files are missing."
+    ],
+    "listening": "Our meeting is at ten. Both the rooms are free. Each participant has a badge.",
+    "S": [
+      "Объясните коллегам, где находятся ваши документы и какие из них готовы.",
+      "My report is ready. These files are new. All the forms are here. Some of the documents need a signature."
+    ],
+    "W": [
+      "Составьте инструкцию по документам с my, this, all the, some of the.",
+      "My report is ready. This form needs a signature. All the files are in the folder. Some of the pages are missing."
+    ]
+  },
+  {
+    "en": "Articles in professional writing",
+    "ru": "Артикли в отчётах и деловой переписке",
+    "n": 10,
+    "questions": [
+      {
+        "id": "u10-01",
+        "typ": "F",
+        "q": "We received ___ proposal yesterday. (a/the) (новое предложение)",
+        "a": "a",
+        "why": "Вводим объект.",
+        "words": []
+      },
+      {
+        "id": "u10-02",
+        "typ": "F",
+        "q": "___ proposal we received needs review. (A/The)",
+        "a": "The",
+        "why": "Конкретный объект.",
+        "words": []
+      },
+      {
+        "id": "u10-03",
+        "typ": "F",
+        "q": "___ evidence is essential for sound analysis. (the/—) (вообще)",
+        "a": "—",
+        "why": "Общее mass noun.",
+        "words": []
+      },
+      {
+        "id": "u10-04",
+        "typ": "F",
+        "q": "___ results of this test are available. (The/—)",
+        "a": "The",
+        "why": "Конкретный набор результатов.",
+        "words": []
+      },
+      {
+        "id": "u10-05",
+        "typ": "F",
+        "q": "She is ___ expert in this area. (a/an)",
+        "a": "an",
+        "why": "Профессия/роль с гласным звуком.",
+        "words": []
+      },
+      {
+        "id": "u10-06",
+        "typ": "T",
+        "q": "We received a report. ___ report is ready for review. (same report)",
+        "a": "The report is ready for review.",
+        "why": "Повторная ссылка.",
+        "words": []
+      },
+      {
+        "id": "u10-07",
+        "typ": "T",
+        "q": "The information in this file is useful. → information generally",
+        "a": "Information is useful.",
+        "why": "Общий смысл.",
+        "words": []
+      },
+      {
+        "id": "u10-08",
+        "typ": "T",
+        "q": "They are analysts. → she",
+        "a": "She is an analyst.",
+        "why": "Singular с an.",
+        "words": []
+      },
+      {
+        "id": "u10-09",
+        "typ": "T",
+        "q": "a recommendation → recommendation we discussed",
+        "a": "the recommendation we discussed",
+        "why": "Идентификация.",
+        "words": []
+      },
+      {
+        "id": "u10-10",
+        "typ": "RQ",
+        "q": "Who sent the request? (a client/a technician)",
+        "a": "a client",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-11",
+        "typ": "RQ",
+        "q": "What does it concern?",
+        "a": "a new system",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-12",
+        "typ": "RQ",
+        "q": "What is needed? (further information/a new client)",
+        "a": "further information",
+        "why": "Четвёртое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-13",
+        "typ": "LQ",
+        "q": "What did we receive?",
+        "a": "a report",
+        "why": "Первое предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-14",
+        "typ": "LQ",
+        "q": "What does the report contain?",
+        "a": "an error",
+        "why": "Второе предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-15",
+        "typ": "LQ",
+        "q": "When will the author correct it? (today/tomorrow)",
+        "a": "today",
+        "why": "Третье предложение.",
+        "words": []
+      },
+      {
+        "id": "u10-16",
+        "typ": "X",
+        "q": "We identified ___ issue during the review. (a/an)",
+        "a": "an",
+        "why": "Гласный звук.",
+        "words": []
+      },
+      {
+        "id": "u10-17",
+        "typ": "X",
+        "q": "___ issue we identified needs attention. (An/The)",
+        "a": "The",
+        "why": "Идентифицированный объект.",
+        "words": []
+      },
+      {
+        "id": "u10-18",
+        "typ": "X",
+        "q": "___ research helps us evaluate options. (the/—) (исследования вообще)",
+        "a": "—",
+        "why": "Общее mass noun.",
+        "words": []
+      },
+      {
+        "id": "u10-19",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 1 из текста урока по памяти.",
+        "a": "We received a request from a client.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "received",
+          "from",
+          "a",
+          "We",
+          "client.",
+          "a",
+          "request"
+        ]
+      },
+      {
+        "id": "u10-20",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 2 из текста урока по памяти.",
+        "a": "The request concerns a new system.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "a",
+          "new",
+          "system.",
+          "request",
+          "concerns",
+          "The"
+        ]
+      },
+      {
+        "id": "u10-21",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 3 из текста урока по памяти.",
+        "a": "The results of the initial review are ready.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "of",
+          "are",
+          "initial",
+          "ready.",
+          "review",
+          "the",
+          "The",
+          "results"
+        ]
+      },
+      {
+        "id": "u10-22",
+        "typ": "B",
+        "q": "Соберите нейтральное предложение: Восстановите предложение 4 из текста урока по памяти.",
+        "a": "Further information is needed.",
+        "why": "Сравните с целевой моделью урока. Другие естественные порядки слов могут быть допустимы.",
+        "words": [
+          "needed.",
+          "Further",
+          "is",
+          "information"
+        ]
+      },
+      {
+        "id": "u10-23",
+        "typ": "E",
+        "q": "We received the proposal yesterday.  (новое предложение) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "a",
+        "why": "Вводим объект.",
+        "words": []
+      },
+      {
+        "id": "u10-24",
+        "typ": "E",
+        "q": "A proposal we received needs review.  — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "The",
+        "why": "Конкретный объект.",
+        "words": []
+      },
+      {
+        "id": "u10-25",
+        "typ": "E",
+        "q": "the evidence is essential for sound analysis.  (вообще) — замените ошибочную форму (только замену; — = нет артикля).",
+        "a": "—",
+        "why": "Общее mass noun.",
+        "words": []
+      },
+      {
+        "id": "u10-26",
+        "typ": "D",
+        "q": "Запишите первое предложение или первый вопрос из аудио. Сохраните знак в конце.",
+        "a": "We received a report this morning.",
+        "why": "Сверьте написание, порядок слов и пунктуацию с расшифровкой.",
+        "words": []
+      }
+    ],
+    "visual": [
+      [
+        "We received a request.",
+        "The request is urgent.",
+        "Повторная ссылка на тот же запрос."
+      ],
+      [
+        "Information",
+        "is useful.",
+        "Общее понятие и конкретные сведения."
+      ],
+      [
+        "She is",
+        "an analyst.",
+        "Профессия в singular требует a/an."
+      ]
+    ],
+    "contrast": [
+      [
+        "We received a request. The request is urgent.",
+        "We received a request. A request is urgent.",
+        "Повторная ссылка на тот же запрос."
+      ],
+      [
+        "Information is useful.",
+        "The information in this report is useful.",
+        "Общее понятие и конкретные сведения."
+      ],
+      [
+        "She is an analyst.",
+        "She is analyst.",
+        "Профессия в singular требует a/an."
+      ]
+    ],
+    "rule": "В полном профессиональном предложении артикль показывает, введён ли новый объект, определён ли он ранее и говорится ли о понятии вообще. A proposal вводит предложение, the proposal refers back, proposals in general не требуют артикля. В заголовках артикли могут опускаться ради краткости, но в основном тексте сохраняются обычные правила. Не добавляйте the механически перед абстрактными существительными.",
+    "reading": [
+      "A short executive update",
+      "We received a request from a client. The request concerns a new system. The results of the initial review are ready. Further information is needed."
+    ],
+    "listening": "We received a report this morning. The report contains an error. The author will correct the error today.",
+    "S": [
+      "Дайте устный статус запроса: введите его, уточните содержание и укажите следующий шаг.",
+      "We received a request. The request concerns a new system. We need further information. The team will review the request today."
+    ],
+    "W": [
+      "Напишите короткое служебное письмо о новом запросе. Используйте a/an при введении, the при повторной ссылке, zero article для общего понятия.",
+      "Dear colleague, we received a request yesterday. The request concerns a new system. Information is needed to clarify the scope. Please send the relevant documents."
+    ]
+  }
+]

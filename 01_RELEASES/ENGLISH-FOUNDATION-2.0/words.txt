@@ -1,0 +1,209 @@
+name|имя|My name is Ali.
+live|жить|I live in Tashkent.
+work|работать|I work in an office.
+study|учиться|I study English.
+meet|встречать|I meet my friend.
+ask|спрашивать|I ask a question.
+answer|отвечать|Please answer me.
+need|нуждаться|I need a pen.
+help|помогать|Can you help me?
+speak|говорить|I speak Uzbek.
+read|читать|I read a book.
+write|писать|I write my name.
+listen|слушать|Listen to me.
+learn|изучать|I learn new words.
+time|время|What time is it?
+day|день|I study every day.
+friend|друг|My friend is here.
+office|офис|The office is open.
+question|вопрос|I have a question.
+today|сегодня|We meet today.
+---
+I|я|I am a student.
+you|ты; вы|You are my friend.
+he|он|He is here.
+she|она|She is a teacher.
+we|мы|We are ready.
+they|они|They are students.
+it|это; оно|It is a book.
+be|быть|I want to be a teacher.
+my|мой|My bag is here.
+your|твой; ваш|Your name is on the list.
+his|его|His name is Tom.
+her|её|Her bag is blue.
+our|наш|Our class is small.
+their|их|Their teacher is here.
+student|учащийся|I am a student.
+teacher|учитель|Our teacher is kind.
+country|страна|Uzbekistan is my country.
+city|город|Tashkent is a city.
+from|из|I am from Uzbekistan.
+hello|привет|Hello, my name is Anna.
+---
+book|книга|This is a book.
+pen|ручка|This is a pen.
+pencil|карандаш|I have a pencil.
+paper|бумага|I need some paper.
+bag|сумка|My bag is black.
+desk|парта; стол|The book is on my desk.
+chair|стул|This chair is small.
+phone|телефон|My phone is here.
+computer|компьютер|That is a computer.
+notebook|тетрадь|Open your notebook.
+key|ключ|I have a key.
+card|карточка|This is my card.
+room|комната|The room is small.
+door|дверь|Close the door.
+window|окно|Open the window.
+this|это; этот|This is my pen.
+that|то; тот|That is your bag.
+these|эти|These are my books.
+those|те|Those are your pens.
+thing|вещь|What is this thing?
+---
+one|один|I have one book.
+two|два|I have two pens.
+three|три|Three students are here.
+four|четыре|There are four chairs.
+five|пять|We have five books.
+six|шесть|I need six cards.
+seven|семь|There are seven days in a week.
+eight|восемь|The class starts at eight.
+nine|девять|We meet at nine.
+ten|десять|I have ten pencils.
+number|число; номер|Write your phone number.
+minute|минута|Wait one minute.
+hour|час|The class lasts one hour.
+week|неделя|I work five days a week.
+morning|утро|Good morning!
+afternoon|день после полудня|We meet in the afternoon.
+evening|вечер|I read in the evening.
+night|ночь|Good night!
+start|начинать|We start at nine.
+finish|заканчивать|I finish at five.
+---
+family|семья|This is my family.
+mother|мать|My mother is a teacher.
+father|отец|My father works here.
+sister|сестра|My sister is a student.
+brother|брат|My brother is ten.
+child|ребёнок|The child has a book.
+parent|родитель|A parent is here.
+son|сын|Her son is seven.
+daughter|дочь|His daughter is at school.
+home|дом|I am at home.
+house|дом (здание)|This is our house.
+people|люди|Three people are in the room.
+man|мужчина|The man is my father.
+woman|женщина|The woman is my teacher.
+old|старый; лет|I am twenty years old.
+young|молодой|He is young.
+kind|добрый|My teacher is kind.
+happy|счастливый|We are happy.
+small|маленький|Our house is small.
+big|большой|Their house is big.
+---
+water|вода|I drink water.
+tea|чай|I like tea.
+coffee|кофе|She drinks coffee.
+milk|молоко|He likes milk.
+bread|хлеб|We need bread.
+rice|рис|I eat rice.
+fruit|фрукты|I like fruit.
+apple|яблоко|This is an apple.
+banana|банан|I have a banana.
+egg|яйцо|She eats an egg.
+food|еда|The food is good.
+breakfast|завтрак|I eat breakfast at seven.
+lunch|обед|We have lunch at one.
+dinner|ужин|They eat dinner at home.
+eat|есть|I eat an apple.
+drink|пить|We drink tea.
+like|нравиться|I like coffee.
+want|хотеть|I want some water.
+have|иметь|I have a cup of tea.
+cup|чашка|This is my cup.
+---
+go|идти; ехать|I go to school.
+come|приходить|Please come here.
+get|получать|I get a message.
+make|делать; создавать|I make tea.
+take|брать|I take my bag.
+give|давать|Give me the pen, please.
+open|открывать|Open the book.
+close|закрывать|Close the window.
+sit|сидеть|Please sit here.
+stand|стоять|Stand near the door.
+walk|идти пешком|I walk to work.
+run|бежать|The children run.
+play|играть|We play a game.
+watch|смотреть|I watch TV.
+look|смотреть|Look at the picture.
+see|видеть|I see a bus.
+hear|слышать|I hear your voice.
+use|использовать|I use a computer.
+put|класть|Put the pen on the desk.
+find|находить|I can find my key.
+---
+school|школа|My school is near my home.
+shop|магазин|The shop is open.
+market|рынок|We go to the market.
+bank|банк|The bank is near the shop.
+park|парк|I walk in the park.
+street|улица|This street is long.
+bus|автобус|I go by bus.
+car|машина|That is my car.
+station|станция|The station is near here.
+place|место|This is a nice place.
+map|карта|I have a map.
+left|налево; левый|Turn left.
+right|направо; правый|Turn right.
+near|рядом с|The shop is near the bank.
+in|в|The pen is in the bag.
+on|на|The book is on the desk.
+under|под|The bag is under the chair.
+here|здесь|Please sit here.
+there|там|The bus is over there.
+where|где|Where is the bank?
+---
+can|мочь|I can read English.
+please|пожалуйста|Please open the door.
+thanks|спасибо|Thanks for your help.
+sorry|извините|Sorry, I am late.
+yes|да|Yes, I can help.
+no|нет|No, I am not ready.
+good|хороший|This is a good book.
+bad|плохой|The weather is bad.
+new|новый|I have a new phone.
+easy|лёгкий|This question is easy.
+hard|трудный|This word is hard.
+ready|готовый|We are ready.
+late|поздно; опоздавший|I am late for class.
+early|рано|I get up early.
+what|что; какой|What is your name?
+who|кто|Who is your teacher?
+when|когда|When is the class?
+how|как|How are you?
+why|почему|Why are you here?
+which|который|Which book is yours?
+---
+class|занятие; класс|Our class starts at nine.
+lesson|урок|This lesson is easy.
+word|слово|Write the new word.
+letter|буква; письмо|This letter is A.
+sentence|предложение|Read this sentence.
+text|текст|The text is short.
+English|английский язык|I study English.
+language|язык|English is a language.
+practice|практика|I need more practice.
+repeat|повторять|Repeat the word, please.
+check|проверять|Check your answer.
+correct|правильный|Your answer is correct.
+wrong|неправильный|This answer is wrong.
+message|сообщение|I have a new message.
+email|электронное письмо|I write an email.
+form|анкета; форма|Fill in this form.
+address|адрес|Write your address.
+plan|план|We have a plan.
+short|короткий|Write a short text.
+long|длинный|This sentence is long.

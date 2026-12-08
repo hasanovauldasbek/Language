@@ -1,0 +1,230 @@
+# Main and auxiliary verbs|Смысловые и вспомогательные глаголы
+R|Смысловой глагол передаёт действие или состояние. Be, have и do могут быть смысловыми или вспомогательными: She has a car / She has arrived. Вспомогательный глагол формирует время, вопрос, отрицание или залог. После do/does/did ставится базовая форма; после perfect have — V3; после continuous be — V-ing.
+F|Does Mia [work/works] here?|Does несёт согласование, основной глагол в V1.
+F|We have [finished/finish] the review.|Have + V3 выражает Perfect.
+F|They are [waiting/wait] outside.|Be + V-ing выражает процесс.
+F|He [has/have] a new desk.|Has здесь смысловой глагол владения.
+F|I did [not call/not called] yesterday.|Did + not + V1.
+X|Has the driver [arrived/arrive]?|Has + V3.
+X|Do your colleagues [use/uses] this app?|Do + V1.
+X|The children are [playing/play] upstairs.|Are + V-ing.
+READ|A support desk|Leila answers calls at reception.|Who answers calls?|Leila
+R2|Her colleague is updating the ticket list.|What is her colleague updating?|the ticket list
+R2|The technician has fixed the printer.|What has the technician fixed?|the printer
+R4|The team does not close open tickets without a reply.
+L|I have a short question.|What does the speaker have?|a short question
+L2|My computer is restarting.|What is restarting?|my computer
+L2|The technician has sent a message.|What has the technician sent?|a message
+T|Сделайте общий вопрос: He works remotely.|Does he work remotely?|Does + V1.
+T|Сделайте отрицание без сокращения: They have arrived.|They have not arrived.|Have + not + V3.
+T|Сделайте общий вопрос: She is checking the list.|Is she checking the list?|Be перед подлежащим.
+T|Замените yesterday на every Monday, изменив время: We called yesterday.|We call every Monday.|Регулярность: Present Simple.
+S|Расскажите о постоянной обязанности, текущем процессе и готовом результате.|I answer calls. I am checking a ticket. I have sent the reply.
+W|Напишите три предложения о работе отдела: функция, текущая работа, завершённое действие.|The team handles requests. It is updating the database. It has repaired the printer.
+# Base and regular forms|V1, V2, V3: правильные формы
+R|V1 — базовая форма: work. У правильных глаголов V2 и V3 совпадают: worked. После согласной + y пишется -ied (study → studied), после конечного e — d (move → moved). У некоторых глаголов удваивается последняя согласная (stop → stopped). Согласование -s относится к Present Simple, не к V2/V3.
+F|She [studied/studyed] last night.|Согласная + y → ied.
+F|The bus [stopped/stoped] suddenly.|Stop → stopped.
+F|We have [moved/move] the desk.|Move → moved (V3).
+F|The officer [approved/approveed] the request.|После e только d.
+F|They [played/plaied] yesterday.|Гласная + y сохраняется.
+X|He [planned/planed] the trip.|Plan → planned.
+X|We have [carried/carryed] the boxes.|Carry → carried.
+X|She [visited/visitted] the museum.|Visit не удваивает t.
+READ|A completed task|Aziz cleaned the meeting room.|What did Aziz clean?|the meeting room
+R2|He moved two chairs.|How many chairs did he move?|two
+R2|He checked the screen.|What did he check?|the screen
+R4|His colleague has printed the agenda.
+L|We planned a short visit.|What did we plan?|a short visit
+L2|The driver stopped near the entrance.|Where did the driver stop?|near the entrance
+L2|We waited for ten minutes.|How long did we wait?|ten minutes
+T|Поставьте в Past Simple: She studies at home.|She studied at home.|Study → studied.
+T|Поставьте в Present Perfect: They repair the door.|They have repaired the door.|Have + repaired.
+T|Замените yesterday на every day: He checked the screen yesterday.|He checks the screen every day.|Present Simple: he + -s.
+T|Сделайте отрицание без сокращения: We planned the trip.|We did not plan the trip.|Did + V1.
+S|Опишите три вчерашних действия правильными глаголами.|I cleaned the desk. I checked the files. I called a colleague.
+W|Напишите краткий отчёт о подготовке комнаты, используя пять форм на -ed.|We cleaned the room, moved the chairs, tested the screen, printed the agenda and checked the lights.
+# Irregular verb families|Неправильные глаголы: семейства форм
+R|Формы неправильных глаголов нужно запоминать вместе: take–took–taken, write–wrote–written, send–sent–sent, cut–cut–cut. V2 используется в утвердительном Past Simple, V3 — после have в Perfect и после be в пассиве. После did сохраняется V1.
+F|She [took/taken] the keys yesterday.|Take → took (V2).
+F|He has [written/wrote] the letter.|Write → written (V3).
+F|We [sent/sended] the file on Monday.|Send → sent.
+F|Did you [see/saw] the message?|Did + see.
+F|The paper was [cut/cutted] in half.|Cut имеет одинаковые формы.
+X|They have [chosen/chose] a supplier.|Choose → chosen.
+X|I [bought/buyed] a ticket yesterday.|Buy → bought.
+X|The glass has [broken/broke].|Break → broken.
+READ|A business trip|Lina took a train to the city.|How did Lina travel?|by train
+R2|She bought a return ticket.|What kind of ticket did she buy?|a return ticket
+R2|She met a client at noon.|When did she meet a client?|at noon
+R4|She sent a short summary to her manager.
+L|I found the lost key.|What did the speaker find?|the lost key
+L2|My colleague brought a new folder.|What did the colleague bring?|a new folder
+L2|We have chosen the blue design.|Which design did we choose?|the blue design
+T|Поставьте в Past Simple: We take notes.|We took notes.|Take → took.
+T|Поставьте в Present Perfect: She writes the draft.|She has written the draft.|Write → written.
+T|Сделайте вопрос: He bought a ticket.|Did he buy a ticket?|Did + buy.
+T|Сделайте отрицание без сокращения: They found the file.|They did not find the file.|Did + find.
+S|Расскажите о поездке с take, go, buy, meet и send.|I went to town. I took a bus, bought a ticket, met a client and sent a message.
+W|Составьте рабочий отчёт с пятью неправильными глаголами в прошлом.|We found the issue, spoke to the supplier, chose a solution, wrote a note and sent it.
+# Be, have and do|Be, have, do в разных ролях
+R|Be связывает подлежащее с описанием или образует Continuous/Passive. Have выражает владение, опыт или используется в Perfect. Do означает выполнять действие или помогает строить вопросы и отрицания в Simple. В вопросах владения нейтральная современная модель Do you have...?; Have you got...? также употребляется, особенно в британской речи.
+F|The room [is/does] ready.|Be + характеристика.
+F|Do you [have/has] a key?|Do + V1.
+F|He [does/makes] his homework every evening.|Do homework — устойчивое сочетание.
+F|She has [received/receive] the parcel.|Has + V3.
+F|[Are/Do] they waiting outside?|Are + V-ing.
+X|The report [is/does] on the desk.|Be + место.
+X|We [do/are] not have enough time.|Do + not + have.
+X|She [did/done] the work yesterday.|Do → did.
+READ|A small office|The office is on the first floor.|Where is the office?|on the first floor
+R2|The manager has a private room.|What does the manager have?|a private room
+R2|Two assistants do administrative work.|What do the assistants do?|administrative work
+R4|They are arranging a meeting.
+L|I am ready for the call.|Is the speaker ready?|yes
+L2|I have the contact details.|What does the speaker have?|the contact details
+L2|I do not have the meeting link.|Does the speaker have the link?|no
+T|Сделайте общий вопрос: The office is open.|Is the office open?|Be перед подлежащим.
+T|Сделайте вопрос через do: You have a badge.|Do you have a badge?|Have — владение.
+T|Сделайте отрицание без сокращения: She does the filing.|She does not do the filing.|Первое does вспомогательное.
+T|Поставьте в Perfect: We finish the work.|We have finished the work.|Have + V3.
+S|Опишите своё рабочее место, ресурсы и обязанности с be, have и do.|My desk is small. I have a laptop. I do administrative work.
+W|Напишите сообщение о готовности встречи: место, оборудование, задачи.|The room is ready. We have a projector. The assistant does the printing. We have sent the agenda.
+# Transitive and intransitive verbs|Переходные и непереходные глаголы
+R|Переходный глагол принимает прямое дополнение: open the door. Непереходный — не требует прямого объекта: arrive at the station. Некоторые глаголы имеют обе модели: The door opened / She opened the door. Предлоги зависят от конструкции: discuss the issue (без about), listen to music, arrive at a station/in a city.
+F|We discussed [the issue/about the issue] at noon.|Discuss + прямое дополнение.
+F|They arrived [at the station/the station].|Arrive требует at для станции.
+F|She listened [to the recording/the recording].|Listen to.
+F|The door [opened/opened it] by itself.|Open может быть непереходным.
+F|He entered [the room/to the room].|Enter + объект.
+X|We reached [the hotel/to the hotel] at six.|Reach + объект.
+X|She answered [the question/to the question].|Answer + прямое дополнение.
+X|The baby [slept/slept the bed] peacefully.|Sleep непереходный.
+READ|A delivery|The van arrived at the warehouse.|Where did the van arrive?|at the warehouse
+R2|The driver opened the rear door.|What did the driver open?|the rear door
+R2|Two workers moved the boxes.|What did the workers move?|the boxes
+R4|The supervisor discussed the delivery with the driver.
+L|I listened to the announcement.|What did the speaker listen to?|the announcement
+L2|The train arrived at platform four.|Where did the train arrive?|at platform four
+L2|We entered the building.|What did we enter?|the building
+T|Уберите лишний предлог: We discussed about the plan.|We discussed the plan.|Discuss + object.
+T|Добавьте предлог: She listened the news.|She listened to the news.|Listen to.
+T|Сделайте предложение непереходным, опуская деятеля: He opened the window.|The window opened.|Open допускает обе модели.
+T|Исправьте предлог: They reached to the office.|They reached the office.|Reach + object.
+S|Опишите прибытие в офис и три действия с объектом.|I arrived at the office. I opened the door, checked the inbox and answered a call.
+W|Напишите инструкцию по приёму доставки с arrive, open, check, discuss.|When the driver arrives at the warehouse, open the gate, check the boxes and discuss any damage.
+# Linking verbs|Глаголы-связки и признаки
+R|Linking verbs (be, become, seem, look, feel, sound, taste) соединяют подлежащее с признаком: The plan seems reasonable. После связки обычно прилагательное, а не наречие. Если глагол обозначает действие, наречие возможно: She looked carefully at the map. Become описывает изменение состояния.
+F|The proposal seems [reasonable/reasonably].|Seem + adjective.
+F|The soup tastes [good/well].|Taste + признак.
+F|She looked [carefully/careful] at the map.|Look at — действие, нужно наречие.
+F|The room became [quiet/quietly].|Become + adjective.
+F|Your idea sounds [interesting/interestingly].|Sound + adjective.
+X|The engineer feels [confident/confidently] about the test.|Feel + adjective.
+X|The flowers smell [nice/nicely].|Smell + признак.
+X|He examined the file [carefully/careful].|Examine — действие.
+READ|A first impression|The new office looks bright.|How does the office look?|bright
+R2|The chairs feel comfortable.|How do the chairs feel?|comfortable
+R2|The plan seems practical.|How does the plan seem?|practical
+R4|The manager checks the details carefully.
+L|The room became quiet.|How did the room become?|quiet
+L2|The speaker sounded confident.|How did the speaker sound?|confident
+L2|We listened carefully to the instructions.|How did we listen?|carefully
+T|Исправьте форму: The idea seems reasonably.|The idea seems reasonable.|Seem + adjective.
+T|Исправьте форму: He looked careful at the screen.|He looked carefully at the screen.|Look at + наречие.
+T|Сделайте отрицание без сокращения: The plan sounds simple.|The plan does not sound simple.|Does + V1.
+T|Поставьте в прошлое: The office becomes quiet.|The office became quiet.|Become → became.
+S|Опишите впечатления от помещения с look, feel, seem и sound.|The room looks clean. The chairs feel comfortable. The layout seems practical. The plan sounds good.
+W|Напишите оценку проекта, различая признаки и действия.|The proposal seems realistic. The team works efficiently. The results look promising. We checked the figures carefully.
+# Phrasal verbs and particles|Фразовые глаголы и частицы
+R|Фразовые глаголы состоят из глагола и частицы: turn off, pick up, put off. У разделяемых переходных глаголов именное дополнение часто можно поставить в двух позициях, но местоимение — между глаголом и частицей: turn it off. У неразделяемых look after, look for объект следует за предлогом. Значение не всегда выводится из отдельных слов.
+F|Please turn [it off/off it].|Местоимение перед частицей off.
+F|She looks [after the children/the children after].|Look after не разделяется.
+F|We put [off the meeting/of the meeting].|Put off — отложить.
+F|Please fill [it in/in it].|Fill in разделяется местоимением.
+F|They are looking [for the key/the key for].|Look for — искать.
+X|Pick [them up/up them] at reception.|Pick up + местоимение в середине.
+X|He ran [out of paper/out paper].|Run out of — исчерпать запас.
+X|We need to find [out the reason/off the reason].|Find out — выяснить.
+READ|A rescheduled meeting|The assistant puts off the meeting until Friday.|When is the meeting now planned?|Friday
+R2|She calls back the client.|Who does she call back?|the client
+R2|The technician sets up the projector.|What does the technician set up?|the projector
+R4|The team looks after the guests.
+L|Please switch off the monitor.|What should be switched off?|the monitor
+L2|Pick up the documents at reception.|Where should the documents be picked up?|at reception
+L2|Fill in the form before noon.|When should the form be filled in?|before noon
+T|Замените the light на it: Turn off the light.|Turn it off.|Разделяемый глагол + pronoun.
+T|Замените the files на them: Pick up the files.|Pick them up.|Them перед up.
+T|Замените the guests на them: Look after the guests.|Look after them.|Look after не разделяется.
+T|Поставьте в прошлое: We put off the meeting today. (yesterday)|We put off the meeting yesterday.|Put → put.
+S|Дайте четыре рабочих поручения с turn off, pick up, fill in, call back.|Turn off the screen. Pick up the folder. Fill in the form. Call back the client.
+W|Напишите сообщение об изменении встречи с put off и call back.|We have put off the meeting until Friday. Please call back the client and set up the room before noon.
+# Verb complementation|Глагольное управление
+R|После разных глаголов требуются разные дополнения: want to do, enjoy doing, decide to do, avoid doing, let someone do, ask someone to do. Некоторые допускают обе формы с разным смыслом: stop doing — прекратить действие; stop to do — остановиться, чтобы сделать другое. Подробнее формы изучаются в части 20.
+F|She decided [to leave/leaving] early.|Decide + to-infinitive.
+F|He enjoys [reading/to reading] reports.|Enjoy + -ing.
+F|We avoid [making/to make] the same error.|Avoid + -ing.
+F|They let us [use/to use] the room.|Let + object + V1.
+F|The manager asked me [to call/call] the client.|Ask + object + to-infinitive.
+X|I hope [to finish/finishing] today.|Hope + to-infinitive.
+X|She stopped [smoking/to smoke] last year and never smoked again.|Stop doing — прекратить.
+X|We finished [checking/to check] the list.|Finish + -ing.
+READ|A training plan|Maya wants to learn English.|What does Maya want to learn?|English
+R2|She enjoys reading short stories.|What does she enjoy reading?|short stories
+R2|Her tutor asks her to practise aloud.|What does the tutor ask her to do?|practise aloud
+R4|She avoids translating every word.
+L|I decided to join the course.|What did the speaker decide to join?|the course
+L2|My friend suggested taking notes.|What did the friend suggest?|taking notes
+L2|We plan to study together.|How do we plan to study?|together
+T|Исправьте управление: He enjoys to read novels.|He enjoys reading novels.|Enjoy + -ing.
+T|Исправьте управление: She decided leaving early.|She decided to leave early.|Decide + to-infinitive.
+T|Исправьте управление: They let me to use the printer.|They let me use the printer.|Let + object + V1.
+T|Исправьте управление: He asked me call the client.|He asked me to call the client.|Ask + object + to.
+S|Расскажите, что хотите, любите и стараетесь не делать при обучении.|I want to improve my English. I enjoy listening to stories. I avoid copying answers.
+W|Составьте план развития сотрудника с decide, plan, enjoy, avoid и ask.|We decided to start training. We plan to practise daily. The tutor asks us to speak. We enjoy working together and avoid repeating errors.
+# Do, make, take and give|Глаголы широкого значения и сочетания
+R|Do, make, take и give входят в устойчивые сочетания. Do обычно используется с work, homework, research; make — a decision, a mistake, a plan; take — notes, a break, responsibility; give — advice, feedback, a presentation. Это лексические модели, а не универсальное правило для любого существительного.
+F|We need to [make/do] a decision.|Make a decision.
+F|She [does/makes] research at the university.|Do research.
+F|Please [take/do] notes during the meeting.|Take notes.
+F|The tutor [gave/took] feedback.|Give feedback.
+F|He [made/did] a mistake in the report.|Make a mistake.
+X|Let's [take/do] a short break.|Take a break.
+X|The analyst [did/made] the work yesterday.|Do the work.
+X|She will [give/take] a presentation tomorrow.|Give a presentation.
+READ|A project meeting|The manager makes a decision.|What does the manager make?|a decision
+R2|The assistant takes notes.|What does the assistant take?|notes
+R2|The analyst does research.|What does the analyst do?|research
+R4|The team gives feedback after the meeting.
+L|We made a plan yesterday.|What did we make?|a plan
+L2|We took a break at eleven.|When did we take a break?|at eleven
+L2|The trainer gave advice.|What did the trainer give?|advice
+T|Исправьте сочетание: We did a decision.|We made a decision.|Make a decision.
+T|Исправьте сочетание: She made research.|She did research.|Do research.
+T|Исправьте сочетание: Please make notes during the call. (используйте take)|Please take notes during the call.|Take notes — целевая модель.
+T|Поставьте в Past Simple: He gives feedback.|He gave feedback.|Give → gave.
+S|Опишите рабочее совещание с четырьмя сочетаниями.|We made a decision, took notes, did some research and gave feedback.
+W|Напишите план действий с make a plan, do research, take responsibility и give feedback.|Make a plan first. Do research, take responsibility for your task and give feedback on Friday.
+# Precise professional verbs|Точные профессиональные глаголы
+R|Для отчётов выбирайте глагол по цели: assess — оценивать, verify — проверять достоверность, approve — одобрять, submit — подавать, implement — внедрять, monitor — отслеживать, resolve — решать проблему. Указывайте объект, результат, ответственного и срок; избегайте расплывчатого do things. Submit a report to a person; comply with a requirement; respond to a request.
+F|Please [submit/submission] the report by Friday.|После please нужна базовая форма глагола.
+F|We need to [verify/verification] the figures.|После to — глагол verify.
+F|The team complies [with/to] the requirements.|Comply with.
+F|She responds [to/on] requests.|Respond to.
+F|The director has [approved/approval] the plan.|Has + V3.
+X|We will [monitor/monitoring] the results.|Will + V1.
+X|They [implemented/implementation] the change last month.|Past Simple требует глагола.
+X|The technician resolved [the issue/to the issue].|Resolve + object.
+READ|A project update|The analyst assessed the risks.|What did the analyst assess?|the risks
+R2|The manager approved the budget.|What did the manager approve?|the budget
+R2|The team implemented the change.|What did the team implement?|the change
+R4|The assistant monitors the results every week.
+L|Please verify the totals.|What should be verified?|the totals
+L2|Submit the final report to the director.|Who should receive the report?|the director
+L2|Monitor the process until Friday.|Until when should the process be monitored?|Friday
+T|Замените check на verify: We check the totals.|We verify the totals.|Verify — проверять достоверность.
+T|Поставьте в Perfect: They implement the update.|They have implemented the update.|Have + V3.
+T|Сделайте отрицание без сокращения: She approved the budget.|She did not approve the budget.|Did + V1.
+T|Исправьте предлог: We comply to the rules.|We comply with the rules.|Comply with.
+S|Доложите о проекте: что оценили, одобрили, внедрили и отслеживаете.|We assessed the risks. The manager approved the plan. We implemented the change and monitor the results.
+W|Подготовьте краткий статус поручения, используя verify, submit, implement, monitor, resolve.|We verified the data and submitted the proposal. The team will implement the changes, monitor the results and resolve any issues.

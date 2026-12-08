@@ -1,0 +1,9 @@
+LINGUA STUDIO COMPLETE 1.21 — аудит передачи
+24 ZIP, 453972197 bytes, maximum 30410777 bytes (limit 31457280).
+PASS 5486/5486 historical MASTER files checked against original SHA-256 after extraction.
+PASS 23 base/service archives CRC and content; supplemental archive CRC.
+PASS original ENGLISH-2.4-Grammar-complete.zip restored exactly 60037542 bytes, SHA256 87d9a92b4fba1f28bbb6c49fea07f622dc4fd266f7904f05ce1727054efaf478.
+PASS 1180 source files in editable workspace, prepare_split_workspace.py.
+PASS 609 original loose files; 30 standalone releases, 5261 ZIP entries; 16 exact original ZIPs and 14 re-created ZIPs with identical entry content.
+PASS 22 snapshot maps reference existing original hashes (42637 file mappings). Full byte-exact reconstruction of all old MASTER ZIP containers is not claimed.
+NEURO and unrelated projects excluded. Cloud Codex changes and literal chat export are not included.

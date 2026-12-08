@@ -1,0 +1,40 @@
+The board reached a __ yesterday.|decision|decide
+We need to __ the delivery process.|improve|improvement
+The __ interviewed ten participants.|researcher|research
+Please __ the survey responses. (British spelling)|analyse|analyst
+The presentation was __ and easy to follow.|clear|clearly
+Check the address __ before sending it.|carefully|careful
+The password is wrong. It is __.|incorrect|correct
+The draft lacks an appendix. It is __.|incomplete|complete
+The machine works consistently. It is __.|reliable|reliability
+The report measures service __.|availability|available
+Choose the usual pairing: __ a mistake.|make|do
+Choose the usual pairing: __ research.|do|make
+Choose the usual pairing: __ notes during a lecture.|take|give
+Choose the usual pairing: __ feedback on a draft.|give|take
+Choose the usual pairing: __ traffic on the motorway.|heavy|tight
+Choose the usual pairing: __ deadline with little time left.|tight|heavy
+Choose the usual pairing: __ concerned about safety.|deeply|widely
+Choose the usual pairing: __ available throughout the country.|widely|deeply
+The outcome depends __ the evidence.|on|to
+Please respond __ my email.|to|on
+She is responsible __ the budget.|for|at
+He is interested __ robotics.|in|with
+The room is dark. Please turn __ the light.|on|off
+I lost my pen. I need to look __ it.|for|after
+Choose the expression meaning conduct: __ a survey.|carry out|put off
+Choose the expression meaning postpone: __ the launch.|put off|carry out
+The fan is noisy. Please __. (switch it off)|turn it off|turn off it
+We received a complaint. We will __. (investigate it)|look into it|look it into
+Would you mind __ the attachment?|opening|open
+Could you __ the agenda?|send|sending
+The event was cancelled __ the storm.|because of|because
+The first option is cheaper. __, it is slower.|However|For example
+Choose the usual pairing: __ conclusions from evidence.|draw|collect
+Choose the usual pairing: __ data from surveys.|collect|draw
+Choose the usual pairing: __ tasks to team members.|assign|meet
+Choose the usual pairing: __ a deadline.|meet|allocate
+In this specification, an obligation is written using shall: The system __ store the ID.|shall|might
+Choose the plural noun: The acceptance __ are defined.|criteria|criterion
+Choose the uncertainty phrase: __ why the error occurred.|It remains unclear|The data prove
+We recommend __ the pilot before expansion.|evaluating|to evaluating

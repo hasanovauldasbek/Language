@@ -1,0 +1,370 @@
+# Singular and plural|Единственное и множественное число
+R|Обычное множественное число образуется через -s; после шипящих и s, x, z часто добавляется -es. Согласная + y меняется на -ies, но гласная + y сохраняется. Форма зависит от написания и конкретного слова: не всякое -o требует -es. Согласуйте число с определителем и глаголом.
+C|two boxes|two boxs|После x добавляем -es.
+C|three cities|three citys|Согласная + y → ies.
+C|four keys|four keies|Перед y стоит гласная, добавляем только s.
+F|one desk → two ___|desks|Обычное -s.
+F|one bus → three ___|buses|После s добавляем -es.
+F|one party → two ___|parties|Согласная + y → ies.
+F|one toy → four ___|toys|Гласная + y сохраняется.
+F|one class → six ___|classes|После ss добавляем -es.
+T|one watch → five|five watches|После ch добавляем -es.
+T|one baby → two|two babies|Согласная + y → ies.
+T|This bag is heavy. → plural|These bags are heavy.|These и are согласуются с plural.
+T|That fox is quick. → plural|Those foxes are quick.|Those, foxes, are.
+READ|At the supply desk|Three boxes are on the table. Two keys are in a drawer. Five folders are on the shelf. Four chairs are near the window.
+RQ|How many boxes? (write the number in words)|three|Первое предложение.
+RQ|Where are the keys? (in a drawer/on a shelf)|in a drawer|Второе предложение.
+RQ|What is near the window? (write the plural noun)|chairs|Четвёртое предложение.
+L|We need six pens. The office has two printers. Three desks are free.
+LQ|How many pens? (six/seven)|six|Названо six.
+LQ|What equipment is mentioned? (printers/scanners)|printers|Второе предложение.
+LQ|How many free desks? (three/four)|three|Третье предложение.
+S|Назовите четыре группы предметов в комнате. Используйте числительные и множественное число.|There are two desks. Three books are on a shelf. Four chairs are free. Two boxes are open.
+W|Составьте список имущества в четырёх полных предложениях, затем замените количество одного предмета на one.|We have three desks. We have two boxes. Four keys are here. Five pens are missing. We have one desk.
+X|one dish → three ___|dishes|После sh добавляем -es.
+X|one story → two ___|stories|Согласная + y → ies.
+X|These ___ are clean. (cup/cups)|cups|These требует множественного числа.
+V|two|boxes|После x добавляем -es.
+V|three|cities|Согласная + y → ies.
+V|four|keys|Перед y стоит гласная, добавляем только s.
+B|Three boxes are on the table.|Восстановите предложение 1 из текста урока по памяти.
+B|Two keys are in a drawer.|Восстановите предложение 2 из текста урока по памяти.
+B|Five folders are on the shelf.|Восстановите предложение 3 из текста урока по памяти.
+B|Four chairs are near the window.|Восстановите предложение 4 из текста урока по памяти.
+E|Исправьте форму по образцу правила: two boxs (напишите всю группу)|two boxes|После x добавляем -es.
+E|Исправьте форму по образцу правила: three citys (напишите всю группу)|three cities|Согласная + y → ies.
+E|Исправьте форму по образцу правила: four keies (напишите всю группу)|four keys|Перед y стоит гласная, добавляем только s.
+# Irregular plurals|Неправильное множественное число
+R|Некоторые существительные меняют корень (man → men, tooth → teeth), другие добавляют необычное окончание (child → children). Sheep и deer имеют одинаковую форму в обоих числах. Слово fish часто не меняется, fishes может обозначать разные виды. Сложные формы проверяйте по словарю, а согласование определяйте по смыслу числа.
+C|two children|two childs|Child → children.
+C|three teeth|three tooths|Tooth → teeth.
+C|four sheep|four sheeps|Sheep не меняется.
+F|one man → two ___|men|Меняется гласная.
+F|one woman → two ___|women|Неправильная форма.
+F|one foot → two ___|feet|Меняется гласная.
+F|one mouse → two ___|mice|Неправильная форма.
+F|one person → three ___ (обычное мн. число)|people|Обычная форма people.
+T|One child is here. → two children|Two children are here.|Форма и согласование.
+T|One tooth hurts. → two teeth|Two teeth hurt.|Глагол без -s.
+T|One deer runs. → two deer|Two deer run.|Deer одинаково в обоих числах.
+T|One mouse hides. → three mice|Three mice hide.|Mice и базовая форма глагола.
+READ|A visit to a farm|Two children visit a farm. Six sheep stand near a fence. Three deer walk past a tree. Two women watch the animals.
+RQ|Who visits the farm? (two children/two men)|two children|Первое предложение.
+RQ|How many sheep? (six/seven)|six|Второе предложение.
+RQ|What animals walk past a tree?|deer|Третье предложение.
+L|Three people wait outside. Two children sit on a bench. A mouse runs under a chair.
+LQ|How many people wait? (three/four)|three|Первое предложение.
+LQ|Who sits on a bench?|two children|Второе предложение.
+LQ|Which animal runs?|a mouse|Третье предложение.
+S|Опишите сцену на ферме, используя children, sheep, people и deer.|Two children are here. Five sheep eat grass. Three people watch them. Two deer stand nearby.
+W|Напишите четыре предложения о группе посетителей, включите два неправильных множественных числа.|Three women arrive. Two men wait. Four children play. Six people leave.
+X|one goose → two ___|geese|Goose → geese.
+X|one child → four ___|children|Неправильная форма.
+X|Those ___ are wet. (foot/feet)|feet|Those и are указывают на plural.
+V|two|children|Child → children.
+V|three|teeth|Tooth → teeth.
+V|four|sheep|Sheep не меняется.
+B|Two children visit a farm.|Восстановите предложение 1 из текста урока по памяти.
+B|Six sheep stand near a fence.|Восстановите предложение 2 из текста урока по памяти.
+B|Three deer walk past a tree.|Восстановите предложение 3 из текста урока по памяти.
+B|Two women watch the animals.|Восстановите предложение 4 из текста урока по памяти.
+E|Исправьте форму по образцу правила: two childs (напишите всю группу)|two children|Child → children.
+E|Исправьте форму по образцу правила: three tooths (напишите всю группу)|three teeth|Tooth → teeth.
+E|Исправьте форму по образцу правила: four sheeps (напишите всю группу)|four sheep|Sheep не меняется.
+# Countable and mass nouns|Исчисляемость и неисчисляемость
+R|Исчисляемые существительные обозначают отдельные единицы; в единственном числе обычно нужен определитель. Неисчисляемые обозначают массу или абстрактное понятие и обычно не имеют множественного числа в данном значении. Information, advice, furniture и equipment в стандартных значениях неисчисляемые. Для подсчёта используйте piece, item или другую единицу.
+C|some information|some informations|Information неисчисляемое.
+C|a piece of advice|an advice|Advice не сочетается с a/an напрямую.
+C|some equipment|some equipments|Equipment в обычном значении неисчисляемое.
+F|We need ___ furniture. (some/a)|some|Furniture неисчисляемое.
+F|Two ___ of advice. (pieces/piece)|pieces|Считаем pieces.
+F|The news ___ good. (is/are)|is|News согласуется с is.
+F|I have three ___. (questions/question)|questions|Question исчисляемое.
+F|We bought ___ rice. (some/an)|some|Rice обозначает массу.
+T|one piece of information → three|three pieces of information|Plural у piece.
+T|a chair → four|four chairs|Chair исчисляемое.
+T|some luggage → two bags|two bags|Bag обозначает отдельную единицу багажа.
+T|The equipment is ready. → two machines|The two machines are ready.|Machines — plural.
+READ|Preparing a training room|The trainer needs some equipment. Two laptops are on the desk. The team brings some paper. A new chair is near the door.
+RQ|What does the trainer need? (some equipment/a chair)|some equipment|Первое предложение.
+RQ|How many laptops? (two/three)|two|Второе предложение.
+RQ|What does the team bring?|some paper|Третье предложение.
+L|We have some information. Two documents are ready. The furniture is new.
+LQ|What is ready? (two documents/two desks)|two documents|Второе предложение.
+LQ|Is the furniture new or old?|new|Третье предложение.
+LQ|Complete: some ___ (information/informations)|information|Неисчисляемое.
+S|Объясните, что нужно для учебного кабинета. Используйте some equipment, two items, some information.|We need some equipment. Two items are missing. We have some information. We need three chairs.
+W|Составьте заявку на оборудование: два исчисляемых и два неисчисляемых наименования.|We need two monitors and three chairs. We also need some paper and some equipment.
+X|They gave me some ___. (advice/advices)|advice|Неисчисляемое.
+X|There ___ a lot of luggage. (is/are)|is|Luggage неисчисляемое.
+X|We need four ___ of equipment. (items/item)|items|Исчисляемая единица item.
+V|some|information|Information неисчисляемое.
+V|a piece|of advice|Advice не сочетается с a/an напрямую.
+V|some|equipment|Equipment в обычном значении неисчисляемое.
+B|The trainer needs some equipment.|Восстановите предложение 1 из текста урока по памяти.
+B|Two laptops are on the desk.|Восстановите предложение 2 из текста урока по памяти.
+B|The team brings some paper.|Восстановите предложение 3 из текста урока по памяти.
+B|A new chair is near the door.|Восстановите предложение 4 из текста урока по памяти.
+E|We need a furniture.  — замените ошибочную форму (только замену; — = нет артикля).|some|Furniture неисчисляемое.
+E|Two piece of advice.  — замените ошибочную форму (только замену; — = нет артикля).|pieces|Считаем pieces.
+E|The news are good.  — замените ошибочную форму (только замену; — = нет артикля).|is|News согласуется с is.
+# Changing meanings|Изменение исчисляемости по смыслу
+R|Одно слово может быть исчисляемым или неисчисляемым в разных значениях: paper как материал, a paper как статья или документ; chicken как мясо, a chicken как птица; experience как опыт, an experience как событие. В кафе two coffees часто означает две порции. Смысл важнее механического списка исключений.
+C|We need paper.|We need a paper.|Первое — материал, второе — отдельный документ или статья.
+C|She has experience.|She had an experience.|Опыт вообще и отдельное пережитое событие.
+C|I eat chicken.|I see a chicken.|Мясо и отдельная птица.
+F|We ordered two ___. (coffee/coffees)|coffees|Две порции.
+F|She has ___ experience in design. (some/an)|some|Опыт как навык.
+F|There is ___ glass on the floor. (some/a) (осколки)|some|Материал.
+F|I read three ___. (paper/papers) (статьи)|papers|Отдельные статьи.
+F|Can I have ___ glass of water? (a/some)|a|Glass как сосуд.
+T|a coffee → two portions|two coffees|Порции.
+T|a paper → three articles|three papers|Отдельные статьи.
+T|a chicken → four birds|four chickens|Птицы.
+T|an experience → two events|two experiences|Отдельные события.
+READ|In a research office|Mia has experience in design. She reads two papers about transport. Her colleague orders two coffees. They need some paper for notes.
+RQ|What does Mia have? (experience/experiences)|experience|Опыт.
+RQ|How many papers does she read? (two/three)|two|Второе предложение.
+RQ|What do they need for notes?|some paper|Материал.
+L|I need some glass for a model. We have two glasses of water. The engineer has experience.
+LQ|What material is needed?|glass|Первое предложение.
+LQ|How many glasses? (two/three)|two|Второе предложение.
+LQ|Who has experience? (the engineer/the manager)|the engineer|Третье предложение.
+S|Разыграйте заказ в кафе, затем опишите опыт работы, различая count и mass.|Two coffees, please. I have experience in customer service. It was an interesting experience.
+W|Напишите четыре предложения, различая paper, a paper, experience, an experience.|We need paper. I read a paper. She has experience. It was an unusual experience.
+X|We bought some ___ for dinner. (chicken/chickens) (мясо)|chicken|Мясо неисчисляемое.
+X|The author published two ___. (work/works) (произведения)|works|Отдельные произведения.
+X|There is ___ space here. (some/a) (свободное место)|some|Space как пространство.
+V|We|need paper.|Первое — материал, второе — отдельный документ или статья.
+V|She|has experience.|Опыт вообще и отдельное пережитое событие.
+V|I|eat chicken.|Мясо и отдельная птица.
+B|Mia has experience in design.|Восстановите предложение 1 из текста урока по памяти.
+B|She reads two papers about transport.|Восстановите предложение 2 из текста урока по памяти.
+B|Her colleague orders two coffees.|Восстановите предложение 3 из текста урока по памяти.
+B|They need some paper for notes.|Восстановите предложение 4 из текста урока по памяти.
+E|We ordered two coffee.  — замените ошибочную форму (только замену; — = нет артикля).|coffees|Две порции.
+E|She has an experience in design.  — замените ошибочную форму (только замену; — = нет артикля).|some|Опыт как навык.
+E|There is a glass on the floor.  (осколки) — замените ошибочную форму (только замену; — = нет артикля).|some|Материал.
+# Units and containers|Единицы и ёмкости
+R|Чтобы выразить количество неисчисляемого вещества, используйте исчисляемую единицу + of: a litre of water, a sheet of paper, a piece of advice. Именно единица получает множественное число. Контейнер и содержимое не одно и то же: a bottle может быть пустой, a bottle of water содержит воду.
+C|two sheets of paper|two sheet of paper|Sheets — две единицы.
+C|three bottles of water|three bottles of waters|Water остаётся неисчисляемым.
+C|a loaf of bread|a bread loaf|Loaf of bread — стандартная модель количества; bread loaf тоже возможно как название предмета.
+F|two ___ of milk (litres/litre)|litres|Две единицы.
+F|a ___ of bread (slice/slices)|slice|После a singular.
+F|three ___ of furniture (pieces/piece)|pieces|Pieces во множественном числе.
+F|a sheet ___ paper (of/for)|of|Единица + of.
+F|two cups of ___ (tea/teas) (напиток)|tea|Содержимое неисчисляемое.
+T|one bottle of juice → four|four bottles of juice|Plural у bottle.
+T|one slice of cheese → three|three slices of cheese|Plural у slice.
+T|a kilo of rice → two|two kilos of rice|Plural у kilo.
+T|one item of equipment → five|five items of equipment|Plural у item.
+READ|Packing a meeting kit|We pack two bottles of water. One box of pens is ready. Three sheets of paper are on a desk. A roll of tape is in the bag.
+RQ|How many bottles? (two/four)|two|Первое предложение.
+RQ|What is in the box? (pens/paper)|pens|Второе предложение.
+RQ|What is in the bag?|a roll of tape|Четвёртое предложение.
+L|Bring three cups of tea. We need a sheet of paper. Take two bars of soap.
+LQ|How many cups? (three/two)|three|Первое предложение.
+LQ|What kind of sheet? (paper/glass)|paper|Второе предложение.
+LQ|How many bars? (two/four)|two|Третье предложение.
+S|Составьте устную заявку на пять видов материалов, используя единицы количества.|We need two litres of water, three sheets of paper and a roll of tape.
+W|Составьте список покупок с четырьмя конструкциями quantity + of.|Two loaves of bread, three bottles of water, a kilo of rice and a slice of cheese.
+X|three ___ of bread (loaf/loaves)|loaves|Loaf → loaves.
+X|a piece ___ information (of/to)|of|Piece of.
+X|two litres of ___ (water/waters)|water|Water остаётся mass noun.
+V|two sheets|of paper|Sheets — две единицы.
+V|three bottles|of water|Water остаётся неисчисляемым.
+V|a loaf|of bread|Loaf of bread — стандартная модель количества; bread loaf тоже возможно как название предмета.
+B|We pack two bottles of water.|Восстановите предложение 1 из текста урока по памяти.
+B|One box of pens is ready.|Восстановите предложение 2 из текста урока по памяти.
+B|Three sheets of paper are on a desk.|Восстановите предложение 3 из текста урока по памяти.
+B|A roll of tape is in the bag.|Восстановите предложение 4 из текста урока по памяти.
+E|two litre of milk  — замените ошибочную форму (только замену; — = нет артикля).|litres|Две единицы.
+E|a slices of bread  — замените ошибочную форму (только замену; — = нет артикля).|slice|После a singular.
+E|three piece of furniture  — замените ошибочную форму (только замену; — = нет артикля).|pieces|Pieces во множественном числе.
+# Possessive nouns|Притяжательный падеж
+R|Для единственного числа обычно добавляем ’s: the manager’s desk. У регулярного множественного числа на -s апостроф ставится после s: the managers’ desks. Неправильное множественное число без -s получает ’s: children’s books. Апостроф не образует обычное множественное число. Of часто выражает отношение части к целому.
+C|the manager's desk|the managers' desk|Один владелец и несколько владельцев.
+C|the children's books|the childrens' books|Children уже plural без s.
+C|the two desks|the two desk's|Апостроф не обозначает обычное plural.
+F|the office of one director → the ___ office|director's|Один владелец.
+F|the desks of two teachers → the ___ desks|teachers'|Регулярное plural.
+F|the room for children → the ___ room|children's|Неправильное plural.
+F|two ___ are ready. (reports/report's)|reports|Обычное plural.
+F|the bag of Anna → ___ bag|Anna's|Имя + 's.
+T|the laptop of my brother|my brother's laptop|Один владелец.
+T|the office of the managers|the managers' office|Plural на s.
+T|the shoes of the women|the women's shoes|Plural без s.
+T|the cover of the book (use of)|the cover of the book|Отношение части к целому.
+READ|Shared offices|Anna's desk is near the door. The managers' room is upstairs. The children's books are in a box. The roof of the building is new.
+RQ|Whose desk is near the door? (Anna's/Tom's)|Anna's|Первое предложение.
+RQ|Where is the managers' room?|upstairs|Второе предложение.
+RQ|What is new? (the roof/the door)|the roof|Четвёртое предложение.
+L|The director's laptop is ready. The students' room is open. The men's coats are outside.
+LQ|Whose laptop? (the director's/the student's)|the director's|Первое предложение.
+LQ|Which room is open? (the students' room/the office)|the students' room|Второе предложение.
+LQ|What is outside? (coats/books)|coats|Третье предложение.
+S|Опишите принадлежность четырёх предметов разным людям и группам.|This is Ali's bag. Those are the students' books. The children's toys are here.
+W|Напишите сообщение о распределении вещей, используя singular possessive и plural possessive.|The director's folder is on the desk. The assistants' documents are in the cabinet. The children's books are in a box.
+X|the toys of the children → the ___ toys|children's|Plural без s.
+X|the car of one driver → the ___ car|driver's|Singular + 's.
+X|the files of three workers → the ___ files|workers'|Plural + apostrophe.
+V|the|manager's desk|Один владелец и несколько владельцев.
+V|the|children's books|Children уже plural без s.
+V|the|two desks|Апостроф не обозначает обычное plural.
+B|Anna's desk is near the door.|Восстановите предложение 1 из текста урока по памяти.
+B|The managers' room is upstairs.|Восстановите предложение 2 из текста урока по памяти.
+B|The children's books are in a box.|Восстановите предложение 3 из текста урока по памяти.
+B|The roof of the building is new.|Восстановите предложение 4 из текста урока по памяти.
+E|Исправьте: the childrens' books (книги детей; вся группа)|the children's books|Children — plural без -s; добавляем apostrophe + s.
+E|Исправьте: the two desk's (два стола; вся группа)|the two desks|Апостроф не образует plural.
+E|Исправьте: the managers's office (офис нескольких руководителей; вся группа)|the managers' office|После regular plural на -s нужен только апостроф.
+# Compound nouns|Сложные существительные
+R|Существительное может уточнять другое существительное: office chair, bus stop, project report. Главный компонент обычно последний; он принимает множественное число. Но существуют исключения, например mothers-in-law. Написание слитно, через дефис или раздельно определяется словарём. Не переносите автоматически русский родительный падеж в английский.
+C|two bus stops|two buses stops|Главный компонент stops.
+C|three project reports|three projects reports|Первый компонент обычно singular.
+C|two mothers-in-law|two mother-in-laws|Исключение: plural у mother.
+F|two office ___ (chairs/chair)|chairs|Главный компонент.
+F|three ___ tickets (train/trains)|train|Определяющий noun обычно singular.
+F|two coffee ___ (shops/shop)|shops|Главный компонент.
+F|a ___ station (police/polices)|police|Устойчивое сочетание.
+F|four school ___ (buses/bus)|buses|Plural главного компонента.
+T|a bus driver → two|two bus drivers|Plural driver.
+T|a meeting room → three|three meeting rooms|Plural room.
+T|a toothbrush → four|four toothbrushes|Plural toothbrush.
+T|a mother-in-law → two|two mothers-in-law|Plural первого главного компонента.
+READ|A new office floor|Two meeting rooms are open. Three office chairs are missing. A coffee machine is near the lift. Four project reports are on a shelf.
+RQ|How many meeting rooms? (two/three)|two|Первое предложение.
+RQ|What is missing? (office chairs/project reports)|office chairs|Второе предложение.
+RQ|What is near the lift?|a coffee machine|Третье предложение.
+L|We need two train tickets. The bus stop is close. Three ticket machines are working.
+LQ|How many train tickets? (two/three)|two|Первое предложение.
+LQ|What is close? (the bus stop/the airport)|the bus stop|Второе предложение.
+LQ|What machines are working? (ticket/coffee)|ticket|Третье предложение.
+S|Опишите офис или вокзал, употребив четыре compound nouns.|Two meeting rooms are free. A coffee machine is here. The bus stop is near the office. Three office chairs are new.
+W|Напишите инвентарную записку с четырьмя сложными существительными.|We have two office desks, three meeting rooms, four computer screens and one coffee machine.
+X|two computer ___ (screens/screen)|screens|Plural главного компонента.
+X|three ___ stops (bus/buses)|bus|Определяющий компонент.
+X|two ___ (sisters-in-law/sister-in-laws)|sisters-in-law|Исключительная форма.
+V|two|bus stops|Главный компонент stops.
+V|three|project reports|Первый компонент обычно singular.
+V|two|mothers-in-law|Исключение: plural у mother.
+B|Two meeting rooms are open.|Восстановите предложение 1 из текста урока по памяти.
+B|Three office chairs are missing.|Восстановите предложение 2 из текста урока по памяти.
+B|A coffee machine is near the lift.|Восстановите предложение 3 из текста урока по памяти.
+B|Four project reports are on a shelf.|Восстановите предложение 4 из текста урока по памяти.
+E|two office chair  — замените ошибочную форму (только замену; — = нет артикля).|chairs|Главный компонент.
+E|three trains tickets  — замените ошибочную форму (только замену; — = нет артикля).|train|Определяющий noun обычно singular.
+E|two coffee shop  — замените ошибочную форму (только замену; — = нет артикля).|shops|Главный компонент.
+# Agreement and collective nouns|Согласование и собирательные существительные
+R|Глагол обычно согласуется с главным существительным, а не ближайшим словом: The list of names is ready. Police употребляется с plural verb; news с singular. В британском английском team и committee могут согласовываться по смыслу как единое целое или отдельные участники. В американском чаще singular для группы как целого. В упражнениях контекст задаёт нужный вариант.
+C|The list of names is ready.|The list of names are ready.|Главное слово list.
+C|The police are here.|The police is here.|Police как коллектив людей требует plural.
+C|The news is good.|The news are good.|News имеет singular agreement.
+F|The box of files ___ heavy. (is/are)|is|Главное слово box.
+F|The police ___ investigating. (is/are)|are|Plural agreement.
+F|The news ___ surprising. (is/are)|is|Singular agreement.
+F|The results of the test ___ ready. (is/are)|are|Главное слово results.
+F|Each of the rooms ___ a window. (has/have)|has|Each — singular.
+T|The list is ready. → the lists|The lists are ready.|Plural lists.
+T|One of the files is missing. → two of the files|Two of the files are missing.|Two — plural.
+T|The machine works. → the machines|The machines work.|Plural subject.
+T|The information is correct. → the figures|The figures are correct.|Figures — plural.
+READ|An update from the office|The list of names is ready. The results of the survey are useful. The police are outside. The news is encouraging.
+RQ|What is ready? (the list/the results)|the list|Первое предложение.
+RQ|What is useful? (the results/the list)|the results|Второе предложение.
+RQ|Who is outside? (the police/the staff)|the police|Третье предложение.
+L|The box of forms is open. The documents are ready. Each of the rooms has a key.
+LQ|What is open? (the box/the room)|the box|Первое предложение.
+LQ|What is ready? (the documents/the news)|the documents|Второе предложение.
+LQ|What does each room have?|a key|Третье предложение.
+S|Дайте краткий статус проекта: список, результаты, информация, документы.|The list is ready. The results are useful. The information is correct. The documents are complete.
+W|Напишите четыре предложения о состоянии проекта. Подчеркните главные существительные.|The list of tasks is ready. The results are clear. The equipment is ready. The files are complete.
+X|The price of these items ___ high. (is/are)|is|Главное price.
+X|The police ___ at the door. (is/are)|are|Plural agreement.
+X|One of the chairs ___ broken. (is/are)|is|One — singular.
+V|The list of|names is ready.|Главное слово list.
+V|The police|are here.|Police как коллектив людей требует plural.
+V|The news|is good.|News имеет singular agreement.
+B|The list of names is ready.|Восстановите предложение 1 из текста урока по памяти.
+B|The results of the survey are useful.|Восстановите предложение 2 из текста урока по памяти.
+B|The police are outside.|Восстановите предложение 3 из текста урока по памяти.
+B|The news is encouraging.|Восстановите предложение 4 из текста урока по памяти.
+E|The box of files are heavy.  — замените ошибочную форму (только замену; — = нет артикля).|is|Главное слово box.
+E|The police is investigating.  — замените ошибочную форму (только замену; — = нет артикля).|are|Plural agreement.
+E|The news are surprising.  — замените ошибочную форму (только замену; — = нет артикля).|is|Singular agreement.
+# Noun phrases|Структура именной группы
+R|Именная группа может включать определитель, числительное, прилагательное, существительное-уточнение и главное существительное. Например the two new office chairs. После главного слова возможны группы с of, in и придаточные. Определитель относится к главному существительному; в нейтральном порядке прилагательное перед существительным.
+C|the two new chairs|the new two chairs|В обычном порядке число перед описательным прилагательным.
+C|a small office desk|a office small desk|Прилагательное перед noun modifier; a перед small.
+C|the results of the survey|the survey of the results|Разные главные слова и смысл.
+F|the three ___ documents (new/news)|new|Прилагательное.
+F|a ___ meeting room (large/largely)|large|Прилагательное перед noun phrase.
+F|those two ___ (report/reports)|reports|Plural.
+F|the ___ of the project (result/results) (один итог)|result|Главное singular.
+F|the four ___ office chairs (comfortable/comfortably)|comfortable|Прилагательное.
+T|chairs → add the, two, new|the two new chairs|Определитель + число + adjective.
+T|room → add a, quiet, meeting|a quiet meeting room|Порядок модификаторов.
+T|results → add the, of the survey|the results of the survey|Postmodifier.
+T|desk → add my, small, office|my small office desk|Possessive + adjective + noun modifier.
+READ|Choosing a training space|The two large meeting rooms are free. A small office desk is near the window. The results of the survey are clear. Three new training manuals are ready.
+RQ|How many meeting rooms? (two/three)|two|Первое предложение.
+RQ|What is near the window? (a small office desk/a chair)|a small office desk|Второе предложение.
+RQ|What is ready? (training manuals/survey results)|training manuals|Четвёртое предложение.
+L|The three new laptops are here. A large meeting table is upstairs. The list of participants is ready.
+LQ|How many laptops? (three/four)|three|Первое предложение.
+LQ|What is upstairs? (a large meeting table/a desk)|a large meeting table|Второе предложение.
+LQ|What is ready? (the list/the room)|the list|Третье предложение.
+S|Опишите учебное помещение, используя группы с числом, прилагательным и noun modifier.|The two large windows are open. A small office desk is ready. Three new training manuals are here.
+W|Напишите описание оборудования с четырьмя расширенными именными группами.|The two new office chairs are comfortable. A large meeting table is ready. The results of the survey are clear.
+X|the ___ new printers (two/twice)|two|Число перед adjective.
+X|a ___ office chair (comfortable/comfortably)|comfortable|Adjective перед noun.
+X|the list of ___ (names/name) (несколько имён)|names|Plural names.
+V|the two|new chairs|В обычном порядке число перед описательным прилагательным.
+V|a small|office desk|Прилагательное перед noun modifier; a перед small.
+V|the results|of the survey|Разные главные слова и смысл.
+B|The two large meeting rooms are free.|Восстановите предложение 1 из текста урока по памяти.
+B|A small office desk is near the window.|Восстановите предложение 2 из текста урока по памяти.
+B|The results of the survey are clear.|Восстановите предложение 3 из текста урока по памяти.
+B|Three new training manuals are ready.|Восстановите предложение 4 из текста урока по памяти.
+E|the three news documents  — замените ошибочную форму (только замену; — = нет артикля).|new|Прилагательное.
+E|a largely meeting room  — замените ошибочную форму (только замену; — = нет артикля).|large|Прилагательное перед noun phrase.
+E|those two report  — замените ошибочную форму (только замену; — = нет артикля).|reports|Plural.
+# Nouns in professional texts|Существительные в профессиональном тексте
+R|Точные существительные помогают обозначить объект, количество и ответственность. Avoid vague nouns when specificity matters: two reports вместо some things. Номинализация (review, implementation, assessment) полезна для обозначения процесса, но избыточные цепочки затрудняют чтение. Согласуйте главное слово и используйте измеримые единицы. Проверяйте термин по контексту.
+C|The implementation of the changes is complete.|The implementation of the changes are complete.|Главное implementation.
+C|We need two reports.|We need two report.|Число требует plural.
+C|The team's plan is clear.|The teams plan is clear.|Один team как владелец: team's.
+F|The assessment of the risks ___ complete. (is/are)|is|Главное assessment.
+F|Three ___ require approval. (proposal/proposals)|proposals|Plural.
+F|The ___ of the project is clear. (scope/scopes) (единый объём работ)|scope|Singular.
+F|We received some ___. (feedback/feedbacks)|feedback|Обычно неисчисляемое.
+F|The director's ___ are ready. (notes/note)|notes|Plural с are.
+T|We reviewed the system. → use noun review as subject: complete|The review of the system is complete.|Номинализация.
+T|one requirement → three|three requirements|Plural.
+T|the report of the team|the team's report|Possessive.
+T|some feedback → two comments|two comments|Comments исчисляемые.
+READ|A project update|The review of the system is complete. Three requirements need clarification. The team's report is ready. Two comments concern the schedule.
+RQ|What is complete? (the review/the schedule)|the review|Первое предложение.
+RQ|How many requirements? (three/four)|three|Второе предложение.
+RQ|What do the comments concern?|the schedule|Четвёртое предложение.
+L|The assessment is complete. Four proposals need approval. The manager's notes are ready.
+LQ|What is complete? (the assessment/the report)|the assessment|Первое предложение.
+LQ|How many proposals? (four/five)|four|Второе предложение.
+LQ|Whose notes? (the manager's/the team's)|the manager's|Третье предложение.
+S|Представьте статус проекта, назовите результат, количество требований и следующий шаг.|The review is complete. Three requirements need clarification. The team's report is ready.
+W|Напишите статус проекта из пяти предложений с точными существительными, числами и одной именной группой с of.|The review of the system is complete. Three requirements remain open. The team's report is ready. We need some feedback. Two comments concern the schedule.
+X|The evaluation of the options ___ complete. (is/are)|is|Главное evaluation.
+X|We need more ___. (information/informations)|information|Mass noun.
+X|Two ___ need revision. (document/documents)|documents|Plural.
+V|The implementation of|the changes is complete.|Главное implementation.
+V|We need|two reports.|Число требует plural.
+V|The team's|plan is clear.|Один team как владелец: team's.
+B|The review of the system is complete.|Восстановите предложение 1 из текста урока по памяти.
+B|Three requirements need clarification.|Восстановите предложение 2 из текста урока по памяти.
+B|The team's report is ready.|Восстановите предложение 3 из текста урока по памяти.
+B|Two comments concern the schedule.|Восстановите предложение 4 из текста урока по памяти.
+E|The assessment of the risks are complete.  — замените ошибочную форму (только замену; — = нет артикля).|is|Главное assessment.
+E|Three proposal require approval.  — замените ошибочную форму (только замену; — = нет артикля).|proposals|Plural.
+E|The scopes of the project is clear.  (единый объём работ) — замените ошибочную форму (только замену; — = нет артикля).|scope|Singular.
