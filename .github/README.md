@@ -21,6 +21,7 @@ cd Language
 - [Редактируемый код тренажёров](../workspace/)
 - [Исторические релизы](../01_RELEASES/) и [отдельные ZIP](../recovered_originals/standalone-zips/)
 - [Состояние проекта](../STATUS.md) и [план на 20 этапов](../docs/04-ROADMAP-20.md)
+- [Мастер-план развития](../MASTER-PLAN.md) и [Foundation Audit](../docs/FOUNDATION-AUDIT.md)
 - [Реестр недостающих оригиналов](../02_EVIDENCE/MISSING-ORIGINALS.tsv)
 
 ## Восстановление и проверка
