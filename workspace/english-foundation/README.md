@@ -11,3 +11,7 @@
 ## Проверка
 
 Из корня репозитория, при наличии Python Playwright и Chromium, запустите `python tests/test_first_day.py -v`. Проверка поднимает отдельный локальный HTTP-сервер. В браузере моделируются возврат, импорт, недоступное хранилище, две вкладки и граница открытия задания через семь дней.
+
+## Публикация
+
+GitHub Pages обновляет [онлайн-урок](https://hasanovauldasbek.github.io/Language/) и [тетрадь](https://hasanovauldasbek.github.io/Language/workbook.html) при изменении файлов урока в `main`. Для локальной проверки сборки установите Poppler с `pdftoppm` и выполните `python tools/build_web_lesson.py <пустая папка>`. Сборка использует оригиналы Foundation и включает 10 страниц тетради, ключ и диалог первого урока.

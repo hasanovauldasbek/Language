@@ -2,6 +2,8 @@
 
 Языковые тренажёры, прописи и 257 печатных PDF. В репозитории находятся сайт, редактируемые исходники, исторические релизы и материалы восстановления.
 
+[Пройти My first day онлайн](https://hasanovauldasbek.github.io/Language/) · [Открыть тетрадь урока](https://hasanovauldasbek.github.io/Language/workbook.html)
+
 ## Получить актуальную копию
 
 [Скачать ZIP ветки `main`](https://github.com/hasanovauldasbek/Language/archive/refs/heads/main.zip) или клонировать репозиторий для работы с историей изменений.

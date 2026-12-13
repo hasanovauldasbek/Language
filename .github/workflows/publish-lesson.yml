@@ -1,0 +1,65 @@
+name: Publish My first day
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-lesson.yml'
+      - 'tools/build_web_lesson.py'
+      - 'workspace/english-foundation/**'
+      - '01_RELEASES/ENGLISH-FOUNDATION-2.0/English-International-Foundation-100p.pdf'
+      - '01_RELEASES/ENGLISH-FOUNDATION-2.0/English-Foundation-Answer-Key-10p.pdf'
+      - '01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/English-AV-Answer-Key-10p.pdf'
+      - '01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/audio/dialogue-01.mp3'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/build_web_lesson.py
+            /workspace/english-foundation/
+            /01_RELEASES/ENGLISH-FOUNDATION-2.0/English-International-Foundation-100p.pdf
+            /01_RELEASES/ENGLISH-FOUNDATION-2.0/English-Foundation-Answer-Key-10p.pdf
+            /01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/English-AV-Answer-Key-10p.pdf
+            /01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/audio/dialogue-01.mp3
+      - name: Install Poppler if needed
+        run: |
+          if ! command -v pdftoppm >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+      - name: Build lesson and workbook
+        run: python3 tools/build_web_lesson.py _site
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
