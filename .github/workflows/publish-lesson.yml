@@ -1,4 +1,4 @@
-name: Publish My first day
+name: Publish lessons and workbooks
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - '.github/workflows/publish-lesson.yml'
       - 'tools/build_web_lesson.py'
       - 'workspace/english-foundation/**'
+      - 'PRINT_WORKBOOKS/EDITIONS/**'
       - '01_RELEASES/ENGLISH-FOUNDATION-2.0/English-International-Foundation-100p.pdf'
       - '01_RELEASES/ENGLISH-FOUNDATION-2.0/English-Foundation-Answer-Key-10p.pdf'
       - '01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/English-AV-Answer-Key-10p.pdf'
@@ -32,6 +33,7 @@ jobs:
           sparse-checkout: |
             /tools/build_web_lesson.py
             /workspace/english-foundation/
+            /PRINT_WORKBOOKS/EDITIONS/
             /01_RELEASES/ENGLISH-FOUNDATION-2.0/English-International-Foundation-100p.pdf
             /01_RELEASES/ENGLISH-FOUNDATION-2.0/English-Foundation-Answer-Key-10p.pdf
             /01_RELEASES/ENGLISH-FOUNDATION-2.0.1-AV/English-AV-Answer-Key-10p.pdf
@@ -42,7 +44,7 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y --no-install-recommends poppler-utils
           fi
-      - name: Build lesson and workbook
+      - name: Build lesson and workbooks
         run: python3 tools/build_web_lesson.py _site
       - uses: actions/upload-pages-artifact@v4
         with:
