@@ -90,6 +90,26 @@ class LearningReleaseTests(unittest.TestCase):
         self.assertEqual(russian.locator('#r5page').input_value(), '4')
         self.assertEqual(russian.locator('#r5draft').input_value(), 'Четвёртый урок')
 
+    def test_workbook_search_and_russian_lesson_open_the_matching_edition(self):
+        library = self.open('/START-ALL-WORKBOOKS.html')
+        query = library.get_by_role('searchbox')
+        visible = library.locator('.books-table tbody tr:visible')
+        query.fill('уровень 1 кириллица')
+        names = visible.locator('th a').all_text_contents()
+        self.assertIn('UZ-CYR-Level-01-100p.pdf', names)
+        self.assertNotIn('UZ-LOT-Level-01-100p.pdf', names)
+        self.assertNotIn('UZ-CYR-Level-11-100p.pdf', names)
+        query.fill('ключ к артиклям')
+        self.assertIn('Grammar-03-Answer-Key-20p.pdf', visible.locator('th a').all_text_contents())
+
+        library.get_by_role('link', name='Открыть урок 2.31', exact=True).click()
+        self.assertEqual(library.locator('#r5page').input_value(), '31')
+        for name in ('Тетрадь к уроку', 'Ключ'):
+            link = library.get_by_role('link', name=name, exact=True)
+            response = self.context.request.get(link.evaluate('(element) => element.href'))
+            self.assertTrue(response.ok)
+            self.assertTrue(response.body().startswith(b'%PDF-'))
+
     def test_foundation_checks_the_targeted_case_and_punctuation(self):
         english = self.open(FOUNDATION)
         english.locator('[data-page="foundation"]').click()

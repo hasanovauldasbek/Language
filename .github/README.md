@@ -4,6 +4,8 @@
 
 [Пройти My first day онлайн](https://hasanovauldasbek.github.io/Language/) · [Открыть тетрадь урока](https://hasanovauldasbek.github.io/Language/workbook.html)
 
+[Тетради онлайн](https://hasanovauldasbek.github.io/Language/workbooks.html) · [Аудит и план обновления тетрадей](../docs/WORKBOOK-AUDIT.md) · [Обзор исследований](../docs/WORKBOOK-RESEARCH.md)
+
 ## Получить актуальную копию
 
 [Скачать ZIP ветки `main`](https://github.com/hasanovauldasbek/Language/archive/refs/heads/main.zip) или клонировать репозиторий для работы с историей изменений.

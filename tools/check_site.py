@@ -54,6 +54,19 @@ def verify(root):
     table = pages[root / 'START-ALL-WORKBOOKS.html']
     linked_books = {unquote(link) for link in table.refs if link.startswith('PRINT_WORKBOOKS/') and link.lower().endswith('.pdf')}
     listed_books = {row['pdf'] for row in books}
+    edition_catalog = catalog.parent / 'EDITIONS' / 'CATALOG.csv'
+    editions = []
+    if edition_catalog.is_file():
+        with edition_catalog.open(encoding='utf-8-sig', newline='') as stream:
+            editions = list(csv.DictReader(stream))
+        for row in editions:
+            if row['source'] not in listed_books:
+                raise ValueError(f'Edition source is missing in the original catalog: {row["source"]}')
+            for kind in ('workbook', 'key'):
+                path = (root / row[kind]).resolve()
+                if not path.is_relative_to(edition_catalog.parent) or hashlib.sha256(path.read_bytes()).hexdigest() != row[f'{kind}_sha256']:
+                    raise ValueError(f'Edition PDF checksum mismatch: {row[kind]}')
+        listed_books.update(row[kind] for row in editions for kind in ('workbook', 'key'))
     if linked_books != listed_books:
         raise ValueError('The print library links and catalog PDF entries differ')
     for row in books:
@@ -61,7 +74,8 @@ def verify(root):
             path = (root / row[key]).resolve()
             if not path.is_relative_to(root) or hashlib.sha256(path.read_bytes()).hexdigest() != row['sha256']:
                 raise ValueError(f'PDF checksum mismatch: {row[key]}')
-    print(f'PASS: {len(pages)} pages, {link_count} local links, {len(books)} PDF copies match their originals.')
+    details = f' Verified the edition catalog for {len(editions)} workbook and key pairs.' if editions else ''
+    print(f'PASS: {len(pages)} pages, {link_count} local links, {len(books)} PDF copies match their originals.{details}')
 
 
 if __name__ == '__main__':

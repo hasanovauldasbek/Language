@@ -1,6 +1,7 @@
 """Assemble the offline course directory, PDF library and build status pages."""
 
 import csv
+import re
 import shutil
 from html import escape
 from pathlib import Path
@@ -193,7 +194,43 @@ def home(book_count, *, active=False):
     ''')
 
 
-def workbook_page(books, pages):
+def workbook_terms(row):
+    name = row['name'].upper()
+    terms = []
+    if 'CYR' in name or row['group'] == 'RUSSIAN':
+        terms.append('кириллица кирилл')
+    elif 'LOT' in name or row['group'] in ('ENGLISH', 'GRAMMAR'):
+        terms.append('латиница')
+    level = re.search(r'LEVEL[- ]+(\d+)', name)
+    if level:
+        terms.append(f'уровень {int(level[1])}')
+    if 'KEY' in name:
+        terms.append('ключ ответы')
+    if 'ARTICLE' in name or name.startswith('GRAMMAR-03-'):
+        terms.append('артикли артиклям')
+    if name.startswith(('ENGLISH-INTERNATIONAL-FOUNDATION-', 'ENGLISH-FOUNDATION-ANSWER-KEY-')):
+        terms.append('Foundation 2.0 My first day')
+    return ' '.join(terms)
+
+
+def edition_section(editions):
+    if not editions:
+        return ''
+    entries = []
+    for row in editions:
+        material = link(row['workbook'], f'Тетрадь PDF · {row["pages"]} стр.', new_tab=True)
+        key = link(row['key'], f'Ключ PDF · {row["key_pages"]} стр.', new_tab=True)
+        level, lesson = (int(part) for part in row['lesson'].split('.'))
+        original = f'<a href="{quote(row["source"], safe="/")}#page={lesson}" target="_blank" rel="noopener">Исторический лист</a>'
+        course = f'<a href="{ACTIVE_COURSES["RU"]}?lesson={level}.{lesson}">Открыть урок {level}.{lesson}</a>'
+        entries.append(f'<article class="card"><h3>{escape(row["title"])}</h3>'
+                       f'<p>{escape(row["course"])} · {escape(row["id"])} · {escape(row["version"])} · Пилот</p>'
+                       f'<p>{material} · {key}</p><p>{course} · {original}</p></article>')
+    registry = link('PRINT_WORKBOOKS/EDITIONS/CATALOG.csv', 'Реестр редакций CSV', download=True)
+    return '<section id="editions" aria-labelledby="editions-title"><h2 id="editions-title">Новые редакции</h2>' + ''.join(entries) + f'<p>{registry}</p></section>'
+
+
+def workbook_page(books, pages, editions=()):
     filters = ''.join(f'<option value="{group}">{label}</option>' for group, label in GROUPS.items())
     items = []
     for row in books:
@@ -204,7 +241,7 @@ def workbook_page(books, pages):
         if edition == 'Ранние редакции':
             edition = f'{edition} · {row["sha256"][:8]}'
         items.append(
-            f'<tr data-group="{key}"><th scope="row">{document}<small>{escape(edition)}</small></th>'
+            f'<tr data-group="{key}" data-search="{escape(workbook_terms(row))}"><th scope="row">{document}<small>{escape(edition)}</small></th>'
             f'<td class="category">{GROUPS[key]}</td><td class="pages">{row["pages"]}</td><td class="source-cell">{source}</td></tr>'
         )
     formatted = f'{pages:,}'.replace(',', '\u202f')
@@ -214,9 +251,10 @@ def workbook_page(books, pages):
       <p>{len(books)} оригинальных PDF · {formatted} страниц с учётом разных редакций</p>
       <a class="text-link" href="PRINT_WORKBOOKS/CATALOG.csv" download>Скачать реестр CSV <span aria-hidden="true">↓</span></a>
     </section>
+    {edition_section(editions)}
     <section aria-label="Каталог тетрадей">
       <div class="filters">
-        <label for="query">Поиск по названию<input type="search" id="query" placeholder="Например, Lingua-4"></label>
+        <label for="query">Поиск по теме или названию<input type="search" id="query" placeholder="Например, уровень 1 кириллица"></label>
         <label for="group">Направление<select id="group"><option value="">Все направления</option>{filters}</select></label>
       </div>
       <p id="book-count" class="count" role="status">{len(books)} из {len(books)}</p>
@@ -370,6 +408,11 @@ def refresh_active_home(root):
     html = '\n'.join(line.rstrip() for line in home(len(books), active=True).splitlines()) + '\n'
     for name in ('index.html', 'START-ALL-LANGUAGES.html'):
         (root / name).write_text(html, encoding='utf-8', newline='\n')
+    editions = root / 'PRINT_WORKBOOKS' / 'EDITIONS' / 'CATALOG.csv'
+    if editions.is_file():
+        library = workbook_page(books, sum(int(book['pages']) for book in books), csv_rows(editions))
+        library = '\n'.join(line.rstrip() for line in library.splitlines()) + '\n'
+        (root / 'START-ALL-WORKBOOKS.html').write_text(library, encoding='utf-8', newline='\n')
 
 
 if __name__ == '__main__':

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Тетрадь · My first day · LINGUA STUDIO</title>
+  <title>$title · $course · LINGUA STUDIO</title>
   <link rel="stylesheet" href="lesson.css">
   <style>
     .workbook { max-width: 760px; }
@@ -21,14 +21,14 @@
   <header class="topbar">
     <div class="wrap bar">
       <a class="brand" href="./"><span aria-hidden="true">L</span> LINGUA STUDIO</a>
-      <a href="./">Вернуться к уроку</a>
+      <a href="$return_url">$return_label</a>
     </div>
   </header>
   <main class="wrap workbook">
     <div class="introduction">
-      <p class="eyebrow" lang="en">My first day</p>
-      <h1>Тетрадь к уроку</h1>
-      <p>Страницы 1–10. Коснитесь страницы, чтобы открыть её крупнее.</p>
+      <p class="eyebrow">$course</p>
+      <h1>$title</h1>
+      <p>Страницы 1–$page_count. Коснитесь страницы, чтобы открыть её крупнее.</p>
     </div>
     <a href="$workbook_pdf#page=1" target="_blank" rel="noopener">Оригинал тетради (PDF)</a>
     <nav class="jump" aria-label="Страницы тетради">
@@ -37,11 +37,11 @@
     </nav>
     $pages
     <section class="side-card" id="key" aria-labelledby="key-heading">
-      <h2 id="key-heading">Ключ к тетради · страница 1</h2>
+      <h2 id="key-heading">$key_caption</h2>
       <p><a href="$key_pdf#page=1" target="_blank" rel="noopener">Оригинал ключа (PDF)</a></p>
       $key_preview
     </section>
   </main>
-  <footer class="wrap footer">LINGUA STUDIO · English Foundation</footer>
+  <footer class="wrap footer"><a href="workbooks.html">Тетради LINGUA STUDIO</a></footer>
 </body>
 </html>
