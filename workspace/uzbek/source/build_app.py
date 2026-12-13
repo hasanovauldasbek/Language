@@ -1,4 +1,9 @@
 from pathlib import Path
-p=Path(__file__).resolve().parent.parent
-s=(p/'source/app-template.html').read_text().replace('__DATA__',(p/'source/curriculum.json').read_text().replace('</','<\\/'))
-(p/'Lingua-Studio-6-Uzbek.html').write_text(s)
+
+
+source = Path(__file__).resolve().parent
+template = (source / "app-template.html").read_text(encoding="utf-8")
+curriculum = (source / "curriculum.json").read_text(encoding="utf-8").replace("</", "<\\/")
+progress = (source / "progress.js").read_text(encoding="utf-8").replace("</", "<\\/")
+html = template.replace("__PROGRESS__", progress).replace("__DATA__", curriculum)
+(source.parent / "Lingua-Studio-6-Uzbek.html").write_text(html, encoding="utf-8", newline="\n")

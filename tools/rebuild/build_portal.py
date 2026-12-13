@@ -3,9 +3,10 @@
 import csv
 import shutil
 from html import escape
+from pathlib import Path
 from urllib.parse import quote
 
-from assemble_restored import EARLY_FOLDERS, KIT, RECOVERY, project_path, sha256
+from assemble_restored import EARLY_FOLDERS, KIT, RECOVERY, csv_rows, project_path, sha256
 
 
 GROUPS = {
@@ -30,6 +31,14 @@ RU = '01_RELEASES/LINGUA-05-RU/release/Lingua-Studio-5-Russian.html'
 UZ = '01_RELEASES/LINGUA-06-UZ/release/Lingua-Studio-6-Uzbek.html'
 DAVLAT = '01_RELEASES/DAVLAT-03/release/Davlat-Xizmati-PRO-3.html'
 GRAMMAR = '01_RELEASES/GRAND-GRAMMAR-2.4.10/UNIFIED-GRAMMAR-2.4.10.html'
+PILOT = 'workspace/english-foundation/index.html'
+DIAGNOSTIC = 'workspace/lingua2/index.html'
+ACTIVE_COURSES = {
+    'RU': 'workspace/russian/Lingua-Studio-5-Russian.html',
+    'UZ': 'workspace/uzbek/Lingua-Studio-6-Uzbek.html',
+    'EN': 'workspace/english24/English-International-2.4-Grammar.html',
+    'GR': 'workspace/grammar/UNIFIED-GRAMMAR-2.4.10.html',
+}
 NAV = (
     ('trainers', 'Тренажёры', 'START-ALL-LANGUAGES.html'),
     ('workbooks', 'Тетради', 'START-ALL-WORKBOOKS.html'),
@@ -129,7 +138,7 @@ def page(title, active, content, script=''):
 '''
 
 
-def home(book_count):
+def home(book_count, *, active=False):
     courses = (
         ('RU', 'Русский', '12 уровней · Лексика, орфография и письмо', RU),
         ('UZ', 'Узбекский', '20 уровней · Латиница и кириллица', UZ),
@@ -139,15 +148,18 @@ def home(book_count):
         ('AB', 'Прописи и письмо', 'Почерк обеими руками и письменная практика', 'START-ALL-LANGUAGES.html#first-steps'),
     )
     cards = '\n'.join(
-        f'<a class="course" href="{quote(path, safe="/#")}"><span class="course-code" aria-hidden="true">{code}</span>'
+        f'<a class="course" href="{quote(ACTIVE_COURSES.get(code, path) if active else path, safe="/#")}"><span class="course-code" aria-hidden="true">{code}</span>'
         f'<div><h3>{escape(title)}</h3><p>{escape(description)}</p></div><span class="arrow" aria-hidden="true">↗</span></a>'
         for code, title, description, path in courses
     )
     early = '\n'.join(
-        f'<li>{link(f"{folder}/release/Lingua-Studio-{number}.html", f"LINGUA {number}")}'
+        f'<li>{link(DIAGNOSTIC if active and number == 2 else f"{folder}/release/Lingua-Studio-{number}.html", f"LINGUA {number}")}'
         f'<span>{title}</span></li>'
         for number, (folder, title) in enumerate(zip(EARLY_FOLDERS, EARLY_NAMES), 1)
     )
+    start = link(PILOT, 'Начать My first day', 'button primary') if active else ''
+    trainer_button = 'secondary' if active else 'primary'
+    library = '' if active else link('START-ALL-WORKBOOKS.html', 'Все тетради', 'button secondary')
     return page('Языковой тренажёр', 'trainers', f'''
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
@@ -155,8 +167,9 @@ def home(book_count):
         <h1 id="hero-title">Языковой<br>тренажёр</h1>
         <p class="hero-description">Русский, узбекский и английский. Упражнения, прописи и тетради для самостоятельной работы.</p>
         <div class="actions">
-          <a class="button primary" href="#trainers">К тренажёрам <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="START-ALL-WORKBOOKS.html">Все тетради</a>
+          {start}
+          <a class="button {trainer_button}" href="#trainers">К тренажёрам <span aria-hidden="true">↓</span></a>
+          {library}
         </div>
       </div>
       <a class="hero-visual" href="START-ALL-WORKBOOKS.html" aria-label="Открыть библиотеку из {book_count} PDF">
@@ -347,3 +360,17 @@ def build_portal(root, state, books):
     for name, content in files.items():
         (root / name).write_text(content, encoding='utf-8')
     write_status(root, state)
+
+
+def refresh_active_home(root):
+    for entry in (*ACTIVE_COURSES.values(), PILOT, DIAGNOSTIC):
+        if not (root / entry).is_file():
+            raise FileNotFoundError(entry)
+    books = csv_rows(root / 'PRINT_WORKBOOKS' / 'CATALOG.csv')
+    html = '\n'.join(line.rstrip() for line in home(len(books), active=True).splitlines()) + '\n'
+    for name in ('index.html', 'START-ALL-LANGUAGES.html'):
+        (root / name).write_text(html, encoding='utf-8', newline='\n')
+
+
+if __name__ == '__main__':
+    refresh_active_home(Path(__file__).resolve().parents[2])

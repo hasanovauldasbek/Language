@@ -5,3 +5,4 @@ if errorlevel 1 (
 ) else (
     py -3 "%~dp0tools\serve_site.py"
 )
+if errorlevel 1 pause
